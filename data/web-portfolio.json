@@ -39,9 +39,10 @@
     {
       "key": "ai-office",
       "screenshots": [
-        "ai-current-lobby",
-        "ai-current-qa",
-        "ai-current-work"
+        "ai-office-20261130-lobby",
+        "ai-office-20261130-work-intake",
+        "ai-office-20261130-design-brief",
+        "ai-office-20261130-executive"
       ],
       "privateLabel": "private-dev"
     }
@@ -80,7 +81,11 @@
       "caption-ai-current-qa": "3층 QA·출시팀 · 기기 테스트 벤치와 출시 모니터",
       "caption-ai-current-work": "업무 보드 · 작업 상태와 검색 필터",
       "caption-dash-current-kanban": "개발 작업 칸반 · 실제 데이터 제외",
-      "caption-dash-current-metrics": "설치·다운로드·리뷰 통계 · 실제 데이터 제외"
+      "caption-dash-current-metrics": "설치·다운로드·리뷰 통계 · 실제 데이터 제외",
+      "caption-ai-office-20261130-lobby": "1층 로비: 층 이동과 업무 시작",
+      "caption-ai-office-20261130-work-intake": "1층 업무 맡기기: 입력 예시",
+      "caption-ai-office-20261130-design-brief": "비서 작업실: 디자인 업무 의뢰 양식",
+      "caption-ai-office-20261130-executive": "5층 대표실: 보고 확인과 승인 대기"
     },
     "en": {
       "title": "Web Portfolio",
@@ -115,7 +120,11 @@
       "caption-ai-current-qa": "3F QA & Release · Device test bench and release monitors",
       "caption-ai-current-work": "Work board · Status categories and search filters",
       "caption-dash-current-kanban": "Development Kanban · Live data excluded",
-      "caption-dash-current-metrics": "Installs, downloads and reviews · Live data excluded"
+      "caption-dash-current-metrics": "Installs, downloads and reviews · Live data excluded",
+      "caption-ai-office-20261130-lobby": "First-floor lobby: floor navigation and getting work started",
+      "caption-ai-office-20261130-work-intake": "First-floor work intake: sample instruction",
+      "caption-ai-office-20261130-design-brief": "Assistant workspace: design request form",
+      "caption-ai-office-20261130-executive": "Fifth-floor executive office: reports and pending approvals"
     },
     "ja": {
       "title": "ウェブポートフォリオ",
@@ -150,7 +159,11 @@
       "caption-ai-current-qa": "3階 品質保証・リリース・端末テスト台とモニター",
       "caption-ai-current-work": "業務ボード・作業状況と検索フィルター",
       "caption-dash-current-kanban": "開発カンバン・実データなし",
-      "caption-dash-current-metrics": "インストール、ダウンロード、レビュー・実データなし"
+      "caption-dash-current-metrics": "インストール、ダウンロード、レビュー・実データなし",
+      "caption-ai-office-20261130-lobby": "1階ロビー：フロア移動と業務の開始",
+      "caption-ai-office-20261130-work-intake": "1階の業務依頼：入力例",
+      "caption-ai-office-20261130-design-brief": "アシスタント作業室：デザイン業務の依頼フォーム",
+      "caption-ai-office-20261130-executive": "5階の代表室：報告と承認待ちの確認"
     },
     "zh": {
       "title": "网页项目作品集",
@@ -185,7 +198,11 @@
       "caption-ai-current-qa": "三楼测试与发布 · 设备测试台和发布监视器",
       "caption-ai-current-work": "任务看板 · 状态与搜索筛选",
       "caption-dash-current-kanban": "开发看板 · 不含实际数据",
-      "caption-dash-current-metrics": "安装、下载与评论 · 不含实际数据"
+      "caption-dash-current-metrics": "安装、下载与评论 · 不含实际数据",
+      "caption-ai-office-20261130-lobby": "一楼大厅：楼层导航与开启任务",
+      "caption-ai-office-20261130-work-intake": "一楼任务委派：指令示例",
+      "caption-ai-office-20261130-design-brief": "助手工作区：设计委托表单",
+      "caption-ai-office-20261130-executive": "五楼负责人办公室：查看报告和待审批事项"
     },
     "ru": {
       "title": "Веб-портфолио",
@@ -220,7 +237,11 @@
       "caption-ai-current-qa": "Третий этаж · Стенд тестирования и мониторы выпуска",
       "caption-ai-current-work": "Доска задач · Статусы и фильтры поиска",
       "caption-dash-current-kanban": "Канбан разработки · Без рабочих данных",
-      "caption-dash-current-metrics": "Установки, загрузки и отзывы · Без рабочих данных"
+      "caption-dash-current-metrics": "Установки, загрузки и отзывы · Без рабочих данных",
+      "caption-ai-office-20261130-lobby": "Холл первого этажа: переход между этажами и начало работы",
+      "caption-ai-office-20261130-work-intake": "Первый этаж: пример поручения",
+      "caption-ai-office-20261130-design-brief": "Рабочая зона ассистента: форма заявки на дизайн",
+      "caption-ai-office-20261130-executive": "Кабинет руководителя на пятом этаже: отчёты и ожидающие согласования"
     },
     "fil": {
       "title": "Portfolio sa Web",
@@ -255,7 +276,11 @@
       "caption-ai-current-qa": "Ikatlong palapag · Mesa para sa device test at mga release monitor",
       "caption-ai-current-work": "Task board · Mga status at filter sa paghahanap",
       "caption-dash-current-kanban": "Development Kanban · Walang aktuwal na data",
-      "caption-dash-current-metrics": "Mga install, download at review · Walang aktuwal na data"
+      "caption-dash-current-metrics": "Mga install, download at review · Walang aktuwal na data",
+      "caption-ai-office-20261130-lobby": "Lobby sa unang palapag: paglipat ng palapag at pagsisimula ng gawain",
+      "caption-ai-office-20261130-work-intake": "Pagbibigay ng gawain sa unang palapag: halimbawang tagubilin",
+      "caption-ai-office-20261130-design-brief": "Workspace ng assistant: form ng kahilingan sa disenyo",
+      "caption-ai-office-20261130-executive": "Opisina ng pinuno sa ikalimang palapag: mga ulat at hinihintay na pag-apruba"
     },
     "hi": {
       "title": "वेब पोर्टफ़ोलियो",
@@ -290,7 +315,11 @@
       "caption-ai-current-qa": "तीसरी मंज़िल QA व रिलीज़ · डिवाइस परीक्षण और रिलीज़ मॉनिटर",
       "caption-ai-current-work": "कार्य बोर्ड · स्थिति और खोज फ़िल्टर",
       "caption-dash-current-kanban": "डेवलपमेंट कानबान · वास्तविक डेटा नहीं",
-      "caption-dash-current-metrics": "इंस्टॉल, डाउनलोड और समीक्षाएँ · वास्तविक डेटा नहीं"
+      "caption-dash-current-metrics": "इंस्टॉल, डाउनलोड और समीक्षाएँ · वास्तविक डेटा नहीं",
+      "caption-ai-office-20261130-lobby": "पहली मंज़िल की लॉबी: मंज़िल बदलना और काम शुरू करना",
+      "caption-ai-office-20261130-work-intake": "पहली मंज़िल पर काम सौंपना: निर्देश का उदाहरण",
+      "caption-ai-office-20261130-design-brief": "सहायक कार्यक्षेत्र: डिज़ाइन अनुरोध फ़ॉर्म",
+      "caption-ai-office-20261130-executive": "पाँचवीं मंज़िल का निदेशक कक्ष: रिपोर्ट और लंबित अनुमोदन"
     },
     "es": {
       "title": "Portafolio web",
@@ -325,7 +354,11 @@
       "caption-ai-current-qa": "Tercera planta, pruebas y lanzamientos · Banco de dispositivos y monitores",
       "caption-ai-current-work": "Tablero de tareas · Estados y filtros de búsqueda",
       "caption-dash-current-kanban": "Kanban de desarrollo · Sin datos reales",
-      "caption-dash-current-metrics": "Instalaciones, descargas y reseñas · Sin datos reales"
+      "caption-dash-current-metrics": "Instalaciones, descargas y reseñas · Sin datos reales",
+      "caption-ai-office-20261130-lobby": "Vestíbulo de la primera planta: navegación entre plantas e inicio de tareas",
+      "caption-ai-office-20261130-work-intake": "Asignación de tareas en la primera planta: instrucción de ejemplo",
+      "caption-ai-office-20261130-design-brief": "Área de asistentes: formulario de solicitud de diseño",
+      "caption-ai-office-20261130-executive": "Despacho de dirección en la quinta planta: informes y aprobaciones pendientes"
     },
     "pt": {
       "title": "Portfólio web",
@@ -360,7 +393,11 @@
       "caption-ai-current-qa": "Terceiro andar, testes e lançamento · Bancada de aparelhos e monitores",
       "caption-ai-current-work": "Quadro de tarefas · Status e filtros de busca",
       "caption-dash-current-kanban": "Kanban de desenvolvimento · Sem dados reais",
-      "caption-dash-current-metrics": "Instalações, downloads e avaliações · Sem dados reais"
+      "caption-dash-current-metrics": "Instalações, downloads e avaliações · Sem dados reais",
+      "caption-ai-office-20261130-lobby": "Saguão do primeiro andar: navegação entre andares e início de tarefas",
+      "caption-ai-office-20261130-work-intake": "Atribuição de tarefas no primeiro andar: instrução de exemplo",
+      "caption-ai-office-20261130-design-brief": "Área dos assistentes: formulário de solicitação de design",
+      "caption-ai-office-20261130-executive": "Gabinete da direção no quinto andar: relatórios e aprovações pendentes"
     },
     "fr": {
       "title": "Portfolio web",
@@ -395,7 +432,11 @@
       "caption-ai-current-qa": "Troisième niveau, QA et publication · Banc de test et écrans de suivi",
       "caption-ai-current-work": "Tableau de tâches · États et filtres de recherche",
       "caption-dash-current-kanban": "Kanban de développement · Sans données réelles",
-      "caption-dash-current-metrics": "Installations, téléchargements et avis · Sans données réelles"
+      "caption-dash-current-metrics": "Installations, téléchargements et avis · Sans données réelles",
+      "caption-ai-office-20261130-lobby": "Hall du premier étage : navigation entre les étages et lancement des tâches",
+      "caption-ai-office-20261130-work-intake": "Attribution de tâche au premier étage : exemple de consigne",
+      "caption-ai-office-20261130-design-brief": "Espace des assistants : formulaire de demande de design",
+      "caption-ai-office-20261130-executive": "Bureau de direction au cinquième étage : rapports et validations en attente"
     },
     "de": {
       "title": "Web-Portfolio",
@@ -430,7 +471,11 @@
       "caption-ai-current-qa": "Dritter Stock, QA und Veröffentlichung · Gerätetestplatz und Monitore",
       "caption-ai-current-work": "Aufgabenübersicht · Status und Suchfilter",
       "caption-dash-current-kanban": "Entwicklungs-Kanban · Ohne echte Betriebsdaten",
-      "caption-dash-current-metrics": "Installationen, Downloads und Bewertungen · Ohne echte Betriebsdaten"
+      "caption-dash-current-metrics": "Installationen, Downloads und Bewertungen · Ohne echte Betriebsdaten",
+      "caption-ai-office-20261130-lobby": "Lobby im ersten Stock: Etagen wechseln und Aufgaben beginnen",
+      "caption-ai-office-20261130-work-intake": "Aufgabenvergabe im ersten Stock: Beispielanweisung",
+      "caption-ai-office-20261130-design-brief": "Arbeitsbereich der Assistenz: Formular für Designaufträge",
+      "caption-ai-office-20261130-executive": "Leitungsbüro im fünften Stock: Berichte und ausstehende Freigaben"
     },
     "id": {
       "title": "Portofolio Web",
@@ -465,7 +510,11 @@
       "caption-ai-current-qa": "Lantai tiga, QA dan rilis · Meja uji perangkat dan monitor rilis",
       "caption-ai-current-work": "Papan tugas · Status dan filter pencarian",
       "caption-dash-current-kanban": "Kanban pengembangan · Tanpa data nyata",
-      "caption-dash-current-metrics": "Instalasi, unduhan, dan ulasan · Tanpa data nyata"
+      "caption-dash-current-metrics": "Instalasi, unduhan, dan ulasan · Tanpa data nyata",
+      "caption-ai-office-20261130-lobby": "Lobi lantai satu: berpindah lantai dan memulai pekerjaan",
+      "caption-ai-office-20261130-work-intake": "Pemberian tugas di lantai satu: contoh instruksi",
+      "caption-ai-office-20261130-design-brief": "Ruang kerja asisten: formulir permintaan desain",
+      "caption-ai-office-20261130-executive": "Ruang pimpinan lantai lima: laporan dan persetujuan yang tertunda"
     }
   }
 }

@@ -9,6 +9,7 @@ const hero=require('../data/hero.json');
 const sources=require('../data/store-sources.json');
 const {site}=require('../data/search-config.json');
 const seoCopy=require('../data/seo-copy.json');
+const searchIntents=require('../data/search-intents.json');
 const {card,filters,escape,heroEntries,heroSlides,homePath,appPath,shotsFor}=require('../assets/home.js');
 const languageConfig=require('../data/languages.json');
 const extraLanguages=require('../data/extra-languages.json');
@@ -55,6 +56,9 @@ for(const app of apps)for(const [store,key]of[['play','playUrl'],['appstore','ap
 const template=fs.readFileSync(path.join(root,'src/index.template.html'),'utf8').replace(/\r\n/g,'\n');
 const oldManifestPath=path.join(root,'data/page-manifest.json');
 const previous=fs.existsSync(oldManifestPath)?JSON.parse(fs.readFileSync(oldManifestPath,'utf8')):[];
+const sitemapPath=path.join(root,'sitemap.xml');
+const oldSitemap=fs.existsSync(sitemapPath)?fs.readFileSync(sitemapPath,'utf8'):'';
+const shallow=(()=>{try{return execFileSync('git',['rev-parse','--is-shallow-repository'],{cwd:root,encoding:'utf8'}).trim()==='true';}catch{return true;}})();
 const pages=[];
 function alternateLinks(lang,app){return [...languages,'x-default'].map(code=>`<link rel="alternate" hreflang="${code==='x-default'?code:hreflang[code]}" href="${abs(app?appPath(app,code==='x-default'?'ko':code):homePath(code==='x-default'?'ko':code))}" />`).join('\n  ');}
 function languageLinks(lang,app){return languages.map(code=>`<a href="${app?appPath(app,code):homePath(code)}" lang="${htmlLang[code]}" hreflang="${hreflang[code]}"${code===lang?' aria-current="page"':''}>${languageNames[code]}</a>`).join('');}
@@ -78,13 +82,24 @@ function schema(lang,app,title,description,url){
  }
  return {'@context':'https://schema.org','@graph':graph};
 }
+function intentNavigation(lang){
+ if(!searchIntents.head[lang])return '';
+ const groups=searchIntents.intents.map(({label,links})=>'<div><h3 class="eyebrow">'+escape(label[lang])+'</h3><ul>'+Object.entries(links).map(([slug,copy])=>{
+  const app=apps.find(a=>a.slug===slug);
+  if(!app||!copy[lang])throw Error('Invalid search intent: '+slug+'/'+lang);
+  return '<li><a class="text-link" href="'+appPath(app,lang)+'">'+escape(copy[lang])+'</a></li>';
+ }).join('')+'</ul></div>').join('');
+ return '<section class="related-apps" aria-labelledby="intent-title"><h2 id="intent-title">'+escape(searchIntents.head[lang])+'</h2><p>'+escape(searchIntents.intro[lang])+'</p><div class="related-grid">'+groups+'</div></section>';
+}
 function detailContent(app,lang){
  const name=escape(local(app.name,lang));
+ const heading=escape(seoCopy[lang]?.[app.slug]?.[0]?.replace(/ \| /g,' · ')??local(app.name,lang));
  let appCard=card(app,lang,{detail:true}).replace(/<div class="app-head">[\s\S]*?<\/div><\/div>\s*(?=<div class="gallery-wrap">)/,'').replace(/<a class="app-detail-link"[\s\S]*?<\/a>/,'').replace(/<h4>(.*?)<\/h4>/,'<h2>$1</h2>').replace('aria-labelledby="name-'+app.slug+'"','aria-labelledby="detail-title"');
  const storeName=sources.find(s=>s.slug===app.slug)?.storeTitle;
  if(lang==='ko'&&storeName&&storeName!==local(app.name,lang))appCard=appCard.replace('<div class="app-downloads">',`<p class="store-listing-name">${escape(t('seo.storeName',lang))}: ${escape(storeName)}</p><div class="app-downloads">`);
- const related=[...apps.filter(a=>a.slug!==app.slug&&a.group===app.group),...apps.filter(a=>a.slug!==app.slug&&a.group!==app.group)].slice(0,3);
- return `<main id="main" class="container detail-main app-detail"><nav aria-label="${escape(t('seo.home',lang))}"><ol class="breadcrumbs"><li><a href="${homePath(lang)}">Kenneth App</a></li><li><a href="${homePath(lang)}#apps">${escape(t('nav.apps',lang))}</a></li><li aria-current="page">${name}</li></ol></nav><div class="detail-heading"><img src="/${app.icon}" alt="" width="84" height="84"><div><p class="eyebrow">${escape(local(app.category,lang))}</p><h1 id="detail-title">${name}</h1><p>${escape(local(app.headline,lang))}</p></div></div>${appCard}<section class="related-apps" aria-labelledby="related-title"><h2 id="related-title">${escape(t('seo.related',lang))}</h2><div class="related-grid">${related.map(a=>`<a class="related-app" href="${appPath(a,lang)}"><img src="/${a.icon}" alt="" width="40" height="40" loading="lazy"><span><strong>${escape(local(a.name,lang))}</strong><small>${escape(local(a.category,lang))}</small></span></a>`).join('')}</div></section></main>`;
+ const suggested=searchIntents.head[lang]?(searchIntents.rel[app.slug]??[]):[];
+ const related=[...new Set([...suggested.map(slug=>{const a=apps.find(x=>x.slug===slug&&x.slug!==app.slug);if(!a)throw Error('Invalid related app: '+slug);return a;}),...apps.filter(a=>a.slug!==app.slug&&a.group===app.group),...apps.filter(a=>a.slug!==app.slug&&a.group!==app.group)])].slice(0,3);
+ return `<main id="main" class="container detail-main app-detail"><nav aria-label="${escape(t('seo.home',lang))}"><ol class="breadcrumbs"><li><a href="${homePath(lang)}">Kenneth App</a></li><li><a href="${homePath(lang)}#apps">${escape(t('nav.apps',lang))}</a></li><li aria-current="page">${name}</li></ol></nav><div class="detail-heading"><img src="/${app.icon}" alt="" width="84" height="84"><div><p class="eyebrow">${escape(local(app.category,lang))}</p><h1 id="detail-title">${heading}</h1><p>${escape(local(app.headline,lang))}</p></div></div>${appCard}<section class="related-apps" aria-labelledby="related-title"><h2 id="related-title">${escape(t('seo.related',lang))}</h2><div class="related-grid">${related.map(a=>`<a class="related-app" href="${appPath(a,lang)}"><img src="/${a.icon}" alt="" width="40" height="40" loading="lazy"><span><strong>${escape(local(a.name,lang))}</strong><small>${escape(local(a.category,lang))}</small></span></a>`).join('')}</div></section></main>`;
 }
 function render(lang,app){
  const pathname=app?appPath(app,lang):homePath(lang),url=abs(pathname);
@@ -105,6 +120,8 @@ function render(lang,app){
   const styleVersion=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/home.css'))).digest('hex').slice(0,16);
   html=html.replace('assets/home.css?v=20261030-global','assets/home.css?v='+styleVersion);
   html=html.replace('{{CARDS}}',apps.map(a=>card(a,lang)).join('\n')).replace('{{FILTERS}}',filters(lang));
+  const intentHtml=intentNavigation(lang);
+  html=html.replace(/^ +\{\{SEARCH_INTENT_LINKS\}\}\n/m,intentHtml?'      '+intentHtml+'\n':'');
   html=html.replace('{{HERO_SLIDES}}',heroSlides(lang)).replace('{{HERO_PRELOAD}}',heroEntries(lang)[0].shot.thumb);
   html=html.replace('{{ICONS}}',apps.map(a=>`<a href="#app-${a.slug}" aria-label="${escape(local(a.name,lang))}"><img src="/${a.icon}" alt="${escape(local(a.name,lang))}" width="38" height="38" loading="lazy"></a>`).join(''));
  }
@@ -134,13 +151,14 @@ function writePage(record){
  const file=record.pathname.slice(1)+'index.html';
  const old=previous.find(p=>p.url===record.url);
  const existingFile=path.join(root,file);
+ let unchanged=false;
  if(old&&fs.existsSync(existingFile)){
   const existing=fs.readFileSync(existingFile,'utf8');
-  const existingHash=crypto.createHash('sha256').update(existing).digest('hex');
-  if(existingHash===old.sha256&&existing.replace(/\r\n/g,'\n')===record.html.replace(/\r\n/g,'\n'))record.html=existing;
+  unchanged=existing.replace(/\r\n/g,'\n')===record.html.replace(/\r\n/g,'\n');
+  if(unchanged)record.html=existing;
  }
  const sha256=crypto.createHash('sha256').update(record.html).digest('hex');
- const lastmod=old?.sha256===sha256?old.lastmod:today;
+ const lastmod=old&&(unchanged||old.sha256===sha256)?old.lastmod:today;
  fs.mkdirSync(path.dirname(path.join(root,file)),{recursive:true});fs.writeFileSync(path.join(root,file),record.html);
  pages.push({url:record.url,path:file,lang:record.lang,app:record.app?.slug||null,lastmod,sha256});
 }
@@ -156,7 +174,12 @@ const sitemapEntries=pages.map(page=>{
 });
 // Existing app privacy/terms documents retain their paths and actual git dates.
 for(const file of fs.readdirSync(root).filter(f=>f.endsWith('.html')&&!['index.html','404.html'].includes(f)&&!/^google|^naver/.test(f))){
- let date;try{date=execFileSync('git',['log','-1','--format=%cs','--',file],{cwd:root,encoding:'utf8'}).trim();}catch{}
+ let date;
+ if(shallow){
+  const marker='<loc>'+site+'/'+escape(file)+'</loc>';
+  const offset=oldSitemap.indexOf(marker);
+  if(offset>=0)date=oldSitemap.slice(offset+marker.length,oldSitemap.indexOf('</url>',offset)).match(/<lastmod>([0-9-]+)<\/lastmod>/)?.[1];
+ }else try{date=execFileSync('git',['log','-1','--format=%cs','--',file],{cwd:root,encoding:'utf8'}).trim();}catch{}
  sitemapEntries.push(`  <url><loc>${site}/${escape(file)}</loc>${date?'<lastmod>'+date+'</lastmod>':''}</url>`);
 }
 fs.writeFileSync(path.join(root,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'+sitemapEntries.join('\n')+'\n</urlset>\n');

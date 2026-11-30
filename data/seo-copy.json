@@ -151,24 +151,128 @@
       "Count rows for each knitting or crochet project, undo accidental taps, and save row goals, repeat intervals and notes."
     ],
     "dottomint": [
-      "DottoMint: Pixel Art Studio | Kenneth App",
+      "DottoMint | Pixel art drawing and sprite editor",
       "Draw pixel art on a 16×16 or 32×32 canvas. Use the pen, eraser and fill tools, then export your work as a transparent PNG."
     ],
     "hushmio": [
-      "HushMio: Ambient Sound Mixer | Kenneth App",
+      "HushMio | Ambient sound mixer and sleep timer",
       "Mix six synthesized ambient sounds, such as rain, waves and wind. Save your favorite mixes, listen offline and set a sleep timer."
     ],
     "phrasepip": [
-      "PhrasePip: Travel Phrases | Kenneth App",
+      "PhrasePip | Offline travel phrasebook in six languages",
       "Browse 36 essential phrases in six languages and six travel situations. Find phrases offline, bookmark them and show them in large print."
     ],
     "roomnobi": [
-      "RoomNobi: Room Planner | Kenneth App",
+      "RoomNobi | Room floor plan and furniture layout app",
       "Enter room and furniture measurements to make a floor plan. Move or rotate furniture to compare layouts, then share the plan as a PNG."
     ],
     "morsepip": [
-      "MorsePip: Learn Morse Code | Kenneth App",
+      "MorsePip | Morse code translator and practice app",
       "Convert A–Z and 0–9 to Morse code and back. Learn with audio playback, a reference chart and multiple-choice quizzes."
+    ],
+    "pocketsanta": [
+      "Pocket Santa | Christmas screen companion",
+      "Choose one to four of 30 Christmas friends for on-screen walks and playful touch missions."
+    ],
+    "lumascape": [
+      "Luma Scape | Scenic lock screen wallpapers",
+      "Enjoy 300 AI-created landscapes and 1,000 original phrases on your lock screen, with scheduled display breaks."
+    ],
+    "ttirang": [
+      "Ttirang | Zodiac animals and screen companions",
+      "Meet 36 friends inspired by the 12 zodiac animals, enjoy screen walks, small missions and hide-and-seek, and keep a diary."
+    ],
+    "levelday": [
+      "LEVEL DAY | Daily planner, habit tracker and diary",
+      "Plan your day, track habits and moods, keep a diary and grow one day at a time."
+    ],
+    "littleheroes": [
+      "Little Heroes | Pixel dungeon adventure RPG",
+      "Explore pixel-art dungeons with little heroes, battle monsters, collect equipment and upgrade your gear."
+    ],
+    "nightmarket": [
+      "Moonmori | Pixel night market management game",
+      "Sell food beneath the moonlight, open new stalls and grow your pixel-art night market with in-game coins."
+    ],
+    "pocketdino": [
+      "Pocket Dino | On-screen dinosaur companion",
+      "Meet a little dinosaur on your Android screen with encouraging captions, weather, tasks and reminders."
+    ],
+    "pocketjesus": [
+      "Pocket Jesus | Bible verses and a screen companion",
+      "Choose an on-screen companion, read Old Testament passages and use a focus timer, tasks and reminders."
+    ],
+    "rateshift": [
+      "RateShift | Loan repayment and savings calculator",
+      "Compare loan repayments, extra payments and savings using rates you enter. Results are estimates based on your assumptions."
+    ],
+    "savecity": [
+      "SaveCity | Savings tracker and city-building game",
+      "Turn everyday skipped purchases into a savings record, earn in-game coins and see your city grow as your savings habit builds."
+    ],
+    "howlong": [
+      "HowLong? | Days until and date difference calculator",
+      "Count days until an exam, anniversary or trip, or find the number of days since an event. Share your result as a date card."
+    ],
+    "starstock": [
+      "Star Stock | Virtual stock trading simulator",
+      "Practice virtual stock and crypto trading, try missions and customize your office. No real-money trades."
+    ],
+    "deepdig": [
+      "Deep Dig | Mining and equipment upgrade game",
+      "Explore mines, collect rare minerals and upgrade tools and your crew in a mining progression game."
+    ],
+    "quizaura": [
+      "Quiz Aura | Personality and MBTI-style quizzes",
+      "Explore MBTI-style personality, relationships, trivia and character quizzes. Save or share result cards for entertainment and self-reflection."
+    ],
+    "snapclean": [
+      "Snap Clean | Duplicate and similar photo cleaner",
+      "Find identical files and similar photos, compare them with linked zoom, and choose what to remove. Preview smaller video copies on supported devices."
+    ],
+    "lumiday": [
+      "LUMI DAY | Mood diary and daily journal prompts",
+      "Use a daily question to start journaling. Add a mood and photos, review dates on a calendar, and keep a backup on your own terms."
+    ],
+    "maeum": [
+      "마음장부 | Wedding and event cash gift tracker",
+      "Record cash gifts given or received at weddings and other family events, and review your history by person."
+    ],
+    "snaplog": [
+      "Snap Log | Photo journal and daily photo challenges",
+      "Create a photo and video journal, track personal challenges, decorate photos and look back through albums and a calendar."
+    ],
+    "lightwall": [
+      "Light Wall | Temple lock screen and iPhone widgets",
+      "See Latter-day Saint temple photos and scripture on your Android lock screen. The iPhone app offers home-screen widgets."
+    ],
+    "holyground": [
+      "Holy Ground | Scripture study and faith widgets",
+      "Holy Ground is a personal widget app designed to help you track your daily faith-based activities and view them easily on your home screen."
+    ],
+    "chaengkim": [
+      "챙김 | Home inventory and recurring chores",
+      "Track borrowed items, warranties, groceries, recurring chores and plant care. See upcoming tasks and keep records in one place."
+    ],
+    "slimjoy": [
+      "Slim Joy | Face and body photo editor",
+      "Adjust face and body contours in photos, compare edits and save your result. A photo editor, not a weight-loss tool."
+    ],
+    "lightled": [
+      "Light LED | Scrolling LED sign for your phone",
+      "Show a full-screen scrolling LED message. Customize colors, brightness, speed and display style on your phone."
+    ],
+    "lotto": [
+      "Lotto 6/45 number generator and results tracker",
+      "Generate Lotto 6/45 number combinations, save entries by draw and compare them with published results. No number prediction."
+    ],
+    "kingdom": [
+      "One Minute Kingdom | Quick mini-games and kingdom building",
+      "Play short number, flag and reflex mini-games to collect gold, upgrade buildings and grow your kingdom."
+    ],
+    "16mode": [
+      "MBTI 16MODE | Personality modes and self-reflection quests",
+      "Explore 16 personality modes, try practical self-reflection quests and review your growth. For personal insight, not diagnosis."
     ]
   }
 }

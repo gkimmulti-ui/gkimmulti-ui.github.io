@@ -1,0 +1,189 @@
+{
+  "head": {
+    "ko": "필요한 기능으로 앱 찾기",
+    "en": "Find an app for what you want to do"
+  },
+  "intro": {
+    "ko": "찾고 있는 기능을 선택하면 해당 앱의 소개, 실제 화면, 스토어 링크를 바로 볼 수 있어요.",
+    "en": "Choose a task to go straight to the relevant app, see its screenshots and find the store link."
+  },
+  "intents": [
+    {
+      "label": {
+        "ko": "여행 준비",
+        "en": "Travel planning"
+      },
+      "links": {
+        "bagsum": {
+          "ko": "여행 짐·수하물 무게 계산",
+          "en": "Luggage weight and packing lists"
+        },
+        "phrasepip": {
+          "ko": "오프라인 여행 회화",
+          "en": "Offline travel phrasebook"
+        },
+        "howlong": {
+          "ko": "여행까지 디데이 계산",
+          "en": "Days until your trip"
+        }
+      }
+    },
+    {
+      "label": {
+        "ko": "사진 정리와 기록",
+        "en": "Photos and journals"
+      },
+      "links": {
+        "snapclean": {
+          "ko": "중복·비슷한 사진 정리",
+          "en": "Clean duplicate and similar photos"
+        },
+        "snaplog": {
+          "ko": "사진 일기·매일 사진 기록",
+          "en": "Photo journal and daily challenges"
+        },
+        "lumiday": {
+          "ko": "감정 기록·하루 일기",
+          "en": "Mood diary and daily journal prompts"
+        }
+      }
+    },
+    {
+      "label": {
+        "ko": "취미와 만들기",
+        "en": "Hobbies and making"
+      },
+      "links": {
+        "rowmio": {
+          "ko": "뜨개질·코바늘 단수 세기",
+          "en": "Knitting and crochet row counter"
+        },
+        "dottomint": {
+          "ko": "픽셀아트·도트 그림 그리기",
+          "en": "Draw and export pixel art"
+        },
+        "roomnobi": {
+          "ko": "방 평면도·가구 배치",
+          "en": "Plan a room and arrange furniture"
+        }
+      }
+    },
+    {
+      "label": {
+        "ko": "일상 정리",
+        "en": "Everyday organization"
+      },
+      "links": {
+        "levelday": {
+          "ko": "데일리 플래너·습관 기록",
+          "en": "Daily planner and habit tracker"
+        },
+        "chaengkim": {
+          "ko": "집안일·생활 물품 기록",
+          "en": "Home inventory and recurring chores"
+        },
+        "hushmio": {
+          "ko": "환경음 믹서·종료 타이머",
+          "en": "Ambient sound mixer and sleep timer"
+        }
+      }
+    },
+    {
+      "label": {
+        "ko": "실용 계산과 기록",
+        "en": "Calculators and records"
+      },
+      "links": {
+        "rateshift": {
+          "ko": "대출 상환·저축 금리 계산",
+          "en": "Calculate loan repayments and savings"
+        },
+        "maeum": {
+          "ko": "결혼식·경조사 부조금 장부",
+          "en": "Track wedding and event cash gifts"
+        },
+        "morsepip": {
+          "ko": "모스부호 변환과 연습",
+          "en": "Translate and practice Morse code"
+        }
+      }
+    }
+  ],
+  "rel": {
+    "bagsum": [
+      "phrasepip",
+      "howlong",
+      "rateshift"
+    ],
+    "rowmio": [
+      "dottomint",
+      "roomnobi",
+      "levelday"
+    ],
+    "dottomint": [
+      "rowmio",
+      "roomnobi",
+      "snaplog"
+    ],
+    "hushmio": [
+      "lumiday",
+      "levelday",
+      "lumascape"
+    ],
+    "phrasepip": [
+      "bagsum",
+      "morsepip",
+      "howlong"
+    ],
+    "roomnobi": [
+      "dottomint",
+      "chaengkim",
+      "rowmio"
+    ],
+    "morsepip": [
+      "phrasepip",
+      "quizaura",
+      "lightled"
+    ],
+    "snapclean": [
+      "snaplog",
+      "slimjoy",
+      "lumiday"
+    ],
+    "snaplog": [
+      "lumiday",
+      "snapclean",
+      "slimjoy"
+    ],
+    "lumiday": [
+      "snaplog",
+      "levelday",
+      "hushmio"
+    ],
+    "maeum": [
+      "rateshift",
+      "chaengkim",
+      "levelday"
+    ],
+    "chaengkim": [
+      "levelday",
+      "roomnobi",
+      "howlong"
+    ],
+    "rateshift": [
+      "savecity",
+      "maeum",
+      "bagsum"
+    ],
+    "howlong": [
+      "levelday",
+      "bagsum",
+      "chaengkim"
+    ],
+    "levelday": [
+      "lumiday",
+      "chaengkim",
+      "howlong"
+    ]
+  }
+}

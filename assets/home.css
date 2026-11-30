@@ -137,3 +137,6 @@
  [aria-labelledby="intent-title"] .related-grid{grid-template-columns:minmax(0,1fr)}
  .search-tools{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px}
 }
+/* Kenneth App: approved navy/cobalt identity. Keep the existing responsive mark sizes. */
+.wordmark .brand-symbol{flex:none;background:#f3f6ff url("/images/kenneth-logo.png?v=brand01") center / contain no-repeat;color:transparent;font-size:0;letter-spacing:0;padding:0;border:1px solid rgba(27,52,120,.12)}
+@media(forced-colors:active){.wordmark .brand-symbol{forced-color-adjust:none}}

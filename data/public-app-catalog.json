@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "apps": [
+    {
+      "slug": "bagsum",
+      "name": "Bag Sum: 수하물 무게 계산",
+      "nameEn": "Bag Sum: Luggage Weight",
+      "androidPackageId": "com.kennethapp.bagsum",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.bagsum"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/bagsum/"
+    },
+    {
+      "slug": "rowmio",
+      "name": "RowMio: 뜨개질 단수 카운터",
+      "nameEn": "RowMio: Row Counter",
+      "androidPackageId": "com.kennethapp.rowmio",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.rowmio"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/rowmio/"
+    },
+    {
+      "slug": "pocketsanta",
+      "name": "포켓 산타",
+      "nameEn": "Pocket Santa",
+      "androidPackageId": "com.kennethapp.pocketsanta",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.pocketsanta"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/pocketsanta/"
+    },
+    {
+      "slug": "lumascape",
+      "name": "Luma Scape: 풍경 잠금화면",
+      "nameEn": "Luma Scape: Scenic Lock Screen",
+      "androidPackageId": "com.kennethapp.lumascape",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.lumascape"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/lumascape/"
+    },
+    {
+      "slug": "ttirang",
+      "name": "띠랑 — 나의 작은 띠 친구",
+      "nameEn": "Ttirang: Zodiac Friends",
+      "androidPackageId": "com.kennethapp.ttirang",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.ttirang"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/ttirang/"
+    },
+    {
+      "slug": "levelday",
+      "name": "LEVEL DAY: 데일리 플래너 & 일기",
+      "nameEn": "LEVEL DAY: Planner & Diary",
+      "androidPackageId": "com.kennethapp.levelday",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.levelday"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/levelday/"
+    },
+    {
+      "slug": "littleheroes",
+      "name": "작은 영웅단: 왕국 탈환",
+      "nameEn": "Little Heroes: Kingdom Quest",
+      "androidPackageId": "com.kennethapp.littleheroes",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.littleheroes"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/littleheroes/"
+    },
+    {
+      "slug": "nightmarket",
+      "name": "Moonmori: Night Market",
+      "nameEn": "Moonmori: Night Market",
+      "androidPackageId": "com.kennethapp.bustlingnightmarket",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.bustlingnightmarket"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/nightmarket/"
+    },
+    {
+      "slug": "pocketdino",
+      "name": "포켓 디노",
+      "nameEn": "Pocket Dino",
+      "androidPackageId": "com.kennethapp.pocket_dino",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.pocket_dino"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/pocketdino/"
+    },
+    {
+      "slug": "pocketjesus",
+      "name": "포켓 지저스",
+      "nameEn": "Pocket Jesus",
+      "androidPackageId": "com.kennethapp.pocket_jesus",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.pocket_jesus"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/pocketjesus/"
+    },
+    {
+      "slug": "rateshift",
+      "name": "RateShift 금리·대출 계산기",
+      "nameEn": "RateShift: Loan & Savings",
+      "androidPackageId": "com.kennethapp.rateshift",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.rateshift"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/rateshift/"
+    },
+    {
+      "slug": "savecity",
+      "name": "세이브시티: 절약하고 도시 키우기",
+      "nameEn": "SaveCity: Save Money, Build",
+      "androidPackageId": "com.kennethapp.savecity",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.savecity"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/savecity/"
+    },
+    {
+      "slug": "howlong",
+      "name": "HowLong? - 디데이 날짜 계산기",
+      "nameEn": "HowLong? - Date Calculator",
+      "androidPackageId": "com.kennethapp.howlong",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.howlong"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/howlong/"
+    },
+    {
+      "slug": "starstock",
+      "name": "Star Stock",
+      "nameEn": "Star Stock",
+      "androidPackageId": "com.starstock.app",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.starstock.app"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/starstock/"
+    },
+    {
+      "slug": "deepdig",
+      "name": "Deep Dig",
+      "nameEn": "Deep dig",
+      "androidPackageId": "com.kennethapp.deepdig",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.deepdig"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/deepdig/"
+    },
+    {
+      "slug": "quizaura",
+      "name": "Quiz Aura: 심리테스트·MBTI",
+      "nameEn": "Quiz Aura: Personality Quiz",
+      "androidPackageId": "com.kennethapp.simquiz",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.simquiz"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/quizaura/"
+    },
+    {
+      "slug": "snapclean",
+      "name": "Snap Clean: 사진 정리",
+      "nameEn": "Snap Clean: Photo Cleaner",
+      "androidPackageId": "com.kennethapp.snapclean",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.snapclean"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/snapclean/"
+    },
+    {
+      "slug": "lumiday",
+      "name": "LUMI DAY - 감성 일기",
+      "nameEn": "LUMI DAY - Diary & Journal",
+      "androidPackageId": "com.kennethapp.lumiday",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.lumiday"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/lumiday/"
+    },
+    {
+      "slug": "maeum",
+      "name": "부조금관리 by 마음장부",
+      "nameEn": "부조금관리 by 마음장부",
+      "androidPackageId": "com.bujo.myapp",
+      "appStoreId": "6787304594",
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.bujo.myapp"
+        },
+        "appStore": {
+          "status": "listed",
+          "url": "https://apps.apple.com/kr/app/%EB%B6%80%EC%A1%B0%EA%B8%88%EA%B4%80%EB%A6%AC-by-%EB%A7%88%EC%9D%8C%EC%9E%A5%EB%B6%80/id6787304594"
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/maeum/"
+    },
+    {
+      "slug": "snaplog",
+      "name": "Snap Log",
+      "nameEn": "Snap LOG",
+      "androidPackageId": "com.snaplog.myapp",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.snaplog.myapp"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/snaplog/"
+    },
+    {
+      "slug": "lightwall",
+      "name": "Light Wall",
+      "nameEn": "LightWall",
+      "androidPackageId": "com.lightwall",
+      "appStoreId": "6787111203",
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.lightwall"
+        },
+        "appStore": {
+          "status": "listed",
+          "url": "https://apps.apple.com/kr/app/lightwal/id6787111203"
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/lightwall/"
+    },
+    {
+      "slug": "holyground",
+      "name": "Holy Ground",
+      "nameEn": "Holy Ground",
+      "androidPackageId": "holyground.myapp",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=holyground.myapp"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/holyground/"
+    },
+    {
+      "slug": "chaengkim",
+      "name": "챙김",
+      "nameEn": "챙김",
+      "androidPackageId": "com.chaengkim1.app",
+      "appStoreId": "6788755505",
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.chaengkim1.app"
+        },
+        "appStore": {
+          "status": "listed",
+          "url": "https://apps.apple.com/kr/app/%EC%B1%99%EA%B2%A8%EB%B3%B4%EC%9E%90-%EC%B1%99%EA%B9%80/id6788755505"
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/chaengkim/"
+    },
+    {
+      "slug": "slimjoy",
+      "name": "Slim Joy",
+      "nameEn": "Slim Joy",
+      "androidPackageId": "com.kennethapp.slimjoy",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.slimjoy"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/slimjoy/"
+    },
+    {
+      "slug": "lightled",
+      "name": "Light LED",
+      "nameEn": "Light LED",
+      "androidPackageId": "com.kennethapp.lightled",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.lightled"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/lightled/"
+    },
+    {
+      "slug": "lotto",
+      "name": "나도 로또 당첨되고 싶어",
+      "nameEn": "나도 로또 당첨되고 싶어",
+      "androidPackageId": "com.kennethapp.lotto",
+      "appStoreId": "6806789389",
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.lotto"
+        },
+        "appStore": {
+          "status": "listed",
+          "url": "https://apps.apple.com/us/app/id6806789389"
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/lotto/"
+    },
+    {
+      "slug": "kingdom",
+      "name": "1분 왕국: 미니게임 세계정복",
+      "nameEn": "One Minute Kingdom",
+      "androidPackageId": "oneminutekingdom.myapp",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=oneminutekingdom.myapp"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/kingdom/"
+    },
+    {
+      "slug": "16mode",
+      "name": "MBTI 16MODE",
+      "nameEn": "MBTI 16MODE",
+      "androidPackageId": "com.sixteenmode.app",
+      "appStoreId": "6806786879",
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.sixteenmode.app"
+        },
+        "appStore": {
+          "status": "listed",
+          "url": "https://apps.apple.com/app/mbti-16mode/id6806786879"
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/16mode/"
+    },
+    {
+      "slug": "dottomint",
+      "name": "DottoMint: 도트 그림 그리기",
+      "nameEn": "DottoMint: Pixel Art Studio",
+      "androidPackageId": "com.kennethapp.dottomint",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.dottomint"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/dottomint/"
+    },
+    {
+      "slug": "hushmio",
+      "name": "HushMio: 휴식과 집중 소리",
+      "nameEn": "HushMio: Ambient Sound Mixer",
+      "androidPackageId": "com.kennethapp.hushmio",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.hushmio"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/hushmio/"
+    },
+    {
+      "slug": "phrasepip",
+      "name": "PhrasePip: 여행 회화 카드",
+      "nameEn": "PhrasePip: Travel Phrases",
+      "androidPackageId": "com.kennethapp.phrasepip",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.phrasepip"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/phrasepip/"
+    },
+    {
+      "slug": "roomnobi",
+      "name": "RoomNobi: 가구 배치 메모",
+      "nameEn": "RoomNobi: Room Planner",
+      "androidPackageId": "com.kennethapp.roomnobi",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.roomnobi"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/roomnobi/"
+    },
+    {
+      "slug": "morsepip",
+      "name": "MorsePip: 모스부호 연습",
+      "nameEn": "MorsePip: Learn Morse Code",
+      "androidPackageId": "com.kennethapp.morsepip",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.morsepip"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/morsepip/"
+    }
+  ]
+}

@@ -53,6 +53,10 @@ node scripts/build.cjs
 
 Commit the QR images and manifest with the generated homepage. The build rejects missing or stale QR codes. To mark an App Store release, set `appStoreUrl` in `data/apps.json` and regenerate; the active badge and QR replace the upcoming panel automatically. All download links and QR images work without JavaScript.
 
+## Public app catalog contract
+
+The build also generates [public-app-catalog.json](https://gkimmulti-ui.github.io/data/public-app-catalog.json) from the same public source used for the homepage. Version 1 exposes only app names, exact public store identifiers and URLs, and Korean detail URLs. A store status of listed means the catalog contains that store's public listing URL; not_listed means no public link is recorded here and does not imply a region-wide or future release status. Do not add private deployment, analytics, workflow or credential data. Regenerate with the standard build before committing.
+
 ## Hero screenshot collection
 
 The top gallery shows one current store screenshot for every app. `data/hero.json` prioritizes new releases and updated galleries, with a zero-based screenshot index within the selected platform. The remaining apps are appended automatically using their first screenshot. Both static HTML and browser rendering read the same catalog metadata, so screenshot refreshes also update the hero. The build rejects featured selections that no longer exist.

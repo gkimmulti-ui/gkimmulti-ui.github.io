@@ -140,3 +140,12 @@
 /* Kenneth App: approved navy/cobalt identity. Keep the existing responsive mark sizes. */
 .wordmark .brand-symbol{flex:none;background:#f3f6ff url("/images/kenneth-logo.png?v=brand01") center / contain no-repeat;color:transparent;font-size:0;letter-spacing:0;padding:0;border:1px solid rgba(27,52,120,.12)}
 @media(forced-colors:active){.wordmark .brand-symbol{forced-color-adjust:none}}
+
+/* Direct store installation on app detail pages. */
+.app-detail .detail-heading:has(+.detail-store-cta){margin-bottom:16px}
+.detail-store-cta{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px}
+.detail-store-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-inline-size:132px;min-block-size:48px;padding:10px 16px;border:1px solid var(--green);border-radius:10px;color:var(--green);font-size:14px;font-weight:700;line-height:1.4;text-align:center;overflow-wrap:anywhere;background:var(--white)}
+.detail-store-link span{flex:none}
+.detail-store-link:first-child{background:var(--green);color:#fff}
+.detail-store-link:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.detail-store-cta{gap:8px;margin-bottom:18px}.detail-store-link{flex:1 1 115px;min-inline-size:0;padding-inline:10px}}

@@ -2460,8 +2460,8 @@
     "icon": "images/snaplog-icon.png",
     "iconBg": "linear-gradient(135deg, #0a1a3a, #1e3a8a)",
     "desc": {
-      "ko": "작은 순간이 모여 나만의 일상이 됩니다.",
-      "en": "Make room for the little moments.",
+      "ko": "사진·영상 일기와 챌린지 기록을 남기고, 기기에서 사진 속 글자를 검색하거나 기록을 백업하세요.",
+      "en": "Keep a photo and video journal, track challenges, search text in photos on your device and export or restore a backup.",
       "ja": "何気ない一枚が、わたしの毎日になる。",
       "zh": "把平凡的小瞬间，留成自己的生活记录。",
       "ru": "Уделите время мелочам.",
@@ -2474,8 +2474,20 @@
       "id": "Dokumentasikan perubahan dan momen harian lewat foto, lalu lihat kembali gambar Anda."
     },
     "tags": {
-      "ko": [],
-      "en": [],
+      "ko": [
+        "사진 일기",
+        "사진 속 글자 검색(OCR)",
+        "기록 백업·복원",
+        "7일 사진 비교",
+        "1회 구매 PRO"
+      ],
+      "en": [
+        "Photo journal",
+        "On-device photo text search (OCR)",
+        "Journal backup & restore",
+        "7-day photo comparison",
+        "One-time PRO purchase"
+      ],
       "ja": [],
       "zh": [],
       "ru": [],
@@ -2683,6 +2695,10 @@
           "height": 1778
         }
       ]
+    },
+    "note": {
+      "ko": "Android에서 사진 속 글자를 기기 내에서 인식해 검색할 수 있습니다(인식 오류가 있을 수 있음). 사진·영상·앨범·챌린지를 직접 백업 파일로 내보내고 가져올 수 있으며, 자동 클라우드 백업은 제공하지 않습니다. 백업 파일은 암호화되지 않으므로 안전한 곳에 보관하세요. 기본 챌린지 사진 비교는 최근 7일이며, Google Play에서 SnapLog PRO를 1회 구매하면 앱 내 광고 제거와 최근 30일 비교 기능이 제공됩니다. 같은 Google Play 계정에서 구매를 복원할 수 있습니다.",
+      "en": "On Android, search text recognized in photos on your device (recognition may be imperfect). Export and restore photos, videos, albums and challenges using a backup file you manage yourself; there is no automatic cloud backup. Exported backups are not encrypted, so store them securely. Challenge photo comparison covers the last 7 days for free. A one-time Google Play purchase of SnapLog PRO removes in-app ads and unlocks 30-day comparison. Purchases can be restored using the same Google Play account."
     }
   },
   {

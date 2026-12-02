@@ -4,8 +4,8 @@
     "path": "index.html",
     "lang": "ko",
     "app": null,
-    "lastmod": "2026-11-30",
-    "sha256": "a10b890527f43285865fff7f1de741f0b5496fff459b5843a6d5665e24a88178"
+    "lastmod": "2026-12-02",
+    "sha256": "6f8f1b58aa0f4c63450a1acfac20ad289e4a7f756deab86ed3df77dd78c251da"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/bagsum/",
@@ -164,8 +164,8 @@
     "path": "apps/snaplog/index.html",
     "lang": "ko",
     "app": "snaplog",
-    "lastmod": "2026-11-30",
-    "sha256": "a42ae7db19be758400c35f19abc556c452bf3a963192ee6df1d5c4a66b60461b"
+    "lastmod": "2026-12-02",
+    "sha256": "499fefba331019a23a335482d5bcca98df3b94e069678a10f985095120e72408"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/lightwall/",
@@ -276,8 +276,8 @@
     "path": "en/index.html",
     "lang": "en",
     "app": null,
-    "lastmod": "2026-11-30",
-    "sha256": "2b38d4e3e49a029ae16e480e84191e10f9bb1af8c3edba3d5fb95c605b1270b8"
+    "lastmod": "2026-12-02",
+    "sha256": "cd80c40676c2648ef10929e63e7f72b882b8bc232c741d75e952555845289750"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/bagsum/",
@@ -436,8 +436,8 @@
     "path": "en/apps/snaplog/index.html",
     "lang": "en",
     "app": "snaplog",
-    "lastmod": "2026-11-30",
-    "sha256": "d2e41ef6910be84cadba350f801ce29abf7738359e9dc0e36681beb2e4a85b50"
+    "lastmod": "2026-12-02",
+    "sha256": "ef0ca5451a0c2a00b991d74fa6fc2e0b735c43e23d1e5c3ec13efd5d92ea5559"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/lightwall/",
@@ -548,8 +548,8 @@
     "path": "ja/index.html",
     "lang": "ja",
     "app": null,
-    "lastmod": "2026-11-30",
-    "sha256": "4cb92b413457585f9ed3d72cf531e9543f99ee9c17fd7193a7928f34cacd8697"
+    "lastmod": "2026-12-02",
+    "sha256": "8c868006de81590e7be3aef36a1de0f32a81cf0ab0918af69d7a1bc809551f07"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/bagsum/",
@@ -820,8 +820,8 @@
     "path": "zh/index.html",
     "lang": "zh",
     "app": null,
-    "lastmod": "2026-11-30",
-    "sha256": "7fbf53b4443908eb9c620e8465c77ec04269df3f34425ec0c2ed61f15b2227de"
+    "lastmod": "2026-12-02",
+    "sha256": "7effe9b6eec9709b7c3ef9c410a545f6079ea15113b2e91d857b3754964a9cab"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/bagsum/",
@@ -1092,8 +1092,8 @@
     "path": "ru/index.html",
     "lang": "ru",
     "app": null,
-    "lastmod": "2026-11-30",
-    "sha256": "579cfbe0249ecfe40d6d14457eacbe56834429fb7815c84a0056e6e979d908b3"
+    "lastmod": "2026-12-02",
+    "sha256": "e780f477671949d0252e810b618f4356f135734ff1ad0d86f15a6e0774c23554"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/bagsum/",
@@ -1364,8 +1364,8 @@
     "path": "fil/index.html",
     "lang": "fil",
     "app": null,
-    "lastmod": "2026-11-30",
-    "sha256": "2ebb1d1c2a31098a9ae18eee3161df7ee29e43e4d4836e91d1489ced43724ef6"
+    "lastmod": "2026-12-02",
+    "sha256": "a46cf24b0412683cf0dcc0c0f7630574bec75877b838832f5b27538a9236ca6c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/bagsum/",
@@ -1636,8 +1636,8 @@
     "path": "hi/index.html",
     "lang": "hi",
     "app": null,
-    "lastmod": "2026-11-30",
-    "sha256": "848308bb105fdacd1dda50df61da7a25277cacafd2804c1380649c4e0b830f91"
+    "lastmod": "2026-12-02",
+    "sha256": "cb205bb1da8794df4c5b68aafbb9cfdab7c56d21fef5128941f32148cdaa2582"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/bagsum/",
@@ -1908,8 +1908,8 @@
     "path": "es/index.html",
     "lang": "es",
     "app": null,
-    "lastmod": "2026-11-30",
-    "sha256": "19b4c0d9009451befba7f99bb41d4e53981c5a97ecc15457c5c9113eaf3ee2ca"
+    "lastmod": "2026-12-02",
+    "sha256": "a80a656193f1a1bbf2df0d7b7057fe6f28bac2a619e4a08e00ec7d704e68090c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/bagsum/",
@@ -2180,8 +2180,8 @@
     "path": "pt/index.html",
     "lang": "pt",
     "app": null,
-    "lastmod": "2026-11-30",
-    "sha256": "3cfbfb4c6c43807a88751d92227da9ffa403124a535e66d90d343076b176bbfb"
+    "lastmod": "2026-12-02",
+    "sha256": "3e43f56c98e9cf35d689d1b0d8b3519a8018413f612ea47032e38398d6ce9e5d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/bagsum/",
@@ -2452,8 +2452,8 @@
     "path": "fr/index.html",
     "lang": "fr",
     "app": null,
-    "lastmod": "2026-11-30",
-    "sha256": "c8901b71bb9e2b3f208d5f7ce7c46d843c81169e52d84c5675d4112da4d10026"
+    "lastmod": "2026-12-02",
+    "sha256": "3a30a9ba253cbd39c7f469ac00381d39d8f77a01f1e0fea5ec75808cbfa377a0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/bagsum/",
@@ -2724,8 +2724,8 @@
     "path": "de/index.html",
     "lang": "de",
     "app": null,
-    "lastmod": "2026-11-30",
-    "sha256": "e376f02544ece54d9c7ea8166405de06f5a0c5aa37661ec0de749d4777bc7e8b"
+    "lastmod": "2026-12-02",
+    "sha256": "cb002a0d271309320bc92aa1a3699e3cb7a8162311e7f9219caa5991add11a83"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/bagsum/",
@@ -2996,8 +2996,8 @@
     "path": "id/index.html",
     "lang": "id",
     "app": null,
-    "lastmod": "2026-11-30",
-    "sha256": "194130cd1679afe6fa9331cedb496ce8cc776cbc749adf66d5ad43630b2011e2"
+    "lastmod": "2026-12-02",
+    "sha256": "dc57262a5e262cc7ef73973ab264fb32047a8b5f4b926c4eb25d669ee92c0ee3"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/bagsum/",

@@ -460,8 +460,8 @@
       "id": "Luma Scape: Scenic Lock Screen"
     },
     "desc": {
-      "ko": "시간대에 맞춘 300개의 AI 창작 풍경과 1,000개의 창작 문구로 잠금화면을 꾸미고, 제외 시간도 설정하세요.",
-      "en": "Enjoy 300 AI-created landscapes and 1,000 original phrases on your lock screen, with scheduled display breaks.",
+      "ko": "300개의 AI 창작 풍경과 1,000개의 창작 문구로 잠금화면을 꾸미고, 마음에 드는 사진과 문구를 앱 다운로드 링크와 함께 공유하세요.",
+      "en": "Enjoy 300 AI-created landscapes and 1,000 original phrases on your lock screen, and share favorite images and quotes with the app download link.",
       "ja": "300点のAI創作風景と1,000のオリジナルフレーズでロック画面を彩り、表示を休む時間も設定できます。",
       "zh": "用300幅AI创作风景和1,000条原创短句装点锁屏，还可设置暂停显示的时段。",
       "ru": "Украсьте экран блокировки 300 пейзажами, созданными ИИ, и 1000 авторских фраз и настройте перерывы в показе.",
@@ -474,8 +474,18 @@
       "id": "Hiasi layar kunci dengan 300 pemandangan buatan AI dan 1.000 kalimat orisinal, serta jadwalkan jeda tampilan."
     },
     "tags": {
-      "ko": [],
-      "en": [],
+      "ko": [
+        "시간대별 풍경·문구",
+        "사진·문구·다운로드 링크 공유",
+        "평생 광고 제거 1회 구매",
+        "인트로 가로·세로"
+      ],
+      "en": [
+        "Time-based scenery & quotes",
+        "Share image, quote & download link",
+        "One-time lifetime ad removal",
+        "Portrait & landscape intro"
+      ],
       "ja": [],
       "zh": [],
       "ru": [],
@@ -531,6 +541,10 @@
       "zh": "点亮屏幕，换一种心情。\nLuma Scape是一款结合分时风景与原创短句的锁屏应用。灵感来自世界各地的旅行目的地与自然景观，为日常生活增添片刻轻松。\n\n从清晨到夜晚，300张风景背景\n早晨、白天、晚间各有100张背景，共300张。以山川、海洋、城市和旅行景观为灵感的AI原创图片，会按照设备的当地时间分时显示。\n\n1,000条原创文字\n围绕成长、勇气、爱与关系、日常生活和休息，收录简短的原创文字。既有格言般的短句，也有对白式的表达；并非真实人物名言或电影、电视剧台词的引用。\n\n按自己的节奏暂停显示\n工作、睡眠或需要专注时，可以设置不显示Luma Scape的时段。\n• 仅一次：指定开始和结束的日期与时间。\n• 每周重复：选择星期和时间范围。\n• 支持全天暂停及跨越午夜的重复时段。\n暂停结束后，下次点亮屏幕时会恢复显示。\n\n向任意方向滑动关闭\n向上、下、左或右滑动，即可关闭Luma Scape画面。设备原有的PIN码、图案、指纹等安全锁定方式仍然保留。\n\n支持6种语言\n支持简体中文、韩语、英语、日语、俄语和印地语。可在设置中选择语言，并在应用内查看服务条款与隐私政策。\n\n使用须知\n• 支持Android 8.0及以上版本。\n• 自动显示需要“在其他应用上层显示”和电话状态权限。电话状态用于避免在来电或通话期间显示锁屏画面。\n• 可选择授予通知使用权，让应用在收到消息或通话通知时关闭自身画面。应用不会读取或保存发送者和通知正文。\n• 显示效果及通信状态检测可能受设备、Android版本、省电设置和权限影响。设备重启或应用被强行停止后，请打开应用，将使用开关关闭后重新开启。\n• 背景为AI原创图片，并非真实地点的实拍照片。背景与文字已包含在应用中，可离线使用。\n\n开发者：Kenneth App\n联系邮箱：gkimmulti@gmail.com\n网站：https://gkimmulti-ui.github.io/",
       "ru": "Небольшая пауза — новый взгляд.\nLuma Scape показывает пейзажи по времени суток и короткие авторские фразы на экране блокировки. Откройте для себя образы, вдохновлённые природой и местами со всего мира.\n\n300 пейзажей для утра, дня и вечера\nПо 100 фонов для каждого времени суток. Созданные с помощью ИИ изображения гор, моря, городов и туристических мест сменяются в соответствии с местным временем устройства.\n\n1 000 авторских фраз\nКороткие тексты о развитии, смелости, любви, отношениях, повседневной жизни и отдыхе. Это оригинальные афоризмы и реплики в стиле диалога, а не цитаты реальных людей, фильмов или сериалов.\n\nВремя для работы и отдыха\nНастройте периоды, когда Luma Scape не будет появляться.\n• Разовое расписание: укажите дату и время начала и окончания.\n• Еженедельное расписание: выберите дни недели и временной интервал.\n• Доступны паузы на весь день и еженедельные интервалы с переходом через полночь.\nПосле окончания паузы экран приложения появится при следующем включении экрана устройства.\n\nСмахните в любую сторону\nСмахните вверх, вниз, влево или вправо, чтобы закрыть Luma Scape. PIN-код, графический ключ, отпечаток пальца и другие средства защиты устройства остаются действующими.\n\nШесть языков\nРусский, английский, корейский, японский, китайский (упрощённое письмо) и хинди. Выберите язык в настройках. Условия использования и политика конфиденциальности доступны прямо в приложении.\n\nПеред использованием\n• Требуется Android 8.0 или новее.\n• Для автоматического показа нужны разрешения на отображение поверх других приложений и доступ к состоянию телефона. Последний используется, чтобы не показывать экран при входящем или текущем звонке.\n• Дополнительный доступ к уведомлениям позволяет закрывать экран приложения при уведомлениях о сообщениях и звонках. Приложение не читает и не сохраняет отправителей или текст уведомлений.\n• Работа отображения и обнаружения звонков и уведомлений зависит от устройства, версии Android, энергосбережения и разрешений. После перезагрузки или принудительной остановки откройте приложение, выключите его переключатель и включите снова.\n• Фоны созданы с помощью ИИ и не являются фотографиями реальных мест. Изображения и тексты входят в приложение и доступны без интернета.\n\nРазработчик: Kenneth App\nПоддержка: gkimmulti@gmail.com\nСайт: https://gkimmulti-ui.github.io/",
       "fil": "Isang maikling paghinto. Isang kakaibang tanawin.\n\nNagdadala ang Luma Scape ng mga tanawin ayon sa oras ng araw at maiikling orihinal na mensahe sa iyong lock screen. Tuklasin ang mga malikhaing tanawin na inspirasyon ng kalikasan at mga destinasyon sa buong mundo.\n\n300 eksena, mula umaga hanggang gabi\nMag-explore ng 100 background para sa umaga, 100 para sa araw at 100 para sa gabi. Ang mga eksenang inspirasyon ng bundok, karagatan, lungsod at paglalakbay na nilikha ng AI ay sumusunod sa lokal na oras ng iyong device.\n\n1,000 orihinal na mensahe\nMaghanap ng mga salita tungkol sa paglago, katapangan, pag-ibig, mga relasyon at pang-araw-araw na sandali. Ang mga maiikling mensaheng ito na parang sipi at istilo ng diyalogo ay orihinal na sulatin, hindi mga sipi mula sa mga totoong tao, pelikula o palabas sa TV.\n\nMaglaan ng espasyo para sa trabaho, pahinga at buhay\nMagtakda ng mga tahimik na oras kung kailan mo gustong manatiling nakatago ang Luma Scape.\n• Mga minsanang iskedyul: pumili ng petsa at oras ng pagsisimula at pagtatapos.\n• Mga lingguhang iskedyul: pumili ng mga araw ng linggo at isang saklaw ng oras.\n• Magtakda ng mga paghinto sa buong araw o mga lingguhang panahon na magpapatuloy lampas ng hatinggabi.\nKapag natapos na ang isang tahimik na panahon, babalik ang Luma Scape sa susunod na gisingin mo ang iyong screen.\n\nMag-swipe sa anumang direksyon\nMag-swipe pataas, pababa, pakaliwa o pakanan para i-dismiss ang Luma Scape. Ang kasalukuyang PIN, pattern, fingerprint o iba pang security lock ng iyong device ay mananatili sa lugar.\n\nAnim na wika\nGamitin ang app sa English, Korean, Japanese, Simplified Chinese, Russian o Hindi. Pumili ng wika sa Mga Setting at basahin ang Mga Tuntunin ng Serbisyo at Patakaran sa Privacy sa loob ng app.\n\nBago ka magsimula\n• Nangangailangan ng Android 8.0 o mas bago.\n• Ang awtomatikong pagpapakita ay nangangailangan ng pahintulot na lumabas sa ibabaw ng iba pang mga app at ma-access ang estado ng telepono. Ginagamit ang estado ng telepono upang maiwasan ang pagpapakita ng screen habang papasok o aktibong tawag.\n• Ang opsyonal na pag-access sa notification ay nagbibigay-daan sa app na magbigay-daan sa mga notification ng mensahe at tawag. Hindi binabasa o iniimbak ng app ang mga nagpadala ng notification o mga katawan ng mensahe.\n• Ang pagtukoy ng display at komunikasyon ay maaaring mag-iba ayon sa device, bersyon ng Android, mga setting ng baterya at mga pahintulot. Pagkatapos ng pag-reboot o puwersahang paghinto, buksan ang app at i-off ang switch nito, pagkatapos ay i-on muli.\n• Ang mga background ay mga larawang nilikha ng AI, hindi mga litrato ng mga totoong lugar. Kasama ang mga eksena at mensahe sa app at maaaring gamitin offline.\n\nDeveloper: Kenneth App\nSuporta: gkimmulti@gmail.com\nWebsite: https://gkimmulti-ui.github.io/"
+    },
+    "note": {
+      "ko": "Android 1.2.1에서는 기기가 잠금 해제된 상태에서 선택한 풍경 사진과 창작 문구, Google Play 다운로드 링크를 함께 지원되는 공유 앱으로 보낼 수 있습니다. 기존처럼 잠금화면 표시 제외 시간을 설정할 수 있습니다. 선택형 평생 광고 제거 이용권은 Google Play에서 1회 구매하고 같은 계정으로 복원할 수 있으며, 구독이 아닙니다. 인트로를 포함한 가로·세로 화면 배치도 개선했습니다.",
+      "en": "Android 1.2.1 lets you use the system share menu while the device is unlocked to share a selected scenery image, original quote and Google Play download link through supported apps. Scheduled lock-screen display breaks remain available. Optional lifetime ad removal is a one-time Google Play purchase, not a subscription, with restoration using the same account. Portrait and landscape layouts, including the intro, are also improved."
     }
   },
   {
@@ -2030,8 +2044,8 @@
       "id": "Snap Clean: Photo Cleaner"
     },
     "desc": {
-      "ko": "완전히 같은 파일과 비슷한 사진을 구분하고, 나란히 확대해 비교하세요. 사진은 직접 선택해 정리하며, 지원 기기에서는 압축 동영상을 미리 확인한 뒤 원본을 보존하고 더 작은 사본을 저장할 수 있습니다.",
-      "en": "Separate identical files from similar photos and compare them with linked zoom. Choose what to clean yourself; on supported devices, preview compressed videos and save a smaller copy without overwriting the original.",
+      "ko": "완전히 같은 파일과 비슷한 사진을 구분하고, 나란히 확대해 비교하세요. 사진은 직접 선택해 정리하며, 지원 기기에서는 압축 동영상을 미리 확인한 뒤 원본을 보존하고 더 작은 사본을 저장할 수 있습니다. 인트로와 메뉴는 가로·세로 화면에 맞춰 사용할 수 있습니다.",
+      "en": "Separate identical files from similar photos and compare them with linked zoom. Choose what to clean yourself; on supported devices, preview compressed videos and save a smaller copy without overwriting the original. The intro and menus adapt to portrait and landscape screens.",
       "ja": "完全に同一のファイルと似た写真を分け、並べて連動拡大で比較できます。整理する写真は自分で選択し、対応端末では圧縮動画を確認して元の動画を残したまま小さいコピーを保存できます。",
       "zh": "区分完全相同的文件与相似照片，并联动放大比较。自行选择要清理的内容；在支持的设备上预览压缩视频，保留原文件并保存较小的副本。",
       "ru": "Отличайте одинаковые файлы от похожих фото и сравнивайте их с синхронным увеличением. Сами выбирайте файлы для очистки; на поддерживаемых устройствах просматривайте сжатое видео и сохраняйте меньшую копию, не заменяя оригинал.",
@@ -2044,8 +2058,14 @@
       "id": "Pisahkan file identik dan foto serupa, lalu bandingkan dengan zoom tersinkronisasi. Pilih sendiri yang ingin dibersihkan; pada perangkat yang didukung, pratinjau video terkompresi dan simpan salinan lebih kecil tanpa menimpa aslinya."
     },
     "tags": {
-      "ko": [],
-      "en": [],
+      "ko": [
+        "가로·세로 화면",
+        "앱 평가하기"
+      ],
+      "en": [
+        "Portrait & landscape",
+        "Rate on Google Play"
+      ],
       "ja": [],
       "zh": [],
       "ru": [],
@@ -2058,8 +2078,8 @@
       "id": []
     },
     "note": {
-      "ko": "무료 버전에는 광고와 정리 수량 제한이 있습니다. 비슷한 사진 스마트 감지·Best Shot·사진 및 동영상 압축·광고 제거 등 일부 기능은 PRO에서 제공되며, 자세한 조건은 앱과 Google Play에서 확인할 수 있습니다.",
-      "en": "The free version includes ads and cleanup limits. Some features, including smart similar-photo detection, Best Shot, photo and video compression, and ad removal, require PRO. See the app and Google Play for details.",
+      "ko": "무료 버전에는 광고와 정리 수량 제한이 있습니다. 비슷한 사진 스마트 감지·Best Shot·사진 및 동영상 압축·광고 제거 등 일부 기능은 PRO에서 제공되며, 자세한 조건은 앱과 Google Play에서 확인할 수 있습니다. Android 1.0.11에는 인트로와 메뉴의 가로·세로 배치 개선, 더 읽기 쉬운 약관·동의 화면, 결제 및 개인정보 안내 최신화와 Google Play 앱 평가 링크가 포함됩니다.",
+      "en": "The free version includes ads and cleanup limits. Some features, including smart similar-photo detection, Best Shot, photo and video compression, and ad removal, require PRO. See the app and Google Play for details. Android 1.0.11 includes improved portrait and landscape layouts for the intro and menus, more readable terms and consent screens, updated payment and privacy disclosures, and a direct Google Play rating link.",
       "ja": "無料版には広告と整理枚数の制限があります。類似写真のスマート検出、Best Shot、写真・動画圧縮、広告削除など一部機能はPROで利用できます。詳細はアプリとGoogle Playをご確認ください。",
       "zh": "免费版包含广告并设有清理数量限制。相似照片智能检测、Best Shot、照片与视频压缩、去广告等部分功能需使用PRO。详情请查看应用与Google Play。",
       "ru": "В бесплатной версии есть реклама и лимиты очистки. Умный поиск похожих фото, Best Shot, сжатие фото и видео, отключение рекламы и некоторые другие функции доступны в PRO. Условия — в приложении и Google Play.",
@@ -2474,8 +2494,8 @@
     "icon": "images/snaplog-icon.png",
     "iconBg": "linear-gradient(135deg, #0a1a3a, #1e3a8a)",
     "desc": {
-      "ko": "사진·영상 일기와 챌린지 기록을 남기고, 기기에서 사진 속 글자를 검색하거나 기록을 백업하세요.",
-      "en": "Keep a photo and video journal, track challenges, search text in photos on your device and export or restore a backup.",
+      "ko": "사진·영상 일기와 챌린지 기록을 남기고, 원본 해상도와 비율을 살린 편집 사본을 만들어 보세요. 사진 글자 검색과 백업도 지원합니다.",
+      "en": "Keep a photo and video journal, track challenges, create high-quality edited copies using source resolution and aspect ratio, and search or back up your records.",
       "ja": "何気ない一枚が、わたしの毎日になる。",
       "zh": "把平凡的小瞬间，留成自己的生活记录。",
       "ru": "Уделите время мелочам.",
@@ -2493,14 +2513,20 @@
         "사진 속 글자 검색(OCR)",
         "기록 백업·복원",
         "7일 사진 비교",
-        "1회 구매 PRO"
+        "1회 구매 PRO",
+        "원본 기준 고화질 편집",
+        "가로·세로 화면",
+        "앱 평가하기"
       ],
       "en": [
         "Photo journal",
         "On-device photo text search (OCR)",
         "Journal backup & restore",
         "7-day photo comparison",
-        "One-time PRO purchase"
+        "One-time PRO purchase",
+        "Source-resolution editing",
+        "Portrait & landscape",
+        "Rate on Google Play"
       ],
       "ja": [],
       "zh": [],
@@ -2575,8 +2601,8 @@
       "id": "Snap LOG"
     },
     "playDescription": {
-      "ko": "작은 순간이 모여 나만의 일상이 됩니다.\n\nSnapLog 스냅로그는 사진과 영상으로 하루를 기록하고, 꾸준히 이어가고 싶은 습관을 사진 챌린지로 남기는 앱입니다. 아침 운동, 점심 산책, 책을 읽는 시간, 마음에 든 카페까지. 기록하고 싶은 순간을 찍고 나만의 갤러리에 모아보세요.\n\n일상을 사진과 영상으로\n타이머, 격자, 줌, 화면 비율을 활용해 원하는 구도로 촬영하세요. 동영상 화질과 최대 녹화 시간을 설정할 수 있으며, 지원 기기에서는 녹화를 일시정지하고 다시 이어갈 수 있습니다.\n\n하루 한 장, 나만의 챌린지\n운동, 식단, 공부, 독서, 산책 등 다양한 카테고리에서 목표를 만들고 사진으로 기록하세요. 기록한 날짜와 달성률을 확인하고 캘린더에서 꾸준히 이어온 날들을 돌아볼 수 있습니다.\n\n사진을 더 나답게\n필터와 밝기·대비·채도 조절로 분위기를 바꾸고, 날짜·텍스트·스티커로 기억하고 싶은 내용을 더하세요. 챌린지 D-Day의 색상, 크기, 위치도 직접 꾸밀 수 있습니다.\n\n찾기 편한 나만의 갤러리\n사진과 동영상을 모아 보고, 즐겨찾기와 앨범으로 소중한 순간을 정리하세요. 사진을 확대해 살펴보고 기기에 저장하거나 공유할 수 있습니다.\n\n내 기기에 남기는 기록\n사진과 기록은 기기에 저장됩니다. 별도 회원가입 없이 사용할 수 있으며, 촬영에는 카메라 권한, 소리가 있는 영상에는 마이크 권한이 필요합니다. 중요한 기록은 기기 저장·공유 기능으로 별도로 보관해 주세요. 앱 삭제나 기기 변경 시 자동으로 복원되는 클라우드 백업 서비스는 제공하지 않습니다.\n\n한국어, 영어, 일본어, 중국어 간체를 지원합니다. 앱에는 광고가 포함되어 있으며, 일부 기능은 기기와 운영체제에 따라 달라질 수 있습니다.\n\n개발자: Kenneth App\nEmail: gkimmulti@gmail.com\nWebsite: https://gkimmulti-ui.github.io/",
-      "en": "Make room for the little moments.\n\nSnapLog is a photo and video journal for everyday life, with personal photo challenges to help you keep track of habits. Your morning workout, a lunchtime walk, a few pages of a book or a favorite café: capture what matters and collect it in your own gallery.\n\nCapture your day\nUse a timer, grid, zoom and aspect ratio controls to frame your photos. Choose video quality and a recording time limit. Pause and resume video recording on supported devices.\n\nGive your habits a place to grow\nCreate personal challenges for exercise, reading, studying, walking, meals and more. Set a goal and document your days with photos. See your recorded days and completion rate, then look back through the calendar.\n\nMake each photo your own\nExplore filters and adjust brightness, contrast and saturation. Add dates, text and stickers to your photos. Customize your challenge day stamp with your choice of color, size and position.\n\nKeep your moments organized\nBrowse photos and videos, mark favorites and group memories into albums. Zoom in on photos, save them to your device or share them through other apps.\n\nYour records stay on your device\nNo separate account is required. Photos and records are stored locally. Camera access is needed to take photos, and microphone access is needed to record video with sound. Save or share important memories separately: SnapLog does not provide automatic cloud backup or restoration after uninstalling the app or changing devices.\n\nAvailable in English, Korean, Japanese and Simplified Chinese. Contains ads. Feature availability may vary by device and operating system.\n\nDeveloper: Kenneth App\nEmail: gkimmulti@gmail.com\nWebsite: https://gkimmulti-ui.github.io/",
+      "ko": "작은 순간이 모여 나만의 일상이 됩니다.\n\nSnapLog 스냅로그는 사진과 영상으로 하루를 기록하고, 꾸준히 이어가고 싶은 습관을 사진 챌린지로 남기는 앱입니다. 아침 운동, 점심 산책, 책을 읽는 시간, 마음에 든 카페까지. 기록하고 싶은 순간을 찍고 나만의 갤러리에 모아보세요.\n\n일상을 사진과 영상으로\n타이머, 격자, 줌, 화면 비율을 활용해 원하는 구도로 촬영하세요. 동영상 화질과 최대 녹화 시간을 설정할 수 있으며, 지원 기기에서는 녹화를 일시정지하고 다시 이어갈 수 있습니다.\n\n하루 한 장, 나만의 챌린지\n운동, 식단, 공부, 독서, 산책 등 다양한 카테고리에서 목표를 만들고 사진으로 기록하세요. 기록한 날짜와 달성률을 확인하고 캘린더에서 꾸준히 이어온 날들을 돌아볼 수 있습니다.\n\n사진을 더 나답게\n필터와 밝기·대비·채도 조절로 분위기를 바꾸고, 날짜·텍스트·스티커로 기억하고 싶은 내용을 더하세요. 챌린지 D-Day의 색상, 크기, 위치도 직접 꾸밀 수 있습니다.\n\n찾기 편한 나만의 갤러리\n사진과 동영상을 모아 보고, 즐겨찾기와 앨범으로 소중한 순간을 정리하세요. 사진을 확대해 살펴보고 기기에 저장하거나 공유할 수 있습니다.\n\n내 기기에 남기는 기록\n사진과 기록은 기기에 저장됩니다. 별도 회원가입 없이 사용할 수 있으며, 촬영에는 카메라 권한, 소리가 있는 영상에는 마이크 권한이 필요합니다. 중요한 기록은 기기 저장·공유 기능으로 별도로 보관해 주세요. 앱 삭제나 기기 변경 시 자동으로 복원되는 클라우드 백업 서비스는 제공하지 않습니다.\n\n한국어, 영어, 일본어, 중국어 간체를 지원합니다. 일부 기능은 기기와 운영체제에 따라 달라질 수 있습니다.\n\n개발자: Kenneth App\nEmail: gkimmulti@gmail.com\nWebsite: https://gkimmulti-ui.github.io/",
+      "en": "Make room for the little moments.\n\nSnapLog is a photo and video journal for everyday life, with personal photo challenges to help you keep track of habits. Your morning workout, a lunchtime walk, a few pages of a book or a favorite café: capture what matters and collect it in your own gallery.\n\nCapture your day\nUse a timer, grid, zoom and aspect ratio controls to frame your photos. Choose video quality and a recording time limit. Pause and resume video recording on supported devices.\n\nGive your habits a place to grow\nCreate personal challenges for exercise, reading, studying, walking, meals and more. Set a goal and document your days with photos. See your recorded days and completion rate, then look back through the calendar.\n\nMake each photo your own\nExplore filters and adjust brightness, contrast and saturation. Add dates, text and stickers to your photos. Customize your challenge day stamp with your choice of color, size and position.\n\nKeep your moments organized\nBrowse photos and videos, mark favorites and group memories into albums. Zoom in on photos, save them to your device or share them through other apps.\n\nYour records stay on your device\nNo separate account is required. Photos and records are stored locally. Camera access is needed to take photos, and microphone access is needed to record video with sound. Save or share important memories separately: SnapLog does not provide automatic cloud backup or restoration after uninstalling the app or changing devices.\n\nAvailable in English, Korean, Japanese and Simplified Chinese. Feature availability may vary by device and operating system.\n\nDeveloper: Kenneth App\nEmail: gkimmulti@gmail.com\nWebsite: https://gkimmulti-ui.github.io/",
       "ja": "何気ない一枚が、わたしの毎日になる。\n\nSnapLogは、写真や動画で日常を残し、続けたい習慣を写真のチャレンジとして記録できるアプリです。朝の運動、お昼の散歩、読書の時間、お気に入りのカフェ。残しておきたい瞬間を撮って、自分だけのギャラリーに集めましょう。\n\n日常を写真と動画に\nタイマー、グリッド、ズーム、画面比率を使って、好みの構図で撮影できます。動画の画質や録画時間の上限を設定でき、対応端末では録画の一時停止・再開も可能です。\n\n一日一枚、自分だけのチャレンジ\n運動、食事、勉強、読書、散歩などのカテゴリーから目標を作り、写真で記録できます。記録した日数や達成率を確認し、カレンダーで積み重ねた日々を振り返れます。\n\n写真を自分らしく\nフィルターや明るさ・コントラスト・彩度の調整で、写真の雰囲気を変えられます。日付、テキスト、ステッカーを加えたり、チャレンジのD-Day表示の色・サイズ・位置をカスタマイズしたりできます。\n\n思い出を見つけやすく\n写真と動画をまとめて閲覧し、お気に入りやアルバムで整理できます。写真の拡大表示、端末への保存、ほかのアプリへの共有にも対応しています。\n\n記録は端末内に保存\n個別のアカウント登録は不要です。撮影にはカメラへのアクセス、音声付き動画にはマイクへのアクセスが必要です。大切な記録は端末への保存・共有機能で別途保管してください。アプリの削除や機種変更後に自動復元するクラウドバックアップ機能はありません。\n\n日本語、韓国語、英語、中国語（簡体字）に対応しています。広告を含みます。一部の機能は端末やOSによって異なります。\n\n開発者: Kenneth App\nEmail: gkimmulti@gmail.com\nWebsite: https://gkimmulti-ui.github.io/",
       "zh": "把平凡的小瞬间，留成自己的生活记录。\n\nSnapLog是一款用照片和视频记录日常、用照片挑战记录习惯的应用。晨间运动、午后散步、阅读时光，或是一家喜欢的咖啡馆，都可以成为值得留下的一张照片。\n\n拍下日常的样子\n使用定时器、网格线、变焦和画面比例，选择适合自己的拍摄构图。可设置视频画质和最长录制时间，支持的设备还可以暂停并继续录制。\n\n每天一张，记录自己的坚持\n从运动、饮食、学习、阅读、散步等类别创建个人挑战，设定目标并用照片打卡。查看已记录天数和完成率，在日历中回顾自己坚持过的每一天。\n\n让照片更有自己的风格\n使用滤镜，调整亮度、对比度和饱和度，为照片加入日期、文字或贴纸。还可以自定义挑战D-Day标记的颜色、大小和位置。\n\n把回忆整理得井井有条\n浏览照片与视频，用收藏和相册整理喜欢的瞬间。支持放大查看照片、保存到设备，以及通过其他应用分享。\n\n记录保存在设备上\n无需单独注册账号。拍照需要相机权限，录制带声音的视频需要麦克风权限。请通过设备保存或分享功能另外保管重要记录。本应用不提供卸载或更换设备后的自动云端备份与恢复。\n\n支持简体中文、韩语、英语和日语。应用包含广告，部分功能可能因设备和操作系统而有所不同。\n\n开发者: Kenneth App\nEmail: gkimmulti@gmail.com\nWebsite: https://gkimmulti-ui.github.io/",
       "ru": "Уделите время мелочам.\n\nSnapLog — это фото- и видеодневник для повседневной жизни с персональными фотозаданиями, которые помогут вам отслеживать свои привычки. Утренняя тренировка, прогулка в обеденный перерыв, несколько страниц книги или любимое кафе: запечатлейте то, что важно, и соберите это в своей галерее.\n\nЗапечатлейте свой день\nИспользуйте таймер, сетку, масштабирование и параметры соотношения сторон для кадрирования фотографий. Выберите качество видео и ограничение по времени записи. Приостанавливайте и возобновляйте видеозапись на поддерживаемых устройствах.\n\nСоздайте место для развития своих привычек\nСоздавайте персональные задания для упражнений, чтения, учебы, прогулок, приемов пищи и многого другого. Установите цель и документируйте свои дни с помощью фотографий. Просматривайте записанные дни и процент выполнения, а затем просматривайте календарь.\n\nСделайте каждую фотографию уникальной\nИзучите фильтры и настройте яркость, контраст и насыщенность. Добавьте даты, текст и стикеры к своим фотографиям. Настройте штамп дня задания, выбрав цвет, размер и положение.\n\nОрганизуйте свои моменты\nПросматривайте фотографии и видео, отмечайте избранные и группируйте воспоминания в альбомы. Увеличивайте фотографии, сохраняйте их на своё устройство или делитесь ими через другие приложения.\n\nВаши записи остаются на вашем устройстве.\nОтдельная учетная запись не требуется. Фотографии и записи хранятся локально. Для фотосъемки необходим доступ к камере, а для записи видео со звуком — доступ к микрофону. Сохраняйте или делитесь важными воспоминаниями отдельно: SnapLog не предоставляет автоматическое резервное копирование в облако или восстановление после удаления приложения или смены устройства.\n\nДоступно на английском, корейском, японском и упрощенном китайском языках. Содержит рекламу. Доступность функций может варьироваться в зависимости от устройства и операционной системы.\n\nРазработчик: Kenneth App\nЭлектронная почта: gkimmulti@gmail.com\nВеб-сайт: https://gkimmulti-ui.github.io/",
@@ -2711,8 +2737,8 @@
       ]
     },
     "note": {
-      "ko": "Android에서 사진 속 글자를 기기 내에서 인식해 검색할 수 있습니다(인식 오류가 있을 수 있음). 사진·영상·앨범·챌린지를 직접 백업 파일로 내보내고 가져올 수 있으며, 자동 클라우드 백업은 제공하지 않습니다. 백업 파일은 암호화되지 않으므로 안전한 곳에 보관하세요. 기본 챌린지 사진 비교는 최근 7일이며, Google Play에서 SnapLog PRO를 1회 구매하면 앱 내 광고 제거와 최근 30일 비교 기능이 제공됩니다. 같은 Google Play 계정에서 구매를 복원할 수 있습니다.",
-      "en": "On Android, search text recognized in photos on your device (recognition may be imperfect). Export and restore photos, videos, albums and challenges using a backup file you manage yourself; there is no automatic cloud backup. Exported backups are not encrypted, so store them securely. Challenge photo comparison covers the last 7 days for free. A one-time Google Play purchase of SnapLog PRO removes in-app ads and unlocks 30-day comparison. Purchases can be restored using the same Google Play account."
+      "ko": "Android에서 사진 속 글자를 기기 내에서 인식해 검색할 수 있습니다(인식 오류가 있을 수 있음). 사진·영상·앨범·챌린지를 직접 백업 파일로 내보내고 가져올 수 있으며, 자동 클라우드 백업은 제공하지 않습니다. 백업 파일은 암호화되지 않으므로 안전한 곳에 보관하세요. 기본 챌린지 사진 비교는 최근 7일이며, Google Play에서 SnapLog PRO를 1회 구매하면 앱 내 광고 제거와 최근 30일 비교 기능이 제공됩니다. 같은 Google Play 계정에서 구매를 복원할 수 있습니다. Android 1.6.8에서는 원본 사진의 해상도와 비율을 기준으로 편집 사본을 고화질로 저장하도록 개선했으며 원본 사진은 별도로 보존됩니다. 기기의 메모리 한도 등으로 일부 작업은 제한될 수 있습니다. 인트로와 주요 화면의 가로·세로 배치 및 Google Play 앱 평가 링크, 개인정보 안내도 개선했습니다.",
+      "en": "On Android, search text recognized in photos on your device (recognition may be imperfect). Export and restore photos, videos, albums and challenges using a backup file you manage yourself; there is no automatic cloud backup. Exported backups are not encrypted, so store them securely. Challenge photo comparison covers the last 7 days for free. A one-time Google Play purchase of SnapLog PRO removes in-app ads and unlocks 30-day comparison. Purchases can be restored using the same Google Play account. Android 1.6.8 improves high-quality edited copies using the source photo resolution and aspect ratio while keeping the original separate. Device memory limitations may restrict some operations. Intro and main-screen portrait/landscape layouts, the Google Play rating link, and privacy disclosures are also improved."
     }
   },
   {

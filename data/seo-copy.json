@@ -18,7 +18,7 @@
     ],
     "lumascape": [
       "Luma Scape | 풍경 잠금화면 앱",
-      "아침·낮·저녁에 어울리는 풍경과 짧은 창작 문구로 안드로이드 잠금화면을 꾸미세요."
+      "300개 창작 풍경과 1,000개 문구, 사진·문구·다운로드 링크 공유, 선택형 평생 광고 제거 및 가로·세로 화면."
     ],
     "ttirang": [
       "띠랑 | 십이지 캐릭터·화면 산책 앱",
@@ -70,7 +70,7 @@
     ],
     "snapclean": [
       "Snap Clean | 사진 정리·갤러리 관리",
-      "중복 파일과 비슷한 사진을 구분하고, 나란히 확대해 비교한 뒤 정리할 사진을 직접 선택하세요."
+      "중복·비슷한 사진 구분, 나란히 확대해 비교, 동영상 압축 사본, 가로·세로 화면과 읽기 쉬운 동의 안내."
     ],
     "lumiday": [
       "LUMI DAY | 감성 일기·하루 기록",
@@ -82,7 +82,7 @@
     ],
     "snaplog": [
       "Snap Log | 사진 일기·포토 저널",
-      "사진·영상 일기와 챌린지, 기기 내 사진 글자 검색, 직접 백업·복원, 7일 사진 비교 및 1회 구매 PRO의 30일 비교."
+      "사진·영상 일기, 원본 해상도 기준 고화질 편집, 기기 내 사진 글자 검색, 백업·복원, 가로·세로 화면 및 선택형 PRO."
     ],
     "lightwall": [
       "Light Wall | 성전 사진 잠금화면·위젯",
@@ -176,7 +176,7 @@
     ],
     "lumascape": [
       "Luma Scape | Scenic lock screen wallpapers",
-      "Enjoy 300 AI-created landscapes and 1,000 original phrases on your lock screen, with scheduled display breaks."
+      "300 AI-created landscapes and 1,000 original phrases, image and quote sharing with a download link, optional lifetime ad removal and adaptive layouts."
     ],
     "ttirang": [
       "Ttirang | Zodiac animals and screen companions",
@@ -228,7 +228,7 @@
     ],
     "snapclean": [
       "Snap Clean | Duplicate and similar photo cleaner",
-      "Find identical files and similar photos, compare them with linked zoom, and choose what to remove. Preview smaller video copies on supported devices."
+      "Find and compare identical and similar photos, preview smaller video copies, and use the improved portrait/landscape layouts and consent screens."
     ],
     "lumiday": [
       "LUMI DAY | Mood diary and daily journal prompts",
@@ -240,7 +240,7 @@
     ],
     "snaplog": [
       "Snap Log | Photo journal and daily photo challenges",
-      "A photo and video journal with challenges, on-device photo text search, local backup and restore, and 7-day or PRO 30-day photo comparison."
+      "A photo and video journal with source-resolution editing, on-device text search, local backup and restore, portrait/landscape layouts and optional PRO."
     ],
     "lightwall": [
       "Light Wall | Temple lock screen and iPhone widgets",

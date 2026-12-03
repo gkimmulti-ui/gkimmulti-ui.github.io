@@ -23,6 +23,7 @@ jobs:
       - run: node scripts/build.cjs
       - run: python scripts/check-seo.py
       - run: node scripts/check-global.cjs
+      - run: node scripts/check-screenshot-locales.cjs
       - name: Save verified store source data
         run: |
           git config user.name 'github-actions[bot]'

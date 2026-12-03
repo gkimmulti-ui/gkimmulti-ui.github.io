@@ -31,13 +31,13 @@ context.window.kennethLanguage.navigate('translate:bn');
 let url=new URL(destination);assert.equal(url.hostname,'translate.google.com');assert.equal(url.searchParams.get('tl'),'bn');assert.equal(url.searchParams.get('u'),'https://gkimmulti-ui.github.io/en/apps/littleheroes/');
 context.document.body.dataset={};context.window.kennethLanguage.navigate('es');assert.equal(destination,'/es/');
 context.window.kennethLanguage.navigate('javascript:alert(1)');assert.equal(destination,'/es/');
-const {card,heroEntries}=require('../assets/home.js');
-assert.equal(heroEntries().length,apps.length);
+const {card,heroEntries,shotsFor}=require('../assets/home.js');
+for(const {code} of langs)assert.equal(heroEntries(code).length,apps.filter(a=>shotsFor(a,code).length).length);
 for(const app of apps)for(const {code} of langs){
  const html=card(app,code);assert.ok(html.includes(app.playUrl));assert.ok(!html.includes('[object Object]'));
  if(!['ko','en','ja','zh','ru','fil'].includes(code))assert.ok(html.includes('play-en.png'));
 }
-console.log('PASS: 34 apps, 12 complete UI/description locales, safe language navigation, 34 hero images and existing store badges.');
+console.log('PASS: 34 apps, 12 complete UI/description locales, safe language navigation, verified localized hero images and existing store badges.');
 // Keep category controls and the visible intro in both the static and hydrated catalog.
 const freshGroups={dottomint:'design',roomnobi:'design',phrasepip:'learning',morsepip:'learning',hushmio:'life'};
 for(const {code} of langs){

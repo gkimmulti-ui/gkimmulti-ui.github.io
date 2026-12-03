@@ -57,13 +57,17 @@ def main():
             app=APPS[page['app']];software=next(g for g in graph if g['@type']=='MobileApplication')
             ensure(software['installUrl']==[u for u in [app['playUrl'],app.get('appStoreUrl')] if u],context+' store destinations')
             ensure(__import__('html').escape(app['desc'][page['lang']],quote=True).replace('&#x27;','&#39;') in source,context+' static translated description')
-            shots=app.get('localizedScreenshots',{}).get(page['lang'],app['screenshots'])
-            ensure([a['href'] for a in d.find('a') if 'data-shot' in a]==['/'+s['src'] for s in shots],context+' screenshots in locale order')
-            ensure(software['screenshot']==[SITE+'/'+s['src'] for s in shots],context+' localized screenshot schema')
+            localized=app.get('localizedScreenshots',{}); shots=localized.get(page['lang']) or localized.get('en') or []
+            shots=[dict(s,src=s.get('src') or s['sourceUrl']) for s in shots]
+            asset=lambda url: url if url.startswith('https://') else '/'+url
+            screenshot_url=lambda url: url if url.startswith('https://') else SITE+'/'+url
+            ensure([a['href'] for a in d.find('a') if 'data-shot' in a]==[asset(s['src']) for s in shots],context+' screenshots in locale order')
+            ensure(software['screenshot']==[screenshot_url(s['src']) for s in shots],context+' localized screenshot schema')
             ensure('aggregateRating' not in software and 'review' not in software,context+' no invented reviews')
         else:
             ensure(len([a for a in d.find('article') if a.get('id','').startswith('app-')])==len(APPS),context+' full static catalog')
-            ensure(len([a for a in d.find('a') if a.get('class')=='hero-screen'])==len(APPS),context+' hero retained')
+            expected_hero=sum(bool(app.get('localizedScreenshots',{}).get(page['lang']) or app.get('localizedScreenshots',{}).get('en')) for app in APPS.values())
+            ensure(len([a for a in d.find('a') if a.get('class')=='hero-screen'])==expected_hero,context+' verified localized hero retained')
         ids=[a['id'] for _,a in d.tags if a.get('id')];ensure(len(ids)==len(set(ids)),context+' unique IDs')
         for tag,attrs in d.tags:
             for key in ['src','href']:

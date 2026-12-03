@@ -149,3 +149,5 @@
 .detail-store-link:first-child{background:var(--green);color:#fff}
 .detail-store-link:hover{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:600px){.detail-store-cta{gap:8px;margin-bottom:18px}.detail-store-link{flex:1 1 115px;min-inline-size:0;padding-inline:10px}}
+
+.gallery-language-message{margin:0;padding:12px 14px;color:var(--muted,#5d6470);font-size:13px;line-height:1.55;overflow-wrap:anywhere}.gallery-wrap[data-screenshot-locale="unavailable"] .screenshot-track{display:none}

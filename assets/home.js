@@ -11,22 +11,30 @@
   const t = (key, lang) => data.translations[lang][key] ?? data.translations.en[key] ?? '';
   const homePath = lang => lang==='ko'?'/':'/'+lang+'/';
   const appPath = (app,lang) => homePath(lang)+'apps/'+app.slug+'/';
-  const asset = value => '/'+value.replace(/^\/+/, '');
+  const asset = value => /^https:\/\/play-lh\.googleusercontent\.com\//.test(value) ? value : '/'+value.replace(/^\/+/, '');
   const arrow = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-  const shotsFor = (app,lang) => app.localizedScreenshots?.[lang] ?? app.screenshots;
+  const screenshotLocale = (app,lang) => app.localizedScreenshots?.[lang]?.length ? lang : app.localizedScreenshots?.en?.length ? 'en' : null;
+  const shotsFor = (app,lang) => (app.localizedScreenshots?.[screenshotLocale(app,lang)] ?? []).map(shot=>({
+    ...shot,platform:'Google Play',src:shot.src??shot.sourceUrl,thumb:shot.thumb??shot.sourceUrl.replace(/=w1000$/,'=w400')
+  }));
+  function screenshotNotice(app,lang){
+    const actual=screenshotLocale(app,lang);
+    if(!actual)return '<p class="gallery-language-message" role="status">'+escape(t('gallery.unavailable',lang))+'</p>';
+    return actual===lang?'':'<p class="gallery-language-message">'+escape(t('gallery.fallbackEnglish',lang))+'</p>';
+  }
   function heroEntries(lang='ko') {
     const featured = data.hero.map(choice => {
       const app = data.apps.find(app => app.slug === choice.slug);
-      const shot = (app?shotsFor(app,lang):[]).filter(shot => shot.platform === choice.platform)[choice.index];
-      if (!shot) throw new Error('Hero screenshot missing: '+choice.slug+'. Update data/hero.json.');
+      const available = app?shotsFor(app,lang):[];
+      const shot = available.filter(shot => shot.platform === choice.platform)[choice.index] ?? available[0];
       return {app, shot};
     });
-    return [...featured, ...data.apps.filter(app => !data.hero.some(choice => choice.slug === app.slug)).map(app => ({app, shot:shotsFor(app,lang)[0]}))];
+    return [...featured, ...data.apps.filter(app => !data.hero.some(choice => choice.slug === app.slug)).map(app => ({app, shot:shotsFor(app,lang)[0]}))].filter(item=>item.app&&item.shot);
   }
   function heroSlides(lang) {
     return heroEntries(lang).map(({app,shot},index) => {
       const name=escape(local(app.name,lang));
-      return `<li class="hero-slide tone-${app.tone}${shot.width>shot.height?' is-landscape':''}"><a class="hero-screen" href="#app-${app.slug}" aria-label="${name} · ${escape(t('hero.open',lang))}"><span class="hero-screen-image"><img src="${asset(shot.thumb)}" alt="${name} · ${escape(t('gallery.label',lang))} (${shot.platform})" width="${shot.width}" height="${shot.height}" loading="${index<6?'eager':'lazy'}" decoding="async"${index===0?' fetchpriority="high"':''}></span><span class="hero-screen-caption"><img src="${asset(app.icon)}" alt="" width="30" height="30" loading="lazy"><span><strong>${name}</strong><span>${escape(local(app.category,lang))}</span></span><span class="hero-screen-arrow" aria-hidden="true">↗</span></span></a></li>`;
+      return `<li data-screenshot-locale="${screenshotLocale(app,lang)}" class="hero-slide tone-${app.tone}${shot.width>shot.height?' is-landscape':''}"><a class="hero-screen" href="#app-${app.slug}" aria-label="${name} · ${escape(t('hero.open',lang))}"><span class="hero-screen-image"><img src="${asset(shot.thumb)}" alt="${name} · ${escape(t('gallery.label',lang))} (${shot.platform} · ${screenshotLocale(app,lang).toUpperCase()})" referrerpolicy="no-referrer" width="${shot.width}" height="${shot.height}" loading="${index<6?'eager':'lazy'}" decoding="async"${index===0?' fetchpriority="high"':''}></span><span class="hero-screen-caption"><img src="${asset(app.icon)}" alt="" width="30" height="30" loading="lazy"><span><strong>${name}</strong><span>${escape(local(app.category,lang))}${screenshotLocale(app,lang)!==lang?' · EN':''}</span></span><span class="hero-screen-arrow" aria-hidden="true">↗</span></span></a></li>`;
     }).join('');
   }
   function storeOption(app, store, lang) {
@@ -44,12 +52,12 @@
     const shots = shotsFor(app,lang);
     const headline = local(app.headline,lang);
     const intro = `<p class="app-desc">${escape(local(app.desc,lang))}</p>`;
-    const gallery = shots.map((s,i) => `<a class="screen-link${s.width>s.height?' is-landscape':''}" href="${asset(s.src)}" data-store-url="${escape(s.platform==='App Store'?app.appStoreUrl:app.playUrl)}" data-shot="${i}" data-app="${app.slug}" aria-label="${name} · ${escape(t('gallery.open',lang))} ${i+1} · ${s.platform}"><img src="${asset(s.thumb)}" alt="${name} · ${escape(t('gallery.label',lang))} ${i+1} (${s.platform})" width="${s.width}" height="${s.height}" loading="lazy" decoding="async"><span class="screen-zoom" aria-hidden="true">↗</span>${s.platform==='App Store'?'<span class="screen-platform">iPhone</span>':''}</a>`).join('');
+    const gallery = shots.map((s,i) => `<a referrerpolicy="no-referrer" data-screenshot-locale="${screenshotLocale(app,lang)}" class="screen-link${s.width>s.height?' is-landscape':''}" href="${asset(s.src)}" data-store-url="${escape(s.platform==='App Store'?app.appStoreUrl:app.playUrl)}" data-shot="${i}" data-app="${app.slug}" aria-label="${name} · ${escape(t('gallery.open',lang))} ${i+1} · ${s.platform}"><img src="${asset(s.thumb)}" alt="${name} · ${escape(t('gallery.label',lang))} ${i+1} (${s.platform} · ${screenshotLocale(app,lang).toUpperCase()})" referrerpolicy="no-referrer" width="${s.width}" height="${s.height}" loading="lazy" decoding="async"><span class="screen-zoom" aria-hidden="true">↗</span>${s.platform==='App Store'?'<span class="screen-platform">iPhone</span>':''}</a>`).join('');
     return `<article class="app-card tone-${app.tone}" id="app-${app.slug}" aria-labelledby="name-${app.slug}">
       <div class="app-head"><img class="app-icon" src="${escape(asset(app.icon))}" alt="" width="52" height="52" loading="lazy"><div class="app-name"><h3 id="name-${app.slug}"><a href="${appPath(app,lang)}">${name}</a></h3><p>${escape(local(app.category,lang))}</p></div></div>
       ${detail?'':`<div class="app-intro">${intro}</div>`}
-      <div class="gallery-wrap"><div class="screenshot-track" id="gallery-${app.slug}" role="group" aria-label="${name} · ${escape(t('gallery.label',lang))}">${gallery}</div>
-      <div class="gallery-footer"><span>${escape(t('gallery.hint',lang))}</span><div class="gallery-controls"><button class="icon-btn gallery-prev" type="button" data-gallery="${app.slug}" data-direction="-1" aria-label="${name} · ${escape(t('gallery.prev',lang))}">${arrow}</button><button class="icon-btn" type="button" data-gallery="${app.slug}" data-direction="1" aria-label="${name} · ${escape(t('gallery.next',lang))}">${arrow}</button></div></div></div>
+      <div class="gallery-wrap" data-screenshot-locale="${screenshotLocale(app,lang)??'unavailable'}">${screenshotNotice(app,lang)}<div class="screenshot-track" id="gallery-${app.slug}" role="group" aria-label="${name} · ${escape(t('gallery.label',lang))}">${gallery}</div>
+      ${shots.length?`<div class="gallery-footer"><span>${escape(t('gallery.hint',lang))}</span><div class="gallery-controls"><button class="icon-btn gallery-prev" type="button" data-gallery="${app.slug}" data-direction="-1" aria-label="${name} · ${escape(t('gallery.prev',lang))}">${arrow}</button><button class="icon-btn" type="button" data-gallery="${app.slug}" data-direction="1" aria-label="${name} · ${escape(t('gallery.next',lang))}">${arrow}</button></div></div>`:''}</div>
       <div class="app-copy">${detail?`<h4>${escape(headline)}</h4>${intro}`:''}<ul class="app-tags">${(local(app.tags,lang)||[]).map(tag=>`<li>${escape(tag)}</li>`).join('')}</ul>
       ${app.note?.[lang]?`<details class="app-note"><summary>${escape(t('details',lang))}</summary><p>${escape(local(app.note,lang))}</p></details>`:''}
       ${app.playDescription?.[lang]?`<details class="app-note store-description"><summary>Google Play · ${escape(t('details',lang))}</summary><p>${escape(app.playDescription[lang])}</p></details>`:''}
@@ -59,7 +67,7 @@
   function filters(lang, selected='all') {
     return groups.map(g=>[g,g==='all'?data.apps.length:data.apps.filter(app=>app.group===g).length]).filter(([,count])=>count>0).map(([g,count])=>`<button class="filter-chip${g===selected?' active':''}" type="button" data-filter="${g}" aria-pressed="${g===selected}">${escape(t('filter.'+g,lang))}<span>${count}</span></button>`).join('');
   }
-  if (typeof module !== 'undefined' && module.exports) { module.exports={card,filters,escape,heroEntries,heroSlides,homePath,appPath,shotsFor}; return; }
+  if (typeof module !== 'undefined' && module.exports) { module.exports={card,filters,escape,heroEntries,heroSlides,homePath,appPath,shotsFor,screenshotLocale,asset}; return; }
 
   // A URL always serves one language, including before JavaScript runs.
   const lang=document.documentElement.dataset.locale||'ko';
@@ -93,10 +101,10 @@
   }
   function showShot() {
     const shots=shotsFor(currentApp,lang), shot=shots[currentShot];
-    viewerImage.src=asset(shot.src);
-    viewerImage.alt=local(currentApp.name,lang)+' · '+t('gallery.label',lang)+' '+(currentShot+1)+' ('+shot.platform+')';
+    viewerImage.referrerPolicy='no-referrer';viewerImage.src=asset(shot.src);
+    viewerImage.alt=local(currentApp.name,lang)+' · '+t('gallery.label',lang)+' '+(currentShot+1)+' ('+shot.platform+' · '+screenshotLocale(currentApp,lang).toUpperCase()+')';
     document.getElementById('viewer-title').textContent=local(currentApp.name,lang);
-    document.getElementById('viewer-count').textContent=shot.platform+' · '+(currentShot+1)+' / '+shots.length;
+    document.getElementById('viewer-count').textContent=shot.platform+' · '+screenshotLocale(currentApp,lang).toUpperCase()+' · '+(currentShot+1)+' / '+shots.length;
     document.getElementById('viewer-source').href=shot.platform==='App Store'?currentApp.appStoreUrl:currentApp.playUrl;
   }
   function step(direction){const count=shotsFor(currentApp,lang).length;currentShot=(currentShot+direction+count)%count;showShot();}

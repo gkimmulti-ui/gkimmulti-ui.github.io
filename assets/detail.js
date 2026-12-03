@@ -11,7 +11,7 @@
  const dialog=document.getElementById('screenshot-dialog');
  const image=document.getElementById('viewer-image');
  let index=0,trigger=null;
- function show(){const shot=shots[index];image.src=shot.href;image.alt=shot.querySelector('img').alt;document.getElementById('viewer-title').textContent=document.getElementById('detail-title').textContent;document.getElementById('viewer-count').textContent=(index+1)+' / '+shots.length;document.getElementById('viewer-source').href=shot.dataset.storeUrl;}
+ function show(){const shot=shots[index];image.referrerPolicy="no-referrer";image.src=shot.href;image.alt=shot.querySelector('img').alt;document.getElementById('viewer-title').textContent=document.getElementById('detail-title').textContent;document.getElementById('viewer-count').textContent=(index+1)+' / '+shots.length;document.getElementById('viewer-source').href=shot.dataset.storeUrl;}
  function step(n){index=(index+n+shots.length)%shots.length;show();}
  document.addEventListener('click',event=>{
   const control=event.target.closest('[data-gallery]');

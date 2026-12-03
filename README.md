@@ -13,7 +13,7 @@ Static GitHub Pages homepage for https://gkimmulti-ui.github.io/.
 
 Run `node scripts/build.cjs` after changing the template or data. Commit the generated `index.html` and `assets/catalog.js` together with source changes. No third-party runtime packages are needed. The initial Korean catalog is rendered in the HTML, so descriptions, image links and store links remain available without JavaScript.
 
-Each screenshot has a small WebP thumbnail and a larger WebP for the image viewer. The screenshot artwork is taken from the official Google Play listings; the 마음장부, 로또, and Light Wall galleries also include iPhone screenshots from their App Store listings. Original image URLs and platform labels are recorded in the source manifest. Website language selection does not translate the text embedded in store screenshots.
+Cached screenshots have a small WebP thumbnail and a larger WebP for the image viewer. Newly localized screenshots use the verified source Google Play image CDN URL (w400 thumbnail / w1000 viewer), preserving exact original artwork without duplicating media. The screenshot artwork is taken from the official Google Play listings; the 마음장부, 로또, and Light Wall galleries also include iPhone screenshots from their App Store listings. Original image URLs and platform labels are recorded in the source manifest. Website language selection uses the verified official Play screenshot set for the selected locale, falls back only to a verified English set, and displays an unavailable message if neither is available. It never translates screenshot artwork or silently uses Korean as an English fallback. Existing App Store screenshot files remain archived in base metadata and are not mixed into the localized Google Play gallery.
 
 Existing policy pages, search verification files, `app-ads.txt` and app-specific pages remain at their original paths.
 
@@ -59,7 +59,7 @@ The build also generates [public-app-catalog.json](https://gkimmulti-ui.github.i
 
 ## Hero screenshot collection
 
-The top gallery shows one current store screenshot for every app. `data/hero.json` prioritizes new releases and updated galleries, with a zero-based screenshot index within the selected platform. The remaining apps are appended automatically using their first screenshot. Both static HTML and browser rendering read the same catalog metadata, so screenshot refreshes also update the hero. The build rejects featured selections that no longer exist.
+The top gallery shows one verified store screenshot per app with an available selected-language or English gallery. Apps without verified language artwork remain in the full catalog and show a localized unavailable notice. `data/hero.json` prioritizes new releases and updated galleries, with a zero-based screenshot index within the selected platform. The remaining apps are appended automatically using their first screenshot. Both static HTML and browser rendering read the same catalog metadata, so screenshot refreshes also update the hero. The build falls back to the first verified image if a featured index is missing and omits apps without verified artwork from the hero only.
 
 The gallery supports native touch scrolling, previous/next buttons, arrow keys, and a pause/play control. It advances every five seconds while visible, pauses on hover, and stops after keyboard focus or manual navigation. Reduced-motion preferences start it paused. App links restore filtered-out cards before navigating. All 17 screenshots and links also work without JavaScript.
 
@@ -108,3 +108,7 @@ The site now contains 26 apps across 12 languages: 324 indexable catalog/detail 
 The homepage's `#portfolio` section lists public web projects separately from the mobile app catalog. Project URLs, image keys, captions, and descriptions for all homepage languages live in `data/web-portfolio.json`; compressed screenshots live in `images/portfolio/`. Update these inputs and run `node scripts/build.cjs`.
 
 Keep the internal dashboard address out of public HTML, scripts, and images. Its card shows only a vetted screenshot with private details removed; no dashboard permissions are controlled by this website.
+
+## Locale screenshot verification
+
+The official Play storefront URLs for each of the 34 apps and 12 site locales, deduplicated source image sets, and text/visual review decisions are recorded in `data/screenshot-locales.json`. `data/apps.json` contains only the verified gallery selections under `localizedScreenshots`; local images are reused by exact source URL. For future refreshes, compare the official locale sets (a different storefront query may return the same default images), verify sample text and any mixed-language artwork, and update both the audit and approved selections together before rebuilding. A base artwork refresh does not establish English or other locale availability. Run `node scripts/check-screenshot-locales.cjs` before publishing. Other website languages translated through Google Translate use the English page and never relabel screenshots.

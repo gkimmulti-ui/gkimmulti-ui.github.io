@@ -1,5 +1,97 @@
 [
   {
+    "slug": "bracketbud",
+    "package": "com.kennethapp.bracketbud",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bracketbud&hl=ko&gl=KR",
+    "verifiedAt": "2026-12-03",
+    "storeTitle": "Bracket Bud: 토너먼트 대진표",
+    "iconSourceUrl": "https://play-lh.googleusercontent.com/e7qXMS5KfLLHas2iSozxfCPUzKjEjbk2qDj4XMiDszv_c-GO6ZSN4ePCaYRDwfywhqXzas7EFQ017WHM5r-mhuw",
+    "screenshots": [
+      {
+        "src": "images/screenshots/bracketbud-play-20261203-01.webp",
+        "thumb": "images/screenshots/bracketbud-play-20261203-01-thumb.webp",
+        "sourceUrl": "https://play-lh.googleusercontent.com/c1ikM-MMJ-kwl_FVuAk3KlHba1cKA5gQpK0aGeZUrC34IJxVPscfRYAJV6lLJQ6yc-4fSlPf94hVz5ImgrnPVw=w1000",
+        "platform": "Google Play",
+        "width": 1000,
+        "height": 1778
+      },
+      {
+        "src": "images/screenshots/bracketbud-play-20261203-02.webp",
+        "thumb": "images/screenshots/bracketbud-play-20261203-02-thumb.webp",
+        "sourceUrl": "https://play-lh.googleusercontent.com/GyDCrhoyTA3OZDljETEmQCRKjVviEexALLEsNgzxfAhNPUKytfPhyvSxDXdj08a-ptM-6gOVhqOkT_k1t5ff=w1000",
+        "platform": "Google Play",
+        "width": 1000,
+        "height": 1778
+      },
+      {
+        "src": "images/screenshots/bracketbud-play-20261203-03.webp",
+        "thumb": "images/screenshots/bracketbud-play-20261203-03-thumb.webp",
+        "sourceUrl": "https://play-lh.googleusercontent.com/K6FqKxWFyhBrOHkdc_rMXP9bSX8MuN1JbLPUuVfwaFCL2p-0LrNbb6ljPhTSQXj87EVjfr4WaxwVEzn8AM4MEO4=w1000",
+        "platform": "Google Play",
+        "width": 1000,
+        "height": 1778
+      },
+      {
+        "src": "images/screenshots/bracketbud-play-20261203-04.webp",
+        "thumb": "images/screenshots/bracketbud-play-20261203-04-thumb.webp",
+        "sourceUrl": "https://play-lh.googleusercontent.com/DLSXVjzS9DV2nk205SY1z7dGMHHD-b3l3eeFvk-UyYBoI_4Xb_LguPfDxIzM8udSZ-22FJni4Fo5TSfvKYBg=w1000",
+        "platform": "Google Play",
+        "width": 1000,
+        "height": 1778
+      }
+    ],
+    "localized": {
+      "ko": {
+        "title": "Bracket Bud: 토너먼트 대진표",
+        "summary": "2~32팀 대진표를 만들고 점수·승자를 기록한 뒤 PNG로 공유하세요.",
+        "description": "작은 대회부터 친구들과의 경기까지, 대진표를 간편하게 정리하세요. Bracket Bud는 2~32개 팀 또는 참가자의 싱글 엘리미네이션 토너먼트(한 번 패하면 탈락)를 만드는 도구입니다.\n\n참가자와 시드 정리\n팀이나 참가자 이름을 입력하고 순서를 조정하거나 섞을 수 있습니다. 인원수에 맞춰 필요한 부전승이 자동으로 배치됩니다.\n\n점수와 승자 기록\n경기 점수와 승자를 입력하며 토너먼트를 진행하세요. 앞선 라운드의 승자를 수정하면 영향을 받는 후속 결과가 초기화되므로 변경 내용을 확인할 수 있습니다.\n\n전체 대진표 PNG 공유\n대진표를 이미지로 내보내 OS 공유창에서 원하는 앱으로 전달할 수 있습니다. 참가자 이름과 결과가 포함될 수 있으므로 공유 전에 확인해 주세요.\n\n로컬 저장과 JSON 백업\n대회는 기기에 저장됩니다. JSON으로 백업하고 시스템 파일 선택기로 가져올 수 있습니다. 가져온 대회는 새 사본으로 추가됩니다.\n\n한국어, 영어, 일본어, 중국어 간체, 러시아어, 타갈로그어를 지원합니다. 계정 없이 핵심 기능을 오프라인으로 사용할 수 있습니다. 기기 간 자동 동기화나 실시간 온라인 경기 운영은 제공하지 않습니다.\n\nBracket Bud는 사용자가 입력한 대진과 결과를 정리합니다. 공식 경기 판정이나 인증을 대신하지 않습니다.\n----\n개발자 연락처 :\nSouth Korea 3692201690 2026-광주남구-0219 전남 광주특별시 남구",
+        "version": "Varies with device",
+        "updated": null,
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bracketbud&hl=ko&gl=KR"
+      },
+      "en": {
+        "title": "Bracket Bud: Tournament",
+        "summary": "Make 2–32-team brackets, record scores and winners, and share a PNG.",
+        "description": "Keep your next small tournament organized. Bracket Bud builds single-elimination brackets for 2–32 teams or participants.\n\nSET UP PARTICIPANTS AND SEEDS\nEnter team or participant names, adjust their order or shuffle the seeds. Byes are placed automatically when the number of entrants requires them.\n\nRECORD SCORES AND WINNERS\nEnter match scores and choose winners as the tournament progresses. Changing a winner in an earlier round clears affected later results, so review changes before confirming.\n\nSHARE THE BRACKET AS A PNG\nExport the full bracket as an image and send it through the operating system's share sheet. Review participant names and results before sharing.\n\nSAVE LOCALLY AND BACK UP\nTournaments are stored on your device. Export a JSON backup or import a file through the system picker. Imported tournaments are added as new copies.\n\nAvailable in Korean, English, Japanese, Simplified Chinese, Russian and Tagalog. Core features work offline without an account. There is no automatic cross-device sync or live online tournament management.\n\nBracket Bud organizes the entries and results you provide. It does not replace official match rulings or certification.",
+        "version": "Varies with device",
+        "updated": null,
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bracketbud&hl=en&gl=US"
+      },
+      "ja": {
+        "title": "Bracket Bud：トーナメント表",
+        "summary": "2〜32チームの対戦表を作成。得点と勝者を記録してPNGで共有。",
+        "description": "小さな大会や仲間との対戦を、見やすい表で管理。Bracket Budは2〜32チームまたは参加者のシングルエリミネーション式トーナメントを作るツールです。\n\n参加者とシードを設定\nチーム名や参加者名を入力し、順番を調整したりシャッフルしたりできます。人数に応じて必要な不戦勝を自動で配置します。\n\n得点と勝者を記録\n試合ごとの得点と勝者を入力して大会を進行。前のラウンドの勝者を変更すると、影響する後続結果がリセットされるため、変更内容を確認してください。\n\nトーナメント表をPNGで共有\n表全体を画像に書き出し、OSの共有画面から好きなアプリへ送れます。参加者名や結果を含むため、共有前に内容を確認してください。\n\n端末保存とJSONバックアップ\n大会は端末内に保存。JSONで書き出し、システムのファイル選択から読み込めます。読み込んだ大会は新しいコピーとして追加されます。\n\n韓国語、英語、日本語、中国語簡体字、ロシア語、タガログ語に対応。主な機能はアカウント不要でオフライン利用できます。端末間の自動同期やオンラインでのリアルタイム大会運営は提供しません。\n\nBracket Budは入力した対戦と結果を整理するツールです。公式の判定や認証に代わるものではありません。",
+        "version": "Varies with device",
+        "updated": null,
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bracketbud&hl=ja&gl=JP"
+      },
+      "zh": {
+        "title": "Bracket Bud：淘汰赛对阵表",
+        "summary": "创建2至32队淘汰赛，记录比分与胜者，并以PNG分享对阵表。",
+        "description": "为小型赛事和朋友间的比赛整理对阵。Bracket Bud可为2至32支队伍或选手创建单败淘汰赛。\n\n安排参赛者与种子\n输入队伍或选手名称，调整顺序或随机打乱。应用会依据参赛人数自动安排所需轮空。\n\n记录比分与获胜者\n随着赛事进行，输入每场比分并选择胜者。修改较早轮次的胜者会清除受影响的后续结果，请先确认变更。\n\n通过PNG分享对阵表\n将完整对阵表导出为图片，并通过系统分享面板发送。图片可能包含参赛者名称和结果，分享前请检查。\n\n本地保存与JSON备份\n赛事保存在设备上。可导出JSON备份，也可通过系统文件选择器导入。导入的赛事会作为新副本添加。\n\n支持韩语、英语、日语、简体中文、俄语和他加禄语。核心功能无需账号即可离线使用。不提供跨设备自动同步或实时在线赛事管理。\n\nBracket Bud整理您提供的对阵和结果，不替代官方比赛裁决或认证。",
+        "version": "Varies with device",
+        "updated": null,
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bracketbud&hl=zh-CN&gl=TW"
+      },
+      "ru": {
+        "title": "Bracket Bud: турнирная сетка",
+        "summary": "Создавайте сетки на 2-32 команды, записывайте результаты и отправляйте PNG.",
+        "description": "Организуйте небольшой турнир или соревнование с друзьями. Bracket Bud создаёт сетки на выбывание для 2–32 команд или участников.\n\nУЧАСТНИКИ И ПОСЕВ\nВведите названия команд или имена, измените порядок или перемешайте участников. При необходимости проходы без игры назначаются автоматически.\n\nСЧЁТ И ПОБЕДИТЕЛИ\nЗаписывайте счёт матчей и выбирайте победителей. Если изменить победителя раннего раунда, затронутые последующие результаты сбрасываются. Проверьте изменение перед подтверждением.\n\nОТПРАВКА СЕТКИ В PNG\nЭкспортируйте всю сетку как изображение и отправьте через системное меню. Перед отправкой проверьте имена участников и результаты.\n\nЛОКАЛЬНОЕ ХРАНЕНИЕ И JSON\nТурниры сохраняются на устройстве. Экспортируйте резервную копию JSON или импортируйте файл через системное окно выбора файлов. Импортированные турниры добавляются как новые копии.\n\nПоддерживаются корейский, английский, японский, упрощённый китайский, русский и тагальский. Основные функции работают офлайн без аккаунта. Нет автоматической синхронизации между устройствами и управления онлайн-турниром в реальном времени.\n\nBracket Bud упорядочивает введённые вами пары и результаты. Он не заменяет официальные судейские решения или сертификацию.",
+        "version": "Varies with device",
+        "updated": null,
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bracketbud&hl=ru&gl=US"
+      },
+      "fil": {
+        "title": "Bracket Bud: Mga Paligsahan",
+        "summary": "Gumawa ng bracket para sa 2–32 team, magtala ng resulta at magbahagi ng PNG.",
+        "description": "Ayusin ang maliit na paligsahan o laro kasama ang mga kaibigan. Gumagawa ang Bracket Bud ng single-elimination bracket para sa 2–32 koponan o kalahok.\n\nMGA KALAHOK AT SEED\nIlagay ang pangalan ng koponan o kalahok. Ayusin ang pagkakasunod-sunod o i-shuffle. Awtomatikong nilalagay ang bye kapag kailangan ayon sa dami ng kalahok.\n\nPUNTOS AT NANALO\nItala ang puntos at piliin ang nanalo habang umuusad ang paligsahan. Kapag binago ang nanalo sa naunang round, mare-reset ang mga apektadong susunod na resulta. Suriin muna bago kumpirmahin.\n\nIBAHAGI BILANG PNG\nI-export ang buong bracket bilang larawan at ipadala sa OS share sheet. Suriin ang pangalan at resulta ng mga kalahok bago ibahagi.\n\nLOKAL NA SAVE AT JSON BACKUP\nNaka-save sa device ang paligsahan. Mag-export ng JSON backup o mag-import ng file sa system picker. Idinadagdag ang mga na-import na paligsahan bilang bagong kopya.\n\nMay Korean, English, Japanese, Simplified Chinese, Russian at Tagalog. Gumagana offline ang pangunahing feature nang walang account. Walang awtomatikong pag-sync sa ibang device o live online tournament management.\n\nInaayos ng Bracket Bud ang mga laban at resultang inilagay mo. Hindi ito kapalit ng opisyal na paghatol o sertipikasyon ng laro.",
+        "version": "Varies with device",
+        "updated": null,
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bracketbud&hl=fil&gl=PH"
+      }
+    }
+  },
+  {
     "slug": "bagsum",
     "package": "com.kennethapp.bagsum",
     "storeUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bagsum",

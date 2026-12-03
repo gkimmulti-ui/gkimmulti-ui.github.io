@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://gkimmulti-ui.github.io/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/" />
@@ -17,6 +17,27 @@
     <xhtml:link rel="alternate" hreflang="id" href="https://gkimmulti-ui.github.io/id/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gkimmulti-ui.github.io/" />
 
+  </url>
+  <url>
+    <loc>https://gkimmulti-ui.github.io/apps/bracketbud/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gkimmulti-ui.github.io/zh/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gkimmulti-ui.github.io/ru/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://gkimmulti-ui.github.io/fil/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://gkimmulti-ui.github.io/hi/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gkimmulti-ui.github.io/es/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gkimmulti-ui.github.io/pt/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gkimmulti-ui.github.io/fr/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://gkimmulti-ui.github.io/de/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://gkimmulti-ui.github.io/id/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-04.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/apps/bagsum/</loc>
@@ -214,7 +235,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/apps/pocketjesus/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/pocketjesus/" />
@@ -465,7 +486,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/apps/lightwall/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightwall/" />
@@ -497,7 +518,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/apps/holyground/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/holyground/" />
@@ -542,7 +563,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/apps/slimjoy/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/slimjoy/" />
@@ -564,7 +585,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/apps/lightled/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightled/" />
@@ -590,7 +611,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/apps/lotto/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lotto/" />
@@ -770,7 +791,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/en/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/" />
@@ -785,6 +806,27 @@
     <xhtml:link rel="alternate" hreflang="id" href="https://gkimmulti-ui.github.io/id/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gkimmulti-ui.github.io/" />
 
+  </url>
+  <url>
+    <loc>https://gkimmulti-ui.github.io/en/apps/bracketbud/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gkimmulti-ui.github.io/zh/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gkimmulti-ui.github.io/ru/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://gkimmulti-ui.github.io/fil/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://gkimmulti-ui.github.io/hi/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gkimmulti-ui.github.io/es/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gkimmulti-ui.github.io/pt/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gkimmulti-ui.github.io/fr/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://gkimmulti-ui.github.io/de/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://gkimmulti-ui.github.io/id/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-04.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/en/apps/bagsum/</loc>
@@ -982,7 +1024,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/en/apps/pocketjesus/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/pocketjesus/" />
@@ -1233,7 +1275,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/en/apps/lightwall/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightwall/" />
@@ -1265,7 +1307,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/en/apps/holyground/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/holyground/" />
@@ -1310,7 +1352,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/en/apps/slimjoy/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/slimjoy/" />
@@ -1332,7 +1374,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/en/apps/lightled/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightled/" />
@@ -1358,7 +1400,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/en/apps/lotto/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lotto/" />
@@ -1538,7 +1580,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ja/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/" />
@@ -1555,8 +1597,29 @@
 
   </url>
   <url>
+    <loc>https://gkimmulti-ui.github.io/ja/apps/bracketbud/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gkimmulti-ui.github.io/zh/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gkimmulti-ui.github.io/ru/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://gkimmulti-ui.github.io/fil/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://gkimmulti-ui.github.io/hi/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gkimmulti-ui.github.io/es/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gkimmulti-ui.github.io/pt/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gkimmulti-ui.github.io/fr/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://gkimmulti-ui.github.io/de/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://gkimmulti-ui.github.io/id/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-04.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://gkimmulti-ui.github.io/ja/apps/bagsum/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bagsum/" />
@@ -1577,7 +1640,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ja/apps/rowmio/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rowmio/" />
@@ -1750,7 +1813,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ja/apps/pocketjesus/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/pocketjesus/" />
@@ -1772,7 +1835,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ja/apps/rateshift/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rateshift/" />
@@ -1816,7 +1879,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ja/apps/howlong/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/howlong/" />
@@ -1903,7 +1966,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ja/apps/snapclean/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snapclean/" />
@@ -1979,7 +2042,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ja/apps/snaplog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snaplog/" />
@@ -2001,7 +2064,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ja/apps/lightwall/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightwall/" />
@@ -2033,7 +2096,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ja/apps/holyground/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/holyground/" />
@@ -2078,7 +2141,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ja/apps/slimjoy/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/slimjoy/" />
@@ -2100,7 +2163,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ja/apps/lightled/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightled/" />
@@ -2126,7 +2189,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ja/apps/lotto/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lotto/" />
@@ -2201,7 +2264,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ja/apps/dottomint/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/dottomint/" />
@@ -2243,7 +2306,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ja/apps/phrasepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/phrasepip/" />
@@ -2264,7 +2327,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ja/apps/roomnobi/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/roomnobi/" />
@@ -2285,7 +2348,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ja/apps/morsepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/morsepip/" />
@@ -2306,7 +2369,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/zh/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/" />
@@ -2323,8 +2386,29 @@
 
   </url>
   <url>
+    <loc>https://gkimmulti-ui.github.io/zh/apps/bracketbud/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gkimmulti-ui.github.io/zh/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gkimmulti-ui.github.io/ru/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://gkimmulti-ui.github.io/fil/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://gkimmulti-ui.github.io/hi/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gkimmulti-ui.github.io/es/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gkimmulti-ui.github.io/pt/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gkimmulti-ui.github.io/fr/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://gkimmulti-ui.github.io/de/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://gkimmulti-ui.github.io/id/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-04.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://gkimmulti-ui.github.io/zh/apps/bagsum/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bagsum/" />
@@ -2345,7 +2429,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/zh/apps/rowmio/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rowmio/" />
@@ -2518,7 +2602,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/zh/apps/pocketjesus/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/pocketjesus/" />
@@ -2540,7 +2624,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/zh/apps/rateshift/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rateshift/" />
@@ -2584,7 +2668,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/zh/apps/howlong/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/howlong/" />
@@ -2671,7 +2755,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/zh/apps/snapclean/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snapclean/" />
@@ -2747,7 +2831,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/zh/apps/snaplog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snaplog/" />
@@ -2769,7 +2853,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/zh/apps/lightwall/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightwall/" />
@@ -2801,7 +2885,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/zh/apps/holyground/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/holyground/" />
@@ -2846,7 +2930,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/zh/apps/slimjoy/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/slimjoy/" />
@@ -2868,7 +2952,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/zh/apps/lightled/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightled/" />
@@ -2894,7 +2978,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/zh/apps/lotto/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lotto/" />
@@ -2969,7 +3053,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/zh/apps/dottomint/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/dottomint/" />
@@ -3011,7 +3095,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/zh/apps/phrasepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/phrasepip/" />
@@ -3032,7 +3116,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/zh/apps/roomnobi/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/roomnobi/" />
@@ -3053,7 +3137,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/zh/apps/morsepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/morsepip/" />
@@ -3074,7 +3158,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ru/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/" />
@@ -3091,8 +3175,29 @@
 
   </url>
   <url>
+    <loc>https://gkimmulti-ui.github.io/ru/apps/bracketbud/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gkimmulti-ui.github.io/zh/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gkimmulti-ui.github.io/ru/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://gkimmulti-ui.github.io/fil/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://gkimmulti-ui.github.io/hi/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gkimmulti-ui.github.io/es/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gkimmulti-ui.github.io/pt/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gkimmulti-ui.github.io/fr/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://gkimmulti-ui.github.io/de/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://gkimmulti-ui.github.io/id/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-04.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://gkimmulti-ui.github.io/ru/apps/bagsum/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bagsum/" />
@@ -3113,7 +3218,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ru/apps/rowmio/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rowmio/" />
@@ -3286,7 +3391,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ru/apps/pocketjesus/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/pocketjesus/" />
@@ -3308,7 +3413,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ru/apps/rateshift/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rateshift/" />
@@ -3352,7 +3457,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ru/apps/howlong/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/howlong/" />
@@ -3439,7 +3544,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ru/apps/snapclean/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snapclean/" />
@@ -3515,7 +3620,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ru/apps/snaplog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snaplog/" />
@@ -3537,7 +3642,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ru/apps/lightwall/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightwall/" />
@@ -3569,7 +3674,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ru/apps/holyground/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/holyground/" />
@@ -3614,7 +3719,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ru/apps/slimjoy/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/slimjoy/" />
@@ -3636,7 +3741,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ru/apps/lightled/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightled/" />
@@ -3662,7 +3767,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ru/apps/lotto/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lotto/" />
@@ -3737,7 +3842,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ru/apps/dottomint/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/dottomint/" />
@@ -3779,7 +3884,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ru/apps/phrasepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/phrasepip/" />
@@ -3800,7 +3905,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ru/apps/roomnobi/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/roomnobi/" />
@@ -3821,7 +3926,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/ru/apps/morsepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/morsepip/" />
@@ -3842,7 +3947,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fil/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/" />
@@ -3859,8 +3964,29 @@
 
   </url>
   <url>
+    <loc>https://gkimmulti-ui.github.io/fil/apps/bracketbud/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gkimmulti-ui.github.io/zh/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gkimmulti-ui.github.io/ru/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://gkimmulti-ui.github.io/fil/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://gkimmulti-ui.github.io/hi/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gkimmulti-ui.github.io/es/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gkimmulti-ui.github.io/pt/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gkimmulti-ui.github.io/fr/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://gkimmulti-ui.github.io/de/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://gkimmulti-ui.github.io/id/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-04.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://gkimmulti-ui.github.io/fil/apps/bagsum/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bagsum/" />
@@ -3881,7 +4007,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fil/apps/rowmio/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rowmio/" />
@@ -4054,7 +4180,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fil/apps/pocketjesus/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/pocketjesus/" />
@@ -4076,7 +4202,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fil/apps/rateshift/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rateshift/" />
@@ -4120,7 +4246,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fil/apps/howlong/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/howlong/" />
@@ -4207,7 +4333,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fil/apps/snapclean/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snapclean/" />
@@ -4283,7 +4409,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fil/apps/snaplog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snaplog/" />
@@ -4305,7 +4431,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fil/apps/lightwall/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightwall/" />
@@ -4337,7 +4463,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fil/apps/holyground/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/holyground/" />
@@ -4382,7 +4508,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fil/apps/slimjoy/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/slimjoy/" />
@@ -4404,7 +4530,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fil/apps/lightled/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightled/" />
@@ -4430,7 +4556,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fil/apps/lotto/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lotto/" />
@@ -4505,7 +4631,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fil/apps/dottomint/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/dottomint/" />
@@ -4547,7 +4673,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fil/apps/phrasepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/phrasepip/" />
@@ -4568,7 +4694,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fil/apps/roomnobi/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/roomnobi/" />
@@ -4589,7 +4715,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fil/apps/morsepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/morsepip/" />
@@ -4610,7 +4736,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/hi/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/" />
@@ -4627,8 +4753,29 @@
 
   </url>
   <url>
+    <loc>https://gkimmulti-ui.github.io/hi/apps/bracketbud/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gkimmulti-ui.github.io/zh/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gkimmulti-ui.github.io/ru/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://gkimmulti-ui.github.io/fil/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://gkimmulti-ui.github.io/hi/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gkimmulti-ui.github.io/es/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gkimmulti-ui.github.io/pt/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gkimmulti-ui.github.io/fr/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://gkimmulti-ui.github.io/de/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://gkimmulti-ui.github.io/id/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-04.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://gkimmulti-ui.github.io/hi/apps/bagsum/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bagsum/" />
@@ -4649,7 +4796,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/hi/apps/rowmio/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rowmio/" />
@@ -4822,7 +4969,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/hi/apps/pocketjesus/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/pocketjesus/" />
@@ -4844,7 +4991,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/hi/apps/rateshift/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rateshift/" />
@@ -4888,7 +5035,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/hi/apps/howlong/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/howlong/" />
@@ -4975,7 +5122,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/hi/apps/snapclean/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snapclean/" />
@@ -5051,7 +5198,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/hi/apps/snaplog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snaplog/" />
@@ -5073,7 +5220,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/hi/apps/lightwall/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightwall/" />
@@ -5105,7 +5252,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/hi/apps/holyground/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/holyground/" />
@@ -5150,7 +5297,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/hi/apps/slimjoy/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/slimjoy/" />
@@ -5172,7 +5319,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/hi/apps/lightled/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightled/" />
@@ -5198,7 +5345,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/hi/apps/lotto/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lotto/" />
@@ -5273,7 +5420,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/hi/apps/dottomint/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/dottomint/" />
@@ -5315,7 +5462,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/hi/apps/phrasepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/phrasepip/" />
@@ -5336,7 +5483,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/hi/apps/roomnobi/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/roomnobi/" />
@@ -5357,7 +5504,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/hi/apps/morsepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/morsepip/" />
@@ -5378,7 +5525,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/es/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/" />
@@ -5395,8 +5542,29 @@
 
   </url>
   <url>
+    <loc>https://gkimmulti-ui.github.io/es/apps/bracketbud/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gkimmulti-ui.github.io/zh/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gkimmulti-ui.github.io/ru/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://gkimmulti-ui.github.io/fil/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://gkimmulti-ui.github.io/hi/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gkimmulti-ui.github.io/es/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gkimmulti-ui.github.io/pt/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gkimmulti-ui.github.io/fr/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://gkimmulti-ui.github.io/de/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://gkimmulti-ui.github.io/id/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-04.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://gkimmulti-ui.github.io/es/apps/bagsum/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bagsum/" />
@@ -5417,7 +5585,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/es/apps/rowmio/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rowmio/" />
@@ -5590,7 +5758,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/es/apps/pocketjesus/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/pocketjesus/" />
@@ -5612,7 +5780,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/es/apps/rateshift/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rateshift/" />
@@ -5656,7 +5824,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/es/apps/howlong/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/howlong/" />
@@ -5743,7 +5911,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/es/apps/snapclean/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snapclean/" />
@@ -5819,7 +5987,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/es/apps/snaplog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snaplog/" />
@@ -5841,7 +6009,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/es/apps/lightwall/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightwall/" />
@@ -5873,7 +6041,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/es/apps/holyground/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/holyground/" />
@@ -5918,7 +6086,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/es/apps/slimjoy/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/slimjoy/" />
@@ -5940,7 +6108,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/es/apps/lightled/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightled/" />
@@ -5966,7 +6134,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/es/apps/lotto/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lotto/" />
@@ -6041,7 +6209,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/es/apps/dottomint/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/dottomint/" />
@@ -6083,7 +6251,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/es/apps/phrasepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/phrasepip/" />
@@ -6104,7 +6272,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/es/apps/roomnobi/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/roomnobi/" />
@@ -6125,7 +6293,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/es/apps/morsepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/morsepip/" />
@@ -6146,7 +6314,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/pt/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/" />
@@ -6163,8 +6331,29 @@
 
   </url>
   <url>
+    <loc>https://gkimmulti-ui.github.io/pt/apps/bracketbud/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gkimmulti-ui.github.io/zh/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gkimmulti-ui.github.io/ru/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://gkimmulti-ui.github.io/fil/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://gkimmulti-ui.github.io/hi/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gkimmulti-ui.github.io/es/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gkimmulti-ui.github.io/pt/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gkimmulti-ui.github.io/fr/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://gkimmulti-ui.github.io/de/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://gkimmulti-ui.github.io/id/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-04.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://gkimmulti-ui.github.io/pt/apps/bagsum/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bagsum/" />
@@ -6185,7 +6374,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/pt/apps/rowmio/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rowmio/" />
@@ -6358,7 +6547,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/pt/apps/pocketjesus/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/pocketjesus/" />
@@ -6380,7 +6569,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/pt/apps/rateshift/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rateshift/" />
@@ -6424,7 +6613,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/pt/apps/howlong/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/howlong/" />
@@ -6511,7 +6700,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/pt/apps/snapclean/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snapclean/" />
@@ -6587,7 +6776,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/pt/apps/snaplog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snaplog/" />
@@ -6609,7 +6798,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/pt/apps/lightwall/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightwall/" />
@@ -6641,7 +6830,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/pt/apps/holyground/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/holyground/" />
@@ -6686,7 +6875,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/pt/apps/slimjoy/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/slimjoy/" />
@@ -6708,7 +6897,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/pt/apps/lightled/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightled/" />
@@ -6734,7 +6923,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/pt/apps/lotto/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lotto/" />
@@ -6809,7 +6998,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/pt/apps/dottomint/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/dottomint/" />
@@ -6851,7 +7040,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/pt/apps/phrasepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/phrasepip/" />
@@ -6872,7 +7061,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/pt/apps/roomnobi/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/roomnobi/" />
@@ -6893,7 +7082,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/pt/apps/morsepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/morsepip/" />
@@ -6914,7 +7103,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fr/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/" />
@@ -6931,8 +7120,29 @@
 
   </url>
   <url>
+    <loc>https://gkimmulti-ui.github.io/fr/apps/bracketbud/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gkimmulti-ui.github.io/zh/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gkimmulti-ui.github.io/ru/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://gkimmulti-ui.github.io/fil/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://gkimmulti-ui.github.io/hi/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gkimmulti-ui.github.io/es/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gkimmulti-ui.github.io/pt/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gkimmulti-ui.github.io/fr/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://gkimmulti-ui.github.io/de/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://gkimmulti-ui.github.io/id/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-04.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://gkimmulti-ui.github.io/fr/apps/bagsum/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bagsum/" />
@@ -6953,7 +7163,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fr/apps/rowmio/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rowmio/" />
@@ -7126,7 +7336,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fr/apps/pocketjesus/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/pocketjesus/" />
@@ -7148,7 +7358,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fr/apps/rateshift/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rateshift/" />
@@ -7192,7 +7402,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fr/apps/howlong/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/howlong/" />
@@ -7279,7 +7489,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fr/apps/snapclean/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snapclean/" />
@@ -7355,7 +7565,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fr/apps/snaplog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snaplog/" />
@@ -7377,7 +7587,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fr/apps/lightwall/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightwall/" />
@@ -7409,7 +7619,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fr/apps/holyground/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/holyground/" />
@@ -7454,7 +7664,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fr/apps/slimjoy/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/slimjoy/" />
@@ -7476,7 +7686,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fr/apps/lightled/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightled/" />
@@ -7502,7 +7712,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fr/apps/lotto/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lotto/" />
@@ -7577,7 +7787,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fr/apps/dottomint/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/dottomint/" />
@@ -7619,7 +7829,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fr/apps/phrasepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/phrasepip/" />
@@ -7640,7 +7850,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fr/apps/roomnobi/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/roomnobi/" />
@@ -7661,7 +7871,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/fr/apps/morsepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/morsepip/" />
@@ -7682,7 +7892,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/de/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/" />
@@ -7699,8 +7909,29 @@
 
   </url>
   <url>
+    <loc>https://gkimmulti-ui.github.io/de/apps/bracketbud/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gkimmulti-ui.github.io/zh/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gkimmulti-ui.github.io/ru/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://gkimmulti-ui.github.io/fil/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://gkimmulti-ui.github.io/hi/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gkimmulti-ui.github.io/es/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gkimmulti-ui.github.io/pt/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gkimmulti-ui.github.io/fr/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://gkimmulti-ui.github.io/de/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://gkimmulti-ui.github.io/id/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-04.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://gkimmulti-ui.github.io/de/apps/bagsum/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bagsum/" />
@@ -7721,7 +7952,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/de/apps/rowmio/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rowmio/" />
@@ -7894,7 +8125,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/de/apps/pocketjesus/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/pocketjesus/" />
@@ -7916,7 +8147,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/de/apps/rateshift/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rateshift/" />
@@ -7960,7 +8191,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/de/apps/howlong/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/howlong/" />
@@ -8047,7 +8278,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/de/apps/snapclean/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snapclean/" />
@@ -8123,7 +8354,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/de/apps/snaplog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snaplog/" />
@@ -8145,7 +8376,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/de/apps/lightwall/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightwall/" />
@@ -8177,7 +8408,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/de/apps/holyground/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/holyground/" />
@@ -8222,7 +8453,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/de/apps/slimjoy/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/slimjoy/" />
@@ -8244,7 +8475,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/de/apps/lightled/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightled/" />
@@ -8270,7 +8501,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/de/apps/lotto/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lotto/" />
@@ -8345,7 +8576,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/de/apps/dottomint/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/dottomint/" />
@@ -8387,7 +8618,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/de/apps/phrasepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/phrasepip/" />
@@ -8408,7 +8639,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/de/apps/roomnobi/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/roomnobi/" />
@@ -8429,7 +8660,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/de/apps/morsepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/morsepip/" />
@@ -8450,7 +8681,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/id/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/" />
@@ -8467,8 +8698,29 @@
 
   </url>
   <url>
+    <loc>https://gkimmulti-ui.github.io/id/apps/bracketbud/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://gkimmulti-ui.github.io/zh/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://gkimmulti-ui.github.io/ru/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="tl" href="https://gkimmulti-ui.github.io/fil/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://gkimmulti-ui.github.io/hi/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://gkimmulti-ui.github.io/es/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gkimmulti-ui.github.io/pt/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gkimmulti-ui.github.io/fr/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://gkimmulti-ui.github.io/de/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://gkimmulti-ui.github.io/id/apps/bracketbud/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gkimmulti-ui.github.io/apps/bracketbud/" />
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://gkimmulti-ui.github.io/images/screenshots/bracketbud-play-20261203-04.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://gkimmulti-ui.github.io/id/apps/bagsum/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/bagsum/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/bagsum/" />
@@ -8489,7 +8741,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/id/apps/rowmio/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rowmio/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rowmio/" />
@@ -8662,7 +8914,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/id/apps/pocketjesus/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/pocketjesus/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/pocketjesus/" />
@@ -8684,7 +8936,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/id/apps/rateshift/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/rateshift/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/rateshift/" />
@@ -8728,7 +8980,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/id/apps/howlong/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/howlong/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/howlong/" />
@@ -8815,7 +9067,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/id/apps/snapclean/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snapclean/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snapclean/" />
@@ -8891,7 +9143,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/id/apps/snaplog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/snaplog/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/snaplog/" />
@@ -8913,7 +9165,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/id/apps/lightwall/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightwall/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightwall/" />
@@ -8945,7 +9197,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/id/apps/holyground/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/holyground/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/holyground/" />
@@ -8990,7 +9242,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/id/apps/slimjoy/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/slimjoy/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/slimjoy/" />
@@ -9012,7 +9264,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/id/apps/lightled/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lightled/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lightled/" />
@@ -9038,7 +9290,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/id/apps/lotto/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/lotto/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/lotto/" />
@@ -9113,7 +9365,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/id/apps/dottomint/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/dottomint/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/dottomint/" />
@@ -9155,7 +9407,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/id/apps/phrasepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/phrasepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/phrasepip/" />
@@ -9176,7 +9428,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/id/apps/roomnobi/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/roomnobi/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/roomnobi/" />
@@ -9197,7 +9449,7 @@
   </url>
   <url>
     <loc>https://gkimmulti-ui.github.io/id/apps/morsepip/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://gkimmulti-ui.github.io/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://gkimmulti-ui.github.io/en/apps/morsepip/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://gkimmulti-ui.github.io/ja/apps/morsepip/" />

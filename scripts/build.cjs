@@ -122,6 +122,24 @@ function installLinks(app,lang){
  return links.length?'<div class="detail-store-cta" role="group" aria-label="'+escape(t('store.download',lang))+'">'+links.join('')+'</div>':'';
 }
 
+function legalLinks(app,lang){
+ const links={
+  bracketbud:['bracketbud-legal.html','bracketbud-legal.html'],
+  lightled:['lightled-privacy.html','lightled-terms.html'],
+  snapclean:['snapclean.html','snapclean-terms.html'],
+  snaplog:['snaplog.html','snaplog-terms.html']
+ }[app.slug];
+ if(!links)return '';
+ const labels={ko:['개인정보처리방침','서비스 이용약관'],en:['Privacy policy','Terms of service'],ja:['プライバシーポリシー','利用規約'],zh:['隐私政策','服务条款'],ru:['Политика конфиденциальности','Условия использования'],fil:['Patakaran sa privacy','Mga tuntunin ng serbisyo'],hi:['गोपनीयता नीति','सेवा की शर्तें'],es:['Política de privacidad','Condiciones del servicio'],pt:['Política de privacidade','Termos de serviço'],fr:['Politique de confidentialité','Conditions d’utilisation'],de:['Datenschutzerklärung','Nutzungsbedingungen'],id:['Kebijakan privasi','Ketentuan layanan']}[lang]||['Privacy policy','Terms of service'];
+ const canonical=app.slug==='snaplog'?['ko','en','ja','zh']:['ko','en','ja','zh','ru','fil'];
+ return '<p class="store-notice app-legal-links">'+links.map((file,i)=>{
+   let language=canonical.includes(lang)?lang:'en';
+   if(file==='lightled-terms.html'&&['hi','es','pt','fr','de','id'].includes(lang))language=lang;
+   if(file.startsWith('lightled-')&&language==='fil')language='tl';
+   if(file==='snapclean.html')language+='-top';
+   return '<a href="/'+file+'#'+language+'">'+escape(labels[i])+'</a>';
+ }).join(' · ')+'</p>';
+}
 function detailContent(app,lang){
  const name=escape(local(app.name,lang));
  const heading=escape(seoCopy[lang]?.[app.slug]?.[0]?.replace(/ \| /g,' · ')??local(app.name,lang));
@@ -130,7 +148,7 @@ function detailContent(app,lang){
  if(lang==='ko'&&storeName&&storeName!==local(app.name,lang))appCard=appCard.replace('<div class="app-downloads">',`<p class="store-listing-name">${escape(t('seo.storeName',lang))}: ${escape(storeName)}</p><div class="app-downloads">`);
  const suggested=searchIntents.head[lang]?(searchIntents.rel[app.slug]??[]):[];
  const related=[...new Set([...suggested.map(slug=>{const a=apps.find(x=>x.slug===slug&&x.slug!==app.slug);if(!a)throw Error('Invalid related app: '+slug);return a;}),...apps.filter(a=>a.slug!==app.slug&&a.group===app.group),...apps.filter(a=>a.slug!==app.slug&&a.group!==app.group)])].slice(0,3);
- return `<main id="main" class="container detail-main app-detail"><nav aria-label="${escape(t('seo.home',lang))}"><ol class="breadcrumbs"><li><a href="${homePath(lang)}">Kenneth App</a></li><li><a href="${homePath(lang)}#apps">${escape(t('nav.apps',lang))}</a></li><li aria-current="page">${name}</li></ol></nav><div class="detail-heading"><img src="/${app.icon}" alt="" width="84" height="84"><div><p class="eyebrow">${escape(local(app.category,lang))}</p><h1 id="detail-title">${heading}</h1><p>${escape(local(app.headline,lang))}</p></div></div>${installLinks(app,lang)}${appCard}<section class="related-apps" aria-labelledby="related-title"><h2 id="related-title">${escape(t('seo.related',lang))}</h2><div class="related-grid">${related.map(a=>`<a class="related-app" href="${appPath(a,lang)}"><img src="/${a.icon}" alt="" width="40" height="40" loading="lazy"><span><strong>${escape(local(a.name,lang))}</strong><small>${escape(local(a.category,lang))}</small></span></a>`).join('')}</div></section></main>`;
+ return `<main id="main" class="container detail-main app-detail"><nav aria-label="${escape(t('seo.home',lang))}"><ol class="breadcrumbs"><li><a href="${homePath(lang)}">Kenneth App</a></li><li><a href="${homePath(lang)}#apps">${escape(t('nav.apps',lang))}</a></li><li aria-current="page">${name}</li></ol></nav><div class="detail-heading"><img src="/${app.icon}" alt="" width="84" height="84"><div><p class="eyebrow">${escape(local(app.category,lang))}</p><h1 id="detail-title">${heading}</h1><p>${escape(local(app.headline,lang))}</p></div></div>${installLinks(app,lang)}${appCard}${legalLinks(app,lang)}<section class="related-apps" aria-labelledby="related-title"><h2 id="related-title">${escape(t('seo.related',lang))}</h2><div class="related-grid">${related.map(a=>`<a class="related-app" href="${appPath(a,lang)}"><img src="/${a.icon}" alt="" width="40" height="40" loading="lazy"><span><strong>${escape(local(a.name,lang))}</strong><small>${escape(local(a.category,lang))}</small></span></a>`).join('')}</div></section></main>`;
 }
 const styleVersion=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/home.css'))).digest('hex').slice(0,16);
 function render(lang,app){
@@ -216,6 +234,8 @@ for(const file of fs.readdirSync(root).filter(f=>f.endsWith('.html')&&!['index.h
   const offset=oldSitemap.indexOf(marker);
   if(offset>=0)date=oldSitemap.slice(offset+marker.length,oldSitemap.indexOf('</url>',offset)).match(/<lastmod>([0-9-]+)<\/lastmod>/)?.[1];
  }else try{date=execFileSync('git',['log','-1','--format=%cs','--',file],{cwd:root,encoding:'utf8'}).trim();}catch{}
+ const revision=fs.readFileSync(path.join(root,file),'utf8').match(/data-kenneth-web-revision="([0-9-]+)"/)?.[1];
+ if(revision&&(!date||revision>date))date=revision;
  sitemapEntries.push(`  <url><loc>${site}/${escape(file)}</loc>${date?'<lastmod>'+date+'</lastmod>':''}</url>`);
 }
 fs.writeFileSync(path.join(root,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'+sitemapEntries.join('\n')+'\n</urlset>\n');

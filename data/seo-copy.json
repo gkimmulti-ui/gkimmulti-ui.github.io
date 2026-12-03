@@ -70,7 +70,7 @@
     ],
     "snapclean": [
       "Snap Clean | 사진 정리·갤러리 관리",
-      "중복·비슷한 사진 구분, 나란히 확대해 비교, 동영상 압축 사본, 가로·세로 화면과 읽기 쉬운 동의 안내."
+      "중복·비슷한 사진 구분, 확대 비교, 동영상 압축 사본, 가로·세로 화면과 선택형 평생 PRO."
     ],
     "lumiday": [
       "LUMI DAY | 감성 일기·하루 기록",
@@ -82,7 +82,7 @@
     ],
     "snaplog": [
       "Snap Log | 사진 일기·포토 저널",
-      "사진·영상 일기, 원본 해상도 기준 고화질 편집, 기기 내 사진 글자 검색, 백업·복원, 가로·세로 화면 및 선택형 PRO."
+      "사진·영상 일기, 원본 해상도 기준 고화질 편집, 기기 내 사진 글자 검색, 백업·복원과 가로·세로 화면."
     ],
     "lightwall": [
       "Light Wall | 성전 사진 잠금화면·위젯",
@@ -102,7 +102,7 @@
     ],
     "lightled": [
       "Light LED | 휴대전화 LED 전광판",
-      "휴대전화 화면에 응원이나 안내 문구를 띄우세요. 도트·네온 등 화면 스타일, 밝기와 속도를 조절할 수 있어요."
+      "휴대전화 LED 전광판에 응원·안내 문구를 표시하세요. 화면 스타일·밝기·속도 조절, 선택형 평생 광고 제거."
     ],
     "lotto": [
       "나도 로또 당첨되고 싶어 | 번호 생성·관리",
@@ -232,7 +232,7 @@
     ],
     "snapclean": [
       "Snap Clean | Duplicate and similar photo cleaner",
-      "Find and compare identical and similar photos, preview smaller video copies, and use the improved portrait/landscape layouts and consent screens."
+      "Find and compare identical and similar photos, preview smaller video copies, and use portrait and landscape layouts with optional lifetime PRO."
     ],
     "lumiday": [
       "LUMI DAY | Mood diary and daily journal prompts",
@@ -244,7 +244,7 @@
     ],
     "snaplog": [
       "Snap Log | Photo journal and daily photo challenges",
-      "A photo and video journal with source-resolution editing, on-device text search, local backup and restore, portrait/landscape layouts and optional PRO."
+      "A photo and video journal with source-resolution editing, on-device text search, local backup and restore, and portrait/landscape layouts."
     ],
     "lightwall": [
       "Light Wall | Temple lock screen and iPhone widgets",
@@ -264,7 +264,7 @@
     ],
     "lightled": [
       "Light LED | Scrolling LED sign for your phone",
-      "Show a full-screen scrolling LED message. Customize colors, brightness, speed and display style on your phone."
+      "Show a full-screen scrolling LED sign, customize colors, brightness, speed and style, and optionally remove ads with a one-time purchase."
     ],
     "lotto": [
       "Lotto 6/45 number generator and results tracker",

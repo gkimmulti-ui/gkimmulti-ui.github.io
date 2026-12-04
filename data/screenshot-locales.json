@@ -6125,15 +6125,16 @@
         "pt"
       ],
       "verifiedLocale": "en",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/0O6nXkoRIzUAk7EHRlJ7_gJwrWMOVx1dB2JCyiJBt4rUsnY5v5X0ineX6PjaNuO_vQTY80UGfnfxXTBcataGkg",
-        "https://play-lh.googleusercontent.com/SfU_dVxoP8Xv2zHZAoKOwW_W_UVEVBMJzksRjefbfzAPwy0jZi6yiXeXKsjlF5HgylGFVAUN5RrymvfZ5yhpjOU",
-        "https://play-lh.googleusercontent.com/NrJjxTzSD0WjsRdEEJdDphH4vHLpaK8mLU5vmQeLRPdGB-YbcXP9oExEbkLXcLQf1ymKepMrapGKL2Y4krUORPM",
-        "https://play-lh.googleusercontent.com/3hyFaaIXsRI2Eh3-1r6J42Cae7HQjLJEq-ShYu5hGhs48PZlXQLMyGfiY7jWJzRqWP9_hABCj8kbUeXRkTL-",
-        "https://play-lh.googleusercontent.com/3GvvcvjjRwLZ5U_CCiq5FCrWXUPe2NMqKmK53a_hXBa2a0kGulNj6vcbfFEif7RxAuARKqr68aWQj2fmSy9ao5Y"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbZfaz5cWtBXO0oYk9LCBqzfV4LRibTqoJDK-Md3yckYV345f2ukt77Nuk3YOlFdyUs0aJjGGe3AotGuckUnLkoS5OV2EO4",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ-4njb_2vU7QNzyxrfCzo3F9ndHuGTXyrLEBaYcU6VsI-uyHh2U6jggV2ELyl20EwE-1s-yQOr5zdvVwCAig6F3okIH4SA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYnwrM4IreSowSETljJTF4PaOSXTwUr_IuUKaywLN_lS27EEqjpaStQyi49C5vVJbxy2PdftvoEV4MeQBl9FX4-2CmXRVs",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZEctmzPLeDOZDXIoo0E6qQdx4xNnxDvOxdEJ_04u5nuGZzMX2E2VP4ip1M1ZnW4eO14aC2iCsUicdBCevQ32Ka1ong32E",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYmkLxbODH9u48TFNDAjYoDslhumP0WZRNhVQYXzxuyia4dxyA3oQvw7_kxnuvsMOrlhQ4jRHy90kEp74M0eHiC-u68iQ"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play. Other storefronts with identical source images use this verified English gallery as labelled fallback."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "meowbini",
@@ -6141,15 +6142,16 @@
         "fil"
       ],
       "verifiedLocale": "fil",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/HtHPMMFWRZiLs2Ek3VeTrfKafT1_joT4lmdwC7rjaVMLcdWdPMKK6F9NYrs9vWzN-e5i6tiDN2k7RKDQZtw_qg",
-        "https://play-lh.googleusercontent.com/5Di4KDlc6lx3LaEd2AyqItGLn2GNFD-49JtGvrbaXfng-sJLLQ4FqnbvFALaijWsj9xheXv4g_E_cqX9ZaWz",
-        "https://play-lh.googleusercontent.com/1vq5bhaHnzktZeDdfyILLXvxVR4jSb6chG2Rew5YV4rFzndfpYXcLbMn1B1X2Pwh6bW2_QfXFnXF7vPN3jAGpw",
-        "https://play-lh.googleusercontent.com/4yuZKOZWTk_QbYyj5aZfhiaHBP7NaaxOPAwqINk4me0ApCKZI5fq6yxY5eXq8CwdQKHx83Ji0dIFp2FLp8I_mw",
-        "https://play-lh.googleusercontent.com/VANo_N9coWcX8Jeav8hFAvV3uiorCmAS_4WGv1SGchPsKJR9cnyaIb4B7MRhH1gPg5WgC6o2yaIL1Kz3rVlfDA"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY46X6YgqLWgfc8zqAtbatnGC7P1Yx3FCPQ0nu49ANsAv7-Y_VPN1E6J1lMDste9yIKb-6CgdHYrHBQ7XKNWxPPB7H0eA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZBEg3BBS1yTrlfeJriP0Xqh4btP-sT9QstAaKF2Mt5QbwUz7qYktHiqQNnUdnejdtcG1Q-qTIm7pkWedvRwHe6bvr2nXs",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphabbmKVHc0uybh8DE9p8cuAXeW4ls1tB-vzdnLK05EoiV2NHMxj_8fnSoQkYn_UscBUpHrLmKk_tTxHWMFLfcHURhgxoQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbyT6xMyWOneW5ReA_zDTVShc1ZG1gov5l9nj_UVZMOQwGYg_pf5oSC1k-TzKb-MGwXd5-EVgaYN0GX1tyFz7ax8vjXYw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYHta4WXcDSjcMMcVVptBhgW316DTQMqGuGHmiswIoqLCGPd4IeDhipCgg3ZRgAN-cK32SKl6gamJ2Ni9OxFjF6Dbqqng"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "meowbini",
@@ -6157,15 +6159,16 @@
         "ru"
       ],
       "verifiedLocale": "ru",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/eKmhtgSJL116mFrkomh2pg2kKYIZF1F8-SS__ma9RHhN_fDNFh2VKkB4piCIZrD7QWw-j6j7Bjuin8opWesi",
-        "https://play-lh.googleusercontent.com/CiQKPslROY6Ga7ixHklpCLAzIAYGsMPAovG7Kjl8caxmSt11hbd2NU3Nin13u85eL2tk1XEiJf6qg6dC-f5-gQ",
-        "https://play-lh.googleusercontent.com/Rr3CSGo1q6gK1gCtqNw4CbREGubQ3G2buHuqEF5R_sTUMoJRZM9-PzH0mynNKQbe2qYQP8kqH5hX5lA2Q2TK",
-        "https://play-lh.googleusercontent.com/WDgDJ_fYVukFsZDe6hVEP4LWdHINKD8bqd27KJikgyX5k5PavZKiCKTnN4c5odtV54porp1Ukk892Koj57XUuw",
-        "https://play-lh.googleusercontent.com/Nxw3nHRoSM8g23olpxHVe4nO9XcJXtb0zNTUQrp4vYGujIHvF3n71ckYP2awDq-n7yU3b-5U5A9AkFgsDIsTJQ"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZWThrtTVOaozb5wAmLi9w_sG9t-YrfHquXgprjwiGKRUu-Gui2ac-yOVBROoJspa0SJ6dp90_M726Mva0oj4vEkpbhvMA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaLfihLU_LJkk9oE3C9hyQQaWjyoLJNcqOspahRC6tKmmzTmU6Z34XPDmPKymUd_EG0a9dxa8gonlnnQe3yGvEdqBIQgvc",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaSkjXtDBn1jlEehgFLtB-lN5xAQb-WRCyXfoS5faw0bL9zhmA57oGuRGT2hp5cr8aJwufts5rP6_DXj885CNER0c_3sULf",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZKgJQUyKYioqXhHnHuEVCUOBlOjHUNTmdmvbdJ-iwCFyRIrvDHQ23frDCRP3rH88Dq2bag-LdaDoEasCvq-IfM8sK3cOFE",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbPRSqkJ93KLFHQTDr6gsvPt3svcY40ri9tf1kAZB5WBcyBcxePQTDoxAEuGZER385TC2nNmy6SjT9elZwDUCBrKt4WJQ"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "meowbini",
@@ -6173,15 +6176,16 @@
         "ko"
       ],
       "verifiedLocale": "ko",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/cZfifEhoTPT1B8ubk50M1lSMFSjoR2J7OWTk8oWXKpMZH-g9aOHqhS9gKSqzAOyeFH_fHX0iZbAgJtjUr8-SCw",
-        "https://play-lh.googleusercontent.com/noKGhh8735ZMUhi2JFEzrG6UU3SQtJTkKJRBY0boNnEsbHy0IGpSk-jNviw7xL0oiRY2RCW-511JnkPXsewMWA",
-        "https://play-lh.googleusercontent.com/QaJ43vP0JwsexQ3aLEjca1jmNf0cfkREDVi_kVA2z0byzcWcBXIIFOtbCh3cterwWI65S9mPcp-cpgIcDTdqAw",
-        "https://play-lh.googleusercontent.com/n6BfDizrb8-KxlGdg6GR3aeb-2aFzuPF2ZE_KZ-oOnqQeEnRitk4qYA1KiU8kqFwxO0GF4ifseJbV1Wp8OkA",
-        "https://play-lh.googleusercontent.com/tggs1jdY0OsHtdpqSyv6ObcCfNcsOqdJHRjNQECW9TpK7qaKt3gCf7iPwtuHKnUjyvjiHWvcJJXXBVm04ARFzA"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbmFPL3ztZQKgu3huunwE8iK8kvzfA498a_Atu91qpRJTyLNri4YMc5HEycLzmf1cKpM8wOPsA6jjVzGtyiuXuopMvY_Q",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY4ib1Pdv2PKul6ZzZtfQQRjkuH_TX3s5IFXFK7tw_j6wA2S36Vx4KvfY-QplqrL9-t3tlwnsuGhlYRii3y7uq-q6rbbv8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb_hDnlsEmSM3JirEFHq07lOXmbW1mUTcVoy1xQID8SUMDELgL24zVYvg3PHjSq4xegCKg3Ck-LObpgaBxkrtc7jF-l_N4",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZcJn7-gy5mwuXWKhNyfADbes1Op_XWQbD_wEgtnTAHEhupXyrSe_kG8bNRE1BoLlFsFV-Kvf7jocD7OhvcVUnvZ11OB0c",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYnA-G0an8YAklTFjcnNOyH9UxDb-Iku4794mAmQxkXsal-yva7Gyjnv12uAeZKX6b5YtujzRVhK3NG06FcKWbCWTqv5zc"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "meowbini",
@@ -6189,15 +6193,16 @@
         "ja"
       ],
       "verifiedLocale": "ja",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/y_VGLs3PXmPJkLWYNyZYoJKgv95JzZ08sxb6TPbivDdjP23KlaTeYdHpYqMFBKZXm4MgI3PGrcuO6YMwOT87Hw",
-        "https://play-lh.googleusercontent.com/uSzWOYZje6C78X62WYFJ8RXp5gZORRj9yi46m5NH3ZpGAZp33YgDSnvUYmbZyFpuMu7h1mzjfO0PDB6pwfFX6w",
-        "https://play-lh.googleusercontent.com/kfTnSK9HGNtSNAB_hCiQFssvTKpto9HqK7Pq63qnAQWxv5aRnDOcarvkwNq_dXLwdMvRb-lfiU1q0gQRXE6Z8H4",
-        "https://play-lh.googleusercontent.com/iqq2syq3iU59zlfVNMHEvkm7GpR2Qe7qJVu7Vl6Yyx8gqfnHnkJP-aeFNgOQS4Mizeez3TGqmm3ffjl5jEC_DQs",
-        "https://play-lh.googleusercontent.com/ySgbtJQ3BySUY1I2cvSIyM4CRdholPAtLLlfEnQTAy9CVLJA06oYg4koFH4r3Knybi-nOud1mqvKcq03nj1eKWg"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbHUsCJ-xQ8w7ryoWIq7w6fwKZvKvxHMCXJmM2XzKxIJ1dJYasteoXUQAQSLglCx5jatOw2QcbfIdWFFE-Hi4brz3LavcM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ-aFEHGtN5uPCepRxPUSRZmeGZbSgtw_O9BPTNX9pKB1tmWbb51tkdPqJFPMX0ezidWj6PGs5M21y0gt11NL6GKyi34mE",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbpTPrvAnwNftB7vyhro-j42T9FgXpfE8taBKfdCgMsdp2VIxJ1VReD2AuRzj8p81MKV4LJocfNw8K-TvpgEW4elUN-NQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY3ppMzXAjtbf5_-6TPC2-qqsF0gKusQ5GZCzcEm2Xg61oqwHbaj8rZ8Uukm4d84SY0ULNgjMpUPyn3r3XfbuFoxvFepcQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbnVvymHjzcNYan4zqqhN6hTUP00dCZrZgLoBZBEcu-NZqIvvsGJg10Rtwnj_CXRjV-ErK8ZWERb7KvAX-VP0BGBdRocck"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "meowbini",
@@ -6205,15 +6210,16 @@
         "zh"
       ],
       "verifiedLocale": "zh",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/99sqXLHMpTdCXjJ5E1K4lHRiDe9B4_SZyY6aj1UFoDwYApE9a5etU96Bcx6Nc9R1AlDPi9-34AOf_87fIaGSnls",
-        "https://play-lh.googleusercontent.com/b_ZeHf4p57aCGoToMZ-IGZmoF3yMZxPsqkaelSknjXLeQxTiaqpaqNc_Vs2J1rWmKz7euiWoRpM1NVOiktOh1A",
-        "https://play-lh.googleusercontent.com/AZJJZlQBPdOtyegyC6pyvVlBwyRljJXtO5I4SouZz8_J--giqDYwikepMDfFTDrPgx7fnF8A7YuyWyzHyxBnuA",
-        "https://play-lh.googleusercontent.com/DwRO4fmIWE55UkLg_kgsNHnjDd_dM0uiCTL8ZtrT6IUV_lWUw0fmJ64bUbZi0OyelmfjQUHM6M1Sz316iNdt",
-        "https://play-lh.googleusercontent.com/xb_68h8uNDvI4oq23h8gUyP1Qx7eFMLNXeHRe-BGY9UnHC3hqRgCVW7zMxk-IFWCCHjC28h_baxbE6NteHbxQA"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbMNfpt-Z63CCCXcLj8LggSE42FF55zxmimfUxndfIf_Iw_r_MzjmgLXtUWvPWRB4vN7l3GYhjLMoNngwVNPG3lRjBweOKP",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZuYZ9dUyNCiGAiIOrL_2uYXfJEHhYh3pxkfOxApd8MR23vjXWgTESS3kSRmcu-YBECxM91t-kraUy1wdaCTe53PcwFbL0U",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb_aolgBcISptllywaQkdcMxDqsKlFaPF6Hwv2dQjs6DC6iUqn4UEPA3SqAr07HsaYAowoEvLd9alZ0t2WmnOav5L-HFA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphal0DTnCn_ARfbsE34JWVxeNq0E-Pi_qE6x7S0Y9KILwxxUnVAoCduqi_AZ4NX4hR5bkqDHgDH-54SLDyJfQ3picF0ugw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb9GxfidZyw8C2bvgs4JgLER959deivTl8FOmvkT92FICJIO-QLKSVj1TUzS5KOEoIquts7S4hnNse_dqjNxarXkKBZxFU"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "robipip",
@@ -6227,15 +6233,16 @@
         "pt"
       ],
       "verifiedLocale": "en",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/Q_I_QYc3YkIyjfRTMl_hXo_GO75HiauRENmZYIUlovAniOLhGMHL-07OrZ7obOUo34JOkEXvnQVAvI0xrQ-L",
-        "https://play-lh.googleusercontent.com/AKeQomO3ogGIuBfeUpG5eOZnh2EnT1HrqWlIkbIxLjPt62HMbe1XObW8R9-FkGXL1vEvfgqvbYXAxBOpaDsp4g",
-        "https://play-lh.googleusercontent.com/-Afkp8owrTTp-dDmkqR-LYgHg8gaHZC3vxQn_LVlcerqeJfJdgUp7J5ZRVUHrPKXs9rzz-naeLLEEdkvwtHh",
-        "https://play-lh.googleusercontent.com/hWlKiaG1alWYCpQFdt8zaJAnCiELVx9iEpaiSVnrFJT9yoDmeTw7W67rpV0rzNOLLFkdCiumY1CNWpTmGOnF2o0",
-        "https://play-lh.googleusercontent.com/f-hv6Y9RUv0EdwyIFKa2JeKfSZinZvMZJ2TI_6PPE798nWmLBuCStyeQE6VTl0gAFuzuHYJXpXwSp0TXBHIe"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbtZ0SCcDbROr_qfwA1W_dRlj_PAGeUWjQ-rJPUc1n7Jct3vIPTyo1DseOpT9x1PXR1PIat18HrMJsRsd6G1x24u7uIiA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbRbsOO0XuM5YlkOpo9HW7u2FTBoMeL3JN6cu0hoaZM1OZuIq6jLtbhVzxjugKE5uDSD-q4CGtYko8TE6Ff1MsC4mgEhAon",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbML8SOREH5yFrkcWdmBQRJ5-eyGrsKcoMEx_BvZrEe4dqOZ1AJLF4Q19IU7af3enfx_3XoPpjNvknS_L917QZO2cWVVAU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYBdcHB3arqYs5M0aWqg2_2f0svZMLASGrKhhlMYrTj3BI-F2KwsotXyf0i3BI9G53dp4dmMoiq5jQownJrwsG6VttscUAd",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZB8ZMG5q40W4fciZU7idzXENLhSuWquMWAOIqBV7k48aSnpngzR0VLK_pUNHHAIhz48vrVsey7jP7ZNUUWgwhxTJLDGNjb"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play. Other storefronts with identical source images use this verified English gallery as labelled fallback."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "robipip",
@@ -6243,15 +6250,16 @@
         "ko"
       ],
       "verifiedLocale": "ko",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/RE9t-LLelwJilXdAgDEOlZPA9Pcg9FvSHi6n2dhFmTzi8brG4imfsWIx4mZxDLnoXq3Jvuk5JpVyYMTspzqDOg",
-        "https://play-lh.googleusercontent.com/VTizrWjnFIGVl9s53vlnzJvHBJ6wB0Wkx0POksjzbSHVJEBlTj28AgIqe7xc_Htd9H_dsXAIhJ6OzC8CtQymIQ",
-        "https://play-lh.googleusercontent.com/CjKxGG6zYfZgWHZfsLKKCylgnh4TawtRGkBRs752185Of26WWk4EA4PIB2DEQCc1cg01KsniqcARhadxGv87BA",
-        "https://play-lh.googleusercontent.com/jyPgCaYzP4broEHfNHxj8pER4wGo7_Y2lMN26aPjaSU_6alzvxB8pJ7H7zDWDB2SSuYVNb13FTqOPdgs2cRX",
-        "https://play-lh.googleusercontent.com/Iia9Ch_X6GmThnFzt513EXHEQWJlbjHx75HcTMAL_oBIokfGU2-09WIhjts7bXkU5O0PqHN2TxfVEJEnG9yqVg"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphap2LJFc0uaDLomMqjgG8gvjdBk4rGjilai4sJrlrS7pnyUkC116_KjFYriYn52fRTvYNfzMJ8CNflUW7JH9Xya12129A",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphar_xzxbykyftW_YNOTA5UYjI3-sCRQAdbuRB_sqcXD6Bz0g8U-_iQGieYIEjC7eR3SgRuhaRrI2DMmqxp3yelqJiVn7h8V",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaXjINd-Mw7TnEvb00FRULZMZU8AonftAmmwpktoHAmezIyZKwOVSGhazKBT5djs807UE_L_cSdBZUT0RUEVrVaBITwvw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYOqKZo70LTlT4BnOh9-u1H9Cqn8tulZAa3X4BgGDyTqxzoWI6g-6KDQuESF9DLBB0hLFr5_wC96S0uNlHVr0T2Ufkw4vY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbylLFS24iLze5klgQ22FHOGh1DF-yv3gBzVVvV4--HXYdHXTb9z_G1sk2mqmKRqI0tC6EfKsIy5wkUEZAt99sk4k5tgQ"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "robipip",
@@ -6259,15 +6267,16 @@
         "ru"
       ],
       "verifiedLocale": "ru",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/_t9e4J2opmbA4XYz__mJx0m8M3BqqCl5NoL1N1y5zOUy3zQ1v6isnrXGmfrge2ld-SXYzASbjTmExPDFy66ZHg",
-        "https://play-lh.googleusercontent.com/PmoVigz5CgVFYDSVJQUSOUCk9qX6oOBhRp0fGnmwFKUoRbVzlaeD9xyYGMkAMtR65A6xt6bFPw4UT4R5HgHdJ_E",
-        "https://play-lh.googleusercontent.com/r0vAJXucMosAchLEYQzGiRptVoC4Va7CJH1ioWqk2FFQY9_Zaq7gHPBJMaJjcCPwFuU3eu8sxz6Qs5dawxeb",
-        "https://play-lh.googleusercontent.com/s_KN9EfagrnHHuahwVjY3n-jKR5yBK5ZuQ9oBLG-WTl-5-McLWU2Rr7PLU6aUaz4rHlomwCi0G4bSn_KQyFxmro",
-        "https://play-lh.googleusercontent.com/uXulMkXGqawTRS_o064DbzLhFLtcE5r03EM7QBDqxMmQWGrRiJE0w88PDICnnkDB96DP7Ez0lmZEfreXqYJeAAw"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ1O75FFwb-bUpGOCZqGruuFFXlqy9rOi3jbF4gb8KRF_IEm9d-9U1v8eNrcVgN4JVB6V6IwUuqCPNqCYDQFIhVMT2z19k",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbUpvq5AZTE6cALq6y2LpuBrL2320v7jGzbYPkNWYP81GdM2T75jOAmaOsEe7VB2_Nqf3PeROrn8CyQ1z6yf1llq8uZ78p4",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYXHGMNGxVOFZyyxWjE3W9YQZ_EkkyitzKO2MKC4ncqoJ215Zc-Bg-RvABZOw5lNfOu8D3NXX6QhmrPUbx8mqykYdIXZW8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZZAbsuEztZM-s-LPpJTBBFK70R9emHl9_PW7GmOweLV4lEWa7E6Sij5EBG2EFqo1l1904IZ6r1r0Jq183h80jY1X6ncQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZfz-B_G9Mv_5_Rkz7S1DYlMpCpAa6E6TP8LwULCYOcZDPRlLuRDoBJdsd_GHrE8rMgoxhnuOwBAUa3_U8RLCiUfNetV7k"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "robipip",
@@ -6275,15 +6284,16 @@
         "fil"
       ],
       "verifiedLocale": "fil",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/5CRep49S4CBLGXrSOn8LbIPHbYy6QEom84L_8_rE3xU8IwsMYHcAedwF-H9fAtfs56sq78820ptTnxh1pH-1dg",
-        "https://play-lh.googleusercontent.com/Hx9ZX_jZyRHzeYGvve9skPf5NiZakfixgHjUtyX1wekVP5qRj2PHqZZYNSKF8G1tKRukuS9ruSoj57UeWTT6vA",
-        "https://play-lh.googleusercontent.com/WWrsV0zijycN7oiUPCB_ddsThWO2H_EUrXfbQ56bnGTTB7Y3A--TIC4Oh7IItyVTpcum_wo5Wpbdx8I2tW2rNn8",
-        "https://play-lh.googleusercontent.com/_6yLTCUNiWjtQtsqZ4yrwKmuYDdyCcVsZoSs9WVUvv3z-baFYE7LMq-JoCehGts97nhG9EapmGzZfKguBum4ouc",
-        "https://play-lh.googleusercontent.com/2NTP17m-1fLOPvTIGgMJQOgPreK6Oi6WLwR50Yhy7KOgPxjZ-wh_ISKwsqrmGr6cOXoQCfThqxge-gkU2gW9ZcE"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphby4lasTHnK7WU4061PcKWJOSrG2Uhon7kzGjTp7MyZXT5g0M7aiUQaNah4-Zum8408ZZBzBF5qALc75CeooRMjU_WkvsE",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb8_FskFkCG5KmcGwqquSCYd81rPC-ZSiurNpNjAzW-tFlwPHpO2ldjD29UM13BIh1lkqCrIZswGa3t9GGACBvHipA2qjmf",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZejgaflBoLQDeDxii9QcPLLC4IiV5amO2xuA0EdrD1tU56eopioei1NqIxl3ie4m0Od0PJBtnaokIbd3gDKpKFwLLMdA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha9V-QR9YYnHp5FGdurGD4wa3zopmmHB-7fkt9hWOtqwIQBdiDPAvjFT3juB_jXCDL5r8dVv2CeWZWDymEXHA1vFhaVgaZx",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphamAzE2wmSvZQSbke9s1S6tq1rkEREW54zJSz4nS4zIuNIUSLKtvgWXzEftsVuCnOXcmYnWKckLmchBw-o8j3xgGjJXAtIq"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "robipip",
@@ -6291,15 +6301,16 @@
         "ja"
       ],
       "verifiedLocale": "ja",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/-p4DecNLFyrpdI3OWCsyIDxJ_KK-yrruNI2lOcv4-TaeQoafafWWj6SY-9-M6vMJam_xEv8Cbulop-s1QeYTNSw",
-        "https://play-lh.googleusercontent.com/60RLPJYAe1SCU7U8KvXZK3cm67TdSn4XtJg2hnObF8wHmNl4fkC6GqwuXSaT3C8iFvhu7Q1ibE6RaRa5nkc1LI8",
-        "https://play-lh.googleusercontent.com/ZPSjKinu4VpSse02OVJ9FiZUJW777ed9eYhmnin34rkEWAJjsGNyoieduxwc6gFrNaMZvWkkjfGOUXV2Vk0wpvo",
-        "https://play-lh.googleusercontent.com/PyCa5RnAus135ipg2FGqNGrTSJMWaLOLs_TpNBo7rJAwOP0bz_reuljIZ8tQ1IbuBZM2OI9UlA7t1lWlSJnWCg",
-        "https://play-lh.googleusercontent.com/Lu37gHptEzReHXH2HKifr_T5V7uKZbUChcW0QN1b-MMfxxy-FfcyInOW2uB5VtWwwxTqLhPTYMEGvJSiJG-j4A"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZSa1gNfq9z9LeOuP6lTRH09FrhBEyM0hCdsllL0PP__73-7NNaf2syMTDiQ6wFTVff5jRb28X5VAHAzmM6KElUyj0KtaL2",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha50ezvTPxaVRJQvmLFbGWhf6Cdgl6J0Kk8f65Pj4mzv6N0feGltc7x4Q-rOEiFxI6WizwyFG1hYKSDKAs4otXkQw12Kg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY3VYaeQKrRBuN7D3HMj0Dyu1UnvvbdjERLfmGMfaOrbF22KrG9fFvcbLWz4_o69YMDUWAxf_pqxedya41ZOaf_8dqXgL0",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbXYwMkC89mc1MzTNR7mDUWD_gy8nMwPWN2qjPe3nyITLRiBs-Oz8PLnNjBdKEfJO-uMTVRXzyX8fwbctbA4ixew2m5Iw4",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYgMXlw8SBsnEx5RE_uyytol9RPhNjt2gOtLTVTmmdcTF1kLYdsrszZjYCBNRz_6Hw3K4p7IEQ3Ijey3j8qXHpJ6JrnhQ"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "robipip",
@@ -6307,15 +6318,16 @@
         "zh"
       ],
       "verifiedLocale": "zh",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/TC1IU9z4047RWxj7HLQK7PoTtDC1xywtd5hU4prA8sJs9EzQd6zk4ZBSOlbfs40zemv67AoyZturRIp_4Vp17Q",
-        "https://play-lh.googleusercontent.com/1wEQmX-hPU0lciygIo62lgGQhedZBYOJ-a985MzfD8RMMqkTESI5exzJ4em_Ikt-D3l4y6D4-FMw_YjhU5Br",
-        "https://play-lh.googleusercontent.com/720eTMi9lf-eXrI8XvWx49-cegsL27bwWTQ6h1pqPkXisXtI1SxgzA8pStKHwIZzVUbq6emwIlbHL8WhcjDofw",
-        "https://play-lh.googleusercontent.com/Sj-PA2QIAsooAqulQE425C0XZW8GK8-xBIEN8b72VE82_NchuD6l9A1U6XB6tBCHXmYnZwLYYEcqutzHYfmE9A",
-        "https://play-lh.googleusercontent.com/ObbCbLXCljGhyWBXrYHLGFfrhLHGFKGFu9vQgihlecIHGI4aayohm-FH_TLmeLCe3yqsn6F5GKPq9NtVQ_HYkAo"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbswBI5TdZO9TOHGxS5Pe_Q6eopmdiXIlKdxDC1ESiY_FhaQE2UOt7F54owqqzDMliCS9jyCen-t3etdYw6cb_wVwdI966b",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY_F5q3h4ZjMT-teohxMib_3MIBdodgn5hda6YSdxYes7BKyb6ItWQOvArtNznZzfl4mrTXq9xLy143iXn4H8DIGUoArPA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb7pco31YqTVv7wX0-7hpm93MhIKCt-xByC2Ty7mJm1EKqrN0REtOFsH2YlE3xnoC2CcT_sobEaR5MB5sXXz-B3ac-vJHQd",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb7bQKQl9MJHsnwq9Xj8FJLtoHGzvMbiF5pf0-SYlV0S3bkc5nRkMHek-DAXyWMdGGTxU3IQ4Y5LRuOPOk0an0rMcO5Ng",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphajZKdP1wB1BtBFNavg9ldlzNfSlHpY-5jIJ207hHFqLo-ZDoGgcngdDQyLjFQigXhmQcy-SEB2UQmQk5VUotPxFOGFvquH"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "drakumi",
@@ -6329,15 +6341,16 @@
         "pt"
       ],
       "verifiedLocale": "en",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/ezbStpQ-5hZKv7uZ5K12YlzOlZPiO6dPF16OYoT9Dud7H1aJJjq8RKyp-7A4lkVpXzdIqxqJHSRaTjPGyRaH4w",
-        "https://play-lh.googleusercontent.com/OWgsY1-TvBjmMIAKwH2W8EVyWsgb6XgIY_RKRrA3-09yHpeWKL_-9AF_IR4oQmD0dymszHuNZY6B9j264Ah54g",
-        "https://play-lh.googleusercontent.com/nikSaQnLGr8MZgfRxyulzHLRlieMysTQUJDXlGYVijtpRzLjdTvatz6pZCY1akRBHzyA15oYEuCI7LOVIMEHuQ",
-        "https://play-lh.googleusercontent.com/Fyc_5eA-48ii-N7lX8SE6SzTDJ_CFUv7sZwhKyYOWu7a22IBNQZk4KcZgWaRhoknB2eDmP6Q8_Fi5Ek64uB5hA",
-        "https://play-lh.googleusercontent.com/zdWT1mCgrK54sHjQvzit70MEnqQZoZbmJ4pDGwtxiGBVO7RBPWxdpQBOPiKLH2oGxKPZW1r63b2XfUZvVTxqwA"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb31D3MPIxf2E2V35Bo6mMQgo7zVJObQAIVupHZ8m4KEfyCthhh0RFMljd5uSvxWJbvZ5EJnZGqHhY-5_EyQ84zvqsdkQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaS3EFcOCt-p_8ikbDbnLW8dv4BuOrnc4w1ODXZuUhDpqdqZe6iNQ0787CaIac7A7Tg4teA0WhIOa8LLY9nujZGgkqpSrU_",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYQVM4lAhQgoQ9cZbdkz-34Gcxd_SLMQXU5yqG3FAQ4rmoUiqNkzMTCsZaJYBmQlRbdsoLtV6vNfUzqqoXmt5muxz7WrFc",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaLSaFfoT7XQBJrsNIIRlF79uRGIgkaocX3cf1lCtAuyzvWbNoE5ZnqGb43WQV6jCqK3likTYO4mNF_BkBWS-pAzOtdEyE",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ61gDrC7535rPXfjYnhT9krypfVh9bPb00a1zjAzGlhN6GLMYL1-_P05Vj0WmOZMP8Xh63QEbhkT8vRLMOaCeL_Y0TrWE-"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play. Other storefronts with identical source images use this verified English gallery as labelled fallback."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "drakumi",
@@ -6345,15 +6358,16 @@
         "ja"
       ],
       "verifiedLocale": "ja",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/LUQHO8K8LUe96l0oHHRBxHHnijAhCOMWIHAthiltwh6NPlUJfWnLuGEqGM9SEw-okCH-9QoJPnIGUryrGiAPGb0",
-        "https://play-lh.googleusercontent.com/opRZmWHY_UgauUm_fbZJ8t0I5w5xiBKhAfiKmQke8b8i_5gpGxzJrCrngx3lbrqmfuv2yaueON9hmntGzae7S4c",
-        "https://play-lh.googleusercontent.com/UsnohxUH2nZ9AtGrfbGFl6IaYLvu2y69TkfpaiwRKIrUgFFZP5qECxqM7hSqo2XMqQVk2voKGvpcjVm8XN1elg",
-        "https://play-lh.googleusercontent.com/fndBhsgafKwWuujSA_304GgupC0QedPPEz4Yxq05KaMqWddfCqA7MPxTMiJ8kPB3sekmXPsPYFrzBblGtHbBjg",
-        "https://play-lh.googleusercontent.com/c1_iMyzw-LKmrAh2txmZbfJj4DARBEByJ_IgWOdI6_J1pJWcv1hR3WHDTILuC41tAe041bypYCiWBIAAzpV9wA"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYusY0cLJiKEE4gouYDnlxvjMfvPLjMXgBKKASmQCUnALM-hDcxhCgZiTTNr-KHAZZbho3-wbzxhWMxZ38DupVKGJRNR6c",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha2BemAK5YTZYKr-6i7-31eVAjin5FBMXtGIycl_ztKlyrQibLnBAjVu8p50Z3id71UgJou8dPpqh7ZebConQQxwfWjR67c",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaG407Zy6LDZpt432LodrAyWygcN6KoLmiDkQpD7eIxIMMQoB7fe1CowSSouu0IVfS7wza7BcxYBOa7Y32MX3IOoq6Kh-VL",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaTOk3Sg68mW4krDJhAD9UY3TCsNw8JFkvmOvdXUSZ7emcGgrrxPv9p7hAoetwZ_tx7lziXJBFW5lMLYJxukJo8pQdN1g",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha3FZBo-KIptiVb_0jGiga4JajrVro7tjzjX9FfwuY1RsZFOubTWLGtdCo0BkOoqRKFbPTDW7XTY_4Oml9HeJAYnKcjI34"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "drakumi",
@@ -6361,15 +6375,16 @@
         "ko"
       ],
       "verifiedLocale": "ko",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/3arqK3Vo_YAGsOoJKUqHY6DPV1yiPVjeMj6HadmoQeQm9XoV1HFJWNJLGj92BkcLKTv6I2azmhLy3OujwLIB_Q",
-        "https://play-lh.googleusercontent.com/g1VHIG7QMV2m1tznxkffvEoOnGwvQbknP2k7PBpi6N7MlBVw2vCu6YlUEaxTVHwg2wWIJfcTbDAy1EPRox-kVA",
-        "https://play-lh.googleusercontent.com/4FKaNdkCVbzfvANfcvF4s5mjM8ZW628HnGXGYm3kjsnut7kVxmAWcsXnpFO_lM6lQjgfXpxVZr1x0MokxrPD2Io",
-        "https://play-lh.googleusercontent.com/HO_H4iaITyzUrzx_X62b9eistuP07laFQjmpzb4M4DVATorEYU8Wc3dIFmws25fJOnNbLnlzbBWrevVBHTOkbTs",
-        "https://play-lh.googleusercontent.com/10LoPLCet_vYY_9-PG_KoX4ryZ-mYvyl9ZDtrybh74mYHnP-FzGOSc0eUbC6PRHdKZACNn5vn_MeB_WKPhRsig"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaaEu8oAtom2KxwTRRpGoE5s6u6eGA3OKHL6hAmyfpsKEvcMh22HX_Ui3dpo-AZJI7ZQX3j18cQm2e14rox5iGChBQPfQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphboFqPw99j5eSCtMLpGkBsL4Cigyeyt4FidLA7t_dqJ495lhLQ2nv6nN6PuOWodxOy1YgybJsW_Ecg9PeIFqvEGGPxKR2o",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphad2ZREupCh1Dh5VVuvDLBbJEILuxr0PUFTZ_N0j5T2Ornwx5GNnOWs9PBiLWfvwFuKRqXB2Lxd2curEUr2WiT9ofw4jXck",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ8hYUW03p0sT3p-j7oixkHsYWaAeYPxdUeSqZm0NI8WK3seLr6mDGoj8hK1wUDjszud7117DBRBqbFuj3axeO_lujR5XQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZN9vjIKdgY4_xtUNP4z0yPmKYD63q_8QffxL9cXjCUiwWg0tx81VALPZOrDbNM2H5iCWt1M-cbE9pRfsz0w6w8mVxnOvg"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "drakumi",
@@ -6377,15 +6392,16 @@
         "zh"
       ],
       "verifiedLocale": "zh",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/qrX_LSptb9jGlW8_BE8V9fWhL9XSjVzu6zvuH1A1ZmQb3MESWeEZ-uDx8XheZ3rN3O8OnMnEmJGPgQ0XfscYyw",
-        "https://play-lh.googleusercontent.com/u3h53XOFPnw2b83WFj6zBCMn0NcwMhQObWip7RpMoqcoTqFMtoGsrdYo_hrzaLA55H5U8_hDHBdIuuEGeRCR",
-        "https://play-lh.googleusercontent.com/gBziaKuvyEFfk6fXFTBav5XdvBBpomHyNKUq6YMgHwER5tp0BbXFkkuOfMqgI6iTuHb5lj63XEKU8Q7Blsnnz_E",
-        "https://play-lh.googleusercontent.com/8D551IIASV0nTBad3GqQMja-NIFP6UJ4PsqnFdAhJnF72CMV_HZUNiOcXPRAAaPE-vudb3aKbJxyjZwk0mGI7Q",
-        "https://play-lh.googleusercontent.com/TZBPG0X5UvRuo9_rjGhV4DP1kfVeCea2e5PEckeXy6sREyYocdtj8PySneChdjyXu1DYZ3jr4ISEE5g7f8p5Wrk"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZrc8eSSpvkdaOUhFp3FpnuwnGP-F4QEyGtS4r73esCNLIpxwdFvepDNACvYFBLLkNvD38luCpo3Ylvj4ibervARjVj6OM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ1qdrzKa-RMMnrXudzRPqtilxurhwa9AgIm3hA6pQ42e_RlrDJwn-a8-0uX_KMagg40iebec9m9PtEdA-N6GOT2JPDhDc",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYbYHnEIjeiplJf8Ahh7QVZrUxpA1Bn5KNN1rxvXhiuKWMuwOoCDzBcPk5L5s96Kf3tUGgOde4uGSF8PJfhWtaRo_j_Vw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaD4UIBrNWq-RMCVx2OC_nn-U5Tk2EWf-uFFGuHcSi8LOYRdL3RjAe35uAnNHbt00__hTqFPIzwfYUyY0gC-9HA_hujUM7I",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaW3jmZmbyXJxRlmFb2BX0h4B-ITuHCgmDyAEr-JsfQPB3zd5v7sfRnpRV0TS7a1gZrEnx9WYgn_GgBnpXmictGpdEhv_Q"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "drakumi",
@@ -6393,15 +6409,16 @@
         "ru"
       ],
       "verifiedLocale": "ru",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/zPtaHsBCvNDoYoNI-vcUEZJq3kmMUb5mbBlll2FZTwfHcQa7yQiuk6UCI4V8GBJclxSPUbdgSKwmIi25nm_WGQ",
-        "https://play-lh.googleusercontent.com/mRSxZwK7sv7IM67wa6IJBOimAu0zwVDZFzJcbg4lTHg2aANZeHcahXUzDcc3TtPz6fGKlIhwmOGBZ5PHGQPq",
-        "https://play-lh.googleusercontent.com/-a8vWl0jYbVzndSrJmPygtoVoj0IIFAJc4W_RfCBCmlde-lBqWeiE_MFfkE2fHqRWdi6VtrrzkOIPZi_nLYtCg",
-        "https://play-lh.googleusercontent.com/fgRHi97DciRgdee8RtR3rd29ngpuMfVVNOg4LHsExS_eh0fRZdI-UuLQNRd_DDzTeyJYsOxG88_3m8MtCNJj",
-        "https://play-lh.googleusercontent.com/LUQHO8K8LUe96l0oHHRBxHHnijAhCOMWIHAthiltwh6NPlUJfWnLuGEqGM9SEw-okCH-9QoJPnIGUryrGiAPGb0"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZtDdAiSsdhBYkOvXVrytmyQeJWFIPxH8NVp5WP3cUzqdk9pqLIJabu8_7AVyTSh42-2lCgt8UnxF3ZstEnzxYZq85X9Q",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbDbaqIwyWErvvPWn8AJSHmGh3QLEBGKhJ_puNI2NnrnApihBjeecPwoBtRPDA8jPmEdrtimQ74fc1u4nlu23yDSNWtZPE",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZXKqkw3-fTBBqYVVTqYAazw4jbSpc7LIDIYS9Es_whq6XLoxaAFW3_27vtA-uX1SqgB4NGOhRlAyBBNis_TnZnOT1wIw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha0mwgrg-KXQABHtTcWNY0CwZdrY2e3uKp4hWdoVsKMqEbHjVVAXrYoJjAJYid9pzSB0GsOSaNqmTJDINnxEW76dRRO0DM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha9p64xIBhjMTU4oxRXcgBS_DpepjG4tFMqhlN_rweWP23hWci4MfHjFISm5YFnyvUqYgRCEpNpEiY5fkdy9bl5_YN5Kog"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "drakumi",
@@ -6409,15 +6426,16 @@
         "fil"
       ],
       "verifiedLocale": "fil",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/LUQHO8K8LUe96l0oHHRBxHHnijAhCOMWIHAthiltwh6NPlUJfWnLuGEqGM9SEw-okCH-9QoJPnIGUryrGiAPGb0",
-        "https://play-lh.googleusercontent.com/yblvzPXBi5M20IebH-HyTawO2z_pwwYoMm6SqfH11oXBmV1UZCiGp_dFJ19RxbewHxKE1KYe6MKY_yOlayxtYw",
-        "https://play-lh.googleusercontent.com/FvYpznMvSQR-AcrFOvXJnrxugYHYgy6fJRv_i-gKpIuRwrKHhsFfA9-EkErOU-TKWsSka30kaxDJl4jxRvUoHQ",
-        "https://play-lh.googleusercontent.com/O0IC7C7yIjAG1RaWwLTTiALmt2qtXMqM-w9vGCmWu7RsJB2J3dIRlGVWcfHxPgzH0ONkdhocRnkIIMZZXK9R1A",
-        "https://play-lh.googleusercontent.com/CotrzpCNiFZj1JP_OdtCnGGHO4gM39D1CkpccHy7YL9BMG9oTaGjAKmaU5hKOCAqcXpc1lgB2BLATLNbIO4JYA"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYNsecht_L57Sxt74FsDBHyiurc41m2nKB67BQv5x7biOK7BQlMPEUN9xSPbWxyEYuAzzMTnDpuQjkSIiYbuGQUgV9hJ70",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbJ3L6nvNVIfAKTV3EAKThhATQr0AhBQJqf5PwqJcl1InTXXk8hFdJoKkARn6ONgzauofWefmERA8fSr2NLL7RmZLadLlI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZFJJwMEDYN02yp-YNQohtmrz942utwb_k58LyaRedZhKj_jNgaCZym_HHh4ybxnsxYWEDRa1wWqfKew3-OBRvBlqrJRIw5",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY_ryewxlLxTLytNKIDWri6sSWE9X6gyO-s1zXAmN1wIn_i3CUexJANUILFHZQtdjtlGoMZ6TPlR3mb2mOpYc-xo9C5fA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaAZKBEbJTVJ7P3GzCy_wGFqubzRgAZAbf5yfEy3bgzZYxYQnjLrSv-gmr0qvqSyjL7LghovN_rzAUugcugynnWbuSNNFQ"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "sylvomi",
@@ -6431,15 +6449,16 @@
         "pt"
       ],
       "verifiedLocale": "en",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/Pip09ZWOm0LoABB1uyShIbD7lbHeh3wqw7vCzUZR7Q8EXregy6V6MywfpGYJVXU2lA_Zy3sktc39a-9jlCIidA",
-        "https://play-lh.googleusercontent.com/ZfAFgYg-HpKHkM3_WOhrXBiKpOAmH9Lakary41pOQXx10dIYWAujk31mbHmvs_haGEpxY9HxJp469GoyDp2Pq8A",
-        "https://play-lh.googleusercontent.com/mXE1doNZTB1xfRpN_gOMp4NwtvLeICeWZ4t8dM5EUbUgbU--jO8K7EYpMNQMGwxBs_n3wmv8EEyskS6Z_mPE",
-        "https://play-lh.googleusercontent.com/4W1fRnQu2sQVEntVf00YmQDCZodKoSW8y15N2w8Tw1rQjepqahPCAW2vuaG4eqn4m0iBMYVCedg6UrBeNLs0pA",
-        "https://play-lh.googleusercontent.com/NdncTjBFEizrpNULPqtJuEC-4-Ci6u1Pm5BfF85mZ6DAJ3p58jnKMVsH8Mit1dO0kSDkSbqxrYpNnl_bCn50YQ"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbwa8XTr1PX16ioaopXY9mz1wMxoMKTezqkBPAyo-Nf_QtcWEGjGg_8fNYN_AHfIUM0LsZevTV3yrYXDlH1Zx4VKKC3WQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbzSCxfurHdcrI_WzcMktpkoA5vSgYJPLJ3EYac3JJ8oHL-pS8Hs_CqxnM6UeY7mH8Nm9GkETk97ij2P0yu1-9o0mzmYg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYJDXELrAv-P7p3w9SiSnbU5lO3f7uqlII5A71OHjtsXkeA7SKFLXrnJ4NUIyj-r6l4qZA_S8ffKOx76QYyiujxKV_z2cM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZBjqyWWoTJ9r99STg-KzF0c3pvhZE83kQkoasQgAD1EmpZsWIQ3XHWCY3MbScTl_KecgcvXAPfswxlwHEA9zg7A8SnQJ4",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphboQRpBW5BT-d1ezUVrtdLcQunC6hNf4gSNeXk7ZD5Vo6an9Xx1UMIXs8zvXKA_r4sNMCmBdrtXvo-KHpchcVjTKWccDL4"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play. Other storefronts with identical source images use this verified English gallery as labelled fallback."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "sylvomi",
@@ -6447,15 +6466,16 @@
         "ja"
       ],
       "verifiedLocale": "ja",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/zKgqwcOIBbHzwCxox9U4ZZ6FcjJhMWVPufVSw2UF3RkPXplOU89UoSRlVB6AKayk5py0mwjphC2EFeR9N5Su-Qs",
-        "https://play-lh.googleusercontent.com/aaqb4VP85kwGp5AP3azmt1wRQ9az-bFCFfKVGShKqkpf00ZKSyIPuEP7CcYIurCG-c8EXrAl43aY3jBwB3cMxg",
-        "https://play-lh.googleusercontent.com/JY1y_mtdRgg0takOmnq-NvZPGipPI--y_1_3nS2GOQAfmHHfeSU5yEJR4OjqlX-q7juxQDEgtZ2tMy-i7nNRVQ",
-        "https://play-lh.googleusercontent.com/hfCVHh4IBh9YpvdDzAKGItRObELEVUVpMkFMHrXM9JabQuDRQcR7BrpPj7AP9uuQX43lJn22_3RLzLqokP0jQw",
-        "https://play-lh.googleusercontent.com/t2DgSl_eVg-xh3TpjRqUMnon-iflb_MME5gcqGKeFWAbG4fxPh7ZVDN3OXe2du-MbrXH3hLXQ6rTz6DoqyT9HJE"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbnzjsdXH1JUvv21bcH5G1Q822FbJVGEPQK6Uvb_in4zC_QgDhRNj3CwMJ50NffXgA5Zf1U1fco8aZWWfN81KwGMYsdFqY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZbcjKutFLnPD7ZalzeWsFzgrXRkPui3zqXA5GP1nWP6Op_NwhtzagUUwv6NRGYEnpDnKWU2Pc60qhHQjS-hWzUXrVexYQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYE6LkAtiGuGJ3zW_qZE7nyCZOFSI-_Hf3GnvVKdbjZ07Vy-p57TX8JccjmEb-JBM1r0OgII3NQFxEgkeFSmip0fdwWWHU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbFqSfppQty-OAxc1lNPd1_xCDD96clU6Ozfqn2Rc4l-xZTkkv1A04Yovu85rkR5TSlD8Zsofu_tt_KDtRKCer7w-rJn4w",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbdEBmsMNDiqbaAaNQOKJt9shSW0ShNKBrDHMO1CloAPkfswYJ5sZg12BCCwmuEMI2R5WK7MbtMSyXIQxZ77Y6BVu0p0A"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "sylvomi",
@@ -6463,15 +6483,16 @@
         "ru"
       ],
       "verifiedLocale": "ru",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/BmR42tLsOvxf2Z9IYnvoWMmkbmq09odKBW7sv9gL-3Ag-jnOSgXGwSc_6tWqLp085soGDRZmP_ULgkrOrQNUWw",
-        "https://play-lh.googleusercontent.com/85DU7BUZ2cbzhZaL-YiQ-JD_FEAd4Mt8LHbaVQbXdHL87aAhQWj1kVbui5P2NR2Pzbj8qWGFftp4CRZlh5Vn",
-        "https://play-lh.googleusercontent.com/MpvagdsGlzbQ4ZvZrQmlLZRp_rtzZrgY8td53KUe-b3l5L06oSjFkY77y7WCeXGPi0qU-XgZGjeD7piKH5hl1A",
-        "https://play-lh.googleusercontent.com/PpES5uazZxKr2Ni_dq62Nqg-uJJXdRKoQuptnH6Ad2vOS9Zqiv31iTB95TcSTcygbbBsNpG9TC61YsuAFFNw4R0",
-        "https://play-lh.googleusercontent.com/9-EAl0-PIP2hAdQTY46w_PE9yfKMb6VdyxpBL0NpfCC9Dmzr2WaIu7okaLTqygrUIy6Twrz8ndzULFsqxq8"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYiEC1JJgunbVqHfAxVSGUYY7Jd5hLIr-ZBwVBFYB-Q_2fDJPaDtMmArmAW5faJYV-5GbM-BxALlEcsLLJmybeRLrokPDEF",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbl7xbHz2aa_AcJlDFTKp-_ZdRdDYjDkrEzBYAkezzqxETQcspiiIQFt6_tqxgbrBN8MgmaHDCk2tfg5S_5wC9A-xyNBP82",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbbLhCESo_s2iYPO6_tFJRqmwOUW2w_fRWrOVfvDSxNZvBGX9JEfpUigMqLNA9mgCoyqmJVvHes4OGO86no-OltfodjEJk",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha-gqfs634miJMf_67FUed6UflA_MQKYqFWwMgVrh7mrHMWRBVvMVtc9Tzd0PL98D7d7eLwdRFq4x2vG7OrGNiR2Qw8cSE",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb_HJwUhM_UacmjuYWM5Yr14TI5yYUcW8v1BaJ59Azo7CU7w5XAbDnh_bRjDNp5-SQWFpDFzzpDk5KVLrycqInWRUZ8RQ"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "sylvomi",
@@ -6479,15 +6500,16 @@
         "ko"
       ],
       "verifiedLocale": "ko",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/FbpkQsOMMoa0s25vVykpI81527lyzUagtlBsSvtfvheicf5OTatPRFWAk08fM-Q2J5R4yWGUjKcB7qoicJVat1A",
-        "https://play-lh.googleusercontent.com/6ZIPijlyA0pIWM131tfO3SUyby5vcjMu-7mBGnCw373bqTabUueN7UDWbWNQC88soUqgT2u6PqfLZIwQ4v6bMXs",
-        "https://play-lh.googleusercontent.com/-fsRz1Fw1WkVmGTAcMkC5kdQPZFjM6O8gge5JVQ57Jit6X2yid__K5lKFKOR12w9fMNqUrD9AEmhs9_MiTI2ew",
-        "https://play-lh.googleusercontent.com/y3jEOfS5WNo6RgKn8-JLsXt1AwbzUu7OuI0JFek3GLwogl4im_m2rrSwraYeTIdYCy1Mdc1LbQFkICT-j5SFfw",
-        "https://play-lh.googleusercontent.com/ymvkWuoyNnrD4yMv-XfJnppyre3gOhhuJ2daGG48yHfiy11APHHvzd-iYJkUqKpKF8NgQc_S9tOyuoRP89J-vZ8"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaM-g9qyO26vR8qxiFlzQefzBGWr3IxJvtnNq50hclcN2GbRnTRlKBmiLzhdLfAHgevN0Dw411KHGSQ9DbaBndRXAQXUA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbebac5cagh77minZ5Pf_4deFz_9RhxRmIZrV0crDL0R5eieniR6Vu0dVSoMyUOu8vHchaFS8Yr-41CuV-fQ1SHjYNJw1M",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY8ul29oUPnEEmoBtIfPA2PEzP7Ew8j-EghZ5dj4WGvEb4hu0AQap9URU4Wq4OlB2p8v543XyIFXYO_zmks1nNg2u35-MY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZpwgpuQHov6uuAHhrbYpncNetJqD9F0gJ7wfv0HJNUn_eiNQ0Vp99M3FOZKatptvUD3D2pfMuA9W-4Ev3wpR5PPj3m-Kc",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYLyGjsJ6fGkRyRTfg-QNJFLwLSCsMONwx5LmGWONjZZJAFhhDsd2w8e3Nt7bDAhGtI3qXNyFcaFMJEsFwQiVz0ksgnag"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "sylvomi",
@@ -6495,15 +6517,16 @@
         "fil"
       ],
       "verifiedLocale": "fil",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/J_Nei25a3XLGc16xs-BBt7DsQ17uvJqVTYBpAS4Z7QJR7Oqyby4QUb_OLCxT0Du4Gfd9gD5biaEXOsGQ0Qp9kw",
-        "https://play-lh.googleusercontent.com/b-tf5P3ZiKs1N-fayujBx4d9O1AbJLkFES4nx2AQqbrdfBheHVN8e6N2xy3bdutzosyFZn1kqTTX3ll6JXdTyA",
-        "https://play-lh.googleusercontent.com/mI4P1EPQYTmuGdZi9QvEGfHURoK0EtJSeN80X9vyu6UmRtqBTmz2nhcNSbUIudBjXM29WgoCMLtAkrdwJ2Q7-A",
-        "https://play-lh.googleusercontent.com/XIe7hb6JgCy3ZiJpXqNEERR_QesPNJ6cSUpXSniQKazaKZD4CP-rhybRE6JBZ71fPmlx09yZzWLXLLSiBRUJDQ",
-        "https://play-lh.googleusercontent.com/0RwNIvHbTAw8KbZ3ZX_cGjssDevBZdL8qQtv5gevAQrzunq_yhWA-9ULO_cT9i8tU3cp470JDcxj5UBBfhPL"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb3HqRYar7J7mdbjuGnQJufO6ko0T9qzGRsokaJwkeuLRS9sHK39wITjzje9TzYjQSicWuqhY_6QyUYFA445rsXJYTRiGw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbhhg05M5eSpXYqqYp4TPgnNm1ko1B3OpKIEszr6uzWMdo08dbPHUnIZkw9QmAzDFBGQzXvnAPdL54TArAOm3BzVFhxQq9X",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYBdCS7_ghNcZm75YVq-V97y7QWYwWj9EIfVd2saLLYds5oBSGcBEfX5OR1-4y8BJYO4KOMMP92RHwWm2fv6gaOQKqPiNY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYJsP_Fmyro3lZM4Eq1yFbTWjQJcGLBSUbT_doS8JyTJEtDLdCvgEBCJfdpA9Aot-ZUBA3M-8DAfjfEAcUkCxTN4RRWGVY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphatK7J_o5WBPUOliA0SELFESwiHouwBNzamfMsTwEY4TVnq4sTCoawyXPEheWvNR6kqTMgnLuDaTOJ4v0BmGhTIYJI3Cx8"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "sylvomi",
@@ -6511,15 +6534,16 @@
         "zh"
       ],
       "verifiedLocale": "zh",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/ddh1lJxvmHSTGGP-cVFoanejSCPc6qVhxFQbHHteSHXozR3IMxBXz7_GPeUcOa9wgl-RjTzvxdFRZ-nphkNP",
-        "https://play-lh.googleusercontent.com/scNOHC9gmW_0LUxJr4xMQh-7zHFEzksyk092UMMmhhLN95Y3bSyzgX6h_rePD1zIDWc37kJXViFkmCrmpsy-9w",
-        "https://play-lh.googleusercontent.com/xvSCztqNYGkqpd5J7xvu5gnytPdkTA-mESSmwp1HVMqudiU2N1O8q_2AFcmlA5GdOlTkRnOWxDC8my8qy-oV6g",
-        "https://play-lh.googleusercontent.com/esz9n9LW_Hkxq2EnIGfhtqLLU-5THQuLM1GxCt4MOYvzv-q9-0Ze4ZiYb3sNK7-y41KjCCGYSwtNkur1ztooZGY",
-        "https://play-lh.googleusercontent.com/_2A4wFV1cAijtbhuLePeSC16Bn-hnAZJ332ONfMfVBuEFpRdfxIyJ6MARq0YsJNYviJXnwmIMEoQBxel6kMCRFc"
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha8AaNG62ilYFAuz5cW_iSqV9QKZkCV0_uw8f5Q27N1-iO9e0DLX_joh0X-i4gMPkLVUjcP9B2uo97znKCg2qtuOe3MyM4p",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbXHqW4psHgfCz9oSJTTCc9i8-9T712rfKwuYxNCNaX4u2aaiFhI6C9ItQKSFAoWX5A5Se6rW737pMTJQMEe_0GppM-mvw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZvF6fXArmdTQ8wKv1ahPWt8DN-68Cshs6RHt6YByEKTsSGCRONF6FmcsvNOHgUrvv7cW85MGBVdsW6tfX0KYw_hVIjFCPN",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ-H0PEE4XBjCa6JjBRqyDsENTwKSBjFbLfjqdNOei_SAyykVTefREw-p2kLmdRqGSVuzhPpCZxuGVwN15cMzXQWmjxZy-l",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbU9rjLNjy3Y0tf4t2mByEpNagE-4QJp6n12V1NADj8CtIH60xXeMv0W1aeGLhr0R8f-anEBnzsm3y0x_G03_xfjkNVLbeH"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "whalopip",
@@ -6533,15 +6557,16 @@
         "pt"
       ],
       "verifiedLocale": "en",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/4ihpyssOzqTbzTC7jLcEwvPsIfAOObcbnq5iMvWZZgAYKLQVn-sGhkuAhKGAT4hmsK6mRDDK2zzqAVi36CN4",
-        "https://play-lh.googleusercontent.com/ofLY4kUyuMGjpmU9fKO6wDf9n8ypqvxTzJ5XMqK6r1fWgrqcov9oMwkAYuVlFAM-hK_xo6gVixOUesIeJNn8cdI",
-        "https://play-lh.googleusercontent.com/TG0ejrIp5aS9VTsz0PooYyAsN2SWYGZqLXfIspCLk7H2sDeO7Fsw8pTgcRYzh3k24rDVzBWD2m2_G6ItN3kuQWQ",
-        "https://play-lh.googleusercontent.com/nJLsAvz_lYK91S7_AzvQ3ccrqRJQZ0yHQXhkU9vwiaIQBgEUlZ_Dg034c8ifVzfdj7mpho2168nX_nrH29rh",
-        "https://play-lh.googleusercontent.com/-MJhyJV2Go1UCv9N_q_z-F4gCawvY75LECRyu1ON-RTprIznIH5jRkSqL0KqmaqgCeyrk6qJAWjc2qfXcFMOGg"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYHvjJ0pSl8ImoJRiL8ZyUQ8EYwkEB_ZW6nbqyk04lzMcTRdR0wKxXp9IMy7lCE6FSIdfe6IU9LMJAF_gkLD8c7ZL5PLmU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbXWwC007x3kKbKt1CxV_VLHPjM5PcOrGSYIjEbAKMGqzPc_aJw2RLyYJqt7SlNV7d6HkdfHozBrMGk0FHiG2jHGv8d8-K2",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZHt9DTwbigpBflqXu5gKj291FXQg0zU43QvZj8UB0v8Pg4YxT6a4uMVI-7KNy1-4uQH2JP7IDKacSVQnYWeAjfqI86cg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb7PxMCsXLSlm21dPuo2UKCtYS_-CKvmQPj9s8tCNCTzt8dIAw5nCv7zCbezuaf8R32SuI-alvQm88tB43CJsBbz9LCtk0",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbRYTH_oi-QEDZ3rnE5cWobX0EtTxODofOieuimd3pycZ_IVbEIIU-WPe5kOW6mmoL2QnQtYWu-LIQr1qJlpn7jlCsWokc"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play. Other storefronts with identical source images use this verified English gallery as labelled fallback."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "whalopip",
@@ -6549,15 +6574,16 @@
         "ko"
       ],
       "verifiedLocale": "ko",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/IbYpwoccrZLhR95logJCrdRQFK0NG-OCOaa_uYBH8GxqViVnc7SEQ79DaIxtmf5QHfIO6m84vgj3gqGuSSNnV3g",
-        "https://play-lh.googleusercontent.com/Og2bAGB17hLU5oxgbgwdePiZLgRFq_-IepNx8X1DHI_0TIYuiWlCSPeWpQ17Y4mE40rbH25UZr3Gqxb6HROuYA",
-        "https://play-lh.googleusercontent.com/preSO2JzUtD7skTdyK81VSn-_FVheVJAdtAu3hKgMmy1PyeC8zcGYPcHYCz1YF8Qgfd_Zx3bFnw6ITHmrDbMow",
-        "https://play-lh.googleusercontent.com/-3m_eUiPYV8zriTtneTGNqutwalfKDQkhIrOk0a-IZwUiCIO21c1xPEwgGQ77RgaESgVA-X7IUNv0TyYyPTFRg",
-        "https://play-lh.googleusercontent.com/GRT5ZATtp7jXagpVKqeMtj957U6MUug1QKtX_SIirSrBq_Ho5aWetzdq0UYWw0NxVofPptZpYftKGw_NdZrg"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY64hEEyKSlt_ZEpNXx_fOtiguNtJVNN7plhEQ1-AKNvuG26VYPZ9rsqTeqQlj4gvS8KG70DL9joyVlFX4eQxhezN2dGmI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbieTmz7Gw0WyTANEi7fLveo8zCXx3Mm0O2abe5FC7RWzJ8oNTuHRTQQBjOU6bsgHj7P-VTQ3BBVC_kba1_ijf0PIfXv7A",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha6uJFl5EMjULslZI8Srr5YGV1pEO10HrYJvqb84acRocyhA7tPXOpxeLHRW7GUF8xgmEP7ZQ55d2uR0mYZSQoms4f9PA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYVNnJjFACfIXLzs485KF1VBkJ1w-_eJH5s5mNTc-9s29kNBfXCktGfQN09vEUOnQj89o84ZeCyzdcdIGlcaZcpFJBxNsg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYSH2pNp2EGUnsArJy_cvxhtx6iLJ9UJPElWvxzix1HpNUhQ7u-MtzWBBGr9u-6FmhXdOTBOe6oYJdMP-1y0tjLlexOuxs"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "whalopip",
@@ -6565,15 +6591,16 @@
         "ru"
       ],
       "verifiedLocale": "ru",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/W1B6_UKK1fz4ob0qPLlXlJJlIzIPrSAijuSglPJDL_BxnPub9PpcdysZPL70qdMAThe-Rt-nqEU6GrzkyWXz",
-        "https://play-lh.googleusercontent.com/QNZ7vQ2KR3-HThaWfchPuJy8r4_BipmsBNULAtK8ZqnzQp0asMTePJSV6OIE-lMtqXmk7eEd8PkMBiCh31MjDw",
-        "https://play-lh.googleusercontent.com/tBNEzoHlXJtc_15qzQ_2zGondAuh_GYIiqlQTC8zx-984AJJiDTb8Incnjl9bZb_XZt1laT_nr18vCDzpO8n",
-        "https://play-lh.googleusercontent.com/TMHdnIDCrij2_ga7sk5BMUvjIObkRWssQWjzh5WFb2RXnbYt_-DGIcVj6HRQRXYCryCG7VXzMOhFMv5Rckvn",
-        "https://play-lh.googleusercontent.com/KDrhWNkYFry5S0co8taFGdNiLhj1SOhGGOq1hPPAqnI6YMRjCvs9NVD1W_Nr-j2SZFfe_2MIIMkDKtx3agn-dg"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphac1DgZB6Lk8ObJS31Zy_eOOK3N0YGuACG-DzLIuqY0WLYSOFCDLj9d44D-51hsyjHdVtOb8ZPkBVIr79zKKp1s3jCUWw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbV_-o3eRnTHdaITlyB7HVNDIZObYel7s5MM2AZAB7xXxwfI9W-xsX0F6PgxmGEreeDdE8bKtWbITw9jqGGoiOx1OOILQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphad0wAKkwWkvvZF2iMSQN-o-jex7axtnmE-PmjHPGIDK6Dhl2BSQ2kk0VJ-jS_vOiIcorlArOa7dDnRHwqKM3G3phSmV_k",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha62Ro8E32eQps8jOcXmP-V3iVUeaMr9kVQYmPcfSLoEpXFn4q_XI7aMIvZPo5BnD3R5z-G9l4SQeTlI3z0HQTjIeOCaA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZxOvKQ0rKym-33v72QSCj0xEBxdd1fVEQPYwEiRQXTkwqsO3lt9XpST6WnthF40pv6hO5tOu6ghGJYcMA9yQnqRG2rjYQ"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "whalopip",
@@ -6581,15 +6608,16 @@
         "ja"
       ],
       "verifiedLocale": "ja",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/4ihpyssOzqTbzTC7jLcEwvPsIfAOObcbnq5iMvWZZgAYKLQVn-sGhkuAhKGAT4hmsK6mRDDK2zzqAVi36CN4",
-        "https://play-lh.googleusercontent.com/EWsA-DZ6c5v8f0-3i1cXsQMIEm0qe1ctaSKvlVs0q_oapmKechupSsl5CzHFdrwOlmqWBXUTcIBoVbo4PXz8Fw",
-        "https://play-lh.googleusercontent.com/j6BnZILsAsRdYNhlnblkjxILWseEY14vXUMaJ2AaUEKJQhzIuymrj1buulkoMNowGVnhcDcyuJYhCHuhz_KkdQ",
-        "https://play-lh.googleusercontent.com/ftYHaUS7uqQjX3Z5HmhjiCA73TUJu739SmbRNs9dmplGgp-qEQ9Hi4dnwJ8WB_Vzvjl5mib1dE45tZNXiFWo6A",
-        "https://play-lh.googleusercontent.com/xkBTBP2miqLf5UpUgmkcQ_0lklj0WksreasB209hYbvZAmweQ1NztH8VmO5olfu7ytmPhB0srmrgRs30hRweHg"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphafH3sNTB2S9T-Wu0M3mxbX_Q80HPqAGmKltrGK-_NKvFRP_d6VPDHcCgniAlDBptxVd-AM2rf0X5ZrSM65c8ptzkLQrShn",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbS0ejbFR-dxe3JGCTKoTAZEkSiKZdi430RHF8kYv1A8KATrLACLOzbaEOrwGxkoTgbyW4WfJhWMRm_abqrSR2y7gTzvxs",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbRSxztI34JhDzIP0qp14m4z9HNKzz13gH2ewrFDzx-i0V0fV7M5Lf-6bYVi6ZLCiTcvOvJY3drc-8_QQUqzqXholLve_NG",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbQ_6VrWeHmfiG12s03vuWpk2fwU2nijVNNdcw43EQzIkzZDmapQs46drkyb6njNKpvErqZshVJazaFOl0MeolxQZVYKhiW",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbTpCMdWIKSIpWrQ5tjaJIjRwHof2srD7sFC7jXPf8qAOFTKr_xuMdgM_0Rx6uQGlRcCkVG8cYZP1mXp3UKjqbqjcG-4Xs"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "whalopip",
@@ -6597,15 +6625,16 @@
         "fil"
       ],
       "verifiedLocale": "fil",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/jVQ6Mo7wPQJbzVpEm25RRA4lIfLZu9bFww0FZ7Uxr3LaWh2xhZVj3ngisdYtL3qohHgKR_kbcVasdhS1Uiax",
-        "https://play-lh.googleusercontent.com/Pbgmu3iR88pgIP0lYJa_iH9sPCxMCZLLyTX2JeOxOvE7BHZ10q4DGsJs1Rb4H10z_RbH5Et4j-CDEQk6GkNDeWQ",
-        "https://play-lh.googleusercontent.com/CVnsVHjfQlsgNwr7NsBwIkrYYFQwX0LfLKaw-KnwhmzS20bmC9iFTAFZqkdsob5iLVetvaKdA421IZ3bQp4LTQ",
-        "https://play-lh.googleusercontent.com/5MLaUTmI0NTd-kgiEuaImb8Xk_nlnBV6uoiG8vf0RhGHbiVWZimgtyIuDp5xs8XE1yMOpMyWjSnuCxFjIyaB",
-        "https://play-lh.googleusercontent.com/j6qeXlBBTshOaj8Yl52SGHx_hwqrpbdduTAUDaEyytZoOjZHg7H2myg4tiHYcS1OT8BvPTsEOaQ5mLwF4OKgf5M"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZs8jQIwG_YxsUmgn0Bhfyb41y_bkShA0fMQ2WnwS6-Z5F-PjgwmmXHMP-1IBGHn1tu30B8-o6CWWk3R3Xaopoblx1EJ2w",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYvVJXsYM5u_-4CxgAqgpG0cgKNab4M-v1kH1_9aPrkg68ycBwu0340BXJBAJopnSMfNaz1B0QZgXEjEAsYP7qr0qnrCQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZqlntL-ihlHvBTbdGULp046cjeUVaFyd-BI0LkHdTncmQL-LCUdJ-dG8ttmqpCzUeO9cqrLvCN7404raZBP5DU31bpqyM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbTWkEJQCyZ047grkLZMlCKQJdg6VBvilVWqrpAQY68XDUYr67hAHte0-K8UDL9kYYMy1nUVAuas_xkAoj8muzRl6i9mQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYvgFRMkszgrHYOADGJVIA7tMEI6lurmc6z9EsfV7nGlKwWbA8y1RqnwTqNoLcZF7JlOt4mPWeMz9R8JE61q9PoGZKPsuk"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "whalopip",
@@ -6613,15 +6642,16 @@
         "zh"
       ],
       "verifiedLocale": "zh",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/-xXbTHGnWhy6kNbGdL_tZgBNyWcQWjjQgw9C8RXy3Udvhs3Qju8iVMvfe4iAB158ksTYlIgKmRasRlVym04kkQ",
-        "https://play-lh.googleusercontent.com/RUc5YfWEMHmP5qDF-HyPros8zIyNj3Y-pJOK8kst7t9RvHStF8ue5DpElqK9FIOI4xk3NNQYQCJ-OPu1JKj4E7M",
-        "https://play-lh.googleusercontent.com/JwnksQ8M70rI9bppaC2yuFJHbzOBfNZdpEQ96ytdJ9ofrnngADSaB9PTlB5Lb3871PE920hGkJtdxY50dBeyQg",
-        "https://play-lh.googleusercontent.com/7KaavxCQwgLG7B1xwpsq5_vO0PQyyeap-4gIdocyXF11NOhCKpgYYEg_T4f2e45p11kBBvwmqJkryFMPIBhe7Q",
-        "https://play-lh.googleusercontent.com/7FCzi_CAgkY4eYyCNANdQ6NDzMTgiwaUWrwn6Djp1AvEG9gAIAYkydLRD_OBFx9o9AkTNtDo1wXi19hAXk9q7Q"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYGwSrJ2U9vEqVsupBdu1hhx8xhL_8cSL1xKg7rNbTyeuo-ZAgcdeY32XA5YTDhatydxvN3pViMJM6bFIdftjIIHNegyX0",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZX_Ga3EKWMYvfmO1YJXMSyKryRvIUctcRAKISBwXPpT2y8gnQOJxKYuZdg4toHFOvnAVS4xgzt7amdKtGYOYms3wiSKA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbVa9uFYkhLNpy4VkUZAGICkfsWdWKEVwzNCZsqPmhoUJpj0LOrrWF6dAjhUSN2yhUiU6VlHHTbULMevgZ0TsMQo8i9MWs",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphau-vzTLZNNdYLKLXHWuJ56NuFGqB6qhWBcqWtqXpORtUdnsAZV6ehHJ4jihFMPThXdn3JtE0nmfRzFNmRx3wj2MIoXTSg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYiZ6xNQU3_0xoeoePhMXIkEtt3e0m8fg3W3BaDodgp8uBpUH66YXbvhDTRoa6WOXVt1pTJWDSScGfrEzZm8KJQhrBTRkA"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "zodimi",
@@ -6635,15 +6665,16 @@
         "pt"
       ],
       "verifiedLocale": "en",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/CM9RGGPaHZoDi1yP1h4-hIqRJtQOMM2ltBWJEaL7_QhI6lefbHA06AN0ijiWhFnEzSg_BMf_wM2OYAOUb-nhX70",
-        "https://play-lh.googleusercontent.com/g_5oqU8jG-Gj-YPHFN92ZCOe0wAYRfpWit0ORNspVzSRyvik9tDepiu-eMi5SwEt5H2PXveV0NdMKm23m7UUQA",
-        "https://play-lh.googleusercontent.com/dLhKYDoQXqhNtSDly3mPoVADhis65_dGjwNhw57-jnMFGT6wc2azEuA7mVlJuOLCXFLX3_i9Nyk4zHbtqOS3Gg",
-        "https://play-lh.googleusercontent.com/Ht7mvV94hKlR19bZwyH3xJP35kO2hIk_UKE6i99QK7CSlNNvegcujKpEBF3LF5AleSTSwlCDmOOiyaXxAJHN",
-        "https://play-lh.googleusercontent.com/l74FGEHuCfRZEjlyH4NsjEvNg01ij0E8B0eDPiVSxcPOPlFBsPkq2MEEtS3VmuJe7TZX0lgjxHOfNMhQh2BsIpo"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZeavzMaGBOq_SQ0vdYzCMNLkupwowXmQQr_ya01rt9vAeJyiWt6tKUc5TifIEOcpo6lR13dFIdLHVYXY6aZBM5o2iEELOt",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb4580wNtQcHkMwGAEwEhCcfW44aH7ygZE0bE1ioK6Q0AMCV9NWtqOUHjynib7htE8RgIWjAwFGBAIM6JBndWIQrG5xfVux",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYd7wO-6ZB4-soegpYpg3gz7sERTqZCV3zcKzQKScgnzEyHH0w4YNpef9iTvPxrCEAViksv_dn9hZTz_v-0l4_naqwtNw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbk_PuICfdGLA_zl0vS1AW5ICfw3a7Q_n7BwHpBdGtMPkwkOzzqZA6hg89MTUIUFD4H5_iJE4W7VgHtDZuP3-qMOBBlsok",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphan3Ymn2T_UKnhSXv_6p7_OujmuCweMmqEZoCmahIXOO5hOHuCcG9at6_BCxu1uKMS6U1pxAERjI8RJKu8OOOikX9XuYC4"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play. Other storefronts with identical source images use this verified English gallery as labelled fallback."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "zodimi",
@@ -6651,15 +6682,16 @@
         "ko"
       ],
       "verifiedLocale": "ko",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/RyWstZRW6yEhJOqFy_jME9o-yNw3wtHbC3RJYQ5So5qVrIRZw7tJJ3qn_I3mflDpyKW14z0dOx5dDSgMEWMI6g",
-        "https://play-lh.googleusercontent.com/qF6sXv0DsgMSLqtNMr4DhfQ3r3fGKsz2tYxj7OHDN_U9zOzr19B2es0dl8EQgEd0IJJ8GrXd8X9PR0zMsv3i8g",
-        "https://play-lh.googleusercontent.com/rbs_r7bkd5A_99rDOBBiDt2OJyoBH81U6FywvRfTwT83iDYl-Wb0Nd1xshm2YE4uYKGybMUN-lHOoq30WQIq",
-        "https://play-lh.googleusercontent.com/ktMa1rq3y0XqyuyOTfBHQPgf4heEZmMYJGVca7X0hYTQ9Sw1EtWBgGZtVy_eMMbDBS2hxeP27lcY8SI7jYz19A",
-        "https://play-lh.googleusercontent.com/rW7QnFShEoDvq6_I7HWbQYHVxEGvNv-kBIbUVUtSoJQ7m2qJl8dYZ07NzCyms2DaNNsKKJmAPzAw1kW7-5XbCw"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYeRORMrYXPHJZhyAuQ10V1C7LQKamXyCiTareckLV13tAW5slxygaOFSYjW6LZm7kmZUMJr-dlCTJ9HTasluz1SND9yxo",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbRBhAK8GeL7dR7dm4TF6wImX3SXcoVaUwyHq9bytMNpmkHmMUDhFUtU6EZCQKz_xZbQrsapG4AxP0Sn8rX3BbEnrXcv1Y",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha0SmDGn65C9b_evbS-NPKMFjurF4Uw5oQYisLSf7vwooD-ttewiGF_m-4EAibwmOvows2ZJe6m6btbxdh76eklZlFyRQY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZzy_yGFcuucD3s5iz5yI4c-EU-oNMgBHFpGa-ToOMbGMfPd2zZsENLBMdRN6RINBYULXxHH5XwXvva5ggY8tXBtsTdUsw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaeI99BEoZARvzz-5H5P9ELYWveBUcgEyN9VcOA09qghvoU0GfpNeH69CT_5CZorWrTJUjsWPlqv_qs-IT5zi5jsCZ3nx0"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "zodimi",
@@ -6667,15 +6699,16 @@
         "ja"
       ],
       "verifiedLocale": "ja",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/TDQAFwp0mM-NUylo_KuC2NO87ns8HHGmwEIuRBW_bRfRG60tTHg5-SpqbbGuHZgd7VQf2TUMfYZANhUPJ6Me",
-        "https://play-lh.googleusercontent.com/7rTkTd5eNJdrR7xpjgroVSdofri01NPPxcdlwjJqcGrguwjDNt0fmwY2EcCjaAKjoR9JYKgeWY43HxFeg70XZg",
-        "https://play-lh.googleusercontent.com/8WB9eWj0fselNoTpPrAYw-Ji2gJz94itbmfkq_EI8vMJdDmYbcFy_9TWd1i90un_ECInK2t79d3gYVO2i_gbN0E",
-        "https://play-lh.googleusercontent.com/N7Ic-yEDjKOdASXD2h9p6Zmj5y-aMsokJecmfDStLo0gU6534nUW7b2lcfV9367qknzlM0GhMvuTk6rgaG7f",
-        "https://play-lh.googleusercontent.com/IOtu457eot-KBMhs_ThB1Rx29L9mRzyRVpujzjbytYKdCegxg77xp1iWhznGMPpTj8APIRMAqio5FHIts22kxQ"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbR68NOps2Jv5gHOgb6OgU66ChIirtDhdNr7s-LqMdcayUK8BKzjLfdY4G-P1DIGTc043Yqy92KO2WPn1iv0SlaChr_ceQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbf6rK31kc1kPUYVuuITFVn-V5KO6XBZ8zbKHutdPERgtvw6tew1ne-v_HCamoBdUJ20pSmBxkRKO8G-dZMMOx6otzspg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaB7xmflNvsDS_JU3FbF4KxzN8uqbNhh4rfdNRFPtYW45LoAaGRVgFih-hsIbfViMLtX5zlcPYDRep2tbOIlfGxjHN1Jw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbrkD6yCgEEMlZnQK85NAv2mej5jbUINg1ONnc5-EN-nipseOjoaVim2ToAtwpS8H2oq0WQCskxfbbC4G7kLlMywHKWjg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZspVzEtZEGszccKfVzea7qMeEz8uQsPmm5T7XzBHGQ1U7uVt8vvEvWNBtxA30rpYIMA47HQtW3G9JQJ4K2SmPXgByb9go"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "zodimi",
@@ -6683,15 +6716,16 @@
         "fil"
       ],
       "verifiedLocale": "fil",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/OutyHrBoWpuDmRngp7tYsUJrJKsDEAAsPvLE8e2rTZzBX_3Z0F6Yl4WoSup__hswisr3_2o69LriM7PW4Ofarq8",
-        "https://play-lh.googleusercontent.com/YaABVB1_OFecQBSR_kVaihLkcGt-kbqRbqFoTaSuf4aimoCyBMCbjCOlZoZDPMWclUIvjK1XYrBEASO4RiNKyQ",
-        "https://play-lh.googleusercontent.com/dNRtwn0RfDUGhaURYVVDdLYDWVd1HYJ-KZBlBYlNdYgj39fynnX9pv6Jc9hXZ3lmD_5NZmkBJj9qsnihSTiUDQ",
-        "https://play-lh.googleusercontent.com/5wqiVCfBlZw0PC_231IP8VRswel0aQQ1ozXei3jackK1RYF9zBeU6HzsbuvnMuxYlMGRnhuo_wG4i8q-WwYu5g",
-        "https://play-lh.googleusercontent.com/lAe6B-XK3rzGgFqS3EOtaHHUEW0Ba1sEw_qSkTDRjm8AdScnfqtUkLx6P7q0IcVo48_77qlGahMlVybR4Magpg"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYgWaXooDkq6I5LSdGzqYtmtxo6L_R7HAh7FfG35htN_Z8cLWVgxTj22hfNLxW-zEB3TCHS4FJKR_9tO38cFJUcAA9WzDY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ66KiZ4F0DLbPtdU675k0yJIPrGw20rPvjINDCrXmabYea7Fjf0GFuywB4YQQEdljJIM7MFTrt9SacMQ76qFk8v4SGXg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaX3ZPnq4Dvh_Jk2cs3FLodwiwkMaGHifYoNEk10c6NDeHtYpwLXPUPFaj2B6sQYqIt5jhEnsb7U4hVPp_nNZjQQc3geBJc",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYuED-horryxgCLrUNQuo2Lzpa1018Pj4HnnTZLTwsEzH3RC6OR5dgEQ2rYEyujNaqQIC4AJLdalB3eG9hGxEHeU_pPiraP",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbuvMCWqWJTwjfi4PBhCfLP7H38RbR9eGsbKyDWjjeZEJYl8iul8aAt3qCgw1gvE9PuHWvWuG9jsA6VeDJFmDrlZAOpYHM"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "zodimi",
@@ -6699,15 +6733,16 @@
         "ru"
       ],
       "verifiedLocale": "ru",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/27qa9gagSyc099oYDgTO8_znRvY92k6_Hvy66YnntMJP643OzZN8BglvJpuNTfNna8nGVR0pc1xqY0u-86qWXw",
-        "https://play-lh.googleusercontent.com/OutyHrBoWpuDmRngp7tYsUJrJKsDEAAsPvLE8e2rTZzBX_3Z0F6Yl4WoSup__hswisr3_2o69LriM7PW4Ofarq8",
-        "https://play-lh.googleusercontent.com/GWq6dGzjULNGcJwYwoOcYTqHxKj1eBsDm-ZvW6jHrr13WjPUL9KmaljNgjlOiu4yu0yTsRJRfwM-PQqLINZ_",
-        "https://play-lh.googleusercontent.com/y-SNlAxh1YPonmpO58Syn0qPMvMX5gLsA1TZbmU8X7ElX9KwoINlW42c5on5uWGrSlSiE45Vk6Z57SLz9cLp0-k",
-        "https://play-lh.googleusercontent.com/zCZAWE7zhGSswmxNc1zKgc6pihmSFnBVREuHMvYT7wSgOrgSTHPDZU9BJonZfMX8ntmdJ1quq3XAA8oETGJdow"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY-MT9FJTZvG5wn1I4s4H94_EQYlExsIRh9SFkMHYKKiXdRYbAJWCHO7m-K2kaRV29oXbjrq2zosRxtkQl13Wz9YHfUMEU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYeLFNGFx5zmO-DyQ4NIPEpqgNis_apoDLzZgzzs24TQBcHr5NYASrAmGW4VyApWctphYcP92RPzG1j_CBsuzxg87l1o07r",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZDOCYaz6D5BjxzHaa2XKR2XotB8mxdYc9Mk7EoxpVbrLZhNLKjjvIcWf374LsgpdZ4MNJz8wge-KuA09qD-5SzbIPL5Q",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphafrAJAsmWiZIVrQb9pjtaibamH1bdZugMcdxJ7Quzvoh2OEslewnUtjF8pAIq87dejSRkIhiJhOF6JVSflzJ4NzF65cTRM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZKGGZbV1P5tV-5bQUY2aZtXZhfrj19uo-eOlNu2JZXfr6TQaaN_sSi1OT6Xf2wyRUsjw0LW8PSzP1wE3XQRaZYd3qTPKE"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "zodimi",
@@ -6715,15 +6750,16 @@
         "zh"
       ],
       "verifiedLocale": "zh",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/afFeqLf_MLShL80W56q6K5PH4Q0JGqNjIeJlco63N79T0PjjlKdy3E-Bz7uc3FXSamnuQamzI2KWuIIgZQ9m6Q",
-        "https://play-lh.googleusercontent.com/2tVXQSzAFJrd-0Nv-CfGXPgOBJkCIYfHgnD-zzi-Tr3f0O6Jd45QXp_L74XIf7vncZ16qg75T8IgWgVZzfVCjuQ",
-        "https://play-lh.googleusercontent.com/pW79-X5eJ9qsqZE6Ev5cZ37cjk2sJTkNXhebGQGrwu9nfIe5UQBuRp1zNj_AzCzP4pBFi43cPi52TMX9twAi",
-        "https://play-lh.googleusercontent.com/Bz6btIljSY1ATZD_qj-qJlAAGni--RCxtDe7SBdjt-5FlDkFHdPmCT9vLrF7mPyDEsknwYs3knXak7fidMQv",
-        "https://play-lh.googleusercontent.com/VIBQ8Vuck3MINcCee-x9G8FCtIDOabXsvDJid-KaA75wyFApeeFg3rl6xt0ZnkYZJz8mL0OYGbSnKLE_v8JmrfQ"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbzRvqvLC1zbSS2wFw9PvQuCKuy0glDZ0kqpxc1XYWedqY_1CCslpKFVcjzOTu3LRV29LUEjtnRQt2xWih9sYT_SdeCrng",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbv3XkFs8N_0gT-SrSQVxmq12Agd1OydT26VIsWuSd4lZLIIaV2vqe6da1H_vsXu4JjDG06s4XSctgpb5RaxGiN74r16Go",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaAGnSWaAtzE-fmsTOsLggT-rAnIz02MW_ePecYYo4k42J8zmSE8Vs8nreGONo86qDP4WH7rd4cD2YtXbsdgYIIzgAOlGhn",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYY7hL6AZ-pdBH-4yu6heYkSkShvnUrhxZa9orRW--E5z-zr4bI4itbcRXFoYHtEsopenBWkcBsPJDeIIMCLZFow49nSs8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaFjYWwyCTydu7Mwhqr9Q7JYWqSVDAy6apY-o8uWoHo9gV0biiY9O4uzkQ8ZYpkOyxzjVLaVPbkhzLEhOFsxKhLXbs2tHCf"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "halopip",
@@ -6737,15 +6773,16 @@
         "pt"
       ],
       "verifiedLocale": "en",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/RkMc1I7fo1_IAHlv04Z2t0Kk4mmHsZkvEBfHFR7bD5dP-0hR2rpJViHc71XgGi9HV3ApWAyY14rEkQhoxjaO",
-        "https://play-lh.googleusercontent.com/EQvIQ8-HyUv-GOJFvDt-ySNRv7pjTKU5a3OTYJsrKBmXuClJgZPnIn2SPo_-4qvfmMt58ofolyYDQr26dVbd",
-        "https://play-lh.googleusercontent.com/8LII_ipxTGbZ559Y1kexD-JNkhjNNoDTERPhhO5bYG2aQgihqvwik6HGneqdH9Lr8dsmAjjbe0oxpNN5od_qutk",
-        "https://play-lh.googleusercontent.com/zM2fBW3bW8EoWtldRJM2pmnV1fbpTPNa9EzgG7DPzpyLpvFQfVopBNJl7g8PD-lbgLLmyroPPhI-nUeyeFI3Tw",
-        "https://play-lh.googleusercontent.com/NvOEPsF8_ejrrB58g2a3j3w2nV-IOX7O80KZWybq0w7iGNV_ysnYlEMTZF-hBnfVFQn35Jee2hyM13RAGDR2xNw"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYHJ0xeYyY5H4qJfvUq2YT8ASwj6Zf2A9n7wllQtlpkHClnSdJrfD7gFZzWos3mS-G55O18bQxe8aZRK_UqaRiaOulsdOs",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZHv3FHq0AkfgMc2oOCIikl7df9APUIcovsasUbwMgnSTvBzh4sd-Ol5MxsYsXIDtJieX7EnW0WNeVXJ40nxhmIDk-eBC0",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZSkDDVNOtHUS2jmOzepgwLrP_eGQS_RrFWOF4up87HpOGkA_sz-d7U8gP2jA75U8h3YhV3ONJQqGRmiREi-P0e_XUkknR_",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb58InoLrGswgMuHRw22Ol4vlNZ13YFxm2USmJn8RYMUuXpVIAwt94XCP6wG457-AiaY-zWSnvCgZd6Ea08lLSCO_zz3HA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ2ksbXqhEP7UXA1R50cDanWuMFy2k8_5pUrJ8BOSKdRM5cEwrX0lk0yX7rWg97y7NXPfiex-d1T4JdPiA4IumeuLvvUXk"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play. Example diary text is user-entered sample content, not the UI locale. Other storefronts with identical source images use this verified English gallery as labelled fallback."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "halopip",
@@ -6753,15 +6790,16 @@
         "ko"
       ],
       "verifiedLocale": "ko",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/zM2fBW3bW8EoWtldRJM2pmnV1fbpTPNa9EzgG7DPzpyLpvFQfVopBNJl7g8PD-lbgLLmyroPPhI-nUeyeFI3Tw",
-        "https://play-lh.googleusercontent.com/9ACvuzF5qFolR4fMpKGq64xZqi4hPGQADtONu28wgZOm2SWSFYr44Nl4jN0Pz4_BDpGxB2N8awJ3Q8vWXh5WHA",
-        "https://play-lh.googleusercontent.com/CxnxCGwqAu-rYZbJ4oGvI63fISYpkRR2sev3_AqzdiCb-awkigCSaRQsTArSptx-VV4mQB5J1sJSx6aCy0JgwA",
-        "https://play-lh.googleusercontent.com/5ppbw37oJrc7M76QbNwpdombF521MyaML2QlQ9IjJoPht3h-U8IsKl7CtJcK_JideP6UU9qpCiW7eMXGSbBrrw",
-        "https://play-lh.googleusercontent.com/DRHztuLS4ymkzb93wrOs-egiLIdHQJcxwekabh5185uPKrR5uU5wcK6USa5ewGf2HkKoICwh7h2KQ_rmEQHh3A"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY38-JT-tEuvYc_eILIclseNtcjeItY8d5VDGnqp8LXkRkTNFQ-cY_5V8b5L7E_iAtMcn19g9pUxo1FuaoRZNrlPbXaeX8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphatzUciw2_o587CYTT_UHfT3863zaJHUFfTTE-3nORkDmOYLM4v6gwhf6fZZrp__7tveD84eMmso8NepXwfRRdgZgOhiuY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaHIbUWqBoBgMRA3zpHz1wcUr9fHDniKwgAPzhgS9bKQOPgwuUZFYWEr-RPvvkmF5njKmbhkkmmUmB2wVotq9nDXQiV2Fk",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaxjq4SLyffoPqVKZuozAfVHOzls_XbWg9FNJ8weG7Bsaft8tW-91iJeT0wwQi_-A8WwrT2ZApv6aG37a4FEdzNFAtfa_HX",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY8Kq84FSaB_1e-sNNPUP__l56yS_QfhWeaWI68ss020fYrVnKLLyDfqYH_2vJloBKW1PrZ6dABc8ddYUDZRdtj4REuNYI"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play. Example diary text is user-entered sample content, not the UI locale."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "halopip",
@@ -6769,15 +6807,16 @@
         "ru"
       ],
       "verifiedLocale": "ru",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/8u-xjImrRyuL8MEHewbO961StI6nR4iTj6JcboGx6WQicrcA70Py8BlSY734rKODZJqkNO37OUIHpyyJ_agA0g",
-        "https://play-lh.googleusercontent.com/EOcFbjaxAb-U2Ba4lF-Jfbfk6dUtzDL3OSAPwQ-zq5xUxBn_68_4VJ0g3rgnDrKb-oBqOO_O2n3c_EMUYQaUvtY",
-        "https://play-lh.googleusercontent.com/M4x3WvGfqi-01txEnMOSnm445KMsybyoJQFmZIoW4VRhehlbalIKOKZqq_rTe1sl4r05HjcevX2ZJQYbxHOU",
-        "https://play-lh.googleusercontent.com/jz9HaQIQVZoYPRU8oV_-ld_bi5rWtf-FRraPezBlc0ZmNfD9d66UklCqlSyixKQlb1KHbURWYOClVsaSA4Hgbw",
-        "https://play-lh.googleusercontent.com/XM1QAobW6EOkoukN00JrTKrhoYkMnEoXneZyekGyzHeoNBeVwmMFhujJFGVCbHV006HZIw4Y4YylIx_10ohL"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZDR8uB8-dhP3W5njnD8bunpDzrnzfm2J22ab52giCgR7bCiav14kRqm9Jo-fiUnt1Wjc23FJF6UafxbmK7zEyq-M3EjLCu",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaHiFRVf2U-lCZSwKyGjjKpYJm_Vpa_amPWj5AphQvYVbN1cxZXjTAZyBDg10JcgeMAMft3VN5Kpgu8E37Df3ytBMaNZDY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaHhcXibKH6rHfKvn3UUnFqS2jFv4ffr2NKTII8oPGKiS7zZXPMFe19XRW0tFFVDOEgGCrb5C3LFrKs5UVr4XNdQt1_-x59",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZvdgGdvFhAi5rzof5HO30rBNKSUs38tCA00CPBI1WOYipn69LOhBWwGhwNsAcl0__mzzlShIYa_VEZuIsuGnwG5xw9GCof",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaScSnoimeqS6zlGicNdLhHMeOtCwYs9mWF7YoydlFmfC8SXJei8W9ZPwAX3t_cixLNlQdde3pJ09O7F-7tm-2sKH5Bgzc"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play. Example diary text is user-entered sample content, not the UI locale."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "halopip",
@@ -6785,15 +6824,16 @@
         "ja"
       ],
       "verifiedLocale": "ja",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/NF_-2OZuOHxeVpGwf6aI-NAwznPy5w09iAA16dIMQppNdMCYbg6lM-LrDEqRo0LuFbOhYcR-BTvWiZPBI9R5",
-        "https://play-lh.googleusercontent.com/nkmm6ihjn-7VUwhZwyoXOEIso64FJP5G0rcO3DRUvXqg1qCieYbsJbgqvIT0mjgKSG1imN3oVyGMsw_X_Fes",
-        "https://play-lh.googleusercontent.com/cEIAu6qYPuzoh8_x2hOPQdm8r9BFYdURjezBn0-3-bYbPoY8CIkEj0fJsB3WZwce2982Y3Gcps1O56WfeQOckA",
-        "https://play-lh.googleusercontent.com/I5BRGXJlB1eqhVHRV7K0Ba377Ho4rI06OldY94LH9nNR0UG8paD-N2R6V2Mb-HR9lRPY1fYVXAeSQTWNN_NC0w",
-        "https://play-lh.googleusercontent.com/4MMsTsftUvhFgaeYqYmhTB4Efhk47Jd8GKbxhRmZsIAURm35egtwhg9WytKxVJ8HtczQ9876R2Wxo8b0Xjg-"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYkHN6tUF8_f5F6wzTy1_Mtfg5ICJCtdqA7YjrcXbq2oNTxjqRcfET06LpopsSiYu-y4FIYPn2s1ykvfyWXgUm_iR9oVSU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbNuo_dI8rG_r3XBcKjbzE0oupYLRhYQC4vEg3-2UMpVlbX2Jb2Z96HaSFTbNUAMasJoCSFwjlgDj3lnP57NeO0V5riATo",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZAglNav9lmu-mTIRPphJJA77Cqb3OvYCPuTrLBIcXGDtgXYXpWC358OvgRWJo-K4p6cTJR2ShpuXZ7AbRMOKBkkBvdHrX4",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphac1DPn1LJ04Y03Z5SHWowwDicnVdGYydT3sXh86-KngDCZlmaCpxEMVeTqzJoiEi2nWz-ALFfTMyFnXQNxH7MkmnAlt94",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ7ryn26SEKRD6hmcG-zlKgGdCmQZ43vMH02g3UB7b1tPWu1gRm0-xHcFAUenWYW8eQfJITS21NIUfuNw-kdEWbmtAh_g"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play. Example diary text is user-entered sample content, not the UI locale."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "halopip",
@@ -6801,15 +6841,16 @@
         "fil"
       ],
       "verifiedLocale": "fil",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/U-DUVa3y1-zhHlTL1VESRUFry0oa-oabZIcFB0Hf0gG45RhRnVTOcV-0vvXd69JG50SvrIefY3x9xa708RtAe-4",
-        "https://play-lh.googleusercontent.com/bJwL5IeN8KaEeBfI4gCkt_U0Vg55vYAL_mqHYfPIqxbHsKQbYauUJ1wU1KAJAWi3pj_HWt4bHEgaxS8WLbSkMyg",
-        "https://play-lh.googleusercontent.com/6CVnFbQ5-RYrvANLXghSQyyZoB0m642HYd9JK9d6mUXhODEsV215U7xNclNcHbxafT-dLTPRb6MIjqX3-pnc",
-        "https://play-lh.googleusercontent.com/2tU5CEwIpm95hJULZLn-0WAFyWGmsbHvroBoXF05Hxq0EyWAc2EdOqpUcOF-iQ3Sz3xjEwHb1f2YKRNSI8pXpR8",
-        "https://play-lh.googleusercontent.com/YCVzoiIiwL81Fz6kiYcqMfP3EgTfBsjpyIBK2x-yrqeljBuy4u2MibIZQaPosBK7j1zfWpA3EVMy-qtjZxjOWg"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphabURuptHfX7TCoQiUjEJTFGVIrtrCPYdEmlILCnX-um0T7OeaAcJjuewWHDkE69p89Vy5xU0TBSKXEBM89Q_gGyqp5Xw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaQGy0-OGnzcwk7tktG2xujjO4IuTbbG669CGtFj9khqnnlTCyRovW1URys8t4S56sUsJuZHZJl0UT1SuTQ4-clHd1lfbDL",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphavwsMO-71JiIotm79sRUHFeG6-vngU1Y8lZbwmca2UrVrRdd9bDu4wxYLiaKxhbc9iMKjiE7IAnQ3UyPYuVFfRmvrh2fOn",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYSRZSeeQsu_KtTLd4M_ozqXPMlTWTmxxol4ydYfu42vG0vAmT-Yhi55CXZEbg7P9johcnCPHSk-aF3Jjb3IH_nY3yr9IgS",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYEq6NYrasYS3YDS8_viBLjqQWNrebNd9vBv7fbNXr0CzM_xWlzc-81p1aiS-p9oJlM24kaYdHb7XQ67jRJeSzW2b5VylA"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play. Example diary text is user-entered sample content, not the UI locale."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     },
     {
       "slug": "halopip",
@@ -6817,15 +6858,16 @@
         "zh"
       ],
       "verifiedLocale": "zh",
-      "method": "official-storefront+OCR+visual-review",
+      "method": "official-public-storefront+actual-image-http+visual-review",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/8u-xjImrRyuL8MEHewbO961StI6nR4iTj6JcboGx6WQicrcA70Py8BlSY734rKODZJqkNO37OUIHpyyJ_agA0g",
-        "https://play-lh.googleusercontent.com/T1CTaONNgU8pzGRdjAlNHZj44NrmChAUO81N2IylFek7aDECJcYV0MmC0Kt2omrIwJeOayPepAjz8p45hbGzyXQ",
-        "https://play-lh.googleusercontent.com/-itG7C4JtxXz2cbWfgADYKDQF7nqlBhjoWj0zuni9hLFvaZyB9yhiBfj2CupzdWzl_pVfxkHSqCQNS2xgxN_yA",
-        "https://play-lh.googleusercontent.com/jsHhkwmcQkXpm8Fv4n3OzQMFvpEtLlOZ0GMV87oMRpFD040UCkgp3t9ND1csvN3KcuYJR3ePsjwwBkSsd2n6Rg",
-        "https://play-lh.googleusercontent.com/6TEhoibF1OQmVNX_g_V3UEVlAoU8el4In840NnI1K6JZHCEu10gaAmSu6IlID0FVT49aGjPPbWL8MykFcTz-Qw"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb6b8ojE-bL0uTmPPUGoXAOw-HbRbHpLGeZgRIUIIEA5WGMhz9ftYH8avLqhM5V8SbSNLQPBXzgeLiX8DMObg_FQImE_g",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZm3KH4ZtFfuJ6NuYRquQPyf0wm_1CqJdOIFKx0vcsmdMgOmhfcxGP83RVEQHur_yp1G9XQaDBuEw3oalnUmJR8ZzB8CWkY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb3F3AHzg-7uEq-0Ou9KWBWTtPzTQ_V-0lR-pn1PPh3hVIagURplqb_yRuU6cHwK33Dv-ZbAegtKuJowL3c0d_BrTistg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbybm5l2y8unM9LzwIKmrtXhEJQyXlXUTl1xqpTqctZ31H0g0tGXRpg9DfckfpVoYi2el7VqG4XgDPXLrazZKRvjC6K-L4",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha6Z9GhnpdLdsVftY0-o0Qzny38djyYQbPrV0yHHxCE7tczBVKx6vBWrJVFCP2WP2e0yr3A_UUNT4qCP4PYJb51-3WbxSM"
       ],
-      "reason": "Official storefront and OCR confirmed the gallery UI or marketing copy in this language. Language-neutral system-overlay artwork is retained as supplied by Google Play. Example diary text is user-entered sample content, not the UI locale."
+      "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
+      "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
     }
   ]
 }

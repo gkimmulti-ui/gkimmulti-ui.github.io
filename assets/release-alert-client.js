@@ -87,7 +87,7 @@ function render(){
  cards.forEach(card=>{
   const app=card.dataset.app,btn=card.querySelector('button'),key=app+':android',selected=v.apps.includes(key);
   card.querySelectorAll('a.release-download').forEach(a=>a.remove());
-  const appReleases=releases.filter(x=>x.app===app);
+  const appReleases=card.dataset.publicPending==='true'?releases.filter(x=>x.app===app&&x.platform!=='android'):releases.filter(x=>x.app===app);
   for(const r of appReleases){
    const href=urlFor(r.store_url,r.platform,app);
    const link=document.createElement('a');link.className='release-download';link.href=href;link.textContent=t[r.platform==='android'?7:8];link.rel='noopener';card.append(link);

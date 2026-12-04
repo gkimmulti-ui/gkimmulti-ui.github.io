@@ -12,4 +12,4 @@ for(const p of pages){const bytes=fs.readFileSync(p.path),s=bytes.toString();con
  else for(const cat of int.intents)for(const [slug,label] of Object.entries(cat.links)){assert(s.includes('<a class="text-link" href="'+loc+'apps/'+slug+'/">'+esc(label[p.lang])+'</a>'),p.path+" direct intent link");}
  }
 }
-assert.equal(pages.length,12*(34+1));assert.equal(locations.length,new Set(locations).size);console.log("PASS: 420 page hashes, canonicals, unique snippets, H1s, language links + sitemap; 30 direct intent links.");
+assert.equal(pages.length,12*(apps.length+1));assert.equal(locations.length,new Set(locations).size);console.log("PASS: 504 page hashes, canonicals, unique snippets, H1s, language links + sitemap; 44 direct intent links.");

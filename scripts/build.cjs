@@ -63,7 +63,7 @@ const shallow=(()=>{try{return execFileSync('git',['rev-parse','--is-shallow-rep
 const pages=[];
 function alternateLinks(lang,app){return [...languages,'x-default'].map(code=>`<link rel="alternate" hreflang="${code==='x-default'?code:hreflang[code]}" href="${abs(app?appPath(app,code==='x-default'?'ko':code):homePath(code==='x-default'?'ko':code))}" />`).join('\n  ');}
 function languageLinks(lang,app){return languages.map(code=>`<a href="${app?appPath(app,code):homePath(code)}" lang="${htmlLang[code]}" hreflang="${hreflang[code]}"${code===lang?' aria-current="page"':''}>${languageNames[code]}</a>`).join('');}
-const categories={bracketbud:'SportsApplication',dottomint:'DesignApplication',roomnobi:'DesignApplication',phrasepip:'EducationalApplication',morsepip:'EducationalApplication',hushmio:'LifestyleApplication',pocketsanta:'LifestyleApplication',lumascape:'LifestyleApplication',ttirang:'LifestyleApplication',levelday:'LifestyleApplication',littleheroes:'GameApplication',nightmarket:'GameApplication',pocketdino:'LifestyleApplication',pocketjesus:'LifestyleApplication',rateshift:'FinanceApplication',savecity:'FinanceApplication',howlong:'UtilitiesApplication',starstock:'GameApplication',deepdig:'GameApplication',quizaura:'EntertainmentApplication',snapclean:'UtilitiesApplication',lumiday:'LifestyleApplication',maeum:'FinanceApplication',snaplog:'MultimediaApplication',lightwall:'LifestyleApplication',holyground:'LifestyleApplication',chaengkim:'LifestyleApplication',slimjoy:'MultimediaApplication',lightled:'UtilitiesApplication',lotto:'UtilitiesApplication',kingdom:'GameApplication','16mode':'LifestyleApplication'};
+const categories={meowbini:'LifestyleApplication',robipip:'ProductivityApplication',drakumi:'GameApplication',sylvomi:'LifestyleApplication',whalopip:'LifestyleApplication',zodimi:'GameApplication',halopip:'LifestyleApplication',bracketbud:'SportsApplication',dottomint:'DesignApplication',roomnobi:'DesignApplication',phrasepip:'EducationalApplication',morsepip:'EducationalApplication',hushmio:'LifestyleApplication',pocketsanta:'LifestyleApplication',lumascape:'LifestyleApplication',ttirang:'LifestyleApplication',levelday:'LifestyleApplication',littleheroes:'GameApplication',nightmarket:'GameApplication',pocketdino:'LifestyleApplication',pocketjesus:'LifestyleApplication',rateshift:'FinanceApplication',savecity:'FinanceApplication',howlong:'UtilitiesApplication',starstock:'GameApplication',deepdig:'GameApplication',quizaura:'EntertainmentApplication',snapclean:'UtilitiesApplication',lumiday:'LifestyleApplication',maeum:'FinanceApplication',snaplog:'MultimediaApplication',lightwall:'LifestyleApplication',holyground:'LifestyleApplication',chaengkim:'LifestyleApplication',slimjoy:'MultimediaApplication',lightled:'UtilitiesApplication',lotto:'UtilitiesApplication',kingdom:'GameApplication','16mode':'LifestyleApplication'};
 function schema(lang,app,title,description,url){
  const publisher={'@type':'Organization','@id':site+'/#publisher',name:'Kenneth App',alternateName:'케네스앱',url:site+'/',logo:site+'/images/kenneth-logo.png',email:'gkimmulti@gmail.com'};
  const website={'@type':'WebSite','@id':site+'/#website',url:site+'/',name:'Kenneth App',alternateName:'케네스앱',publisher:{'@id':publisher['@id']},inLanguage:languages.map(l=>htmlLang[l])};
@@ -91,6 +91,17 @@ function intentNavigation(lang){
   return '<li><a class="text-link" href="'+appPath(app,lang)+'">'+escape(copy[lang])+'</a></li>';
  }).join('')+'</ul></div>').join('');
  return '<section class="related-apps" aria-labelledby="intent-title"><h2 id="intent-title">'+escape(searchIntents.head[lang])+'</h2><p>'+escape(searchIntents.intro[lang])+'</p><div class="related-grid">'+groups+'</div></section>';
+}
+
+// Static announcement built from the latest independently verified public releases.
+function releaseAnnouncement(lang){
+ const history=require('../data/upcoming-release-history.json');
+ const date=history.map(x=>x.releasedOn).sort().at(-1);
+ const newest=history.filter(x=>x.releasedOn===date).map(x=>apps.find(a=>a.slug===x.slug)).filter(Boolean);
+ if(!date||!newest.length)return '';
+ const heading={ko:'신규 출시 앱',en:'New Google Play releases',ja:'新しい Google Play リリース',zh:'Google Play 新上线',ru:'Новые приложения Google Play',fil:'Bagong labas sa Google Play',hi:'Google Play पर नए ऐप',es:'Novedades en Google Play',pt:'Novos apps no Google Play',fr:'Nouveautés Google Play',de:'Neu bei Google Play',id:'Rilis baru Google Play'}[lang];
+ const historyLabel={ko:'출시 기록',en:'Release history',ja:'リリース履歴',zh:'发布记录',ru:'История выпусков',fil:'Kasaysayan ng paglulunsad',hi:'रिलीज़ इतिहास',es:'Historial de lanzamientos',pt:'Histórico de lançamentos',fr:'Historique des sorties',de:'Veröffentlichungen',id:'Riwayat rilis'}[lang];
+ return `<aside class="release-announcement" id="latest-releases" aria-label="${escape(heading)}"><div class="release-announcement-heading"><strong>${escape(heading)}</strong><time datetime="${date}">${date}</time><a href="/upcoming/#released">${escape(historyLabel)} ↗</a></div><div class="release-announcement-apps">${newest.map(a=>`<a href="${appPath(a,lang)}"><img src="/${a.icon}" alt="" width="26" height="26" loading="lazy">${escape(local(a.name,lang))}</a>`).join('')}</div></aside>`;
 }
 
 function verifiedPublicStores(app){
@@ -125,6 +136,13 @@ function installLinks(app,lang){
 
 function legalLinks(app,lang){
  const links={
+  meowbini:['meowbini-legal.html','meowbini-legal.html'],
+  robipip:['robipip-legal.html','robipip-legal.html'],
+  drakumi:['drakumi-legal.html','drakumi-legal.html'],
+  sylvomi:['sylvomi-legal.html','sylvomi-legal.html'],
+  whalopip:['whalopip-legal.html','whalopip-legal.html'],
+  zodimi:['zodimi-legal.html','zodimi-legal.html'],
+  halopip:['halopip-legal.html','halopip-legal.html'],
   bracketbud:['bracketbud-legal.html','bracketbud-legal.html'],
   lightled:['lightled-privacy.html','lightled-terms.html'],
   snapclean:['snapclean.html','snapclean-terms.html'],
@@ -138,7 +156,9 @@ function legalLinks(app,lang){
    if(file==='lightled-terms.html'&&['hi','es','pt','fr','de','id'].includes(lang))language=lang;
    if(file.startsWith('lightled-')&&language==='fil')language='tl';
    if(file==='snapclean.html')language+='-top';
-   return '<a href="/'+file+'#'+language+'">'+escape(labels[i])+'</a>';
+   if(['meowbini','robipip','drakumi','sylvomi','whalopip','halopip'].includes(app.slug)){if(language==='fil')language='tl';language+=i===0?'-privacy':'-terms';}
+   const anchor=app.slug==='zodimi'?'':'#'+language;
+   return '<a href="/'+file+anchor+'">'+escape(labels[i])+'</a>';
  }).join(' · ')+'</p>';
 }
 function detailContent(app,lang){
@@ -169,6 +189,7 @@ function render(lang,app){
  }else{
   html=html.replace('assets/home.js?v=20261125-admin','assets/home.js?v='+crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/home.js'))).digest('hex').slice(0,16));
   html=html.replace('{{CARDS}}',apps.map(a=>card(a,lang)).join('\n')).replace('{{FILTERS}}',filters(lang));
+  html=html.replace('{{NEW_RELEASE_ANNOUNCEMENT}}',releaseAnnouncement(lang));
   const intentHtml=intentNavigation(lang);
   html=html.replace(/^ +\{\{SEARCH_INTENT_LINKS\}\}\n/m,intentHtml?'      '+intentHtml+'\n':'');
   const availableHero=heroEntries(lang);
@@ -197,7 +218,7 @@ function render(lang,app){
  html=html.replace(/<[^>]+data-i18n-label="([^"]+)"[^>]*>/g,(tag,key)=>tag.replace(/aria-label="[^"]*"/,'aria-label="'+escape(t(key,lang))+'"'));
  html=html.replace('placeholder="앱 이름이나 기능 검색"','placeholder="'+escape(t('search.label',lang))+'"').replace(/(<span id="result-count"[^>]*>)[^<]*/,(_m,start)=>start+apps.length+' '+escape(t('results',lang)));
  html=html.replace(`<option value="${lang}">`,`<option value="${lang}" selected>`);
- return {html:rootAssets(html).replace(/[ \t]+$/gm,''),pathname,url,lang,app};
+ return {html:rootAssets(html).replace(/[ \t]+$/gm,'').replace(/\n+$/,'\n'),pathname,url,lang,app};
 }
 function writePage(record){
  if(/\{\{[A-Z_]+\}\}/.test(record.html))throw Error('Unresolved template placeholder '+record.url);
@@ -242,6 +263,9 @@ for(const file of fs.readdirSync(root).filter(f=>f.endsWith('.html')&&!['index.h
  if(revision&&(!date||revision>date))date=revision;
  sitemapEntries.push(`  <url><loc>${site}/${escape(file)}</loc>${date?'<lastmod>'+date+'</lastmod>':''}</url>`);
 }
+// The release history has its own canonical public page.
+const releaseDate=require('../data/upcoming-release-history.json').map(x=>x.releasedOn).sort().at(-1);
+sitemapEntries.push(`<url><loc>${site}/upcoming/</loc>${releaseDate?'<lastmod>'+releaseDate+'</lastmod>':''}</url>`);
 fs.writeFileSync(path.join(root,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'+sitemapEntries.join('\n')+'\n</urlset>\n');
 const feedItems=apps.map(app=>{
  const page=pages.find(p=>p.app===app.slug&&p.lang==='ko');

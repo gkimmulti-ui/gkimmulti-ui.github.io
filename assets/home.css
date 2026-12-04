@@ -151,3 +151,11 @@
 @media(max-width:600px){.detail-store-cta{gap:8px;margin-bottom:18px}.detail-store-link{flex:1 1 115px;min-inline-size:0;padding-inline:10px}}
 
 .gallery-language-message{margin:0;padding:12px 14px;color:var(--muted,#5d6470);font-size:13px;line-height:1.55;overflow-wrap:anywhere}.gallery-wrap[data-screenshot-locale="unavailable"] .screenshot-track{display:none}
+
+/* Latest public release announcement; no alert subscription or external requests. */
+.release-announcement{margin:0 0 22px;padding:16px 18px;border:1px solid #d6e2d9;border-radius:16px;background:#f2f8f3;color:#244b3e}
+.release-announcement-heading,.release-announcement-apps{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px}
+.release-announcement-heading{margin-bottom:12px}.release-announcement-heading time{font-size:.83rem;color:#54685e}.release-announcement-heading>a{margin-left:auto;font-size:.86rem;color:#244b3e;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.release-announcement-apps>a{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:5px 11px;border:1px solid #d6e2d9;border-radius:999px;background:#fff;font-size:.87rem;font-weight:600;color:#244b3e;max-width:100%;overflow-wrap:anywhere}
+.release-announcement-apps>a:hover,.release-announcement-apps>a:focus-visible{border-color:#244b3e;outline-offset:2px}.release-announcement-apps img{border-radius:7px;flex:none}
+@media(max-width:480px){.release-announcement{padding:12px}.release-announcement-heading{gap:6px 10px}.release-announcement-heading>a{margin-left:0}.release-announcement-apps{gap:6px}.release-announcement-apps>a{font-size:.81rem;min-height:40px;padding:4px 8px}}

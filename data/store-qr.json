@@ -1,5 +1,47 @@
 [
   {
+    "app": "meowbini",
+    "store": "play",
+    "url": "https://play.google.com/store/apps/details?id=com.kennethapp.meowbini",
+    "image": "assets/store-qr/meowbini-play.png"
+  },
+  {
+    "app": "robipip",
+    "store": "play",
+    "url": "https://play.google.com/store/apps/details?id=com.kennethapp.robipip",
+    "image": "assets/store-qr/robipip-play.png"
+  },
+  {
+    "app": "drakumi",
+    "store": "play",
+    "url": "https://play.google.com/store/apps/details?id=com.kennethapp.drakumi",
+    "image": "assets/store-qr/drakumi-play.png"
+  },
+  {
+    "app": "sylvomi",
+    "store": "play",
+    "url": "https://play.google.com/store/apps/details?id=com.kennethapp.sylvomi",
+    "image": "assets/store-qr/sylvomi-play.png"
+  },
+  {
+    "app": "whalopip",
+    "store": "play",
+    "url": "https://play.google.com/store/apps/details?id=com.kennethapp.whalopip",
+    "image": "assets/store-qr/whalopip-play.png"
+  },
+  {
+    "app": "zodimi",
+    "store": "play",
+    "url": "https://play.google.com/store/apps/details?id=com.kennethapp.zodimi",
+    "image": "assets/store-qr/zodimi-play.png"
+  },
+  {
+    "app": "halopip",
+    "store": "play",
+    "url": "https://play.google.com/store/apps/details?id=com.kennethapp.halopip",
+    "image": "assets/store-qr/halopip-play.png"
+  },
+  {
     "app": "bracketbud",
     "store": "play",
     "url": "https://play.google.com/store/apps/details?id=com.kennethapp.bracketbud",

@@ -139,6 +139,34 @@
     "bracketbud": [
       "Bracket Bud | 토너먼트 대진표 만들기·경기 결과 기록",
       "2~32팀 토너먼트 대진표를 만들고 시드·부전승을 배치하세요. 점수·승자 기록, PNG 공유, JSON 백업 지원."
+    ],
+    "meowbini": [
+      "Meowbini | 고양이 친구·화면 산책",
+      "다섯 고양이 친구를 만나 장난감으로 함께 놀고 애정을 쌓아 앨범과 일기를 남겨요. 원하는 때 화면 위 동행 기능을 켤 수 있어요."
+    ],
+    "robipip": [
+      "Robipip | 로봇 친구·집중 타이머",
+      "로봇 친구와 할 일을 정리하고 집중 시간과 휴식을 관리하세요. 화면 위 동행과 날짜별 일기 기능을 함께 이용할 수 있어요."
+    ],
+    "drakumi": [
+      "Drakumi | 드래곤 키우기·성장 친구",
+      "알에서 어린 용과 성체로 성장하는 다섯 드래곤 친구를 돌보고 속성 훈련과 성장 배지를 즐겨 보세요. 동행 기능과 일기도 있어요."
+    ],
+    "sylvomi": [
+      "Sylvomi | 숲 꾸미기·동물 관찰",
+      "나만의 숲을 꾸미고 날씨와 소품을 조합하며 동물 친구들의 행동을 관찰하세요. 발견한 순간과 일기를 기기에 기록할 수 있어요."
+    ],
+    "whalopip": [
+      "Whalopip | 수족관 꾸미기·바다 친구",
+      "다섯 바다 친구와 수족관을 꾸미고 여러 배치를 저장하세요. 수족관 엽서를 미리 보고 이미지로 내보내거나 일기를 남겨요."
+    ],
+    "zodimi": [
+      "Zodimi | 별자리 연결·밤하늘 꾸미기",
+      "열두 별자리의 점을 이어 그림을 완성하고 창작 별 이야기를 모아 보세요. 밤 테마와 소품으로 나만의 밤하늘을 꾸밀 수 있어요."
+    ],
+    "halopip": [
+      "Halopip | 천사 친구·감정 감사 일기",
+      "천사 친구와 하루의 기분과 감사한 일을 기록하고 날짜와 기분으로 일기를 찾아보세요. 직접 암호화 백업을 만들 수 있어요."
     ]
   },
   "en": {
@@ -281,6 +309,34 @@
     "bracketbud": [
       "Bracket Bud | Tournament Bracket Maker & Score Tracker",
       "Create 2–32-team single-elimination brackets, seed teams, assign byes, track scores and winners, export PNG and save JSON backups."
+    ],
+    "meowbini": [
+      "Meowbini | Cat companion & screen walks",
+      "Meet five cat companions, play with toys, build affection and keep an album and diary. Turn on screen companionship when you want it."
+    ],
+    "robipip": [
+      "Robipip | Robot companion & focus timer",
+      "Organize tasks with a robot friend and manage focus sessions and breaks. Use optional screen companionship and a dated diary."
+    ],
+    "drakumi": [
+      "Drakumi | Dragon raising & training",
+      "Care for five dragons as they grow from eggs to young and adult companions, enjoy elemental training and growth badges, and keep a diary."
+    ],
+    "sylvomi": [
+      "Sylvomi | Forest decorating & animal journal",
+      "Decorate your forest, combine weather and props, and observe animal companions. Record discoveries and diary entries on your device."
+    ],
+    "whalopip": [
+      "Whalopip | Aquarium decorating & sea companions",
+      "Decorate an aquarium with five sea companions, save layouts, preview and export aquarium postcards, and keep a diary."
+    ],
+    "zodimi": [
+      "Zodimi | Constellation tracing & night sky",
+      "Connect the dots of twelve constellations, collect original star stories and decorate your night sky with themes and props."
+    ],
+    "halopip": [
+      "Halopip | Angel companions & gratitude journal",
+      "Record moods and gratitude with angel companions, find journal entries by date or mood, and create encrypted manual backups."
     ]
   }
 }

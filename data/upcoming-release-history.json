@@ -1,5 +1,40 @@
 [
   {
+    "slug": "halopip",
+    "releasedOn": "2026-12-04",
+    "dateLabel": "공개 확인일"
+  },
+  {
+    "slug": "zodimi",
+    "releasedOn": "2026-12-04",
+    "dateLabel": "공개 확인일"
+  },
+  {
+    "slug": "whalopip",
+    "releasedOn": "2026-12-04",
+    "dateLabel": "공개 확인일"
+  },
+  {
+    "slug": "sylvomi",
+    "releasedOn": "2026-12-04",
+    "dateLabel": "공개 확인일"
+  },
+  {
+    "slug": "drakumi",
+    "releasedOn": "2026-12-04",
+    "dateLabel": "공개 확인일"
+  },
+  {
+    "slug": "robipip",
+    "releasedOn": "2026-12-04",
+    "dateLabel": "공개 확인일"
+  },
+  {
+    "slug": "meowbini",
+    "releasedOn": "2026-12-04",
+    "dateLabel": "공개 확인일"
+  },
+  {
     "slug": "bracketbud",
     "releasedOn": "2026-12-03"
   },

@@ -2,6 +2,132 @@
   "schemaVersion": 1,
   "apps": [
     {
+      "slug": "meowbini",
+      "name": "먀오비니",
+      "nameEn": "Meowbini",
+      "androidPackageId": "com.kennethapp.meowbini",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.meowbini"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/meowbini/"
+    },
+    {
+      "slug": "robipip",
+      "name": "로비핍",
+      "nameEn": "Robipip",
+      "androidPackageId": "com.kennethapp.robipip",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.robipip"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/robipip/"
+    },
+    {
+      "slug": "drakumi",
+      "name": "드라쿠미",
+      "nameEn": "Drakumi",
+      "androidPackageId": "com.kennethapp.drakumi",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.drakumi"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/drakumi/"
+    },
+    {
+      "slug": "sylvomi",
+      "name": "Sylvomi",
+      "nameEn": "Sylvomi",
+      "androidPackageId": "com.kennethapp.sylvomi",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.sylvomi"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/sylvomi/"
+    },
+    {
+      "slug": "whalopip",
+      "name": "Whalopip",
+      "nameEn": "Whalopip",
+      "androidPackageId": "com.kennethapp.whalopip",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.whalopip"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/whalopip/"
+    },
+    {
+      "slug": "zodimi",
+      "name": "Zodimi",
+      "nameEn": "Zodimi",
+      "androidPackageId": "com.kennethapp.zodimi",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.zodimi"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/zodimi/"
+    },
+    {
+      "slug": "halopip",
+      "name": "Halopip",
+      "nameEn": "Halopip",
+      "androidPackageId": "com.kennethapp.halopip",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.halopip"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/halopip/"
+    },
+    {
       "slug": "bracketbud",
       "name": "Bracket Bud: 토너먼트 대진표",
       "nameEn": "Bracket Bud: Tournament",

@@ -27,14 +27,14 @@ function render(index, preserveHome=false){
     const app=rows.find(row=>row[0]===card.dataset.app);
     if(!app)return;
     card.querySelector('p').textContent=app[index+2];
-    card.querySelector('.coming-badge').textContent=copy[5];
+    card.querySelector('.coming-badge').textContent=card.dataset.publicPending==='true'?['공개 확인 중','Public availability pending','公開確認中','正在确认公开状态','Проверяется доступность','Kinukumpirma ang availability'][index]:copy[5];
     card.querySelector('button').textContent=copy[6];
   });
   const archive=releaseCopy[index];
   ['released-title','released-intro','history-jump'].forEach((id,i)=>{document.getElementById(id).textContent=archive[i];});
   document.querySelectorAll('.release-record').forEach(card=>{
     card.querySelector('.release-badge').textContent=archive[0];
-    card.querySelector('.release-date-label').textContent=archive[3];
+    card.querySelector('.release-date-label').textContent=card.dataset.dateBasis==='verified'?['공개 확인일','First public verification','公開確認日','公开确认日期','Дата проверки доступности','Petsa ng pagkumpirma'][index]:archive[3];
     const detail=card.querySelector('.release-detail');
     const home=preserveHome&&originalHomeLocale?(originalHomeLocale==='ko'?'/':'/'+originalHomeLocale+'/'):copy[8];
     detail.href=home+'apps/'+card.dataset.releasedApp+'/';

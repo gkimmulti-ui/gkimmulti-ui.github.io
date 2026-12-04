@@ -107,6 +107,42 @@
           "en": "Translate and practice Morse code"
         }
       }
+    },
+    {
+      "label": {
+        "ko": "화면 친구와 작은 취미",
+        "en": "Screen companions & little hobbies"
+      },
+      "links": {
+        "meowbini": {
+          "ko": "고양이 친구·화면 위 산책",
+          "en": "Cat companions and screen walks"
+        },
+        "robipip": {
+          "ko": "로봇 집중 타이머·할 일 관리",
+          "en": "Robot focus timer and tasks"
+        },
+        "drakumi": {
+          "ko": "드래곤 키우기·속성 훈련",
+          "en": "Raise and train dragons"
+        },
+        "sylvomi": {
+          "ko": "숲 꾸미기·동물 관찰 기록",
+          "en": "Decorate a forest and observe animals"
+        },
+        "whalopip": {
+          "ko": "수족관 꾸미기·바다 엽서",
+          "en": "Aquarium layouts and sea postcards"
+        },
+        "zodimi": {
+          "ko": "별자리 연결·밤하늘 꾸미기",
+          "en": "Trace constellations and decorate the night sky"
+        },
+        "halopip": {
+          "ko": "감정 기록·감사 일기",
+          "en": "Mood and gratitude journal"
+        }
+      }
     }
   ],
   "rel": {
@@ -184,6 +220,41 @@
       "lumiday",
       "chaengkim",
       "howlong"
+    ],
+    "meowbini": [
+      "drakumi",
+      "sylvomi",
+      "halopip"
+    ],
+    "robipip": [
+      "levelday",
+      "hushmio",
+      "meowbini"
+    ],
+    "drakumi": [
+      "meowbini",
+      "pocketdino",
+      "littleheroes"
+    ],
+    "sylvomi": [
+      "whalopip",
+      "meowbini",
+      "roomnobi"
+    ],
+    "whalopip": [
+      "sylvomi",
+      "roomnobi",
+      "snaplog"
+    ],
+    "zodimi": [
+      "ttirang",
+      "lumascape",
+      "whalopip"
+    ],
+    "halopip": [
+      "lumiday",
+      "meowbini",
+      "pocketjesus"
     ]
   }
 }

@@ -1,0 +1,272 @@
+[
+  {
+    "locale": "ko",
+    "screen": "1-home",
+    "source": "screenshots/ko/1-home.png",
+    "output": "promo/ko/1-home.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "ko",
+    "screen": "2-journey",
+    "source": "screenshots/ko/2-journey.png",
+    "output": "promo/ko/2-journey.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "ko",
+    "screen": "3-stories",
+    "source": "screenshots/ko/3-stories.png",
+    "output": "promo/ko/3-stories.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "ko",
+    "screen": "4-medals",
+    "source": "screenshots/ko/4-medals.png",
+    "output": "promo/ko/4-medals.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "ko",
+    "screen": "5-records",
+    "source": "screenshots/ko/5-records.png",
+    "output": "promo/ko/5-records.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "en",
+    "screen": "1-home",
+    "source": "screenshots/en/1-home.png",
+    "output": "promo/en/1-home.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "en",
+    "screen": "2-journey",
+    "source": "screenshots/en/2-journey.png",
+    "output": "promo/en/2-journey.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "en",
+    "screen": "3-stories",
+    "source": "screenshots/en/3-stories.png",
+    "output": "promo/en/3-stories.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "en",
+    "screen": "4-medals",
+    "source": "screenshots/en/4-medals.png",
+    "output": "promo/en/4-medals.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "en",
+    "screen": "5-records",
+    "source": "screenshots/en/5-records.png",
+    "output": "promo/en/5-records.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "ja",
+    "screen": "1-home",
+    "source": "screenshots/ja/1-home.png",
+    "output": "promo/ja/1-home.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "ja",
+    "screen": "2-journey",
+    "source": "screenshots/ja/2-journey.png",
+    "output": "promo/ja/2-journey.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "ja",
+    "screen": "3-stories",
+    "source": "screenshots/ja/3-stories.png",
+    "output": "promo/ja/3-stories.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "ja",
+    "screen": "4-medals",
+    "source": "screenshots/ja/4-medals.png",
+    "output": "promo/ja/4-medals.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "ja",
+    "screen": "5-records",
+    "source": "screenshots/ja/5-records.png",
+    "output": "promo/ja/5-records.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "zh",
+    "screen": "1-home",
+    "source": "screenshots/zh/1-home.png",
+    "output": "promo/zh/1-home.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "zh",
+    "screen": "2-journey",
+    "source": "screenshots/zh/2-journey.png",
+    "output": "promo/zh/2-journey.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "zh",
+    "screen": "3-stories",
+    "source": "screenshots/zh/3-stories.png",
+    "output": "promo/zh/3-stories.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "zh",
+    "screen": "4-medals",
+    "source": "screenshots/zh/4-medals.png",
+    "output": "promo/zh/4-medals.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "zh",
+    "screen": "5-records",
+    "source": "screenshots/zh/5-records.png",
+    "output": "promo/zh/5-records.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "ru",
+    "screen": "1-home",
+    "source": "screenshots/ru/1-home.png",
+    "output": "promo/ru/1-home.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "ru",
+    "screen": "2-journey",
+    "source": "screenshots/ru/2-journey.png",
+    "output": "promo/ru/2-journey.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "ru",
+    "screen": "3-stories",
+    "source": "screenshots/ru/3-stories.png",
+    "output": "promo/ru/3-stories.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "ru",
+    "screen": "4-medals",
+    "source": "screenshots/ru/4-medals.png",
+    "output": "promo/ru/4-medals.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "ru",
+    "screen": "5-records",
+    "source": "screenshots/ru/5-records.png",
+    "output": "promo/ru/5-records.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "tl",
+    "screen": "1-home",
+    "source": "screenshots/tl/1-home.png",
+    "output": "promo/tl/1-home.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "tl",
+    "screen": "2-journey",
+    "source": "screenshots/tl/2-journey.png",
+    "output": "promo/tl/2-journey.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "tl",
+    "screen": "3-stories",
+    "source": "screenshots/tl/3-stories.png",
+    "output": "promo/tl/3-stories.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "tl",
+    "screen": "4-medals",
+    "source": "screenshots/tl/4-medals.png",
+    "output": "promo/tl/4-medals.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  },
+  {
+    "locale": "tl",
+    "screen": "5-records",
+    "source": "screenshots/tl/5-records.png",
+    "output": "promo/tl/5-records.png",
+    "width": 1080,
+    "height": 1920,
+    "method": "HTML phone frame around actual device screenshot; no data changes"
+  }
+]

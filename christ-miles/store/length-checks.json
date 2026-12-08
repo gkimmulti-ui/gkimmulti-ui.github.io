@@ -1,0 +1,128 @@
+[
+  {
+    "language": "ko",
+    "market": "KR",
+    "field": "title",
+    "count": 21,
+    "limit": 30
+  },
+  {
+    "language": "ko",
+    "market": "KR",
+    "field": "short",
+    "count": 39,
+    "limit": 80
+  },
+  {
+    "language": "ko",
+    "market": "KR",
+    "field": "full",
+    "count": 645,
+    "limit": 4000
+  },
+  {
+    "language": "en",
+    "market": "US",
+    "field": "title",
+    "count": 29,
+    "limit": 30
+  },
+  {
+    "language": "en",
+    "market": "US",
+    "field": "short",
+    "count": 74,
+    "limit": 80
+  },
+  {
+    "language": "en",
+    "market": "US",
+    "field": "full",
+    "count": 1235,
+    "limit": 4000
+  },
+  {
+    "language": "ja",
+    "market": "JP",
+    "field": "title",
+    "count": 20,
+    "limit": 30
+  },
+  {
+    "language": "ja",
+    "market": "JP",
+    "field": "short",
+    "count": 32,
+    "limit": 80
+  },
+  {
+    "language": "ja",
+    "market": "JP",
+    "field": "full",
+    "count": 554,
+    "limit": 4000
+  },
+  {
+    "language": "zh",
+    "market": "SG",
+    "field": "title",
+    "count": 18,
+    "limit": 30
+  },
+  {
+    "language": "zh",
+    "market": "SG",
+    "field": "short",
+    "count": 31,
+    "limit": 80
+  },
+  {
+    "language": "zh",
+    "market": "SG",
+    "field": "full",
+    "count": 438,
+    "limit": 4000
+  },
+  {
+    "language": "ru",
+    "market": "KZ",
+    "field": "title",
+    "count": 28,
+    "limit": 30
+  },
+  {
+    "language": "ru",
+    "market": "KZ",
+    "field": "short",
+    "count": 66,
+    "limit": 80
+  },
+  {
+    "language": "ru",
+    "market": "KZ",
+    "field": "full",
+    "count": 1192,
+    "limit": 4000
+  },
+  {
+    "language": "tl",
+    "market": "PH",
+    "field": "title",
+    "count": 29,
+    "limit": 30
+  },
+  {
+    "language": "tl",
+    "market": "PH",
+    "field": "short",
+    "count": 78,
+    "limit": 80
+  },
+  {
+    "language": "tl",
+    "market": "PH",
+    "field": "full",
+    "count": 1348,
+    "limit": 4000
+  }
+]

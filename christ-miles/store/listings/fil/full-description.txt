@@ -1,0 +1,14 @@
+Ang Christ Miles ay isang Android app para sa virtual na paglalakbay na nag-uugnay sa araw-araw na paglakad at mga kuwento ng buhay ni Jesus. Maglakad sa sarili mong bilis at maglaan ng tahimik na sandali.
+
+• Kapag pinayagan mo ang activity recognition, ginagamit ang step sensor ng telepono para itala ang mga hakbang.
+• Ang tinatayang distansiya batay sa haba ng hakbang ay umuusad sa virtual na ruta nang 1:1. Ang 30 km ay layunin sa pagninilay, hindi sinukat na sinaunang ruta.
+• Basahin ang sampung kuwentong may sangguniang talata, mula Betania at Jerusalem hanggang Emaus at pag-akyat sa langit.
+• Pakinggan ang orihinal na pagninilay sa Korean o English gamit ang text-to-speech ng telepono.
+• Mangolekta ng medalya, tingnan ang tala bawat araw at isulat ang panalangin para sa araw na ito.
+• Maaaring gumamit ng live wallpaper at baguhin ang laki, puwesto, pagpapakita at mensahe ng karakter.
+
+Kailangan ang angkop na sensor at pahintulot; maaaring may pagkaantala o hindi mabilang na hakbang. Papalitan ng live wallpaper ang kasalukuyang background. Test ads ang gamit ng development version at naka-off ang tunay na pagbili. May mga setting at kuwentong Korean o English pa rin. Hindi ito kagamitang medikal, eksaktong panukat o pagsusukat ng pananampalataya.
+
+Kenneth App
+gkimmulti@gmail.com
+https://gkimmulti-ui.github.io/christ-miles/

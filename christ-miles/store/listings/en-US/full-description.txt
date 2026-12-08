@@ -1,0 +1,14 @@
+Bring a moment of reflection to your daily walk. Christ Miles is an Android virtual pilgrimage app connecting recorded steps with stories from the life of Jesus.
+
+• Choose to allow activity recognition and record steps using your device’s step sensor.
+• Estimated distance, calculated from stride length, advances the virtual journey at a 1:1 ratio. The 30 km route is a reflection goal, not a measured ancient route.
+• Explore ten referenced stories, from Bethany and Jerusalem to Emmaus and the ascension.
+• Listen to original Korean or English reflections using your device’s text-to-speech engine.
+• Collect walking milestones, review daily records and write today’s prayer journal.
+• Choose a live wallpaper companion and adjust the character’s size, position, visibility and encouragement bubbles.
+
+A compatible sensor and permission are required for tracking; delays and missed steps are possible. Applying the live wallpaper replaces your background. This development version uses test ads and disables real purchases. Some settings and stories remain in Korean or English. This is not a medical device, precision distance meter or measure of faith.
+
+Kenneth App
+gkimmulti@gmail.com
+https://gkimmulti-ui.github.io/christ-miles/

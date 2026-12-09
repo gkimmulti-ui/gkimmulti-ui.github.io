@@ -1,0 +1,19 @@
+name = "kenneth-app-chat"
+main = "worker.mjs"
+compatibility_date = "2026-12-09"
+workers_dev = true
+preview_urls = false
+[ai]
+binding = "AI"
+[observability]
+enabled = false
+[[d1_databases]]
+binding = "BUDGET"
+database_name = "kenneth-chat-budget"
+database_id = "d6550623-7777-459d-bff4-fff2fc7cd779"
+[[ratelimits]]
+name = "RATE"
+namespace_id = "202612091"
+[ratelimits.simple]
+limit = 6
+period = 60

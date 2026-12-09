@@ -243,6 +243,7 @@ const exportApps=apps.map(app=>{
  return {slug:app.slug,name:local(app.name,'ko'),nameEn:local(app.name,'en'),androidPackageId:googlePlay.id,appStoreId:appStore.id,stores:{googlePlay:{status:googlePlay.status,url:googlePlay.url},appStore:{status:appStore.status,url:appStore.url}},detailUrl:abs(appPath(app,'ko'))};
 });
 fs.writeFileSync(path.join(root,'data/public-app-catalog.json'),JSON.stringify({schemaVersion:1,apps:exportApps},null,2)+'\n');
+require('./build-chat-catalog.cjs');
 fs.writeFileSync(oldManifestPath,JSON.stringify(pages,null,2)+'\n');
 // Only content changes advance lastmod; a no-op rebuild leaves dates intact.
 const sitemapEntries=pages.map(page=>{
@@ -274,4 +275,3 @@ const feedItems=apps.map(app=>{
 }).join('\n');
 fs.writeFileSync(path.join(root,'feed.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>케네스앱 · Kenneth App</title><link>${site}/</link><description>${escape(t('meta.desc','ko'))}</description><language>ko</language><atom:link href="${site}/feed.xml" rel="self" type="application/rss+xml"/>${feedItems}</channel></rss>\n`);
 console.log(`Built ${pages.length} indexable pages (${languages.length} languages × ${apps.length} apps + homepages), sitemap and RSS.`);
-

@@ -27,3 +27,4 @@ for(const [slug,status,name,...descs] of upcomingRows){
 const recent=JSON.parse(fs.readFileSync(path.join(root,'data/upcoming-release-history.json'),'utf8')).filter(r=>publicRows.has(r.slug));
 fs.writeFileSync(path.join(root,'data/chat-catalog.json'),JSON.stringify({schema:1,apps,recent})+'\n');
 console.log('Chat catalog: '+apps.length+' entries; public statuses from the current official site only.');
+require('./build-chat-guides.cjs');

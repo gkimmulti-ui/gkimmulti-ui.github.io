@@ -18,6 +18,7 @@ export function language(q,hint='en'){
  if(/[\u3400-\u9fff]/u.test(q))return'zh';
  if(/\b(ako|anong|aling|mga|gusto|para sa|kailangan|magrekomenda|paparating|salamat|paano|hanap)\b/i.test(q))return'fil';
  if(/\b(what|which|recommend|want|need|download|app for|how|where|please)\b/i.test(q))return'en';
+ if(/^[\p{Script=Latin}\p{P}\p{N}\s]+$/u.test(q)&&q.trim().split(/\s+/).length>=2&&['ko','ja','zh','ru'].includes(hint))return'en';
  return LOCALES.includes(hint)?hint:'en';
 }
 export function privateText(q){return /[\w.+-]+@[\w.-]+\.[a-z]{2,}|(?:\+?\d[\s.-]?){9,}|https?:\/\/|password\s*[:=]|비밀번호\s*[:=]/iu.test(q)}

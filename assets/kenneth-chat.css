@@ -56,3 +56,22 @@
  #kenneth-chat .kc-heading p{font-size:10px}
 }
 @media(prefers-reduced-motion:reduce){#kenneth-chat *{scroll-behavior:auto}}
+/* Merged into existing chat stylesheet by the deployment, not loaded separately. */
+#kenneth-chat .kc-tools{gap:7px}
+#kenneth-chat .kc-idea-open{font-weight:750;color:#244b3e}
+#kenneth-chat .kc-purpose{padding:1px 0 5px}
+#kenneth-chat .kc-section-label{font-size:11px;font-weight:750;color:#456756;margin:8px 0 4px}
+#kenneth-chat .kc-steps{padding-left:20px;margin:4px 0 10px;font-size:12px;line-height:1.6}
+#kenneth-chat .kc-steps li{margin-bottom:5px}
+#kenneth-chat .kc-version{font-size:11px;padding:6px 8px;background:#f9fbf6;border-left:2px solid #a7c0a4;margin-top:7px}
+#kenneth-chat .kc-compare{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(165px,1fr);gap:7px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;margin-inline:-3px;padding:0 3px}
+#kenneth-chat .kc-compare .kc-card{min-width:0}
+#kenneth-chat .kc-idea h3{font-size:15px;margin-bottom:10px}
+#kenneth-chat .kc-idea-form{display:flex;flex-direction:column;gap:10px}
+#kenneth-chat .kc-field{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:650}
+#kenneth-chat .kc-field select,#kenneth-chat .kc-field textarea{width:100%;border:1px solid #a8bca8;background:white;border-radius:8px;padding:8px;color:#203d30;font:inherit;min-height:39px}
+#kenneth-chat .kc-field textarea{resize:vertical;font-weight:400;min-height:95px}
+#kenneth-chat .kc-consent{display:flex;align-items:flex-start;gap:8px;font-size:11px;line-height:1.5}
+#kenneth-chat .kc-consent input{min-width:18px;min-height:18px;margin-top:2px}
+#kenneth-chat .kc-idea-actions{display:flex;gap:8px;flex-wrap:wrap}
+#kenneth-chat .kc-idea-status{font-size:11px;color:#496652}

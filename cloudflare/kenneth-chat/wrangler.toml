@@ -17,3 +17,21 @@ namespace_id = "202612091"
 [ratelimits.simple]
 limit = 6
 period = 60
+[[ratelimits]]
+name = "QUESTION_RATE"
+namespace_id = "202612092"
+[ratelimits.simple]
+limit = 18
+period = 60
+[[ratelimits]]
+name = "EVENT_RATE"
+namespace_id = "202612093"
+[ratelimits.simple]
+limit = 30
+period = 60
+[[ratelimits]]
+name = "IDEA_RATE"
+namespace_id = "202612094"
+[ratelimits.simple]
+limit = 2
+period = 60

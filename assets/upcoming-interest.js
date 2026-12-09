@@ -192,7 +192,13 @@ const copy=[
 ];
 const cards=[...document.querySelectorAll('.coming-card[data-local-interest]')];
 const select=document.getElementById('language'),dialog=document.getElementById('interest-dialog');
-if(!cards.length||!select||!dialog)return;
+if(!select||!dialog)return;
+const requestedApp=new URLSearchParams(location.search).get('app');
+const catalog=[...document.querySelectorAll('#grid .coming-card[data-app]')];
+const focusedCard=catalog.find(card=>card.dataset.app===requestedApp)||null;
+const directApp=focusedCard?.dataset.app||null;
+const directDetail=directApp!==null&&Object.prototype.hasOwnProperty.call(appData,directApp);
+const allCopy=['전체 출시 예정 앱 보기','View all upcoming apps','リリース予定アプリ一覧','查看全部即将推出的应用','Все будущие приложения','Tingnan ang lahat ng paparating na app'];
 let currentApp=null,opener=null;
 const index=()=>Math.max(0,Math.min(copy.length-1,Number(select.value)||0));
 const t=()=>copy[index()];
@@ -239,13 +245,32 @@ for(const card of cards){
   elem('interest-close').focus();
  });
 }
+function listUrl(){const url=new URL(location.href);url.searchParams.delete('app');url.hash='';const lang=document.documentElement.lang;if(lang)url.searchParams.set('lang',lang);return url.href;}
+function focusDirect(){
+ if(!focusedCard)return;
+ const n=index(),name=directDetail?appData[directApp].titles[n]:focusedCard.querySelector('h2').textContent;
+ document.title=name+' | Kenneth App';
+ elem('title').textContent=name;
+ elem('intro').style.display='none';
+ elem('local-interest-note').style.display='none';
+ elem('released').style.display='none';
+ const jump=elem('history-jump');jump.href=listUrl();jump.textContent=allCopy[n];
+ catalog.forEach(card=>{if(card!==focusedCard)card.style.display='none';});
+ if(!directDetail)return;
+ elem('note').style.display='none';elem('grid').style.display='none';
+ currentApp=directApp;renderDialog();
+ dialog.setAttribute('open','');
+ Object.assign(dialog.style,{position:'static',inset:'auto',width:'100%',maxWidth:'760px',maxHeight:'none',margin:'0 auto 32px',overflow:'visible',boxShadow:'none'});
+ elem('interest-close').textContent=allCopy[n];
+}
 function closeDialog(){
+ if(directDetail){location.assign(listUrl());return;}
  if(typeof dialog.close==='function'&&dialog.open)dialog.close();
  else {dialog.removeAttribute('open');currentApp=null;opener?.focus();}
 }
 elem('interest-close').addEventListener('click',closeDialog);
 dialog.addEventListener('close',()=>{currentApp=null;opener?.focus()});
-dialog.addEventListener('click',event=>{if(event.target===dialog)closeDialog()});
-select.addEventListener('change',()=>{renderCards();if(currentApp)renderDialog()});
-renderCards();
+dialog.addEventListener('click',event=>{if(!directDetail&&event.target===dialog)closeDialog()});
+select.addEventListener('change',()=>{renderCards();if(directApp){const url=new URL(location.href);url.searchParams.set('lang',document.documentElement.lang);history.replaceState(null,'',url.href);focusDirect();}else if(currentApp)renderDialog()});
+renderCards();focusDirect();
 })();

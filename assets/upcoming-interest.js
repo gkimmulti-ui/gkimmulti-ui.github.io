@@ -193,7 +193,7 @@ const copy=[
 const cards=[...document.querySelectorAll('.coming-card[data-local-interest]')];
 const select=document.getElementById('language'),dialog=document.getElementById('interest-dialog');
 if(!select||!dialog)return;
-const requestedApp=new URLSearchParams(location.search).get('app');
+const requestedApp=document.documentElement.dataset.upcomingApp||new URLSearchParams(location.search).get('app');
 const catalog=[...document.querySelectorAll('#grid .coming-card[data-app]')];
 const focusedCard=catalog.find(card=>card.dataset.app===requestedApp)||null;
 const directApp=focusedCard?.dataset.app||null;
@@ -245,7 +245,7 @@ for(const card of cards){
   elem('interest-close').focus();
  });
 }
-function listUrl(){const url=new URL(location.href);url.searchParams.delete('app');url.hash='';const lang=document.documentElement.lang;if(lang)url.searchParams.set('lang',lang);return url.href;}
+function listUrl(){const url=new URL(location.href);url.pathname='/upcoming/';url.searchParams.delete('app');url.hash='';const lang=document.documentElement.lang;if(lang)url.searchParams.set('lang',lang);return url.href;}
 function focusDirect(){
  if(!focusedCard)return;
  const n=index(),name=directDetail?appData[directApp].titles[n]:focusedCard.querySelector('h2').textContent;

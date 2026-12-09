@@ -1,0 +1,18 @@
+{
+  "id": "/upcoming/",
+  "name": "Kenneth App – Release Alerts",
+  "short_name": "Kenneth App",
+  "start_url": "/upcoming/",
+  "scope": "/upcoming/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#244b3e",
+  "icons": [
+    {
+      "src": "/images/kenneth-logo.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -22,7 +22,10 @@ const info=()=>availability[document.documentElement.lang]||availability.en;
 const select=document.getElementById('language');
 const note=document.getElementById('note');
 const cards=[...document.querySelectorAll('.coming-card:not([data-local-interest])')];
-const apps=new Set(cards.map(card=>card.dataset.app));
+const modal=document.getElementById('interest-dialog');
+const modalApps=new Set(['bdayori','christ-miles']);
+const apps=new Set([...cards.map(card=>card.dataset.app),...modalApps]);
+const alertCopy={ko:['출시 알림 받기','선택한 플랫폼 정식 출시 시 브라우저 알림 1회. 동의 시 푸시 주소·암호화 키·취소 토큰 해시와 앱/플랫폼/언어를 저장하고 신청은 180일 유효합니다(만료 기록은 운영 정리 시 삭제). 이메일은 받지 않습니다. 언제든 취소할 수 있습니다. 공식 스토어 예약은 아닙니다.','iPhone 자체에서 받으려면 iOS 16.4 이상: Safari 공유 → 홈 화면에 추가 → 홈 화면에서 열기 → 알림 신청. 지원 브라우저에서는 다른 기기로 알림을 받을 수도 있습니다.','알림 개인정보 안내'],en:['Release notification','One browser notification after public release on the chosen platform. With consent, the push endpoint, encryption keys, cancellation token hash and app/platform/language are stored; registration is active for 180 days and expired records are removed during maintenance. No email is collected. Cancel anytime. Not official store pre-order.','To receive alerts on iPhone itself: iOS 16.4+; Safari Share → Add to Home Screen → open from Home Screen → request alerts. A supported browser on another device can also receive alerts.','Alert privacy notice'],ja:['リリース通知','選択したプラットフォームで正式公開後、ブラウザ通知を1回送信します。同意によりプッシュ先・暗号鍵・取消トークンのハッシュ・アプリ/プラットフォーム/言語を保存します。登録は180日有効で、期限切れは整理時に削除します。メール取得なし。いつでも取消可能。ストアの公式予約ではありません。','iPhoneで受信するにはiOS 16.4以上。Safariの共有 → ホーム画面に追加 → ホーム画面から開く → 通知を申し込む。他の対応ブラウザでも受信できます。','通知のプライバシー'], 'zh-CN':['发布通知','所选平台正式发布后发送一次浏览器通知。经同意，保存推送地址、加密密钥、取消令牌的哈希和应用/平台/语言，注册有效期180天，过期记录在维护时删除，不收集邮箱。随时取消。不是商店官方预约。','在iPhone接收需iOS 16.4以上：Safari分享 → 添加到主屏幕 → 从主屏幕打开 → 申请通知。也可在其他设备的受支持浏览器接收。','通知隐私说明'],ru:['Уведомление о выпуске','Одно уведомление браузера после публичного выпуска на выбранной платформе. С вашего согласия хранятся адрес push, ключи шифрования, хеш токена отмены и приложение/платформа/язык. Регистрация действует 180 дней, просроченные записи удаляются при обслуживании. Электронная почта не собирается. Отмена в любое время. Это не предзаказ магазина.','Для получения на iPhone нужны iOS 16.4+, Safari → Поделиться → На экран «Домой» → открыть с экрана «Домой» → запросить уведомления. Получать их можно и в другом поддерживаемом браузере.','Конфиденциальность уведомлений'],fil:['Abiso sa release','Isang notification sa browser pagkatapos ng public release sa piniling platform. Sa pahintulot mo, iniimbak ang push address, encryption keys, hash ng cancellation token, app/platform/wika; aktibo sa loob ng 180 araw at inaalis ang expired records sa maintenance; walang kinokolektang email. Kanselahin anumang oras. Hindi opisyal na store pre-order.','Para makatanggap sa iPhone: iOS 16.4+; Safari Share → Add to Home Screen → buksan mula sa Home Screen → humiling ng abiso. Maaari ring gumamit ng ibang suportadong browser.','Privacy ng abiso']};
 const stateKey='kenneth.release.alerts.v1';
 const pending=new Set();
 const serialize=fn=>navigator.locks?.request?navigator.locks.request('kenneth-release-alert-change',fn):fn();
@@ -31,7 +34,7 @@ let statusMessage=null;
 const read=()=>{
  try{
   const v=JSON.parse(localStorage.getItem(stateKey)||'null');
-  if(/^[A-Za-z0-9_-]{43}$/.test(v?.token||'')&&Array.isArray(v.apps))return {token:v.token,apps:[...new Set(v.apps.filter(s=>typeof s==='string'&&/^[a-z0-9]+:android$/.test(s)))]};
+  if(/^[A-Za-z0-9_-]{43}$/.test(v?.token||'')&&Array.isArray(v.apps))return {token:v.token,apps:[...new Set(v.apps.filter(s=>typeof s==='string'&&/^[a-z0-9-]+:(android|ios)$/.test(s)))]};
  }catch{}
  return {token:'',apps:[]};
 };
@@ -68,7 +71,7 @@ function urlFor(value,platform,app){
  try{
   const u=new URL(value);
   if(u.protocol!=='https:'||u.username||u.password||u.port||u.hash)return null;
-  if(platform==='android'&&u.hostname==='play.google.com'&&u.pathname==='/store/apps/details'&&u.searchParams.get('id')==='com.kennethapp.'+app&&u.searchParams.getAll('id').length===1)return 'https://play.google.com/store/apps/details?id='+u.searchParams.get('id');
+  if(platform==='android'&&u.hostname==='play.google.com'&&u.pathname==='/store/apps/details'&&u.searchParams.get('id')===(app==='christ-miles'?'com.kennethapp.christmiles':'com.kennethapp.'+app)&&u.searchParams.getAll('id').length===1)return 'https://play.google.com/store/apps/details?id='+u.searchParams.get('id');
   if(platform==='ios'&&u.hostname==='apps.apple.com'&&/^\/[a-z]{2}\/app\/(?:[a-zA-Z0-9_%.-]+\/)?id[0-9]+$/.test(u.pathname))return u.origin+u.pathname;
  }catch{}
  return null;
@@ -77,6 +80,20 @@ function release(r){
  if(!r||!apps.has(r.app)||!urlFor(r.store_url,r.platform,r.app))return;
  const i=releases.findIndex(x=>x.app===r.app&&x.platform===r.platform);
  if(i>=0)releases[i]=r;else releases.push(r);
+}
+function renderModal(t,i,v){
+ const app=modal?.dataset.alertApp;if(!modalApps.has(app))return;
+ const a=alertCopy[document.documentElement.lang]||alertCopy.en;
+ document.getElementById('interest-alert-heading').textContent=a[0];
+ document.getElementById('interest-alert-disclosure').textContent=a[1];
+ document.getElementById('interest-alert-ios-guide').textContent=a[2];
+ const privacy=document.getElementById('interest-alert-privacy');privacy.textContent=a[3];privacy.href='/upcoming/alert-privacy.html#'+encodeURIComponent(document.documentElement.lang);
+ const msg=document.getElementById('interest-alert-status');
+ msg.textContent=statusMessage?(statusMessage[0]==='info'?i:t)[statusMessage[1]]:configFailed?i[2]:availabilityKnown&&config?.enabled!==true?i[0]:availabilityKnown&&!supported()?t[3]:'';
+ for(const btn of modal.querySelectorAll('[data-alert-platform]')){const platform=btn.dataset.alertPlatform,key=app+':'+platform,selected=v.apps.includes(key),changing=pending.has(key),r=releases.find(x=>x.app===app&&x.platform===platform);
+ btn.disabled=changing||(!selected&&!r&&!enabled());btn.setAttribute('aria-busy',String(changing));btn.setAttribute('aria-pressed',String(selected));
+ const name=platform==='android'?'Android':'iPhone';btn.textContent=name+' · '+(selected?t[1]:r?t[platform==='android'?7:8]:t[0]);
+ }
 }
 function render(){
  const t=copy(),i=info(),v=current();
@@ -101,6 +118,7 @@ function render(){
   btn.setAttribute('aria-label',btn.textContent+' · '+card.querySelector('h2').textContent);
   btn.setAttribute('aria-describedby','note');
  });
+ renderModal(t,i,v);
 }
 function ensureToken(){
  const v=current();
@@ -125,8 +143,8 @@ async function browserPush(){
  }
  return pushSetup;
 }
-async function toggle(card){
- const app=card.dataset.app,platform='android',key=app+':'+platform;
+async function toggle(app,platform){
+ const key=app+':'+platform;
  const initial=current();
  if(pending.has(key)||(!initial.apps.includes(key)&&(!enabled()||releases.some(r=>r.app===app&&r.platform===platform))))return;
  pending.add(key);statusMessage=null;render();
@@ -156,7 +174,9 @@ async function toggle(card){
  }catch(e){statusMessage=e.message==='permission'?['info',1]:e.message==='storage'?['info',3]:['copy',4]}
  finally{pending.delete(key);render()}
 }
-for(const card of cards)card.querySelector('button').addEventListener('click',()=>toggle(card));
+for(const card of cards)card.querySelector('button').addEventListener('click',()=>toggle(card.dataset.app,'android'));
+for(const btn of modal?.querySelectorAll('[data-alert-platform]')||[]){btn.addEventListener('click',()=>{const app=modal.dataset.alertApp,platform=btn.dataset.alertPlatform;if(!modalApps.has(app))return;const r=releases.find(x=>x.app===app&&x.platform===platform);if(r&&!current().apps.includes(app+':'+platform)){const url=urlFor(r.store_url,platform,app);if(url)window.open(url,'_blank','noopener,noreferrer');return;}toggle(app,platform);});}
+window.addEventListener('kenneth-alert-render',()=>{statusMessage=null;render()});
 select?.addEventListener('change',render);
 window.addEventListener('storage',e=>{if(e.key===stateKey||e.key===null){memory=read();render()}});
 render();

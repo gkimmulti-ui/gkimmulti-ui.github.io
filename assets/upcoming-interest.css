@@ -30,3 +30,5 @@
 #interest-status{min-height:1.5em;font-weight:700;color:#244b3e}
 #interest-test{font-size:13px;color:#244b3e;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:480px){.interest-shell{padding:15px}.interest-app{gap:8px}.interest-app>img{width:50px;height:50px}.interest-top{gap:7px}.interest-platform-status{margin:12px 0}.interest-gallery{gap:7px}.interest-buttons{grid-template-columns:1fr}.interest-dialog{width:calc(100% - 20px);max-height:calc(100dvh - 20px);border-radius:17px}}
+
+.alert-choices{background:#eef3fc;border-color:#cbd9f2}.alert-choices button{background:#315ca0;border-color:#315ca0}.alert-choices button[aria-pressed="true"]{background:#dbe8fb;color:#22487c;border-color:#9db9e2}.alert-choices button:disabled{opacity:.55;cursor:not-allowed}#interest-alert-privacy{color:#315ca0;text-decoration:underline;font-size:13px}#interest-alert-status{min-height:1.4em;font-weight:700}

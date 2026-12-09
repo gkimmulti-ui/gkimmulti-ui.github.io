@@ -258,7 +258,7 @@ function saveSelection(next){
 }
 function renderCards(){
  const n=index(),words=t();
- elem('local-interest-note').textContent=words.note;
+ elem('local-interest-note').textContent=words.note + ' ' + ['별도 출시 알림은 앱 소개에서 신청할 수 있습니다.','You can also request a separate release alert inside the preview.','アプリ紹介から別途リリース通知を申し込めます。','在应用介绍中还可单独申请发布通知。','Отдельное уведомление о выпуске можно запросить в описании приложения.','Maaari ring humiling ng hiwalay na release alert sa preview.'][n];
  cards.forEach(card=>{
   const app=appData[card.dataset.app];if(!app)return;
   card.querySelector('.coming-badge').textContent=words.badge;
@@ -282,6 +282,7 @@ function renderButtons(){
 function renderDialog(){
  if(!currentApp||!appData[currentApp])return;
  const app=appData[currentApp],n=index(),words=t();
+ dialog.dataset.alertApp=currentApp;
  elem('interest-icon').src=app.icon;elem('interest-title').textContent=app.titles[n];
  elem('interest-short').textContent=app.shorts[n];
  elem('interest-android').textContent=words.android;elem('interest-ios').textContent=words.ios;
@@ -299,6 +300,7 @@ function renderDialog(){
  elem('interest-test').href=app.test;elem('interest-test').textContent=words.test;
  elem('interest-close').textContent=words.close;elem('interest-status').textContent='';
  renderButtons();
+ window.dispatchEvent(new Event('kenneth-alert-render'));
 }
 for(const card of cards){
  const button=card.querySelector('.interest-open');

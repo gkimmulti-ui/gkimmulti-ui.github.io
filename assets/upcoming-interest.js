@@ -1,4 +1,4 @@
-/* Upcoming app previews and browser-local interest. No account, notification, or API submission. */
+/* Upcoming app previews; consented release alerts are managed by release-alert-client.js. */
 (()=>{'use strict';
 const appData={
   "bdayori": {
@@ -120,16 +120,9 @@ const copy=[
     "preview": "Google Play 등록용 Android 화면 미리보기",
     "rendered": "Bdayori: 실제 앱 UI를 예시 데이터로 렌더링한 등록용 이미지입니다.",
     "fallback": "영어 화면이 제공됩니다.",
-    "interest": "홈페이지 관심 등록 (이 브라우저에만 저장)",
-    "disclaimer": "정식 Google Play 사전 등록 또는 App Store 사전 주문이 아닙니다. 선택은 이 브라우저에만 저장되고 개발자에게 전달되지 않으며 출시 알림은 발송되지 않습니다.",
-    "save": "관심 등록",
-    "remove": "등록 취소",
-    "saved": "이 브라우저에 저장했습니다.",
-    "removed": "이 브라우저에서 취소했습니다.",
-    "error": "브라우저에 저장할 수 없습니다. 저장 설정을 확인해 주세요.",
     "close": "닫기",
     "alt": "등록용 Android 화면",
-    "note": "Bdayori와 Christ Miles는 Android/iPhone별 홈페이지 관심 등록을 지원합니다. 공식 스토어 사전 등록 또는 출시 알림은 아닙니다."
+    "note": "Bdayori와 Christ Miles는 Android/iPhone 정식 출시 알림을 앱 소개에서 신청할 수 있습니다. 공식 스토어 사전 등록은 아닙니다."
   },
   {
     "badge": "Android closed testing",
@@ -140,16 +133,9 @@ const copy=[
     "preview": "Android Google Play listing screenshots",
     "rendered": "Bdayori: listing images rendered from the app UI with example data.",
     "fallback": "English screenshots are shown.",
-    "interest": "Website interest registration (this browser only)",
-    "disclaimer": "This is not Google Play pre-registration or an App Store pre-order. Your selection is saved only in this browser, is not sent to the developer, and does not send a release alert.",
-    "save": "Save interest",
-    "remove": "Remove interest",
-    "saved": "Saved in this browser.",
-    "removed": "Removed from this browser.",
-    "error": "Could not save in this browser. Check browser storage settings.",
     "close": "Close",
     "alt": "Android listing screenshot",
-    "note": "Website interest can be saved separately for Android/iPhone for Bdayori and Christ Miles. This is not official store registration or a release alert."
+    "note": "Request Android/iPhone release alerts for Bdayori and Christ Miles inside the app preview. This is not official store pre-registration."
   },
   {
     "badge": "Android クローズドテスト",
@@ -160,16 +146,9 @@ const copy=[
     "preview": "Google Play 掲載用 Android 画面",
     "rendered": "Bdayori：サンプルデータを使用して実際のアプリ UI をレンダリングした掲載画像です。",
     "fallback": "英語の画面を表示しています。",
-    "interest": "サイト内の関心登録（このブラウザのみ）",
-    "disclaimer": "Google Play の事前登録や App Store の予約注文ではありません。選択はこのブラウザだけに保存され、開発者には送信されず、公開通知も届きません。",
-    "save": "関心登録",
-    "remove": "登録解除",
-    "saved": "このブラウザに保存しました。",
-    "removed": "このブラウザから解除しました。",
-    "error": "保存できません。ブラウザの保存設定をご確認ください。",
     "close": "閉じる",
     "alt": "Android 掲載用画面",
-    "note": "Bdayori と Christ Miles は Android／iPhone 別にサイト内の関心を保存できます。公式ストア予約や公開通知ではありません。"
+    "note": "Bdayori と Christ Miles の Android/iPhone リリース通知はアプリ紹介から申し込めます。ストアの公式予約ではありません。"
   },
   {
     "badge": "Android 封闭测试",
@@ -180,16 +159,9 @@ const copy=[
     "preview": "Google Play 上架用 Android 界面预览",
     "rendered": "Bdayori：使用示例数据渲染的实际应用界面上架图片。",
     "fallback": "显示英文界面。",
-    "interest": "网站兴趣登记（仅限本浏览器）",
-    "disclaimer": "这不是 Google Play 官方预注册或 App Store 预订。选择仅保存在当前浏览器，不会发送给开发者，也不会收到发布提醒。",
-    "save": "登记兴趣",
-    "remove": "取消登记",
-    "saved": "已保存在本浏览器。",
-    "removed": "已从本浏览器取消。",
-    "error": "无法保存，请检查浏览器存储设置。",
     "close": "关闭",
     "alt": "Android 上架截图",
-    "note": "Bdayori 和 Christ Miles 可分别保存 Android/iPhone 网站兴趣登记。这不是官方商店预注册或发布提醒。"
+    "note": "可在应用介绍中申请 Bdayori 和 Christ Miles 的 Android/iPhone 发布通知。这不是商店官方预约。"
   },
   {
     "badge": "Закрытое тестирование Android",
@@ -200,16 +172,9 @@ const copy=[
     "preview": "Снимки Android для Google Play",
     "rendered": "Bdayori: изображения интерфейса приложения с демонстрационными данными.",
     "fallback": "Показаны снимки на английском языке.",
-    "interest": "Отметка интереса на сайте (только в этом браузере)",
-    "disclaimer": "Это не предрегистрация Google Play и не предзаказ App Store. Выбор хранится только в этом браузере, не передаётся разработчику и не отправляет уведомления о выпуске.",
-    "save": "Сохранить интерес",
-    "remove": "Отменить отметку",
-    "saved": "Сохранено в этом браузере.",
-    "removed": "Удалено из этого браузера.",
-    "error": "Не удалось сохранить. Проверьте настройки хранилища браузера.",
     "close": "Закрыть",
     "alt": "Снимок интерфейса Android",
-    "note": "Для Bdayori и Christ Miles можно отдельно отметить интерес к Android и iPhone. Это не официальная предрегистрация и не уведомление о выпуске."
+    "note": "В описании Bdayori и Christ Miles можно подписаться на уведомления о выпуске Android/iPhone. Это не официальный предзаказ магазина."
   },
   {
     "badge": "Android closed testing",
@@ -220,45 +185,21 @@ const copy=[
     "preview": "Mga Android screenshot para sa Google Play listing",
     "rendered": "Bdayori: mga larawan ng tunay na UI ng app na ni-render gamit ang sample data.",
     "fallback": "Mga English screenshot ang ipinapakita.",
-    "interest": "Interes sa website (sa browser na ito lamang)",
-    "disclaimer": "Hindi ito opisyal na Google Play pre-registration o App Store pre-order. Sa browser na ito lamang ise-save ang pinili, hindi ito ipapadala sa developer, at walang release notification.",
-    "save": "I-save ang interes",
-    "remove": "Alisin ang interes",
-    "saved": "Nai-save sa browser na ito.",
-    "removed": "Naalis sa browser na ito.",
-    "error": "Hindi ma-save. Tingnan ang storage settings ng browser.",
     "close": "Isara",
     "alt": "Android listing screenshot",
-    "note": "Maaaring i-save ang interes sa Bdayori at Christ Miles nang hiwalay para sa Android/iPhone. Hindi ito opisyal na preregistration o release alert."
+    "note": "Humiling ng Android/iPhone release alert para sa Bdayori at Christ Miles sa app preview. Hindi ito opisyal na store reservation."
   }
 ];
 const cards=[...document.querySelectorAll('.coming-card[data-local-interest]')];
 const select=document.getElementById('language'),dialog=document.getElementById('interest-dialog');
 if(!cards.length||!select||!dialog)return;
-const key='kenneth.upcoming.interest.v1';
-const valid=new Set(Object.keys(appData).flatMap(app=>['android','ios'].map(p=>app+':'+p)));
 let currentApp=null,opener=null;
 const index=()=>Math.max(0,Math.min(copy.length-1,Number(select.value)||0));
 const t=()=>copy[index()];
 const elem=id=>document.getElementById(id);
-function selected(){
- try{
-  const raw=JSON.parse(localStorage.getItem(key)||'[]');
-  return new Set(Array.isArray(raw)?raw.filter(x=>valid.has(x)):[]);
- }catch{return new Set()}
-}
-function saveSelection(next){
- try{
-  const values=[...next].filter(x=>valid.has(x)).sort();
-  if(values.length)localStorage.setItem(key,JSON.stringify(values));
-  else localStorage.removeItem(key);
-  const actual=[...selected()].sort();
-  return actual.length===values.length&&actual.every((x,i)=>x===values[i]);
- }catch{return false}
-}
 function renderCards(){
  const n=index(),words=t();
- elem('local-interest-note').textContent=words.note + ' ' + ['별도 출시 알림은 앱 소개에서 신청할 수 있습니다.','You can also request a separate release alert inside the preview.','アプリ紹介から別途リリース通知を申し込めます。','在应用介绍中还可单独申请发布通知。','Отдельное уведомление о выпуске можно запросить в описании приложения.','Maaari ring humiling ng hiwalay na release alert sa preview.'][n];
+ elem('local-interest-note').textContent=words.note;
  cards.forEach(card=>{
   const app=appData[card.dataset.app];if(!app)return;
   card.querySelector('.coming-badge').textContent=words.badge;
@@ -267,16 +208,6 @@ function renderCards(){
   const b=card.querySelector('.interest-open');
   b.textContent=words.open;b.disabled=false;
   b.setAttribute('aria-label',words.open+' · '+app.titles[n]);
- });
-}
-function renderButtons(){
- const words=t(),saved=selected();
- dialog.querySelectorAll('[data-interest-platform]').forEach(button=>{
-  const platform=button.dataset.interestPlatform;
-  const active=saved.has(currentApp+':'+platform);
-  const name=platform==='android'?'Android':'iPhone';
-  button.textContent=name+' · '+(active?words.remove:words.save);
-  button.setAttribute('aria-pressed',String(active));
  });
 }
 function renderDialog(){
@@ -296,10 +227,8 @@ function renderDialog(){
   img.src=src;img.alt=app.titles[n]+' · '+words.alt+' '+(i+1);img.width=1080;img.height=1920;
   img.decoding='async';return img;
  }));
- elem('interest-heading').textContent=words.interest;elem('interest-disclaimer').textContent=words.disclaimer;
  elem('interest-test').href=app.test;elem('interest-test').textContent=words.test;
- elem('interest-close').textContent=words.close;elem('interest-status').textContent='';
- renderButtons();
+ elem('interest-close').textContent=words.close;
  window.dispatchEvent(new Event('kenneth-alert-render'));
 }
 for(const card of cards){
@@ -317,17 +246,6 @@ function closeDialog(){
 elem('interest-close').addEventListener('click',closeDialog);
 dialog.addEventListener('close',()=>{currentApp=null;opener?.focus()});
 dialog.addEventListener('click',event=>{if(event.target===dialog)closeDialog()});
-dialog.querySelectorAll('[data-interest-platform]').forEach(button=>{
- button.addEventListener('click',()=>{
-  const k=currentApp+':'+button.dataset.interestPlatform;if(!valid.has(k))return;
-  const next=selected(),wasSelected=next.has(k);
-  if(wasSelected)next.delete(k);else next.add(k);
-  const words=t();
-  elem('interest-status').textContent=saveSelection(next)?(wasSelected?words.removed:words.saved):words.error;
-  renderButtons();
- });
-});
 select.addEventListener('change',()=>{renderCards();if(currentApp)renderDialog()});
-window.addEventListener('storage',e=>{if((e.key===key||e.key===null)&&currentApp)renderButtons()});
 renderCards();
 })();

@@ -1,0 +1,32 @@
+/* Local preview and interest are distinct from existing push-alert subscription. */
+.interest-note{margin-top:-16px;background:#eef3fc;border-left-color:#315ca0}
+.coming-card[data-local-interest] .coming-avatar{object-fit:cover}
+.coming-card[data-local-interest] .interest-open::before{mask:none;content:"";width:0;flex:0}
+.coming-card[data-local-interest] .interest-open{background:#244b3e;border-color:#244b3e;box-shadow:0 2px 0 #17382c}
+.coming-card[data-local-interest] .interest-open:hover:not(:disabled){background:#17382c}
+.interest-dialog{position:fixed;inset:0;margin:auto;width:min(760px,calc(100% - 28px));max-height:calc(100dvh - 28px);padding:0;border:1px solid #d5ded5;border-radius:22px;background:#fff;color:#242b27;overflow:auto;box-shadow:0 20px 60px #16221c55}
+.interest-dialog::backdrop{background:#13231db3}
+.interest-shell{padding:24px}
+.interest-top{display:flex;align-items:flex-start;gap:12px;justify-content:space-between}
+.interest-app{display:flex;align-items:center;gap:12px;min-width:0}
+.interest-app>img{flex:none;border-radius:16px;object-fit:cover}
+.interest-app h2{margin:0 0 7px;font-size:clamp(19px,3vw,24px);line-height:1.2;overflow-wrap:anywhere}
+.interest-app p{margin:0;line-height:1.5;color:#536058}
+.interest-close{flex:none;background:#eef1ec;color:#24372b;border:1px solid #cad4cc;border-radius:10px;min-height:44px;padding:7px 12px;cursor:pointer}
+.interest-platform-status{display:flex;flex-wrap:wrap;gap:7px;margin:17px 0}
+.interest-platform-status span{padding:6px 10px;background:#e8f2ea;border:1px solid #d3e3d5;border-radius:9px;font-size:13px;color:#244b3e;font-weight:650}
+.interest-platform-status span+span{background:#f2f1eb;border-color:#deded4;color:#515b52}
+.interest-dialog h3{margin:17px 0 8px;font-size:16px}
+.interest-preview-note{font-size:13px;line-height:1.45;color:#536058;margin:4px 0 10px}
+.interest-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;justify-items:center}
+.interest-gallery img{display:block;width:100%;max-width:260px;height:auto;aspect-ratio:9/16;object-fit:contain;border:1px solid #d8ddd4;border-radius:13px;background:#f8f7f3}
+.interest-choices{margin-top:18px;padding:16px;border:1px solid #d7e4d9;border-radius:15px;background:#f6faf6}
+.interest-choices h3{margin:0 0 7px}
+.interest-choices p{font-size:13px;line-height:1.55;color:#536058;margin:8px 0}
+.interest-buttons{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 8px}
+.interest-buttons button{min-height:48px;border:1px solid #244b3e;background:#244b3e;color:white;padding:10px;border-radius:11px;font-weight:700;line-height:1.3;overflow-wrap:anywhere;cursor:pointer}
+.interest-buttons button[aria-pressed="true"]{background:#d9ecd9;color:#204728;border-color:#86b58c}
+.interest-buttons button:focus-visible,.interest-close:focus-visible{outline:3px solid #315ca0;outline-offset:2px}
+#interest-status{min-height:1.5em;font-weight:700;color:#244b3e}
+#interest-test{font-size:13px;color:#244b3e;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:480px){.interest-shell{padding:15px}.interest-app{gap:8px}.interest-app>img{width:50px;height:50px}.interest-top{gap:7px}.interest-platform-status{margin:12px 0}.interest-gallery{gap:7px}.interest-buttons{grid-template-columns:1fr}.interest-dialog{width:calc(100% - 20px);max-height:calc(100dvh - 20px);border-radius:17px}}

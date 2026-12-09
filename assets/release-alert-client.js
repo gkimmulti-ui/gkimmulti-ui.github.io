@@ -21,7 +21,7 @@ const copy=()=>translations[document.documentElement.lang]||translations.en;
 const info=()=>availability[document.documentElement.lang]||availability.en;
 const select=document.getElementById('language');
 const note=document.getElementById('note');
-const cards=[...document.querySelectorAll('.coming-card')];
+const cards=[...document.querySelectorAll('.coming-card:not([data-local-interest])')];
 const apps=new Set(cards.map(card=>card.dataset.app));
 const stateKey='kenneth.release.alerts.v1';
 const pending=new Set();

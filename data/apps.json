@@ -8992,7 +8992,7 @@
       "ko": "Light LED",
       "en": "Light LED",
       "ja": "Light LED",
-      "zh": "Lighe Led",
+      "zh": "Light LED",
       "ru": "Light LED",
       "fil": "Light LED"
     },
@@ -9013,18 +9013,18 @@
     "icon": "images/lightled-icon.png",
     "iconBg": "linear-gradient(135deg, #1b1030, #2a1050)",
     "desc": {
-      "ko": "원하는 문구를 전체 화면 LED 전광판으로 표시하세요. 도트 매트릭스·네온·세그먼트 스타일, 색상과 속도, 밝기 및 프리셋을 조절하고 선택적으로 기기 내 번역을 이용할 수 있습니다.",
-      "en": "Turn your message into a full-screen LED display. Customize dot matrix, neon or segment styles, colors, speed, brightness and presets, with optional on-device translation.",
-      "ja": "好きなメッセージを全画面LED表示に。ドットマトリックス・ネオン・セグメントのスタイルや色、速度、明るさ、プリセットを調整し、必要に応じて端末内翻訳も使えます。",
-      "zh": "将自定义消息显示为全屏LED滚动屏。可调整点阵、霓虹或数码管风格、颜色、速度、亮度及预设，并可选择设备端翻译。",
-      "ru": "Показывайте сообщения на полноэкранном LED-табло. Настраивайте точечный, неоновый или сегментный стиль, цвета, скорость, яркость и шаблоны; доступен необязательный перевод на устройстве.",
-      "fil": "Gawing full-screen LED display ang mensahe. I-customize ang dot matrix, neon o segment style, kulay, bilis, liwanag at preset, na may opsiyonal na on-device translation.",
-      "hi": "अपने संदेश को पूरी स्क्रीन की LED डिस्प्ले बनाएं। डॉट मैट्रिक्स, नियॉन या सेगमेंट शैली, रंग, गति, चमक और प्रीसेट बदलें; वैकल्पिक डिवाइस-आधारित अनुवाद भी उपलब्ध है।",
-      "es": "Convierte tus mensajes en una pantalla LED a pantalla completa. Personaliza los estilos de matriz de puntos, neón o segmentos, los colores, la velocidad, el brillo y los ajustes predefinidos, con traducción opcional en el dispositivo.",
-      "pt": "Transforme sua mensagem em um painel LED de tela cheia. Personalize os estilos matriz de pontos, neon ou segmentos, cores, velocidade, brilho e predefinições, com tradução opcional no dispositivo.",
-      "fr": "Transformez votre message en affichage LED plein écran. Personnalisez les styles matriciel, néon ou segment, les couleurs, la vitesse, la luminosité et les préréglages, avec traduction facultative sur l’appareil.",
-      "de": "Zeigen Sie Ihre Nachricht als LED-Vollbildanzeige an. Stellen Sie Punktmatrix-, Neon- oder Segmentstil, Farben, Geschwindigkeit, Helligkeit und Vorlagen ein; optional ist eine Übersetzung auf dem Gerät möglich.",
-      "id": "Ubah pesan menjadi tampilan LED layar penuh. Sesuaikan gaya dot matrix, neon, atau segmen, warna, kecepatan, kecerahan, dan preset, dengan terjemahan opsional di perangkat."
+      "ko": "스마트폰의 전체 화면 LED 전광판으로 응원과 안내 문구를 표시하세요. 도트 매트릭스·네온·세그먼트 스타일, 색상·속도·밝기·프리셋을 조절할 수 있습니다. Android에서만 선택형 기기 내 번역을 지원합니다.",
+      "en": "Turn your phone into a full-screen scrolling LED sign for events and messages. Customize dot matrix, neon or segment styles, colors, speed, brightness and presets. Optional on-device translation is Android only.",
+      "ja": "スマートフォンを全画面LED電光掲示板に。ドットマトリクス・ネオン・セグメント、色、速度、明るさ、プリセットを調整できます。オプションの端末内翻訳はAndroidのみです。",
+      "zh": "将手机变成全屏LED滚动显示屏，用于应援和通知。可调整点阵、霓虹或数码管风格、颜色、速度、亮度及预设。可选设备端翻译仅适用于Android。",
+      "ru": "Превратите смартфон в полноэкранное LED-табло. Настраивайте точечный, неоновый и сегментный стили, цвета, скорость, яркость и шаблоны. Необязательный перевод на устройстве доступен только на Android.",
+      "fil": "Gawing full-screen scrolling LED sign ang iyong phone. I-customize ang dot matrix, neon o segment style, kulay, bilis, liwanag at preset. Sa Android lang ang opsiyonal na on-device translation.",
+      "hi": "फ़ोन को पूरी स्क्रीन वाली स्क्रॉलिंग LED डिस्प्ले बनाएं। डॉट मैट्रिक्स, नियॉन या सेगमेंट शैली, रंग, गति, चमक और प्रीसेट बदलें। वैकल्पिक डिवाइस-आधारित अनुवाद केवल Android पर उपलब्ध है।",
+      "es": "Convierte tu teléfono en una pantalla LED de texto desplazable. Personaliza estilos de matriz de puntos, neón o segmentos, colores, velocidad, brillo y ajustes predefinidos. La traducción opcional en el dispositivo solo está disponible en Android.",
+      "pt": "Transforme o celular em um painel LED de texto rolante em tela cheia. Personalize estilos matriz de pontos, neon ou segmentos, cores, velocidade, brilho e predefinições. A tradução opcional no dispositivo é exclusiva do Android.",
+      "fr": "Transformez votre téléphone en panneau LED défilant en plein écran. Personnalisez les styles matriciel, néon ou segment, les couleurs, la vitesse, la luminosité et les préréglages. La traduction sur l’appareil est facultative et réservée à Android.",
+      "de": "Verwandeln Sie Ihr Smartphone in eine LED-Vollbildanzeige mit Laufschrift. Passen Sie Punktmatrix-, Neon- und Segmentstil, Farben, Geschwindigkeit, Helligkeit und Vorlagen an. Die optionale Übersetzung auf dem Gerät ist nur für Android verfügbar.",
+      "id": "Jadikan ponsel sebagai papan LED teks berjalan layar penuh. Sesuaikan gaya dot matrix, neon atau segmen, warna, kecepatan, kecerahan, dan preset. Terjemahan opsional di perangkat hanya tersedia di Android."
     },
     "tags": {
       "ko": [],
@@ -9041,7 +9041,7 @@
       "id": []
     },
     "playUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.lightled",
-    "appStoreUrl": "",
+    "appStoreUrl": "https://apps.apple.com/kr/app/light-led/id6806601890",
     "slug": "lightled",
     "group": "tools",
     "tone": "mint",
@@ -9142,18 +9142,18 @@
       "fil": "Gawing LED na karatula ang phone mo. Ilagay ang mensahe sa isa, dalawa, o tatlong pahalang na linya, at piliing ipakita ito nang nakapirmi o gumagalaw. Baguhin ang kulay, laki at bilis ng teksto, o magsimula sa handang preset. I-preview ang mensahe bago ito ipakita sa buong screen.\r\n\r\nMay opsyonal na pagsasalin sa mismong device, na pinapagana ng Google Translate. Bilang default, dina-download ang mga language model kapag nakakonekta sa Wi-Fi."
     },
     "storeNotice": {
-      "ko": "Android 1.0.9 (11): 선택형 평생 광고 제거는 Google Play에서 1회 구매하며 한국 가격은 2,900원, 다른 지역은 결제 화면의 현지 가격을 확인하세요. 연락처 접근 권한을 제거했습니다. 기존 기기 내 저장 방식과 광고·결제 관련 처리 및 선택 동의 안내는 아래 버전별 절을 참고하세요.",
-      "en": "Android 1.0.9 (11): Optional lifetime ad removal is a one-time Google Play purchase (KRW 2,900 in Korea; local price shown at checkout elsewhere). Contacts access permissions have been removed. See the version-specific sections below for on-device storage, advertising, payment processing and consent choices.",
-      "ja": "Android 1.0.9 (11)：任意の買い切り広告非表示は Google Play の一回購入です（韓国では2,900ウォン、他の地域は決済画面の現地価格）。連絡先へのアクセス権限を削除しました。端末内保存、広告、決済処理および同意の選択については以下のバージョン別の説明をご確認ください。",
-      "zh": "Android 1.0.9 (11)：可选的永久去广告通过 Google Play 一次性购买（韩国为 2,900 韩元，其他地区以结账时显示的当地价格为准）。已移除联系人访问权限。设备内存储、广告、支付处理和同意选项请参阅下方按版本说明。",
-      "ru": "Android 1.0.9 (11): бессрочное отключение рекламы — необязательная разовая покупка в Google Play (2 900 вон в Корее; в других регионах местная цена при оплате). Разрешения доступа к контактам удалены. Сведения о локальном хранении, рекламе, обработке платежей и выборе согласия приведены ниже.",
-      "fil": "Android 1.0.9 (11): opsyonal na panghabambuhay na pagtanggal ng ads sa isang pagbili sa Google Play (₩2,900 sa Korea; lokal na presyo sa checkout sa ibang lugar). Inalis ang pahintulot sa pag-access ng contacts. Tingnan ang mga seksiyon sa ibaba para sa lokal na storage, ads, pagproseso ng bayad at pagpili ng pahintulot.",
-      "hi": "Android 1.0.9 (11): जीवनभर विज्ञापन हटाने का वैकल्पिक एकमुश्त Google Play भुगतान (कोरिया में ₩2,900; अन्य क्षेत्रों में स्थानीय कीमत चेकआउट पर)। संपर्कों की अनुमति हटा दी गई है।",
-      "es": "Android 1.0.9 (11): eliminación opcional de anuncios de por vida mediante compra única en Google Play (2.900 wones en Corea; precio local al pagar en otros países). Se eliminaron los permisos de contactos.",
-      "pt": "Android 1.0.9 (11): remoção vitalícia opcional de anúncios por compra única no Google Play (₩2.900 na Coreia; preço local no pagamento nos demais países). As permissões de contatos foram removidas.",
-      "fr": "Android 1.0.9 (11) : suppression facultative et permanente des publicités par achat unique Google Play (2 900 wons en Corée ; prix local affiché ailleurs). Les autorisations de contacts ont été supprimées.",
-      "de": "Android 1.0.9 (11): optionale dauerhafte Werbeentfernung per Einmalkauf bei Google Play (2.900 Won in Korea; sonst lokaler Preis beim Kauf). Kontaktzugriffsberechtigungen wurden entfernt.",
-      "id": "Android 1.0.9 (11): penghapusan iklan seumur hidup secara opsional melalui pembelian sekali di Google Play (₩2.900 di Korea; harga lokal saat pembayaran di negara lain). Izin akses kontak dihapus."
+      "ko": "iPhone·iPad 1.0.0: 무료이며 광고, 인앱결제 및 기기 내 번역 기능은 없습니다. Android 1.0.9 (11): 선택형 평생 광고 제거는 Google Play에서 1회 구매하며 한국 가격은 2,900원, 다른 지역은 결제 화면의 현지 가격을 확인하세요. 연락처 접근 권한을 제거했습니다. 기존 기기 내 저장 방식과 광고·결제 관련 처리 및 선택 동의 안내는 아래 버전별 절을 참고하세요.",
+      "en": "iPhone and iPad 1.0.0: free, with no ads, in-app purchases or on-device translation. Android 1.0.9 (11): Optional lifetime ad removal is a one-time Google Play purchase (KRW 2,900 in Korea; local price shown at checkout elsewhere). Contacts access permissions have been removed. See the version-specific sections below for on-device storage, advertising, payment processing and consent choices.",
+      "ja": "iPhone・iPad 1.0.0：無料で、広告・アプリ内課金・端末内翻訳はありません。 Android 1.0.9 (11)：任意の買い切り広告非表示は Google Play の一回購入です（韓国では2,900ウォン、他の地域は決済画面の現地価格）。連絡先へのアクセス権限を削除しました。端末内保存、広告、決済処理および同意の選択については以下のバージョン別の説明をご確認ください。",
+      "zh": "iPhone 和 iPad 1.0.0：免费，无广告、应用内购买或设备端翻译。 Android 1.0.9 (11)：可选的永久去广告通过 Google Play 一次性购买（韩国为 2,900 韩元，其他地区以结账时显示的当地价格为准）。已移除联系人访问权限。设备内存储、广告、支付处理和同意选项请参阅下方按版本说明。",
+      "ru": "iPhone и iPad 1.0.0: бесплатно, без рекламы, встроенных покупок и перевода на устройстве. Android 1.0.9 (11): бессрочное отключение рекламы — необязательная разовая покупка в Google Play (2 900 вон в Корее; в других регионах местная цена при оплате). Разрешения доступа к контактам удалены. Сведения о локальном хранении, рекламе, обработке платежей и выборе согласия приведены ниже.",
+      "fil": "iPhone at iPad 1.0.0: libre, walang ads, in-app purchases o on-device translation. Android 1.0.9 (11): opsyonal na panghabambuhay na pagtanggal ng ads sa isang pagbili sa Google Play (₩2,900 sa Korea; lokal na presyo sa checkout sa ibang lugar). Inalis ang pahintulot sa pag-access ng contacts. Tingnan ang mga seksiyon sa ibaba para sa lokal na storage, ads, pagproseso ng bayad at pagpili ng pahintulot.",
+      "hi": "iPhone और iPad 1.0.0: मुफ़्त, बिना विज्ञापन, इन-ऐप खरीदारी या डिवाइस-आधारित अनुवाद के। Android 1.0.9 (11): जीवनभर विज्ञापन हटाने का वैकल्पिक एकमुश्त Google Play भुगतान (कोरिया में ₩2,900; अन्य क्षेत्रों में स्थानीय कीमत चेकआउट पर)। संपर्कों की अनुमति हटा दी गई है।",
+      "es": "iPhone y iPad 1.0.0: gratis, sin anuncios, compras dentro de la app ni traducción en el dispositivo. Android 1.0.9 (11): eliminación opcional de anuncios de por vida mediante compra única en Google Play (2.900 wones en Corea; precio local al pagar en otros países). Se eliminaron los permisos de contactos.",
+      "pt": "iPhone e iPad 1.0.0: grátis, sem anúncios, compras no app ou tradução no dispositivo. Android 1.0.9 (11): remoção vitalícia opcional de anúncios por compra única no Google Play (₩2.900 na Coreia; preço local no pagamento nos demais países). As permissões de contatos foram removidas.",
+      "fr": "iPhone et iPad 1.0.0 : gratuit, sans publicité, achats intégrés ni traduction sur l’appareil. Android 1.0.9 (11) : suppression facultative et permanente des publicités par achat unique Google Play (2 900 wons en Corée ; prix local affiché ailleurs). Les autorisations de contacts ont été supprimées.",
+      "de": "iPhone und iPad 1.0.0: kostenlos, ohne Werbung, In-App-Käufe oder Übersetzung auf dem Gerät. Android 1.0.9 (11): optionale dauerhafte Werbeentfernung per Einmalkauf bei Google Play (2.900 Won in Korea; sonst lokaler Preis beim Kauf). Kontaktzugriffsberechtigungen wurden entfernt.",
+      "id": "iPhone dan iPad 1.0.0: gratis, tanpa iklan, pembelian dalam aplikasi, atau terjemahan di perangkat. Android 1.0.9 (11): penghapusan iklan seumur hidup secara opsional melalui pembelian sekali di Google Play (₩2.900 di Korea; harga lokal saat pembayaran di negara lain). Izin akses kontak dihapus."
     },
     "localizedScreenshots": {
       "en": [
@@ -9381,7 +9381,8 @@
           "height": 1067
         }
       ]
-    }
+    },
+    "appStoreTitle": "Light-LED"
   },
   {
     "name": {

@@ -5,7 +5,7 @@
     "lang": "ko",
     "app": null,
     "lastmod": "2026-12-10",
-    "sha256": "bc2e4ed08d9f57072881dff0e959647c9691db9c6673446f92b30fbd71f8b40d"
+    "sha256": "9ff33a550aec49f663e3237aa93bc051ef35d2e674d05233216006ae9657c8f2"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/meowbini/",
@@ -268,8 +268,8 @@
     "path": "apps/lightled/index.html",
     "lang": "ko",
     "app": "lightled",
-    "lastmod": "2026-12-04",
-    "sha256": "04bb09343adce472a945b6a8dc6c8cb88692e0e4edb798b20d209a97bf41610d"
+    "lastmod": "2026-12-10",
+    "sha256": "350b4b9ce4c57094e8a9b832fbb454400e187e4ed60b10211cdab209a7487e30"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/lotto/",
@@ -349,7 +349,7 @@
     "lang": "en",
     "app": null,
     "lastmod": "2026-12-10",
-    "sha256": "dc39f3e4c7d1ca6c0578d998f4bc114e4174a7aee935d96b25d0dad5ecce2a44"
+    "sha256": "6537b23e9c1de73b966b747de1ace467afc286a3e72ca98068f549431fdd992e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/meowbini/",
@@ -612,8 +612,8 @@
     "path": "en/apps/lightled/index.html",
     "lang": "en",
     "app": "lightled",
-    "lastmod": "2026-12-04",
-    "sha256": "3369ffa87fa972ca4dd711c43b6fef32aeb4f87f7d9dbd98202d6d7a2d6b2fce"
+    "lastmod": "2026-12-10",
+    "sha256": "59bf74a6e87320991d782ecf9694065cd6d860c8335f536f3da2f8bb10192c5a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/lotto/",
@@ -693,7 +693,7 @@
     "lang": "ja",
     "app": null,
     "lastmod": "2026-12-10",
-    "sha256": "181ceb5953d2f6603e333a456b09a1dc79e7ab52d05b46dc5aa61455bc10ffb3"
+    "sha256": "3e25c8f514b94a356481895a0ac8c22bc1946535bfec88242c28234407b13812"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/meowbini/",
@@ -956,8 +956,8 @@
     "path": "ja/apps/lightled/index.html",
     "lang": "ja",
     "app": "lightled",
-    "lastmod": "2026-12-04",
-    "sha256": "48869d6e2017533b8fc13228fe2489cb6a042adc1374d0edab606c6d40a16ab3"
+    "lastmod": "2026-12-10",
+    "sha256": "cc631418cb5a980f2747ffb4de327b0d544646fa47580a7f020f85e5cb38dadb"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/lotto/",
@@ -1037,7 +1037,7 @@
     "lang": "zh",
     "app": null,
     "lastmod": "2026-12-10",
-    "sha256": "cee34295c91870afa59fcf78c12d975610a6fbff376154090028341030bb0a3c"
+    "sha256": "3aecea5ad58a6b018c1fedd9eb716dc75e15c65e82eb328742e1d0634112c944"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/meowbini/",
@@ -1300,8 +1300,8 @@
     "path": "zh/apps/lightled/index.html",
     "lang": "zh",
     "app": "lightled",
-    "lastmod": "2026-12-04",
-    "sha256": "453673cf66b8eb89be0aa01063a23f1b4aaa3519357376f56f8339640fba6cf1"
+    "lastmod": "2026-12-10",
+    "sha256": "8b73247193a85285e59e33169a91290b20e4c5e43816efbf4208631c40511460"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/lotto/",
@@ -1381,7 +1381,7 @@
     "lang": "ru",
     "app": null,
     "lastmod": "2026-12-10",
-    "sha256": "c8340c405130c2a7307f3310e9d8da4aa6fec29c73f68bc45a72af43709843ca"
+    "sha256": "2e2899f8bbe22ec4499b35f946a1580703b86225e732d703695f8bff7cb89ae5"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/meowbini/",
@@ -1644,8 +1644,8 @@
     "path": "ru/apps/lightled/index.html",
     "lang": "ru",
     "app": "lightled",
-    "lastmod": "2026-12-04",
-    "sha256": "a0cc152ea978b133663b36a0769deccb9e1514757b02d240bc7a1e69c061824a"
+    "lastmod": "2026-12-10",
+    "sha256": "3ffbf76b847fb1ab37a9f1454ff0f60dacd3f19ab236b27d36243290c823df33"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/lotto/",
@@ -1725,7 +1725,7 @@
     "lang": "fil",
     "app": null,
     "lastmod": "2026-12-10",
-    "sha256": "743559b8e6bafb45146b91e87dc6b48d91f0ed967ec035c6b417d7743409656a"
+    "sha256": "b724ca6da55807d8fcd95e8c6f8cc03b2a3dd26dddaf702872563a626deaee45"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/meowbini/",
@@ -1988,8 +1988,8 @@
     "path": "fil/apps/lightled/index.html",
     "lang": "fil",
     "app": "lightled",
-    "lastmod": "2026-12-04",
-    "sha256": "8717cc050eeda7eccadba9185335df912a9024f5d55a695df1a96fb6cb2901b7"
+    "lastmod": "2026-12-10",
+    "sha256": "4089c94b59bed2bf6f201b889171faa9b829c25d79f1967163b29f796b0e87bd"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/lotto/",
@@ -2069,7 +2069,7 @@
     "lang": "hi",
     "app": null,
     "lastmod": "2026-12-10",
-    "sha256": "b0ae0fb56a0f8f19bdb897bcd74ceac9278f0558999b2e3b1a54b986c2176b75"
+    "sha256": "3d3a140997373c1ccb3340804a39be05b63428c149b61d03d05888c2744cc6fb"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/meowbini/",
@@ -2332,8 +2332,8 @@
     "path": "hi/apps/lightled/index.html",
     "lang": "hi",
     "app": "lightled",
-    "lastmod": "2026-12-04",
-    "sha256": "451b79be0fc8c8ccd93c4ec9ebb2eb871c0226b98a12cd962c81299222496150"
+    "lastmod": "2026-12-10",
+    "sha256": "bd10cec9cce01712d950d61beefd9548511c7d9998243f84b773ae277b615349"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/lotto/",
@@ -2413,7 +2413,7 @@
     "lang": "es",
     "app": null,
     "lastmod": "2026-12-10",
-    "sha256": "2d6eb42e883c903b4546183a6140dcc9884c6d1d5b22f5b7f0c2e2cfa9bd889d"
+    "sha256": "dea9fd4c65411d99866f4a11463b9ef094a903c82a1c8d8759bdc432a7faddd0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/meowbini/",
@@ -2676,8 +2676,8 @@
     "path": "es/apps/lightled/index.html",
     "lang": "es",
     "app": "lightled",
-    "lastmod": "2026-12-04",
-    "sha256": "6dad66555b97516074ab66393a4faaf308aa7dc5af33db33c5de21987da43e93"
+    "lastmod": "2026-12-10",
+    "sha256": "e81e9e15a74062a3a9d4a58a5a83c44d83d9c18c6c8865225167dfaa151928db"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/lotto/",
@@ -2757,7 +2757,7 @@
     "lang": "pt",
     "app": null,
     "lastmod": "2026-12-10",
-    "sha256": "e562a15f2e4687d147454b86a24e92b1ba00c8ca1aee9150ddc6920598c11264"
+    "sha256": "e3394cd562cf61597fcfbd995a262bb8841b5e04b1ad2ba4702492dead6183dc"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/meowbini/",
@@ -3020,8 +3020,8 @@
     "path": "pt/apps/lightled/index.html",
     "lang": "pt",
     "app": "lightled",
-    "lastmod": "2026-12-04",
-    "sha256": "cf2c683c8414cc7a2ba69d20d1a681d1ea1ee37fc84bf8ad1fc9be04347a3ec7"
+    "lastmod": "2026-12-10",
+    "sha256": "ab2a6768aab43f56ee0db795222a5e738dad1abcf765793f6d14c6e55412a8ac"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/lotto/",
@@ -3101,7 +3101,7 @@
     "lang": "fr",
     "app": null,
     "lastmod": "2026-12-10",
-    "sha256": "78aac0903a85fe87142ba363969e5f5db8a9067f710e5a3d218b0d00d100058c"
+    "sha256": "1f02e87036f0b49601fc36b336510bdad39829c9b7468b8cdb15f49db88717c0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/meowbini/",
@@ -3364,8 +3364,8 @@
     "path": "fr/apps/lightled/index.html",
     "lang": "fr",
     "app": "lightled",
-    "lastmod": "2026-12-04",
-    "sha256": "9c36cbc5188684ac40b8da681ad37c4660408e214251d54e945c96f06a79a57b"
+    "lastmod": "2026-12-10",
+    "sha256": "32fc4bfeddd57b0754584cdd338f48630465a901e8e02bb855b239c97b56d62c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/lotto/",
@@ -3445,7 +3445,7 @@
     "lang": "de",
     "app": null,
     "lastmod": "2026-12-10",
-    "sha256": "ab9ac14c15249170fa3d22a727fc6ac09d82f9b5560d13758fadba29458f5ad9"
+    "sha256": "bd6858798f69b8cec1512870c5ddad6da40b79c4d8a696139ea27b47f61bfe4a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/meowbini/",
@@ -3708,8 +3708,8 @@
     "path": "de/apps/lightled/index.html",
     "lang": "de",
     "app": "lightled",
-    "lastmod": "2026-12-04",
-    "sha256": "72fee5477a0cd3921e28ece5892a7c4e61f38f672f71abaabd67828a60bbe5d4"
+    "lastmod": "2026-12-10",
+    "sha256": "147ffffdd93b2af1b5600fcf56bde2ba75e846f61a7103695c1c52fe56d6df69"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/lotto/",
@@ -3789,7 +3789,7 @@
     "lang": "id",
     "app": null,
     "lastmod": "2026-12-10",
-    "sha256": "49526adcc29dd01d17813cf27bf8d32433393a30e9d18eb53fc6e7249d301665"
+    "sha256": "2e9a5746333fa44bc0dd215302a73dccbf537dbbd3e279231e9fe30f330d2e2f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/meowbini/",
@@ -4052,8 +4052,8 @@
     "path": "id/apps/lightled/index.html",
     "lang": "id",
     "app": "lightled",
-    "lastmod": "2026-12-04",
-    "sha256": "63486590e1adeba236e4ba5544bc6a7b0618ac25d58dcbd59ee7a75aa98b5e67"
+    "lastmod": "2026-12-10",
+    "sha256": "f060f59de86192d1bfd8c0af0533730f71a68a701d911896d8f2fff639c144b5"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/lotto/",

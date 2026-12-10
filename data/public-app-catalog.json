@@ -582,15 +582,15 @@
       "name": "Light LED",
       "nameEn": "Light LED",
       "androidPackageId": "com.kennethapp.lightled",
-      "appStoreId": null,
+      "appStoreId": "6806601890",
       "stores": {
         "googlePlay": {
           "status": "listed",
           "url": "https://play.google.com/store/apps/details?id=com.kennethapp.lightled"
         },
         "appStore": {
-          "status": "not_listed",
-          "url": null
+          "status": "listed",
+          "url": "https://apps.apple.com/kr/app/light-led/id6806601890"
         }
       },
       "detailUrl": "https://gkimmulti-ui.github.io/apps/lightled/"

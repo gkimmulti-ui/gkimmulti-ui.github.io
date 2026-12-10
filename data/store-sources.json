@@ -4150,6 +4150,14 @@
         "updated": null,
         "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.lightled&hl=fil&gl=PH"
       }
+    },
+    "appStore": {
+      "storeUrl": "https://apps.apple.com/kr/app/light-led/id6806601890",
+      "lookupUrl": "https://itunes.apple.com/lookup?id=6806601890&country=kr",
+      "country": "kr",
+      "storeTitle": "Light-LED",
+      "version": "1.0.0",
+      "verifiedAt": "2026-12-10"
     }
   },
   {

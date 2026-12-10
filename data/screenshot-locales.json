@@ -3446,6 +3446,90 @@
       "language": "id",
       "country": "id",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.halopip&hl=id&gl=ID"
+    },
+    {
+      "slug": "boopiri",
+      "locale": "ko",
+      "language": "ko",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=ko&gl=KR"
+    },
+    {
+      "slug": "boopiri",
+      "locale": "en",
+      "language": "en",
+      "country": "us",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=en&gl=US"
+    },
+    {
+      "slug": "boopiri",
+      "locale": "ja",
+      "language": "ja",
+      "country": "jp",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=ja&gl=JP"
+    },
+    {
+      "slug": "boopiri",
+      "locale": "zh",
+      "language": "zh-CN",
+      "country": "tw",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=zh-CN&gl=TW"
+    },
+    {
+      "slug": "boopiri",
+      "locale": "ru",
+      "language": "ru",
+      "country": "us",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=ru&gl=US"
+    },
+    {
+      "slug": "boopiri",
+      "locale": "fil",
+      "language": "fil",
+      "country": "ph",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=fil&gl=PH"
+    },
+    {
+      "slug": "boopiri",
+      "locale": "hi",
+      "language": "hi",
+      "country": "in",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=hi&gl=IN"
+    },
+    {
+      "slug": "boopiri",
+      "locale": "es",
+      "language": "es",
+      "country": "us",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=es&gl=US"
+    },
+    {
+      "slug": "boopiri",
+      "locale": "pt",
+      "language": "pt",
+      "country": "pt",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=pt&gl=PT"
+    },
+    {
+      "slug": "boopiri",
+      "locale": "fr",
+      "language": "fr",
+      "country": "ca",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=fr&gl=CA"
+    },
+    {
+      "slug": "boopiri",
+      "locale": "de",
+      "language": "de",
+      "country": "us",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=de&gl=US"
+    },
+    {
+      "slug": "boopiri",
+      "locale": "id",
+      "language": "id",
+      "country": "id",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=id&gl=ID"
     }
   ],
   "groups": [
@@ -6868,6 +6952,114 @@
       ],
       "reason": "2026-12-04 refreshed public Google Play artwork: five localized promotional screenshots, marketing headings and actual native UI visually verified in order. Unsupported site languages use labelled English fallback by existing policy.",
       "verifiedAt": "2026-12-04T04:41:34.853540+00:00"
+    },
+    {
+      "slug": "boopiri",
+      "requestedLocales": [
+        "ko"
+      ],
+      "verifiedLocale": "ko",
+      "method": "official-public-storefront+actual-image-http+visual-review",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/ta1XfpVbAWL8qAOYuU4emv5QQfxb02rn3QnL0DP0msF4lL00OAjgARcpc2t5Dn-HBj_uo-zss07I3cR1WUxz",
+        "https://play-lh.googleusercontent.com/ImcqxlEji69YVDQGu-Bqedqiu3m-k3vgal0o1kuARSL5Ro-lvh43xpRRGnOADsA09Eo10JUtJI94jsX0z4YoBnw",
+        "https://play-lh.googleusercontent.com/o4cW4ayt5ACsNPQQ4lUpXD74MKTfTEVBluNLYxvCpl7QiDcNrLwYlIoL0y-BLUudIPQaycNVjkqjFnVrrqC7vpo",
+        "https://play-lh.googleusercontent.com/8wdCMffsbJSIejV4qHieQtIBulC1Z4rQEz5Qry7wEXtwt2pbPc0G3UtI7AtO3KIFn5GMeuZeXlqPhDKbJL7fmg",
+        "https://play-lh.googleusercontent.com/rlpNozt6QJBzGN-MIbjH5Z_DNnwf0ye3LH5pSJl9oVNn4APf_V6HeWvuEF2qnwgWIGGh11GLf-ASDkhvPxqQww"
+      ],
+      "reason": "2026-12-10 official Google Play listing 1.1.2; five full-size photographs of actual app UI and optional overlay, exact locale visually checked; other locales use explicit English fallback.",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "slug": "boopiri",
+      "requestedLocales": [
+        "de",
+        "en",
+        "es",
+        "fr",
+        "hi",
+        "id",
+        "pt"
+      ],
+      "verifiedLocale": "en",
+      "method": "official-public-storefront+actual-image-http+visual-review",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/bOOfcdDlqmM89erCxZP5FbT5dY2dabh-vbXXLbIMB7rjw5ERL9LJIBh4Fp_SpdwCl5pPvf8sQ1x0Gv0d53IqdA",
+        "https://play-lh.googleusercontent.com/y7RtlrE6r3tjxMScKZGjJNeIhIvIB8QWtsl6cn_oRS1exqQcK6qAIy922e2j7AE6_bi_bozVKbuOMIQn707xeA",
+        "https://play-lh.googleusercontent.com/erUdqBWk1DrpxyAxmr9qGccytPwZQBCCK_eO5KmS0G6FfO3iQC0CqnrYTZ86vPsSa4MLKeW7pSvIKMqvsc1OSM4",
+        "https://play-lh.googleusercontent.com/OUSBWJwm-PRJRlfn_-5aVTHLjUchWxLPKRmkdiBQyNCB2Kibxk3pDiS6UYWD9kyHe_TS6-C_kdMiLxx7jM1ovw",
+        "https://play-lh.googleusercontent.com/awVRGILvN-w70VpWO8ETfzdyqgaLI6G52Xc419XwTq_3nE1GLszJWsvQG_kNPSYcXpiu0QPXavTL1JpnMNwLkg"
+      ],
+      "reason": "2026-12-10 official Google Play listing 1.1.2; five full-size photographs of actual app UI and optional overlay, exact locale visually checked; other locales use explicit English fallback.",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "slug": "boopiri",
+      "requestedLocales": [
+        "ja"
+      ],
+      "verifiedLocale": "ja",
+      "method": "official-public-storefront+actual-image-http+visual-review",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/26vpLi-OwstJbe3yACPvtBkRUo9_IL1fX1C6CyM2YeDHikOq1GdObnUf-zjeT_y11Olm9BUHdR9FbGRdsMGH",
+        "https://play-lh.googleusercontent.com/j2UxwZRC7m4lEMoKfhz6hYTq8Km3i6QWA2RatwCb4acMCu-Vj2_NkEbEOLhGuTqST3CxDgPLPPZFip1gNRlpAQ",
+        "https://play-lh.googleusercontent.com/hRkwaKTden56eaMwFmjDq5s64SDKB86I6mi94erdu3psLcY81i8MdZveB9NxEOh3Smmsnu0NFcSnZquhLjSpyA",
+        "https://play-lh.googleusercontent.com/oTue2yGb3Wqms9mbTJKH12liADQio31AKpBp3GNhEG5gFMpJ0NfCdOP7DzcYnPAZtgL2N6PbsOMmOQI1ht2CGQQ",
+        "https://play-lh.googleusercontent.com/Vukx4j6mFsoo14akh3qQ-2_U9hHqumyLoM6jsLhUGFdJC-Ni2UGZ_3Ia53llo3uC-lyq4ASh9ZmXpXwDGy2S"
+      ],
+      "reason": "2026-12-10 official Google Play listing 1.1.2; five full-size photographs of actual app UI and optional overlay, exact locale visually checked; other locales use explicit English fallback.",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "slug": "boopiri",
+      "requestedLocales": [
+        "zh"
+      ],
+      "verifiedLocale": "zh",
+      "method": "official-public-storefront+actual-image-http+visual-review",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/2WzXejE6NdRtmmyHUeVVBRCg7wLKIskfDGy96yqZeKd9Yf4GnTryG-_uJiZANLHjYTJba7ksero1YW9EtSWnqA",
+        "https://play-lh.googleusercontent.com/CJ8FP3Ipp1Ax6jnOxL784yRE2M1D7rrDpzMHO3CfaEGgfIfpDD6mjXEFvzPaGEw08nVB2YzoOvyHRhI6iF7oPA",
+        "https://play-lh.googleusercontent.com/2cEO-AiY-oIrm6nGBv-9EJHsWel3j2Na8yzJ9MD8ibRjW8sLg9bgrT-ZppXILMG7q5ha76VrcEoTUZjagwyE",
+        "https://play-lh.googleusercontent.com/40Zwg_Iyt_vyQBZSJaN6nJbFM0eNduJSNhLRSYC_MZdIqLcctAJEfNwuRnsphZajXfSovUknGYji1QSIE2diU1U",
+        "https://play-lh.googleusercontent.com/YKwSKpvX60fni1HGG91k1HOgUK8d883Hokit59QxLn55QWvKw1yoDxByvOhTUyrNcaYYZ5NTKolpwtqd7VH-vns"
+      ],
+      "reason": "2026-12-10 official Google Play listing 1.1.2; five full-size photographs of actual app UI and optional overlay, exact locale visually checked; other locales use explicit English fallback.",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "slug": "boopiri",
+      "requestedLocales": [
+        "ru"
+      ],
+      "verifiedLocale": "ru",
+      "method": "official-public-storefront+actual-image-http+visual-review",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/0GTFRj9bQQnVGcWH7-zl2-sP_jkCXLuR5UBZdqUPaNWADQ4L3Fyyj6JV8VN4992MmQYD2dqs3YMA2L5t8SX673Q",
+        "https://play-lh.googleusercontent.com/5FeqwHBw86Rvd7WCjoheFTvsk29yeecZ3QN_w5ueHxd2JNyzqIjwf56vsY-MgI5IP62dWKXfHqS4sTRXCx9msQ",
+        "https://play-lh.googleusercontent.com/xwz6tEO_22TkW6TrpiOru-IeT52jz5xSqSgMiACLl2jNI3SVXBg1GmbbuA9SU_1KMp5niGq92g2vfazaDbLoT-g",
+        "https://play-lh.googleusercontent.com/l8gfPATEZDeDOLle_YjiIK6ZVKeSw1IieP2E4Yf78bRDpydcNh1Lpu3Hbd5P1K08jqRVx4RnulcXvZ78MMOkvrY",
+        "https://play-lh.googleusercontent.com/luVWUaYfteiSYYfPJta7j8gtxDxI7xOcoYxWR6eQ7-5f9VJyx90F3aO4q2otNh7Xe8QogGEgbpLPJSOsibnvwg"
+      ],
+      "reason": "2026-12-10 official Google Play listing 1.1.2; five full-size photographs of actual app UI and optional overlay, exact locale visually checked; other locales use explicit English fallback.",
+      "verifiedAt": "2026-12-10"
+    },
+    {
+      "slug": "boopiri",
+      "requestedLocales": [
+        "fil"
+      ],
+      "verifiedLocale": "fil",
+      "method": "official-public-storefront+actual-image-http+visual-review",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/_2G9s3m8KuXXOEp4aC1rU3q5ZObpYsEDFdgJN9KE4VI6mS0AVX8DkcQjbIAOnI3mbKXAzbr1ddCYUyW7C_K3Blc",
+        "https://play-lh.googleusercontent.com/V1ZCeRpIhJWR169lItPHMPH0JiZTyJSW7pbycW9XQxxHu5kIQ8bhsyTN93dww6Ra4f9KvrirFZUBwOVkSAXuTd8",
+        "https://play-lh.googleusercontent.com/XcJPDBkFZwDxjwxTs8dN5zE4RhVXNrn4KlH1UhvwAMF5l-w32n1RsNEq4IZ_nouqJR9IjHtjHEAct1UoM_HNdQ",
+        "https://play-lh.googleusercontent.com/L_GFz8xABaDd01e1kLD0yhzzngUofyMZIeXLBRxWI4u-S-jgdqjKISGF21fDQk313sE46hJTyZdIaVC9A4qzcw",
+        "https://play-lh.googleusercontent.com/0irVbpzoRt_y-Hj2ZEeT2_GpfZkRbS6ZTO_2NBwnZQx9XCU1F1OsnuCuNpjTs2PQ07Ju-9vxahFhjWj5uNALEGE"
+      ],
+      "reason": "2026-12-10 official Google Play listing 1.1.2; five full-size photographs of actual app UI and optional overlay, exact locale visually checked; other locales use explicit English fallback.",
+      "verifiedAt": "2026-12-10"
     }
   ]
 }

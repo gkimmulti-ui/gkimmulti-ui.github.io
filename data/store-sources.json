@@ -1,5 +1,153 @@
 [
   {
+    "slug": "boopiri",
+    "package": "com.kennethapp.boopiri",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=ko&gl=KR",
+    "verifiedAt": "2026-12-10",
+    "storeTitle": "부피리",
+    "iconSourceUrl": "https://play-lh.googleusercontent.com/ZPXwKTj7aQCn6M484w8IAcPsvIafqsNQuxhePT7DpzYlUbB_FMcuxI4HxyS869cTouqY34mSL6DBb8prjMiFag",
+    "screenshots": [
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/ta1XfpVbAWL8qAOYuU4emv5QQfxb02rn3QnL0DP0msF4lL00OAjgARcpc2t5Dn-HBj_uo-zss07I3cR1WUxz=w1000",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/boopiri-play-20261210-01.webp",
+        "thumb": "images/screenshots/boopiri-play-20261210-01-thumb.webp",
+        "platform": "Google Play"
+      },
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/ImcqxlEji69YVDQGu-Bqedqiu3m-k3vgal0o1kuARSL5Ro-lvh43xpRRGnOADsA09Eo10JUtJI94jsX0z4YoBnw=w1000",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/boopiri-play-20261210-02.webp",
+        "thumb": "images/screenshots/boopiri-play-20261210-02-thumb.webp",
+        "platform": "Google Play"
+      },
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/o4cW4ayt5ACsNPQQ4lUpXD74MKTfTEVBluNLYxvCpl7QiDcNrLwYlIoL0y-BLUudIPQaycNVjkqjFnVrrqC7vpo=w1000",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/boopiri-play-20261210-03.webp",
+        "thumb": "images/screenshots/boopiri-play-20261210-03-thumb.webp",
+        "platform": "Google Play"
+      },
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/8wdCMffsbJSIejV4qHieQtIBulC1Z4rQEz5Qry7wEXtwt2pbPc0G3UtI7AtO3KIFn5GMeuZeXlqPhDKbJL7fmg=w1000",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/boopiri-play-20261210-04.webp",
+        "thumb": "images/screenshots/boopiri-play-20261210-04-thumb.webp",
+        "platform": "Google Play"
+      },
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/rlpNozt6QJBzGN-MIbjH5Z_DNnwf0ye3LH5pSJl9oVNn4APf_V6HeWvuEF2qnwgWIGGh11GLf-ASDkhvPxqQww=w1000",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/boopiri-play-20261210-05.webp",
+        "thumb": "images/screenshots/boopiri-play-20261210-05-thumb.webp",
+        "platform": "Google Play"
+      }
+    ],
+    "localized": {
+      "ko": {
+        "title": "부피리",
+        "summary": "다섯 유령과 숨바꼭질하고 소품을 꾸며 발견 도감을 채워 보세요.",
+        "description": "작은 장난을 찾아 모으는 나만의 유령 방.\r\n\r\n부피리에서 펄, 미스트, 아메시스트, 엠버, 문까지 다섯 유령을 만나 보세요. 쿠션, 책, 별 상자, 랜턴, 커튼 중 세 가지 소품을 배치하고 숨바꼭질을 시작해요. 세 곳 중 유령이 숨은 곳을 찾아 새로운 조합을 발견하세요.\r\n\r\n• 유령 5종과 방 소품 5종\r\n• 소품 3개로 꾸미는 방과 직접 찾는 숨바꼭질\r\n• 유령과 소품의 25가지 발견 도감\r\n• 최근 50개 발견 기록\r\n• 직접 시작하고 언제든 멈추는 Android 화면 속 동행\r\n• 움직임 줄이기, 6개 언어, 기기 내 진행 저장\r\n\r\n갑자기 놀라게 하는 공포 연출, 유료 기능, 광고, 계정과 서버 연결은 없어요.\r\n\r\n화면 속 동행에는 다른 앱 위에 표시 권한이 필요해요. 허용 후 앱에서 시작을 눌러 주세요. ×, 앱의 중지 또는 허용한 알림으로 종료할 수 있고 화면을 끄거나 표시 권한을 철회하면 종료돼요. 다른 앱의 화면이나 입력은 읽지 않아요.\r\n\r\n앱 데이터 삭제 또는 제거 시 기록이 삭제되며 재설치 복원은 보장하지 않아요.\r\n문의: gkimmulti@gmail.com\r\n\r\n저장 한도와 오류 처리: 별명은 최대 24글자이며 방 분위기는 3종입니다. 한 방의 3칸에는 서로 다른 소품을 배치합니다. 설정과 진행 상태를 담은 로컬 JSON 한도는 UTF-8 기준 262144바이트입니다. 한도 초과나 저장 실패 시 변경을 취소하고 이전 상태를 보존하며, 저장 중에는 추가 입력을 잠시 막습니다. 발견 기록은 최근 50개만 유지합니다. 저장 오류를 해결하기 위해 발견 도감을 자동 삭제하지 않습니다.",
+        "version": "1.1.2",
+        "updated": "2026-12-03",
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=ko&gl=KR"
+      },
+      "en": {
+        "title": "Boopiri",
+        "summary": "Find five playful ghosts, arrange room props and fill your discovery album.",
+        "description": "A little room full of discoveries.\r\n\r\nMeet Pearl, Mist, Amethyst, Ember and Moon in Boopiri. Arrange three props from a cushion, books, star box, lantern and curtain, then start hide-and-seek. Find the ghost in one of three places and discover a new pairing.\r\n\r\n• Five ghosts and five room props\r\n• A room with three chosen props and hands-on hide-and-seek\r\n• An album of 25 ghost-and-prop discoveries\r\n• Your 50 most recent discovery records\r\n• An optional Android screen companion you explicitly start and stop\r\n• Reduced motion, six languages and progress saved on your device\r\n\r\nNo jump scares, paid features, ads, accounts or server connection.\r\n\r\nThe screen companion needs display-over-other-apps access. Allow it, then press Start inside the app. Stop with ×, in the app or through an allowed notification. Screen-off or revoking overlay access stops it. It does not read other apps' screens or input.\r\n\r\nClearing app data or uninstalling deletes records. Recovery after reinstalling is not guaranteed.\r\nSupport: gkimmulti@gmail.com\r\n\r\nStorage limits and failures: nicknames allow up to 24 characters, and there are three room moods. The three slots in a room hold distinct props. The local JSON of preferences and progress is limited to 262144 UTF-8 bytes. An oversized or failed save cancels the change and preserves the previous state; further input is temporarily blocked while saving. Only the latest 50 finds are retained. The discovery album is not automatically deleted to resolve a save error.",
+        "version": "1.1.2",
+        "updated": "2026-12-03",
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=en&gl=US"
+      },
+      "ja": {
+        "title": "Boopiri",
+        "summary": "5種類のおばけとかくれんぼ。小物を飾って発見アルバムを集めよう。",
+        "description": "小さな発見を集める、おばけの部屋。\r\n\r\nBoopiriでパール、ミスト、アメシスト、エンバー、ムーンに会いましょう。クッション、本、星の箱、ランタン、カーテンから3個を配置してかくれんぼを開始。3か所から隠れたおばけを見つけ、新しい組み合わせを発見します。\r\n\r\n• 5種類のおばけと5種類の小物\r\n• 3個の小物で飾る部屋とかくれんぼ\r\n• おばけと小物の25通りの発見アルバム\r\n• 直近50件の発見履歴\r\n• 自分で開始・停止するAndroidの画面上のおとも\r\n• 動きを減らす設定、6言語、端末内への進行保存\r\n\r\n突然驚かせる演出、有料機能、広告、アカウント、サーバー接続はありません。\r\n\r\n画面上のおともには他のアプリの上に表示する権限が必要です。許可後、アプリ内で開始してください。×、アプリ内、または許可した通知から停止できます。画面消灯や権限の取り消しで終了します。他のアプリの画面や入力は読み取りません。\r\n\r\nデータ消去やアンインストールで記録が削除され、再インストール後の復元は保証しません。\r\nお問い合わせ: gkimmulti@gmail.com\r\n\r\n保存上限とエラー処理：名前は最大24文字、部屋の雰囲気は3種類です。部屋の3か所には異なる小物を配置します。設定と進行状況を含むローカルJSONの上限はUTF-8で262144バイトです。上限超過や保存失敗時は変更を取り消し、前の状態を保ちます。保存中は追加入力を一時的に止めます。発見履歴は直近50件のみ保持します。保存エラーの解消のために図鑑を自動削除することはありません。",
+        "version": "1.1.2",
+        "updated": "2026-12-03",
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=ja&gl=JP"
+      },
+      "zh": {
+        "title": "Boopiri",
+        "summary": "与五种小幽灵捉迷藏，布置房间道具，收集发现图鉴。",
+        "description": "收集小小发现的幽灵房间。\r\n\r\n在Boopiri认识Pearl、Mist、Amethyst、Ember和Moon。由靠垫、书本、星星盒、灯笼和窗帘中选择三件道具布置房间，然后开始捉迷藏。在三处位置中找到幽灵，发现新的组合。\r\n\r\n• 五种幽灵与五种房间道具\r\n• 用三件道具布置房间并亲自寻找幽灵\r\n• 25种幽灵与道具组合图鉴\r\n• 最近50条发现记录\r\n• 自己启动和停止的可选Android屏幕伙伴\r\n• 减少动态效果、六种语言、本地保存进度\r\n\r\n没有突然惊吓、付费功能、广告、账号或服务器连接。\r\n\r\n屏幕伙伴需要悬浮显示权限。允许后请在应用内点击启动。可通过×、应用内停止或已允许的通知停止。关闭屏幕或撤销权限也会停止。不会读取其他应用的画面或输入。\r\n\r\n清除应用数据或卸载会删除记录，不保证重装后的恢复。\r\n联系：gkimmulti@gmail.com\r\n\r\n存储上限与错误处理：昵称最多24个字符，有3种房间氛围可选。房间的3个位置需放置不同摆件。偏好和进度的本地JSON上限为262144个UTF-8字节。超出上限或保存失败时取消更改并保留之前的状态，保存期间暂时阻止其他输入。发现记录只保留最近50条，不会为解决保存错误而自动删除图鉴。",
+        "version": "1.1.2",
+        "updated": "2026-12-03",
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=zh-CN&gl=TW"
+      },
+      "ru": {
+        "title": "Boopiri",
+        "summary": "Ищите пять призраков, украшайте комнату и собирайте альбом находок.",
+        "description": "Комната маленьких открытий.\r\n\r\nПознакомьтесь с Pearl, Mist, Amethyst, Ember и Moon в Boopiri. Выберите три предмета из подушки, книг, звёздной коробки, фонаря и занавески, украсьте комнату и начните прятки. Найдите призрака в одном из трёх мест и откройте новое сочетание.\r\n\r\n• Пять призраков и пять предметов для комнаты\r\n• Три выбранных предмета и интерактивные прятки\r\n• Альбом из 25 сочетаний призраков и предметов\r\n• Последние 50 находок\r\n• Необязательный спутник поверх экрана Android с ручным запуском и остановкой\r\n• Уменьшение движения, шесть языков и локальный прогресс\r\n\r\nБез внезапного испуга, платных функций, рекламы, аккаунтов и подключения к серверу.\r\n\r\nСпутнику нужно разрешение отображаться поверх других приложений. Разрешите его и нажмите «Начать» в приложении. Остановите через ×, приложение или разрешённое уведомление. Выключение экрана или отзыв разрешения останавливает спутника. Он не читает экраны и ввод других приложений.\r\n\r\nОчистка данных или удаление приложения удаляет записи. Восстановление после переустановки не гарантируется.\r\nПоддержка: gkimmulti@gmail.com\r\n\r\nЛимиты хранения и ошибки: имя содержит до 24 символов, доступны 3 настроения комнаты. В трёх местах комнаты размещаются разные предметы. Локальный JSON настроек и прогресса ограничен 262144 байтами UTF-8. При превышении лимита или ошибке сохранения изменение отменяется, прежнее состояние сохраняется. Во время сохранения ввод временно блокируется. История хранит только последние 50 находок. Альбом не удаляется автоматически для устранения ошибки сохранения.",
+        "version": "1.1.2",
+        "updated": "2026-12-03",
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=ru&gl=US"
+      },
+      "fil": {
+        "title": "Boopiri",
+        "summary": "Hanapin ang limang multo, ayusin ang silid at punuin ang album ng tuklas.",
+        "description": "Isang munting silid na puno ng mga tuklas.\r\n\r\nKilalanin sina Pearl, Mist, Amethyst, Ember at Moon sa Boopiri. Pumili ng tatlong gamit mula sa unan, mga libro, kahong bituin, parol at kurtina, ayusin ang silid at simulan ang taguan. Hanapin ang multo sa isa sa tatlong lugar upang makatuklas ng bagong kombinasyon.\r\n\r\n• Limang multo at limang gamit sa silid\r\n• Silid na may tatlong napiling gamit at larong taguan\r\n• Album ng 25 kombinasyon ng multo at gamit\r\n• Ang 50 pinakabagong tala ng tuklas\r\n• Opsyonal na kasama sa screen ng Android na ikaw ang nagsisimula at humihinto\r\n• Bawas-galaw, anim na wika at progresong naka-save sa device\r\n\r\nWalang biglaang pananakot, bayad na feature, ad, account o koneksiyon sa server.\r\n\r\nKailangan ng kasama ang pahintulot na lumitaw sa ibabaw ng ibang app. Payagan ito at pindutin ang Simulan sa app. Ihinto sa ×, sa app o sa pinayagang notification. Hihinto rin kapag naka-off ang screen o binawi ang pahintulot. Hindi nito binabasa ang screen o input ng ibang app.\r\n\r\nMabubura ang tala kapag nilinis ang app data o inalis ang app. Hindi garantisado ang pagbabalik matapos muling i-install.\r\nSuporta: gkimmulti@gmail.com\r\n\r\nMga limitasyon at error: hanggang 24 character ang palayaw, at may 3 tema ng silid. Magkakaibang gamit ang ilalagay sa 3 puwesto. Hanggang 262144 UTF-8 byte ang lokal na JSON ng mga setting at progreso. Kapag lumampas o pumalya ang pag-save, kakanselahin ang pagbabago at pananatilihin ang dating estado. Pansamantalang hinaharangan ang ibang input habang nagse-save. Pinakahuling 50 tuklas lang ang itinatago. Hindi awtomatikong buburahin ang album para ayusin ang error.",
+        "version": "1.1.2",
+        "updated": "2026-12-03",
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=fil&gl=PH"
+      },
+      "hi": {
+        "title": "Boopiri",
+        "summary": "पांच चंचल भूतों को ढूंढें, कमरे की सजावट करें और अपना डिस्कवरी एल्बम भरें.",
+        "description": "खोजों से भरा एक छोटा कमरा.\r\n\r\nबूपिरी में पर्ल, मिस्ट, एमेथिस्ट, एम्बर और मून से मिलें. एक कुशन, किताबें, स्टार बॉक्स, लालटेन और पर्दा जैसी तीन चीज़ें व्यवस्थित करें, फिर लुका-छिपी शुरू करें. भूत को तीन में से किसी एक जगह पर ढूंढें और एक नई जोड़ी खोजें.\r\n\r\n• पाँच भूत और कमरे की पाँच चीज़ें\r\n• तीन चुनी हुई चीज़ों वाला एक कमरा और लुका-छिपी का खेल\r\n• भूत और चीज़ों से जुड़ी 25 खोजों का एक एल्बम\r\n• आपकी 50 सबसे हालिया खोजों का रिकॉर्ड\r\n• एक वैकल्पिक एंड्रॉइड स्क्रीन साथी जिसे आप अपनी इच्छानुसार शुरू और बंद कर सकते हैं\r\n• कम मोशन, छह भाषाएँ और आपके डिवाइस पर सहेजी गई प्रगति\r\n\r\nकोई जंप स्केयर, सशुल्क सुविधाएँ, विज्ञापन, खाते या सर्वर कनेक्शन नहीं.\r\n\r\nस्क्रीन साथी को अन्य ऐप्स के ऊपर प्रदर्शित होने की अनुमति चाहिए. इसे अनुमति दें, फिर ऐप के अंदर स्टार्ट बटन दबाएँ. ऐप में × बटन से या अनुमति प्राप्त नोटिफिकेशन के माध्यम से इसे बंद करें. स्क्रीन बंद करने या ओवरले एक्सेस रद्द करने से यह बंद हो जाता है. यह अन्य ऐप्स की स्क्रीन या इनपुट नहीं पढ़ता है.\r\n\r\nऐप डेटा साफ़ करने या अनइंस्टॉल करने से रिकॉर्ड डिलीट हो जाते हैं. पुनः इंस्टॉल करने के बाद डेटा रिकवरी की गारंटी नहीं है.\r\nसहायता: gkimmulti@gmail.com\r\n\r\nस्टोरेज सीमाएँ और त्रुटियाँ: उपनाम 24 अक्षरों तक हो सकते हैं, और कमरे के तीन मूड होते हैं. कमरे के तीन स्लॉट अलग-अलग प्रॉप्स रखते हैं. प्राथमिकताओं और प्रगति का स्थानीय JSON 262144 UTF-8 बाइट्स तक सीमित है. बहुत बड़ा आकार होने या सेव करने में विफलता होने पर परिवर्तन रद्द हो जाता है और पिछली स्थिति सुरक्षित रहती है; सेव करते समय आगे का इनपुट अस्थायी रूप से अवरुद्ध हो जाता है. केवल नवीनतम 50 खोजें ही रखी जाती हैं. सेव त्रुटि को ठीक करने के लिए डिस्कवरी एल्बम स्वचालित रूप से डिलीट नहीं होता है.",
+        "version": "1.1.2",
+        "updated": "2026-12-03",
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=hi&gl=IN"
+      },
+      "es": {
+        "title": "Boopiri",
+        "summary": "Encuentra cinco fantasmas juguetones, organiza los objetos de la habitación y completa tu álbum de descubrimientos.",
+        "description": "Una pequeña habitación llena de descubrimientos.\r\n\r\nConoce a Pearl, Mist, Amethyst, Ember y Moon en Boopiri. Coloca tres objetos entre un cojín, libros, una caja de estrellas, una linterna y una cortina, y comienza a jugar al escondite. Encuentra al fantasma en uno de los tres lugares y descubre una nueva pareja.\r\n\r\n• Cinco fantasmas y cinco objetos para la habitación\r\n• Una habitación con tres objetos elegidos y un juego interactivo de escondite\r\n• Un álbum con 25 descubrimientos de fantasmas y objetos\r\n• Tus 50 descubrimientos más recientes\r\n• Una aplicación complementaria opcional para Android que puedes iniciar y detener manualmente\r\n• Movimiento reducido, seis idiomas y progreso guardado en tu dispositivo\r\n\r\nSin sustos repentinos, funciones de pago, anuncios, cuentas ni conexión a servidores.\r\n\r\nLa aplicación complementaria necesita acceso para superponerse a otras aplicaciones. Concédelo y luego presiona Iniciar dentro de la aplicación. Detenla con ×, dentro de la aplicación o mediante una notificación autorizada. Apaga la pantalla o revoca el acceso de superposición la detiene. No lee las pantallas ni la entrada de otras aplicaciones.\r\n\r\nBorrar los datos de la aplicación o desinstalarla elimina los registros. No se garantiza la recuperación tras la reinstalación.\r\n\r\nSoporte: gkimmulti@gmail.com\r\n\r\nLímites de almacenamiento y fallos: los apodos permiten hasta 24 caracteres y hay tres ambientes de sala. Las tres ranuras de una sala contienen objetos distintos. El JSON local de preferencias y progreso está limitado a 262144 bytes UTF-8. Un guardado fallido o con un tamaño excesivo cancela el cambio y conserva el estado anterior; se bloquea temporalmente la entrada de datos durante el guardado. Solo se conservan los últimos 50 hallazgos. El álbum de descubrimientos no se elimina automáticamente al solucionar un error de guardado.",
+        "version": "1.1.2",
+        "updated": "2026-12-03",
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=es&gl=US"
+      },
+      "pt": {
+        "title": "Boopiri",
+        "summary": "Encontre cinco fantasmas brincalhões, organize os objetos de cena e complete seu álbum de descobertas.",
+        "description": "Um pequeno cômodo cheio de descobertas.\r\n\r\nConheça Pearl, Mist, Amethyst, Ember e Moon em Boopiri. Organize três objetos entre uma almofada, livros, caixa de estrelas, lanterna e cortina, e comece a brincadeira de esconde-esconde. Encontre o fantasma em um dos três lugares e descubra uma nova combinação.\r\n\r\n• Cinco fantasmas e cinco objetos para o cômodo\r\n• Um cômodo com três objetos escolhidos e uma brincadeira interativa de esconde-esconde\r\n• Um álbum com 25 fantasmas e objetos descobertos\r\n• Seus 50 registros de descobertas mais recentes\r\n• Um aplicativo complementar opcional para Android que você inicia e interrompe manualmente\r\n• Movimento reduzido, seis idiomas e progresso salvo no seu dispositivo\r\n\r\nSem sustos repentinos, recursos pagos, anúncios, contas ou conexão com servidores.\r\n\r\nO aplicativo complementar precisa de permissão para sobrepor outros aplicativos. Permita e pressione Iniciar dentro do aplicativo. Interrompa com ×, no aplicativo ou por meio de uma notificação permitida. Desligar a tela ou revogar o acesso à sobreposição interrompe o aplicativo. Ele não lê as telas ou entradas de outros aplicativos.\r\n\r\nLimpar os dados do aplicativo ou desinstalá-lo exclui os registros. A recuperação após a reinstalação não é garantida.\r\n\r\nSuporte: gkimmulti@gmail.com\r\n\r\nLimites de armazenamento e falhas: os apelidos permitem até 24 caracteres e existem três estados de espírito para cada sala. Os três espaços em uma sala comportam objetos distintos. O JSON local de preferências e progresso é limitado a 262.144 bytes UTF-8. Um salvamento com tamanho excessivo ou falha cancela a alteração e preserva o estado anterior; novas entradas são bloqueadas temporariamente durante o salvamento. Apenas as 50 últimas descobertas são mantidas. O álbum de descobertas não é excluído automaticamente para resolver um erro de salvamento.",
+        "version": "1.1.2",
+        "updated": "2026-12-03",
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=pt&gl=PT"
+      },
+      "fr": {
+        "title": "Boopiri",
+        "summary": "Trouvez cinq fantômes espiègles, disposez les accessoires de la pièce et remplissez votre album de découverte.",
+        "description": "Une petite pièce pleine de surprises.\r\n\r\nRencontrez Perle, Brume, Améthyste, Braise et Lune dans Boopiri. Disposez trois objets parmi un coussin, des livres, une boîte à étoiles, une lanterne et un rideau, puis lancez-vous dans une partie de cache-cache. Trouvez le fantôme dans l'un des trois endroits et découvrez un nouveau duo.\r\n\r\n• Cinq fantômes et cinq objets de la pièce\r\n• Une pièce avec trois objets au choix et une partie de cache-cache interactive\r\n\r\n• Un album de 25 découvertes de fantômes et d'objets\r\n\r\n• Vos 50 dernières découvertes enregistrées\r\n\r\n• Un assistant d'écran Android optionnel que vous pouvez activer et désactiver manuellement\r\n\r\n• Animation réduite, six langues et sauvegarde de votre progression sur votre appareil\r\n\r\nPas de sursauts, de fonctionnalités payantes, de publicités, de compte ni de connexion à un serveur.\r\n\r\nL'assistant d'écran nécessite l'autorisation d'affichage par-dessus les autres applications. Autorisez-la, puis appuyez sur « Démarrer » dans l'application. Arrêtez-la avec la croix (×), dans l'application ou via une notification autorisée. Éteindre l'écran ou révoquer l'autorisation d'affichage par-dessus les autres applications l'arrête. Elle ne lit pas les écrans ni les entrées des autres applications.\r\n\r\nEffacer les données de l'application ou la désinstaller supprime les enregistrements. La récupération après réinstallation n'est pas garantie.\r\n\r\nAssistance : gkimmulti@gmail.com\r\n\r\nLimites de stockage et erreurs : les pseudonymes sont limités à 24 caractères et il existe trois ambiances pour chaque pièce. Les trois emplacements d'une pièce contiennent des objets différents. Le JSON local des préférences et de la progression est limité à 262 144 octets UTF-8. Une sauvegarde trop volumineuse ou ayant échoué annule la modification et conserve l'état précédent ; toute saisie supplémentaire est temporairement bloquée pendant la sauvegarde. Seules les 50 dernières découvertes sont conservées. L'album de découverte n'est pas automatiquement supprimé en cas d'erreur de sauvegarde.",
+        "version": "1.1.2",
+        "updated": "2026-12-03",
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=fr&gl=CA"
+      },
+      "de": {
+        "title": "Boopiri",
+        "summary": "Finde fünf verspielte Geister, arrangiere Requisiten im Raum und fülle dein Entdeckungsalbum.",
+        "description": "Ein kleines Zimmer voller Entdeckungen.\r\n\r\nTriff Pearl, Mist, Amethyst, Ember und Moon in Boopiri. Stelle drei Gegenstände aus Kissen, Büchern, Sternenbox, Laterne und Vorhang zusammen und beginne mit dem Versteckspiel. Finde den Geist an einem von drei Orten und entdecke ein neues Paar.\r\n\r\n• Fünf Geister und fünf Raumgegenstände\r\n• Ein Zimmer mit drei ausgewählten Gegenständen und interaktivem Versteckspiel\r\n• Ein Album mit 25 Geister- und Gegenstands-Entdeckungen\r\n• Deine 50 letzten Entdeckungen\r\n• Eine optionale Android-Bildschirmbegleitung, die du manuell starten und stoppen kannst\r\n• Reduzierte Bewegungsdarstellung, sechs Sprachen und Spielfortschritt wird auf deinem Gerät gespeichert\r\n\r\nKeine Schreckmomente, kostenpflichtige Funktionen, Werbung, Konten oder Serververbindung.\r\n\r\nDie Bildschirmbegleitung benötigt Zugriff auf die Anzeige über anderen Apps. Erlaube dies und tippe dann in der App auf „Start“. Beende die App mit dem Symbol × in der App oder über eine Benachrichtigung. Die Bildschirmbegleitung wird beendet, wenn der Bildschirm ausgeschaltet ist oder der Zugriff auf die Anzeige über anderen Apps widerrufen wird. Sie liest weder die Bildschirme noch die Eingaben anderer Apps.\r\n\r\nDas Löschen von App-Daten oder die Deinstallation löscht Datensätze. Eine Wiederherstellung nach der Neuinstallation kann nicht garantiert werden.\r\n\r\nSupport: gkimmulti@gmail.com\r\n\r\nSpeicherbeschränkungen und Fehler: Spitznamen dürfen maximal 24 Zeichen lang sein, und es gibt drei Raumstimmungen. Die drei Slots in einem Raum enthalten jeweils unterschiedliche Gegenstände. Die lokale JSON-Datei für Einstellungen und Fortschritt ist auf 262.144 UTF-8-Bytes begrenzt. Ein zu großer oder fehlgeschlagener Speichervorgang verwirft die Änderung und erhält den vorherigen Zustand; weitere Eingaben sind während des Speicherns vorübergehend gesperrt. Nur die letzten 50 Funde werden gespeichert. Das Entdeckungsalbum wird nicht automatisch gelöscht, um einen Speicherfehler zu beheben.",
+        "version": "1.1.2",
+        "updated": "2026-12-03",
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=de&gl=US"
+      },
+      "id": {
+        "title": "Boopiri",
+        "summary": "Temukan lima hantu yang lucu, atur properti ruangan, dan isi album penemuanmu.",
+        "description": "Sebuah ruangan kecil penuh penemuan.\r\n\r\nTemui Pearl, Mist, Amethyst, Ember, dan Moon di Boopiri. Susun tiga properti dari bantal, buku, kotak bintang, lentera, dan tirai, lalu mulailah bermain petak umpet. Temukan hantu di salah satu dari tiga tempat dan temukan pasangan baru.\r\n\r\n• Lima hantu dan lima properti ruangan\r\n• Sebuah ruangan dengan tiga properti pilihan dan permainan petak umpet langsung\r\n• Sebuah album berisi 25 penemuan hantu dan properti\r\n• 50 catatan penemuan terbaru Anda\r\n• Pendamping layar Android opsional yang dapat Anda mulai dan hentikan secara eksplisit\r\n• Gerakan yang dikurangi, enam bahasa, dan kemajuan yang disimpan di perangkat Anda\r\n\r\nTidak ada jump scare, fitur berbayar, iklan, akun, atau koneksi server.\r\n\r\nPendamping layar membutuhkan akses tampilan di atas aplikasi lain. Izinkan, lalu tekan Mulai di dalam aplikasi. Hentikan dengan ×, di dalam aplikasi atau melalui notifikasi yang diizinkan. Layar mati atau pencabutan akses overlay akan menghentikannya. Aplikasi ini tidak membaca layar atau input dari aplikasi lain.\r\n\r\nMenghapus data aplikasi atau menghapus instalasi akan menghapus catatan. Pemulihan setelah instalasi ulang tidak dijamin.\r\nDukungan: gkimmulti@gmail.com\r\n\r\nBatasan dan kegagalan penyimpanan: nama panggilan memungkinkan hingga 24 karakter, dan ada tiga suasana ruangan. Tiga slot dalam sebuah ruangan menyimpan properti yang berbeda. JSON lokal preferensi dan kemajuan dibatasi hingga 262144 byte UTF-8. Penyimpanan yang terlalu besar atau gagal akan membatalkan perubahan dan mempertahankan keadaan sebelumnya; input lebih lanjut diblokir sementara saat menyimpan. Hanya 50 temuan terbaru yang disimpan. Album penemuan tidak dihapus secara otomatis untuk mengatasi kesalahan penyimpanan.",
+        "version": "1.1.2",
+        "updated": "2026-12-03",
+        "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=id&gl=ID"
+      }
+    }
+  },
+  {
     "slug": "meowbini",
     "package": "com.kennethapp.meowbini",
     "storeUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.meowbini",

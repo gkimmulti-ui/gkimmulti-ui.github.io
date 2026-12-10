@@ -1,5 +1,10 @@
 [
   {
+    "slug": "boopiri",
+    "releasedOn": "2026-12-10",
+    "dateLabel": "출시일"
+  },
+  {
     "slug": "halopip",
     "releasedOn": "2026-12-04",
     "dateLabel": "공개 확인일"

@@ -738,6 +738,24 @@
         }
       },
       "detailUrl": "https://gkimmulti-ui.github.io/apps/morsepip/"
+    },
+    {
+      "slug": "boopiri",
+      "name": "부피리",
+      "nameEn": "Boopiri",
+      "androidPackageId": "com.kennethapp.boopiri",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/boopiri/"
     }
   ]
 }

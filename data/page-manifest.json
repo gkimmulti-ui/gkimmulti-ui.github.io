@@ -4,8 +4,8 @@
     "path": "index.html",
     "lang": "ko",
     "app": null,
-    "lastmod": "2026-12-04",
-    "sha256": "65db4861dc224bf541eeee42edd7ecb682d7cd7a51c7150f08f89aa13ca699d1"
+    "lastmod": "2026-12-10",
+    "sha256": "bc2e4ed08d9f57072881dff0e959647c9691db9c6673446f92b30fbd71f8b40d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/meowbini/",
@@ -336,12 +336,20 @@
     "sha256": "06a7cd30c8b98252646bef659bfc77b0201135fb8102c63dfa34368ea172f3e1"
   },
   {
+    "url": "https://gkimmulti-ui.github.io/apps/boopiri/",
+    "path": "apps/boopiri/index.html",
+    "lang": "ko",
+    "app": "boopiri",
+    "lastmod": "2026-12-10",
+    "sha256": "44726ca5ac4c5ca18f2e275bdfc8badf09cc3b86d3fd4237d688349fca44a572"
+  },
+  {
     "url": "https://gkimmulti-ui.github.io/en/",
     "path": "en/index.html",
     "lang": "en",
     "app": null,
-    "lastmod": "2026-12-04",
-    "sha256": "129645d9eb2248ccca5c4290a0fff7db96bae924e3948bf4af6552e4d886d0e6"
+    "lastmod": "2026-12-10",
+    "sha256": "dc39f3e4c7d1ca6c0578d998f4bc114e4174a7aee935d96b25d0dad5ecce2a44"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/meowbini/",
@@ -672,12 +680,20 @@
     "sha256": "ae5981de06001f5244d2c578bd8b1124e9956dede56f3dec00a09f64edff5c03"
   },
   {
+    "url": "https://gkimmulti-ui.github.io/en/apps/boopiri/",
+    "path": "en/apps/boopiri/index.html",
+    "lang": "en",
+    "app": "boopiri",
+    "lastmod": "2026-12-10",
+    "sha256": "9ca50ec8766f8bd9c875495931225d626e3821198c092624631b4109a94e4750"
+  },
+  {
     "url": "https://gkimmulti-ui.github.io/ja/",
     "path": "ja/index.html",
     "lang": "ja",
     "app": null,
-    "lastmod": "2026-12-04",
-    "sha256": "6f8103cb59d116f7c0ea977bfc61881ca2c33d1a017479f56655870256658752"
+    "lastmod": "2026-12-10",
+    "sha256": "181ceb5953d2f6603e333a456b09a1dc79e7ab52d05b46dc5aa61455bc10ffb3"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/meowbini/",
@@ -1008,12 +1024,20 @@
     "sha256": "5f0d62574761ebad470eecd34af60976cdd1104eb988026ddcd4aa248bf92b4d"
   },
   {
+    "url": "https://gkimmulti-ui.github.io/ja/apps/boopiri/",
+    "path": "ja/apps/boopiri/index.html",
+    "lang": "ja",
+    "app": "boopiri",
+    "lastmod": "2026-12-10",
+    "sha256": "347c4463b509bb031547245f382131bccc97a81474c208052ebd0744e17fa3a7"
+  },
+  {
     "url": "https://gkimmulti-ui.github.io/zh/",
     "path": "zh/index.html",
     "lang": "zh",
     "app": null,
-    "lastmod": "2026-12-04",
-    "sha256": "49460759dbff182670a79adc862fb11460a3933987d75aaff567099e02d77ced"
+    "lastmod": "2026-12-10",
+    "sha256": "cee34295c91870afa59fcf78c12d975610a6fbff376154090028341030bb0a3c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/meowbini/",
@@ -1344,12 +1368,20 @@
     "sha256": "0b74847ca8df355aedb71af358a79a6f952d740cc271dbec3d05ecc66f513b94"
   },
   {
+    "url": "https://gkimmulti-ui.github.io/zh/apps/boopiri/",
+    "path": "zh/apps/boopiri/index.html",
+    "lang": "zh",
+    "app": "boopiri",
+    "lastmod": "2026-12-10",
+    "sha256": "9307be80903c4897e0be7b710ca032a4d52cf5db89ad5ae09d23933cb0364055"
+  },
+  {
     "url": "https://gkimmulti-ui.github.io/ru/",
     "path": "ru/index.html",
     "lang": "ru",
     "app": null,
-    "lastmod": "2026-12-04",
-    "sha256": "9dc670868ecf5cd6a25617f6be75701315cc88920f012e5a405aacf3434afe48"
+    "lastmod": "2026-12-10",
+    "sha256": "c8340c405130c2a7307f3310e9d8da4aa6fec29c73f68bc45a72af43709843ca"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/meowbini/",
@@ -1680,12 +1712,20 @@
     "sha256": "88f0a9b14ec0cd57d3e368423043c3d5d8828344d7cb4eda880e90a61d2340fd"
   },
   {
+    "url": "https://gkimmulti-ui.github.io/ru/apps/boopiri/",
+    "path": "ru/apps/boopiri/index.html",
+    "lang": "ru",
+    "app": "boopiri",
+    "lastmod": "2026-12-10",
+    "sha256": "5e14dff62c33520f25604d6f4b813bb3f7d3f612f49978fcef008aa40368c18e"
+  },
+  {
     "url": "https://gkimmulti-ui.github.io/fil/",
     "path": "fil/index.html",
     "lang": "fil",
     "app": null,
-    "lastmod": "2026-12-04",
-    "sha256": "68c21e996960f45abe3c35c8d1502fe51c8d3ffc380e501d9d47cf069f9ff0c1"
+    "lastmod": "2026-12-10",
+    "sha256": "743559b8e6bafb45146b91e87dc6b48d91f0ed967ec035c6b417d7743409656a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/meowbini/",
@@ -2016,12 +2056,20 @@
     "sha256": "6f932b25b9979f0e9edfdc25442b5f4dce3e0b43da7cf5b2cdcaf27641877672"
   },
   {
+    "url": "https://gkimmulti-ui.github.io/fil/apps/boopiri/",
+    "path": "fil/apps/boopiri/index.html",
+    "lang": "fil",
+    "app": "boopiri",
+    "lastmod": "2026-12-10",
+    "sha256": "70c81b452ad0827a51c1683f78423b57fa34e529340d33d9f636e638865f0f44"
+  },
+  {
     "url": "https://gkimmulti-ui.github.io/hi/",
     "path": "hi/index.html",
     "lang": "hi",
     "app": null,
-    "lastmod": "2026-12-04",
-    "sha256": "ecdd6fd78caae9db02df48828c0945e1e3a30a91c1096a428d4b5af2940af74c"
+    "lastmod": "2026-12-10",
+    "sha256": "b0ae0fb56a0f8f19bdb897bcd74ceac9278f0558999b2e3b1a54b986c2176b75"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/meowbini/",
@@ -2352,12 +2400,20 @@
     "sha256": "56f96f19851c7c4860e7070060a9c6996fe1196c6aa71d9c7030936c24b8263b"
   },
   {
+    "url": "https://gkimmulti-ui.github.io/hi/apps/boopiri/",
+    "path": "hi/apps/boopiri/index.html",
+    "lang": "hi",
+    "app": "boopiri",
+    "lastmod": "2026-12-10",
+    "sha256": "bd0e3f74da1913b9cda39321c12a92127ba9ad4f93ac4a9a57904bb793c6cb66"
+  },
+  {
     "url": "https://gkimmulti-ui.github.io/es/",
     "path": "es/index.html",
     "lang": "es",
     "app": null,
-    "lastmod": "2026-12-04",
-    "sha256": "cb4c7147ec70f7df92050f691f700f8f605e1f55bdab95af7ce2cd14c7821215"
+    "lastmod": "2026-12-10",
+    "sha256": "2d6eb42e883c903b4546183a6140dcc9884c6d1d5b22f5b7f0c2e2cfa9bd889d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/meowbini/",
@@ -2688,12 +2744,20 @@
     "sha256": "74f7bdbd81929ec405b697bd5914158e179cf62ba100092dec30ec7888a9c75b"
   },
   {
+    "url": "https://gkimmulti-ui.github.io/es/apps/boopiri/",
+    "path": "es/apps/boopiri/index.html",
+    "lang": "es",
+    "app": "boopiri",
+    "lastmod": "2026-12-10",
+    "sha256": "b9c80863cbacd70c3c0a6385d069c30c93fb8e8779dcbbc1f0c2a2f8e4e2bd7e"
+  },
+  {
     "url": "https://gkimmulti-ui.github.io/pt/",
     "path": "pt/index.html",
     "lang": "pt",
     "app": null,
-    "lastmod": "2026-12-04",
-    "sha256": "cc705e5a2ae581c86f6854b27f61d410cf97ca6eb9d129813c6fe29ed12ff5a4"
+    "lastmod": "2026-12-10",
+    "sha256": "e562a15f2e4687d147454b86a24e92b1ba00c8ca1aee9150ddc6920598c11264"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/meowbini/",
@@ -3024,12 +3088,20 @@
     "sha256": "6bbf9678beaf4d682abca5fa67efa2d342a68e3eae16b690798ea40727f5db9c"
   },
   {
+    "url": "https://gkimmulti-ui.github.io/pt/apps/boopiri/",
+    "path": "pt/apps/boopiri/index.html",
+    "lang": "pt",
+    "app": "boopiri",
+    "lastmod": "2026-12-10",
+    "sha256": "e25b0c6ae876ab20c5e4de45bd87270f649ded57359bd841adcf36952324a5c2"
+  },
+  {
     "url": "https://gkimmulti-ui.github.io/fr/",
     "path": "fr/index.html",
     "lang": "fr",
     "app": null,
-    "lastmod": "2026-12-04",
-    "sha256": "917f587aacd9ce066fe4021be688d056a7af63bc0316edf18c19751339888b13"
+    "lastmod": "2026-12-10",
+    "sha256": "78aac0903a85fe87142ba363969e5f5db8a9067f710e5a3d218b0d00d100058c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/meowbini/",
@@ -3360,12 +3432,20 @@
     "sha256": "a683a360382ac96955b3283b602825a5e1f001a155853919fbf8bb395b3895c2"
   },
   {
+    "url": "https://gkimmulti-ui.github.io/fr/apps/boopiri/",
+    "path": "fr/apps/boopiri/index.html",
+    "lang": "fr",
+    "app": "boopiri",
+    "lastmod": "2026-12-10",
+    "sha256": "3f109cd7abe7487b85fdfa1ce1e7b000117f1e1b675c67066dd90be28818f859"
+  },
+  {
     "url": "https://gkimmulti-ui.github.io/de/",
     "path": "de/index.html",
     "lang": "de",
     "app": null,
-    "lastmod": "2026-12-04",
-    "sha256": "b2ef726acb9469b4fdfb59eed2cd6cbf7852b20cb2797b381c110a2a130ececb"
+    "lastmod": "2026-12-10",
+    "sha256": "ab9ac14c15249170fa3d22a727fc6ac09d82f9b5560d13758fadba29458f5ad9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/meowbini/",
@@ -3696,12 +3776,20 @@
     "sha256": "7ece2f900142d7981e27a02c2508c699ba8fa80286686dd301d080f5d6a95f2c"
   },
   {
+    "url": "https://gkimmulti-ui.github.io/de/apps/boopiri/",
+    "path": "de/apps/boopiri/index.html",
+    "lang": "de",
+    "app": "boopiri",
+    "lastmod": "2026-12-10",
+    "sha256": "d3c284a1b192b389d315022fb45697782b9c6963697dce0c1ccdaebfbd4b5c7b"
+  },
+  {
     "url": "https://gkimmulti-ui.github.io/id/",
     "path": "id/index.html",
     "lang": "id",
     "app": null,
-    "lastmod": "2026-12-04",
-    "sha256": "1e8930f178b9728a2deb674aed60e575fb46ca0419cada977a04e13837aa6ed7"
+    "lastmod": "2026-12-10",
+    "sha256": "49526adcc29dd01d17813cf27bf8d32433393a30e9d18eb53fc6e7249d301665"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/meowbini/",
@@ -4030,5 +4118,13 @@
     "app": "morsepip",
     "lastmod": "2026-12-04",
     "sha256": "4ddcc393175a7742028b7af8a282e9ac14f9ac3f8d1768617c745b4936991a25"
+  },
+  {
+    "url": "https://gkimmulti-ui.github.io/id/apps/boopiri/",
+    "path": "id/apps/boopiri/index.html",
+    "lang": "id",
+    "app": "boopiri",
+    "lastmod": "2026-12-10",
+    "sha256": "5f6d00e7079b19d260021a2a31b2112adbeab5b95dcdb82ab104be4ffaa0d937"
   }
 ]

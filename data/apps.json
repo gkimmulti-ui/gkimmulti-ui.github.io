@@ -11359,5 +11359,358 @@
         }
       ]
     }
+  },
+  {
+    "slug": "boopiri",
+    "name": {
+      "ko": "부피리",
+      "en": "Boopiri",
+      "ja": "Boopiri",
+      "zh": "Boopiri",
+      "ru": "Boopiri",
+      "fil": "Boopiri",
+      "hi": "Boopiri",
+      "es": "Boopiri",
+      "pt": "Boopiri",
+      "fr": "Boopiri",
+      "de": "Boopiri",
+      "id": "Boopiri"
+    },
+    "group": "play",
+    "tone": "violet",
+    "category": {
+      "ko": "게임·성장",
+      "en": "Play & grow",
+      "ja": "ゲーム・成長",
+      "zh": "游戏与成长",
+      "ru": "Игры и рост",
+      "fil": "Laro at pag-unlad",
+      "hi": "खेलें और बढ़ें",
+      "es": "Juega y crece",
+      "pt": "Jogue e cresça",
+      "fr": "Jouer et progresser",
+      "de": "Spielen und wachsen",
+      "id": "Bermain dan berkembang"
+    },
+    "headline": {
+      "ko": "다섯 유령과 숨바꼭질하고 소품을 꾸며 발견 도감을 채워 보세요.",
+      "en": "Find five playful ghosts, arrange room props and fill your discovery album.",
+      "ja": "5種類のおばけとかくれんぼ。小物を飾って発見アルバムを集めよう。",
+      "zh": "与五种小幽灵捉迷藏，布置房间道具，收集发现图鉴。",
+      "ru": "Ищите пять призраков, украшайте комнату и собирайте альбом находок.",
+      "fil": "Hanapin ang limang multo, ayusin ang silid at punuin ang album ng tuklas.",
+      "hi": "पांच चंचल भूतों को ढूंढें, कमरे की सजावट करें और अपना डिस्कवरी एल्बम भरें.",
+      "es": "Encuentra cinco fantasmas juguetones, organiza los objetos de la habitación y completa tu álbum de descubrimientos.",
+      "pt": "Encontre cinco fantasmas brincalhões, organize os objetos de cena e complete seu álbum de descobertas.",
+      "fr": "Trouvez cinq fantômes espiègles, disposez les accessoires de la pièce et remplissez votre album de découverte.",
+      "de": "Finde fünf verspielte Geister, arrangiere Requisiten im Raum und fülle dein Entdeckungsalbum.",
+      "id": "Temukan lima hantu yang lucu, atur properti ruangan, dan isi album penemuanmu."
+    },
+    "desc": {
+      "ko": "다섯 유령과 숨바꼭질하며 5종 소품 중 3개로 방을 꾸미고 25가지 발견 도감을 모으는 편안한 캐릭터 게임입니다. 갑자기 놀라게 하는 공포 연출은 없습니다.",
+      "en": "Play gentle hide-and-seek with five ghost friends. Place three of five room props and collect all 25 discoveries in a cozy character game without jump scares.",
+      "ja": "5種類のおばけとかくれんぼ。小物を飾って発見アルバムを集めよう。",
+      "zh": "与五种小幽灵捉迷藏，布置房间道具，收集发现图鉴。",
+      "ru": "Ищите пять призраков, украшайте комнату и собирайте альбом находок.",
+      "fil": "Hanapin ang limang multo, ayusin ang silid at punuin ang album ng tuklas.",
+      "hi": "पांच चंचल भूतों को ढूंढें, कमरे की सजावट करें और अपना डिस्कवरी एल्बम भरें.",
+      "es": "Encuentra cinco fantasmas juguetones, organiza los objetos de la habitación y completa tu álbum de descubrimientos.",
+      "pt": "Encontre cinco fantasmas brincalhões, organize os objetos de cena e complete seu álbum de descobertas.",
+      "fr": "Trouvez cinq fantômes espiègles, disposez les accessoires de la pièce et remplissez votre album de découverte.",
+      "de": "Finde fünf verspielte Geister, arrangiere Requisiten im Raum und fülle dein Entdeckungsalbum.",
+      "id": "Temukan lima hantu yang lucu, atur properti ruangan, dan isi album penemuanmu."
+    },
+    "tags": {
+      "ko": [
+        "#부피리",
+        "#Boopiri",
+        "#유령숨바꼭질",
+        "#방꾸미기",
+        "#캐릭터게임"
+      ],
+      "en": [
+        "#Boopiri",
+        "#GhostHideAndSeek",
+        "#RoomDecor",
+        "#CozyGame"
+      ],
+      "ja": [
+        "#Boopiri",
+        "#おばけとかくれんぼ",
+        "#部屋作り"
+      ],
+      "zh": [
+        "#Boopiri",
+        "#幽灵捉迷藏",
+        "#房间装饰"
+      ],
+      "ru": [
+        "#Boopiri",
+        "#ПряткиСПризраками",
+        "#УкрашениеКомнаты"
+      ],
+      "fil": [
+        "#Boopiri",
+        "#Taguan",
+        "#DekorasyonNgKuwarto"
+      ],
+      "hi": [
+        "#Boopiri",
+        "#लुकाछिपी",
+        "#कमरेकीसजावट"
+      ],
+      "es": [
+        "#Boopiri",
+        "#Escondite",
+        "#Decoración"
+      ],
+      "pt": [
+        "#Boopiri",
+        "#EscondeEsconde",
+        "#Decoração"
+      ],
+      "fr": [
+        "#Boopiri",
+        "#CacheCache",
+        "#Décoration"
+      ],
+      "de": [
+        "#Boopiri",
+        "#Versteckspiel",
+        "#Raumgestaltung"
+      ],
+      "id": [
+        "#Boopiri",
+        "#PetakUmpet",
+        "#DekorasiKamar"
+      ]
+    },
+    "playUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri",
+    "appStoreUrl": "",
+    "icon": "images/boopiri-icon.webp",
+    "screenshots": [
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/ta1XfpVbAWL8qAOYuU4emv5QQfxb02rn3QnL0DP0msF4lL00OAjgARcpc2t5Dn-HBj_uo-zss07I3cR1WUxz=w1000",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/boopiri-play-20261210-01.webp",
+        "thumb": "images/screenshots/boopiri-play-20261210-01-thumb.webp",
+        "platform": "Google Play"
+      },
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/ImcqxlEji69YVDQGu-Bqedqiu3m-k3vgal0o1kuARSL5Ro-lvh43xpRRGnOADsA09Eo10JUtJI94jsX0z4YoBnw=w1000",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/boopiri-play-20261210-02.webp",
+        "thumb": "images/screenshots/boopiri-play-20261210-02-thumb.webp",
+        "platform": "Google Play"
+      },
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/o4cW4ayt5ACsNPQQ4lUpXD74MKTfTEVBluNLYxvCpl7QiDcNrLwYlIoL0y-BLUudIPQaycNVjkqjFnVrrqC7vpo=w1000",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/boopiri-play-20261210-03.webp",
+        "thumb": "images/screenshots/boopiri-play-20261210-03-thumb.webp",
+        "platform": "Google Play"
+      },
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/8wdCMffsbJSIejV4qHieQtIBulC1Z4rQEz5Qry7wEXtwt2pbPc0G3UtI7AtO3KIFn5GMeuZeXlqPhDKbJL7fmg=w1000",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/boopiri-play-20261210-04.webp",
+        "thumb": "images/screenshots/boopiri-play-20261210-04-thumb.webp",
+        "platform": "Google Play"
+      },
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/rlpNozt6QJBzGN-MIbjH5Z_DNnwf0ye3LH5pSJl9oVNn4APf_V6HeWvuEF2qnwgWIGGh11GLf-ASDkhvPxqQww=w1000",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/boopiri-play-20261210-05.webp",
+        "thumb": "images/screenshots/boopiri-play-20261210-05-thumb.webp",
+        "platform": "Google Play"
+      }
+    ],
+    "playDescription": {
+      "ko": "작은 장난을 찾아 모으는 나만의 유령 방.\r\n\r\n부피리에서 펄, 미스트, 아메시스트, 엠버, 문까지 다섯 유령을 만나 보세요. 쿠션, 책, 별 상자, 랜턴, 커튼 중 세 가지 소품을 배치하고 숨바꼭질을 시작해요. 세 곳 중 유령이 숨은 곳을 찾아 새로운 조합을 발견하세요.\r\n\r\n• 유령 5종과 방 소품 5종\r\n• 소품 3개로 꾸미는 방과 직접 찾는 숨바꼭질\r\n• 유령과 소품의 25가지 발견 도감\r\n• 최근 50개 발견 기록\r\n• 직접 시작하고 언제든 멈추는 Android 화면 속 동행\r\n• 움직임 줄이기, 6개 언어, 기기 내 진행 저장\r\n\r\n갑자기 놀라게 하는 공포 연출, 유료 기능, 광고, 계정과 서버 연결은 없어요.\r\n\r\n화면 속 동행에는 다른 앱 위에 표시 권한이 필요해요. 허용 후 앱에서 시작을 눌러 주세요. ×, 앱의 중지 또는 허용한 알림으로 종료할 수 있고 화면을 끄거나 표시 권한을 철회하면 종료돼요. 다른 앱의 화면이나 입력은 읽지 않아요.\r\n\r\n앱 데이터 삭제 또는 제거 시 기록이 삭제되며 재설치 복원은 보장하지 않아요.\r\n문의: gkimmulti@gmail.com\r\n\r\n저장 한도와 오류 처리: 별명은 최대 24글자이며 방 분위기는 3종입니다. 한 방의 3칸에는 서로 다른 소품을 배치합니다. 설정과 진행 상태를 담은 로컬 JSON 한도는 UTF-8 기준 262144바이트입니다. 한도 초과나 저장 실패 시 변경을 취소하고 이전 상태를 보존하며, 저장 중에는 추가 입력을 잠시 막습니다. 발견 기록은 최근 50개만 유지합니다. 저장 오류를 해결하기 위해 발견 도감을 자동 삭제하지 않습니다.",
+      "en": "A little room full of discoveries.\r\n\r\nMeet Pearl, Mist, Amethyst, Ember and Moon in Boopiri. Arrange three props from a cushion, books, star box, lantern and curtain, then start hide-and-seek. Find the ghost in one of three places and discover a new pairing.\r\n\r\n• Five ghosts and five room props\r\n• A room with three chosen props and hands-on hide-and-seek\r\n• An album of 25 ghost-and-prop discoveries\r\n• Your 50 most recent discovery records\r\n• An optional Android screen companion you explicitly start and stop\r\n• Reduced motion, six languages and progress saved on your device\r\n\r\nNo jump scares, paid features, ads, accounts or server connection.\r\n\r\nThe screen companion needs display-over-other-apps access. Allow it, then press Start inside the app. Stop with ×, in the app or through an allowed notification. Screen-off or revoking overlay access stops it. It does not read other apps' screens or input.\r\n\r\nClearing app data or uninstalling deletes records. Recovery after reinstalling is not guaranteed.\r\nSupport: gkimmulti@gmail.com\r\n\r\nStorage limits and failures: nicknames allow up to 24 characters, and there are three room moods. The three slots in a room hold distinct props. The local JSON of preferences and progress is limited to 262144 UTF-8 bytes. An oversized or failed save cancels the change and preserves the previous state; further input is temporarily blocked while saving. Only the latest 50 finds are retained. The discovery album is not automatically deleted to resolve a save error.",
+      "ja": "小さな発見を集める、おばけの部屋。\r\n\r\nBoopiriでパール、ミスト、アメシスト、エンバー、ムーンに会いましょう。クッション、本、星の箱、ランタン、カーテンから3個を配置してかくれんぼを開始。3か所から隠れたおばけを見つけ、新しい組み合わせを発見します。\r\n\r\n• 5種類のおばけと5種類の小物\r\n• 3個の小物で飾る部屋とかくれんぼ\r\n• おばけと小物の25通りの発見アルバム\r\n• 直近50件の発見履歴\r\n• 自分で開始・停止するAndroidの画面上のおとも\r\n• 動きを減らす設定、6言語、端末内への進行保存\r\n\r\n突然驚かせる演出、有料機能、広告、アカウント、サーバー接続はありません。\r\n\r\n画面上のおともには他のアプリの上に表示する権限が必要です。許可後、アプリ内で開始してください。×、アプリ内、または許可した通知から停止できます。画面消灯や権限の取り消しで終了します。他のアプリの画面や入力は読み取りません。\r\n\r\nデータ消去やアンインストールで記録が削除され、再インストール後の復元は保証しません。\r\nお問い合わせ: gkimmulti@gmail.com\r\n\r\n保存上限とエラー処理：名前は最大24文字、部屋の雰囲気は3種類です。部屋の3か所には異なる小物を配置します。設定と進行状況を含むローカルJSONの上限はUTF-8で262144バイトです。上限超過や保存失敗時は変更を取り消し、前の状態を保ちます。保存中は追加入力を一時的に止めます。発見履歴は直近50件のみ保持します。保存エラーの解消のために図鑑を自動削除することはありません。",
+      "zh": "收集小小发现的幽灵房间。\r\n\r\n在Boopiri认识Pearl、Mist、Amethyst、Ember和Moon。由靠垫、书本、星星盒、灯笼和窗帘中选择三件道具布置房间，然后开始捉迷藏。在三处位置中找到幽灵，发现新的组合。\r\n\r\n• 五种幽灵与五种房间道具\r\n• 用三件道具布置房间并亲自寻找幽灵\r\n• 25种幽灵与道具组合图鉴\r\n• 最近50条发现记录\r\n• 自己启动和停止的可选Android屏幕伙伴\r\n• 减少动态效果、六种语言、本地保存进度\r\n\r\n没有突然惊吓、付费功能、广告、账号或服务器连接。\r\n\r\n屏幕伙伴需要悬浮显示权限。允许后请在应用内点击启动。可通过×、应用内停止或已允许的通知停止。关闭屏幕或撤销权限也会停止。不会读取其他应用的画面或输入。\r\n\r\n清除应用数据或卸载会删除记录，不保证重装后的恢复。\r\n联系：gkimmulti@gmail.com\r\n\r\n存储上限与错误处理：昵称最多24个字符，有3种房间氛围可选。房间的3个位置需放置不同摆件。偏好和进度的本地JSON上限为262144个UTF-8字节。超出上限或保存失败时取消更改并保留之前的状态，保存期间暂时阻止其他输入。发现记录只保留最近50条，不会为解决保存错误而自动删除图鉴。",
+      "ru": "Комната маленьких открытий.\r\n\r\nПознакомьтесь с Pearl, Mist, Amethyst, Ember и Moon в Boopiri. Выберите три предмета из подушки, книг, звёздной коробки, фонаря и занавески, украсьте комнату и начните прятки. Найдите призрака в одном из трёх мест и откройте новое сочетание.\r\n\r\n• Пять призраков и пять предметов для комнаты\r\n• Три выбранных предмета и интерактивные прятки\r\n• Альбом из 25 сочетаний призраков и предметов\r\n• Последние 50 находок\r\n• Необязательный спутник поверх экрана Android с ручным запуском и остановкой\r\n• Уменьшение движения, шесть языков и локальный прогресс\r\n\r\nБез внезапного испуга, платных функций, рекламы, аккаунтов и подключения к серверу.\r\n\r\nСпутнику нужно разрешение отображаться поверх других приложений. Разрешите его и нажмите «Начать» в приложении. Остановите через ×, приложение или разрешённое уведомление. Выключение экрана или отзыв разрешения останавливает спутника. Он не читает экраны и ввод других приложений.\r\n\r\nОчистка данных или удаление приложения удаляет записи. Восстановление после переустановки не гарантируется.\r\nПоддержка: gkimmulti@gmail.com\r\n\r\nЛимиты хранения и ошибки: имя содержит до 24 символов, доступны 3 настроения комнаты. В трёх местах комнаты размещаются разные предметы. Локальный JSON настроек и прогресса ограничен 262144 байтами UTF-8. При превышении лимита или ошибке сохранения изменение отменяется, прежнее состояние сохраняется. Во время сохранения ввод временно блокируется. История хранит только последние 50 находок. Альбом не удаляется автоматически для устранения ошибки сохранения.",
+      "fil": "Isang munting silid na puno ng mga tuklas.\r\n\r\nKilalanin sina Pearl, Mist, Amethyst, Ember at Moon sa Boopiri. Pumili ng tatlong gamit mula sa unan, mga libro, kahong bituin, parol at kurtina, ayusin ang silid at simulan ang taguan. Hanapin ang multo sa isa sa tatlong lugar upang makatuklas ng bagong kombinasyon.\r\n\r\n• Limang multo at limang gamit sa silid\r\n• Silid na may tatlong napiling gamit at larong taguan\r\n• Album ng 25 kombinasyon ng multo at gamit\r\n• Ang 50 pinakabagong tala ng tuklas\r\n• Opsyonal na kasama sa screen ng Android na ikaw ang nagsisimula at humihinto\r\n• Bawas-galaw, anim na wika at progresong naka-save sa device\r\n\r\nWalang biglaang pananakot, bayad na feature, ad, account o koneksiyon sa server.\r\n\r\nKailangan ng kasama ang pahintulot na lumitaw sa ibabaw ng ibang app. Payagan ito at pindutin ang Simulan sa app. Ihinto sa ×, sa app o sa pinayagang notification. Hihinto rin kapag naka-off ang screen o binawi ang pahintulot. Hindi nito binabasa ang screen o input ng ibang app.\r\n\r\nMabubura ang tala kapag nilinis ang app data o inalis ang app. Hindi garantisado ang pagbabalik matapos muling i-install.\r\nSuporta: gkimmulti@gmail.com\r\n\r\nMga limitasyon at error: hanggang 24 character ang palayaw, at may 3 tema ng silid. Magkakaibang gamit ang ilalagay sa 3 puwesto. Hanggang 262144 UTF-8 byte ang lokal na JSON ng mga setting at progreso. Kapag lumampas o pumalya ang pag-save, kakanselahin ang pagbabago at pananatilihin ang dating estado. Pansamantalang hinaharangan ang ibang input habang nagse-save. Pinakahuling 50 tuklas lang ang itinatago. Hindi awtomatikong buburahin ang album para ayusin ang error."
+    },
+    "localizedScreenshots": {
+      "ko": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/ta1XfpVbAWL8qAOYuU4emv5QQfxb02rn3QnL0DP0msF4lL00OAjgARcpc2t5Dn-HBj_uo-zss07I3cR1WUxz=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/boopiri-play-20261210-01.webp",
+          "thumb": "images/screenshots/boopiri-play-20261210-01-thumb.webp"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/ImcqxlEji69YVDQGu-Bqedqiu3m-k3vgal0o1kuARSL5Ro-lvh43xpRRGnOADsA09Eo10JUtJI94jsX0z4YoBnw=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/boopiri-play-20261210-02.webp",
+          "thumb": "images/screenshots/boopiri-play-20261210-02-thumb.webp"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/o4cW4ayt5ACsNPQQ4lUpXD74MKTfTEVBluNLYxvCpl7QiDcNrLwYlIoL0y-BLUudIPQaycNVjkqjFnVrrqC7vpo=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/boopiri-play-20261210-03.webp",
+          "thumb": "images/screenshots/boopiri-play-20261210-03-thumb.webp"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/8wdCMffsbJSIejV4qHieQtIBulC1Z4rQEz5Qry7wEXtwt2pbPc0G3UtI7AtO3KIFn5GMeuZeXlqPhDKbJL7fmg=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/boopiri-play-20261210-04.webp",
+          "thumb": "images/screenshots/boopiri-play-20261210-04-thumb.webp"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/rlpNozt6QJBzGN-MIbjH5Z_DNnwf0ye3LH5pSJl9oVNn4APf_V6HeWvuEF2qnwgWIGGh11GLf-ASDkhvPxqQww=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/boopiri-play-20261210-05.webp",
+          "thumb": "images/screenshots/boopiri-play-20261210-05-thumb.webp"
+        }
+      ],
+      "en": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/bOOfcdDlqmM89erCxZP5FbT5dY2dabh-vbXXLbIMB7rjw5ERL9LJIBh4Fp_SpdwCl5pPvf8sQ1x0Gv0d53IqdA=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/y7RtlrE6r3tjxMScKZGjJNeIhIvIB8QWtsl6cn_oRS1exqQcK6qAIy922e2j7AE6_bi_bozVKbuOMIQn707xeA=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/erUdqBWk1DrpxyAxmr9qGccytPwZQBCCK_eO5KmS0G6FfO3iQC0CqnrYTZ86vPsSa4MLKeW7pSvIKMqvsc1OSM4=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/OUSBWJwm-PRJRlfn_-5aVTHLjUchWxLPKRmkdiBQyNCB2Kibxk3pDiS6UYWD9kyHe_TS6-C_kdMiLxx7jM1ovw=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/awVRGILvN-w70VpWO8ETfzdyqgaLI6G52Xc419XwTq_3nE1GLszJWsvQG_kNPSYcXpiu0QPXavTL1JpnMNwLkg=w1000",
+          "width": 1000,
+          "height": 1778
+        }
+      ],
+      "ja": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/26vpLi-OwstJbe3yACPvtBkRUo9_IL1fX1C6CyM2YeDHikOq1GdObnUf-zjeT_y11Olm9BUHdR9FbGRdsMGH=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/j2UxwZRC7m4lEMoKfhz6hYTq8Km3i6QWA2RatwCb4acMCu-Vj2_NkEbEOLhGuTqST3CxDgPLPPZFip1gNRlpAQ=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/hRkwaKTden56eaMwFmjDq5s64SDKB86I6mi94erdu3psLcY81i8MdZveB9NxEOh3Smmsnu0NFcSnZquhLjSpyA=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/oTue2yGb3Wqms9mbTJKH12liADQio31AKpBp3GNhEG5gFMpJ0NfCdOP7DzcYnPAZtgL2N6PbsOMmOQI1ht2CGQQ=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/Vukx4j6mFsoo14akh3qQ-2_U9hHqumyLoM6jsLhUGFdJC-Ni2UGZ_3Ia53llo3uC-lyq4ASh9ZmXpXwDGy2S=w1000",
+          "width": 1000,
+          "height": 1778
+        }
+      ],
+      "zh": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/2WzXejE6NdRtmmyHUeVVBRCg7wLKIskfDGy96yqZeKd9Yf4GnTryG-_uJiZANLHjYTJba7ksero1YW9EtSWnqA=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/CJ8FP3Ipp1Ax6jnOxL784yRE2M1D7rrDpzMHO3CfaEGgfIfpDD6mjXEFvzPaGEw08nVB2YzoOvyHRhI6iF7oPA=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/2cEO-AiY-oIrm6nGBv-9EJHsWel3j2Na8yzJ9MD8ibRjW8sLg9bgrT-ZppXILMG7q5ha76VrcEoTUZjagwyE=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/40Zwg_Iyt_vyQBZSJaN6nJbFM0eNduJSNhLRSYC_MZdIqLcctAJEfNwuRnsphZajXfSovUknGYji1QSIE2diU1U=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/YKwSKpvX60fni1HGG91k1HOgUK8d883Hokit59QxLn55QWvKw1yoDxByvOhTUyrNcaYYZ5NTKolpwtqd7VH-vns=w1000",
+          "width": 1000,
+          "height": 1778
+        }
+      ],
+      "ru": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/0GTFRj9bQQnVGcWH7-zl2-sP_jkCXLuR5UBZdqUPaNWADQ4L3Fyyj6JV8VN4992MmQYD2dqs3YMA2L5t8SX673Q=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/5FeqwHBw86Rvd7WCjoheFTvsk29yeecZ3QN_w5ueHxd2JNyzqIjwf56vsY-MgI5IP62dWKXfHqS4sTRXCx9msQ=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/xwz6tEO_22TkW6TrpiOru-IeT52jz5xSqSgMiACLl2jNI3SVXBg1GmbbuA9SU_1KMp5niGq92g2vfazaDbLoT-g=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/l8gfPATEZDeDOLle_YjiIK6ZVKeSw1IieP2E4Yf78bRDpydcNh1Lpu3Hbd5P1K08jqRVx4RnulcXvZ78MMOkvrY=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/luVWUaYfteiSYYfPJta7j8gtxDxI7xOcoYxWR6eQ7-5f9VJyx90F3aO4q2otNh7Xe8QogGEgbpLPJSOsibnvwg=w1000",
+          "width": 1000,
+          "height": 1778
+        }
+      ],
+      "fil": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/_2G9s3m8KuXXOEp4aC1rU3q5ZObpYsEDFdgJN9KE4VI6mS0AVX8DkcQjbIAOnI3mbKXAzbr1ddCYUyW7C_K3Blc=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/V1ZCeRpIhJWR169lItPHMPH0JiZTyJSW7pbycW9XQxxHu5kIQ8bhsyTN93dww6Ra4f9KvrirFZUBwOVkSAXuTd8=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/XcJPDBkFZwDxjwxTs8dN5zE4RhVXNrn4KlH1UhvwAMF5l-w32n1RsNEq4IZ_nouqJR9IjHtjHEAct1UoM_HNdQ=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/L_GFz8xABaDd01e1kLD0yhzzngUofyMZIeXLBRxWI4u-S-jgdqjKISGF21fDQk313sE46hJTyZdIaVC9A4qzcw=w1000",
+          "width": 1000,
+          "height": 1778
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/0irVbpzoRt_y-Hj2ZEeT2_GpfZkRbS6ZTO_2NBwnZQx9XCU1F1OsnuCuNpjTs2PQ07Ju-9vxahFhjWj5uNALEGE=w1000",
+          "width": 1000,
+          "height": 1778
+        }
+      ]
+    }
   }
 ]

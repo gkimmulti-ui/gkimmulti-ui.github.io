@@ -141,6 +141,10 @@
         "halopip": {
           "ko": "감정 기록·감사 일기",
           "en": "Mood and gratitude journal"
+        },
+        "boopiri": {
+          "ko": "유령 숨바꼭질 및 방 꾸미기 – 부피리",
+          "en": "Ghost hide-and-seek and room decor – Boopiri"
         }
       }
     }
@@ -255,6 +259,11 @@
       "lumiday",
       "meowbini",
       "pocketjesus"
+    ],
+    "boopiri": [
+      "meowbini",
+      "roomnobi",
+      "drakumi"
     ]
   }
 }

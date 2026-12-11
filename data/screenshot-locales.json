@@ -5091,24 +5091,36 @@
     {
       "slug": "pocketdino",
       "requestedLocales": [
-        "de",
-        "en",
-        "es",
-        "fil",
-        "fr",
-        "hi",
-        "id",
-        "pt",
-        "ru"
+        "ko"
+      ],
+      "verifiedLocale": "ko",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYbj7W7_7KABlr_ca0iCVZ8uC5rVZyEeMXD4LNr9elOZudjXFPX2_8uuoeLcnU3VB22C8gRDq9BRlWV7Z-vD57EG0X3K50",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ-RuViyQ8Vx04qsPHgTtqSh8XLFY4DjPe5HP5LLX-ETGjwPqMcot2voIwtiMaxs7jJAsg0cebuM-clzhR64IXyIQvrhJOo",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaD0K5QhENtFna55jg1iM_J2OsOMpAgOgALQSVeFVhVqBaC6E0SJ--mao6pTa8Sl0PK0VDuQ_4X3zEY1WUTpdbwlaKWDKo",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaSgO3hnPXpwykHgm6NvD7-Zpxg0Q7uEmwtTNDAYRDudfwrXYFKIqnqr3e5lmtZJl8uc60IJzZt5lvOya_h0KjvVmlYVtI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYeMhioq6LEojFrKBMLCYSfqFRgJYTFWIKo7HfydkK-dtLOjPxKuucXbGChMxPx__j22djWkqGIEuvYN8nYcEM7uO7e2w"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketdino",
+      "requestedLocales": [
+        "en"
       ],
       "verifiedLocale": "en",
-      "method": "official-storefront+OCR",
+      "method": "official-public-storefront+actual-image-http",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/3dFN80aHROkMNnpdA6dVNaWxBZs4Mjkp8BzIM9Dqpm7UEXEALXDFSlN5T0j2qkvQtesBW33_IgXsfg75nZDP",
-        "https://play-lh.googleusercontent.com/ia46WH9jKXIKtlY-YWpyR2Dfpr4GN5nwyXm7wVNsWoB9ahFpcnxIIY6UZczur1vAiIwAJFMtfz9U4yAdMAcW0zM",
-        "https://play-lh.googleusercontent.com/cNs_HwdycoNSgbsn4WZptvgAjTQgVXxiOS-qkx7bFw7su83nuCDLKH2EkOWZKRoqvHaKetnEZhNkeDC2_fW6Dg",
-        "https://play-lh.googleusercontent.com/_Vk4vLxuHtF0KIoHPOGF3X34bNXJbd60KkCCq9T9N6-T53IeXUPPt1iaf522xK_xu9Ke0ZzgM0QpYFNyZl9D4g"
-      ]
+        "https://play-lh.googleusercontent.com/pcsb/AEecphabyNmtqxyb-45kVZj1yzqWRHCoYAt0EhwlxazsUXTeEqgcg9dThdddD3oyyQwpQVSmNwcUoZpMxbykdlJpJ2FkSjpnihQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphagxBFAKDVxXY0LYVFnjeTOoDLCNq-OUY7e5lbiCBlxaGJzKWXC42Een5_8qlXEPPYiko2QTXaNuy9JMs68ghtZbmxIDg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaDOi8WJPKn2-6g4uGXCwAgbUUNCYVd2FYn6Jj_kse_4SPP6WtRrpdvFY1Lp3Ea8RBHvX81rb6Pu9p0AMT69p2w9CD4BjOl",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYENzoglB5npcIob6n-4nRSfKLpiTs3zYkWT8u2Zjf3mKMJ8VrKv5OLz8_ZtC-431ftrYbfw3OKv2IbW-WnA17P-f9vIujY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaV2cOBIe_ZI2k_mH3QDI69auj4DRCMgL_tWubzblVF26G2EvpESSlmR9tG_m6k3x3G4PUFnbZpyzKyO2j-lZPXJcL8cKIp"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
     },
     {
       "slug": "pocketdino",
@@ -5116,27 +5128,16 @@
         "ja"
       ],
       "verifiedLocale": "ja",
-      "method": "official-storefront+OCR",
+      "method": "official-public-storefront+actual-image-http",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/kbMqD3Je2iohD3jxvSNcF_0eeUjUI3B3TAK4h3yE8mTxsdydmz2wMb4Yn6HkCOOiFJVJ3BK0UuD2gBnMsXTyDA",
-        "https://play-lh.googleusercontent.com/DR3Oy13586QTiT9eMzJJoWQCsRGmqOSijytcHiJbPqMkP0sK8aSaIBG1edxC-ubf20LWiQm2P1L55VuYJSRa2ys",
-        "https://play-lh.googleusercontent.com/w82RNj3xiceuJKTMZAc69CtY_t9k_ZcnR4rg8AscGIRt-cZ2Lb9L0T2K6dwCMwsYTErGCQHEu9lYzD4I6uLsHo0",
-        "https://play-lh.googleusercontent.com/CcTrOecQP0f9hi7nIOtGi4DvTh29zdujy_HnkXHe2VrNwctTTXINCsfg97ojcXrZ_45PRFhbz_wPx3A1Y7gz"
-      ]
-    },
-    {
-      "slug": "pocketdino",
-      "requestedLocales": [
-        "ko"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb9rpM78Ryd7Oma3-eD6gCntimmkYJ9RVfei6PHt6_1f0GJqvR_ZJt3VIs2H34WDpOAHmY9S6NDsQo6COZFLxzD5rgkUeb7",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb4U7ttGWHFdLUKSMgux_35CcbHi4KsdrYgHWbyp56oimfjlcxKnzQ9HtkYxzYeim-o_DGT_MMB3Cx5UDgf8dTX0Q3gjPgQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb5sJXultX6KrRTvJSOTat-WuZ8CMSWYqr64HSKP8L3rdVo7njfXupTCwwdMjzglzFwCpAGxGRen_wqS9W5ssGWwSUzZYdf",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYD_lLJWGjuswIrM0NZOSX5qkJUDyR0klcvblmaum6mw3bq3E3MdLvwle5-XWuXW0-dVtHN8pKOYzmg1lBH2yz6-InSpQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYZUDs8HLqekay1SRfO6YlsYn5WLwvgUxfe5IePADjk3VdnoUbKi17iKZviLF-F6m4t0upnUAlJxOwoXsisWEcgHNt2AgPX"
       ],
-      "verifiedLocale": "ko",
-      "method": "official-storefront+OCR",
-      "sourceImages": [
-        "https://play-lh.googleusercontent.com/Rrphn37Y3tFPdm59WH_WCRVJ8_KvWtEOuxfwTsNHCdKh3hj_7ThmS-0EogeTrs0rZ76rrpGRNeGYyNm_jam-Kw",
-        "https://play-lh.googleusercontent.com/E_qaVjsGtLej0PxbOmeA4edpSkcPeO5z75n6mBhSaXsMJQ_ilfNkhpKAWsmGHFuFx_qolQ0EUfs1rt1iKq9Zrg",
-        "https://play-lh.googleusercontent.com/zgvNnMRE8GxJLmxU_alSlYcCnVa33F22a-DF4jiLRGjISxhSSSI0IN9ABJPYnTo32NmWmdBb7b82Ah9uesebp6M",
-        "https://play-lh.googleusercontent.com/KRwkOnTkwC5y7oxpNlGNDG6Nf9K35NrX-8uVk3pNrZ7hO4xl48c_VvkQfroVm8R5Cfy1fvMlsqVW_qUTgZ0WI14"
-      ]
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
     },
     {
       "slug": "pocketdino",
@@ -5144,118 +5145,475 @@
         "zh"
       ],
       "verifiedLocale": "zh",
-      "method": "official-storefront+OCR",
+      "method": "official-public-storefront+actual-image-http",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/sz6E_YbIyu_92vtw7bD5LkRu3qqV0qGh0UL35vZRWT5azr1iF8tV_EHVa_dvo02iG0ON7bINQOUc90z-nt9csg",
-        "https://play-lh.googleusercontent.com/CQSBrh3YrRvMm1Rwfr1CImDDYUj11h7navTmE_g5TQMmKX1gy8KJYsyGcofEbasZhkeqTLNNIHtyRqxrKkz7tg",
-        "https://play-lh.googleusercontent.com/j30nkAfJwft3OiY6uLDtkK34n6CJRwfUac7LIAYwh4aiSOOOL2m31HWtnAESlkXZ-StSqGVbakq10R5UOGSexg",
-        "https://play-lh.googleusercontent.com/3PN-hrG8WHkXdSi5RC8GIGPqbtwhO91Nf6YBw3vPjhQCJy2Cp-mmPLuD1rxVtvx2exNzasCqg-dsbn_riojT"
-      ]
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZDsHj07GZFIv8yslx-zGEECse4hq_YymhaiPJMfqoBWp5cTwhaz6usyqGJVDoe44L3o9JqOr5ZVzET1tXP8I0ssnSWoUM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYAfP_i52wVyJTmHBUoGATRb7LklvlC2aNQDsRmt707atQtv88wmKpfMJg5xanybhEoqA0041gDKx09GHXUZYHjbVMZOA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZo0Zk-sSyKvFqR39k8NNdhAR6VAzDUybA1gJu33nWJ5rnI-yfnGpa64dsP4ZnL7vo4BnKbPaa3btTeccnm1tc_QG0Y9sMx",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbF4fY0AmVo5mb-fovVn4Q3aj8zLg3Ekh1Stw6IgKO9mtaRxuw2ONHz-BLWHc5iXwhX1_DwKXnnbDJoAc3_s5p9r5H0bg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ2_LyhRBl2tUjwbvuCl-KJKvmtIY7uVsnvFLrCc6VNahf3_JHIEkjzVl2NnnmojGGz8a6p7cIf21MkJQ9UHHyjcuT-mXhQ"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
     },
     {
-      "slug": "pocketjesus",
+      "slug": "pocketdino",
       "requestedLocales": [
-        "de",
-        "en",
-        "es",
-        "fil",
-        "fr",
-        "hi",
-        "id",
-        "pt",
         "ru"
       ],
-      "verifiedLocale": "en",
-      "method": "official-storefront+OCR",
+      "verifiedLocale": "ru",
+      "method": "official-public-storefront+actual-image-http",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/yXAiKfuYyPzU-L7gtcpKvgSIqozLWK51TK-JiI7jzF1aEOrOSl-X8lddiBpbpZQz9XqWemNbTuJKhO5Yy969",
-        "https://play-lh.googleusercontent.com/vNxTib41HP3pauurx54FHofNtCQqiZPVB0yg0p3XXpV-_FHhCHG33UQMNLJwvEfRIo_s6KgnyRcQuVmSy_oc_q0",
-        "https://play-lh.googleusercontent.com/IfCXIFS335zO3n7cbyPPUdnYtRQZnKxdA8kbT6gOjEYBGcGTeO2SjNvJZAFWF9Wv1vHWMaV0XWKEjzqol4qO3g",
-        "https://play-lh.googleusercontent.com/pHMZyb4Nm18vyMsxlpo9lh2F-giSkL2hZDuyTgOEjfRuuKxoKInSmZAskjlj58L-Nv0j_r4vd_8vRE-iwe8ZeA",
-        "https://play-lh.googleusercontent.com/ReT8sCA9HCKT53GAwiPk2ehnMQcoweLLjWL7ZN3AlR8v9OG44ALRO41RZte4Hloi92g8VYUquLFc9wWc9k63U3o"
-      ]
-    },
-    {
-      "slug": "pocketjesus",
-      "requestedLocales": [
-        "ja"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbVYp8DY7dJHIN5Gcgz2jZff_w3nO58BD7qFk_alOiq3F38u1oh2nj5og3ZkAQrcfGKGloyezYhihuW_zD6IbaGG12HL3I",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb2iGv9ChVL57tWdgdCQtlHZ1XybXkm7QW-V1huavwtEwl8n41gfhImA2fQRQmB4xYC0T-D4COwcrH3jEQ-0xEQTBbrOkI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha8hDquXi_6CXuCX0WHcKJ0AUR4pWzugXFl5XtKywQ6TAUt_aECAbk4CE1We4kdNw8NTKRedkRg1lDuf9qHicP9fRzba0w",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb2ya22EQnJQdsyjbz1VQOSTz7-GCETJVSbo_4UXSqNkfsfBNFGvVSt_qy7v-yeJT5GROQEvup5MFxih_wpMXQv8nJk9js",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb-_6W0375bxurt9nk-xb9luj26uoe2d8XT1Nu56sZ5CA7aNNpoXWq-Rt0wpWisuJeGP6XWZQ1tt9vbHO71CjCPugaiBJ6j"
       ],
-      "verifiedLocale": "ja",
-      "method": "official-storefront+OCR",
-      "sourceImages": [
-        "https://play-lh.googleusercontent.com/2vWNtRQsMdVX_WvMzOQ-R7yu7BXq-TDIJGX-zVQFRCQJPDr8Rh7FyDj35eDYRH-ZqGh50F7F-bm-aREnBVKR",
-        "https://play-lh.googleusercontent.com/IL852cOfSh5TWEcca0-ajb4brebs181wSqO1HkqigYHGA0OuCjHiqYUInN83MkmdkFb7WPV03OE8tcvQtmInyQ",
-        "https://play-lh.googleusercontent.com/E6urVklBctgFsavyYX8eTZmxii6F9I3GKVw0sb2OppeeStypirzbgqesPF8SLDRoiL3C9FLEbXZmp0q7TBtbOw",
-        "https://play-lh.googleusercontent.com/zA1qs-FrGjezA5e6HHucbu3V1vXGcPs1X1TkpB7MXP3mGwB7ghKAcSm-TQMuPvYomNvPgptjKxqXfU35VVK2",
-        "https://play-lh.googleusercontent.com/GB6PniH_IA9tivDcs_cHmtIxVE96eutoz1gM0h3RjPtYwHutEFcFgZdzGuJoG5o9x7LCOrs7-6SBC1LktueU7A"
-      ]
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
     },
     {
-      "slug": "pocketjesus",
+      "slug": "pocketdino",
       "requestedLocales": [
-        "ko"
+        "fil"
       ],
-      "verifiedLocale": "ko",
-      "method": "official-storefront+OCR",
+      "verifiedLocale": "fil",
+      "method": "official-public-storefront+actual-image-http",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/hYQwlPCjRCb5Z6ogFZa2_a4SfDajDb2rNqXiFmIVOsDbkDDDAFIeANxkracnfnlAl3zhyMn48G8kOrG_qVCzuF8",
-        "https://play-lh.googleusercontent.com/asMUga_Ted_cj5cGvkU1YTbEoYBgRLp9WpsxomDNH33FkoOpOJltdPM1yD877iHf1fUMN0gGl92LGV_65Jga",
-        "https://play-lh.googleusercontent.com/VM8yRoMAms_3OhX7C3O4sEkH6fvyx7C1SfeZVwjZoFZVdOJfzhvGlUSlQXGguybdzgVuxgzZil1UPCs29-ngqA",
-        "https://play-lh.googleusercontent.com/wTQY8JPd34wPeLLyi1xBBUXjfCn04Pe4HIyizsOVEzZlAvu8mskvLm10Qd0i9PXAajGo9FimsCSVCFzahRKnzA",
-        "https://play-lh.googleusercontent.com/kwQI8KpAZlxwGBkR_Y0Y8iGW0uibXv3-nu1BUTFboTdajnObQwfBXZZeLT5m7fvSBeUeBcKTyMVosbwoUywmP_s"
-      ]
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbBweTZWsT_Chx8raCDDVD31lzcBITtpJyA-TjS2IG7fuz45xZbPWSc_GzHFXb-VWRjs_-PVb5AIgFKWVqR1oUqh5YRkOc",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZsngIJAF2eeyY_h6cTiH04DVB36IW3Xjqa5Dp9YqOuJOd_SlInZskLRmBbvXwsaaQK0deMXNV4BcoelotP4gKI2tmKk-0",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb9gd2NpzpzSQDV9VCGEIkEQUDt7-10afmp5jxFEi471r335UfBbmI8TfCrJAV64rp-n_Ty2dvo9JMdwk8mU3dUAyG6DUo",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY972eg44_7RxV-5j76i1najDtkBaHCFi6fLhE9nj629vJgdnh0Gm8-lmNOPnV7pGkYrvbB0hEMnSzDTD0aEUTvwjFwKDXi",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYQwKwQPsMUlUvt4UVI2mtbNDR9M4DTJMGE3n6ofpY5BwzP-6SdVDKg0WGHRsW-lQeWQQ_7XakXaKT-Fc1H0BhqohNgRNA"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
     },
     {
-      "slug": "pocketjesus",
+      "slug": "pocketdino",
       "requestedLocales": [
-        "zh"
+        "hi"
       ],
-      "verifiedLocale": "zh",
-      "method": "official-storefront+OCR",
+      "verifiedLocale": "hi",
+      "method": "official-public-storefront+actual-image-http",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/h6nMrsgEein_xSimJVVuaH_LqIbZZeLJGXKuXZpbw0JZkh1u1eo2qRclAeRc3HxExxj2YwtcFbBsukZK-6oo",
-        "https://play-lh.googleusercontent.com/mF-LrwW0WdrDBgxy4L08xuVmeWn15HIlu23jzh7s4swgFwX71OMDOSC6eQ5_XP7ZhoG5fMcMa9O3VFQouI-tflU",
-        "https://play-lh.googleusercontent.com/Rp5ekNe17WyRdceL69yuA_QKCWPiwDSV9nLs5aDNouiB5hsRPxMTco9rfirpa1Z6SpEawZt0cIbQmo3cCUbBCg",
-        "https://play-lh.googleusercontent.com/IkIBFD0s4WVubo_5JrV28b_ogEd_ZQ7PsQB4sfIvKj5ta1pvuBfuW1JKwXdLnpVO6rm_qPD3bH0b961Pfobj5w",
-        "https://play-lh.googleusercontent.com/T5WyAKluFC8g1TNJ-zOSw182glSKSdbUfJqd6FedBzYH0KpHxpdpYJZCTGAkdx4YlwOvB6ZW3T8fkmBio71eLBE"
-      ]
+        "https://play-lh.googleusercontent.com/pcsb/AEecphabyNmtqxyb-45kVZj1yzqWRHCoYAt0EhwlxazsUXTeEqgcg9dThdddD3oyyQwpQVSmNwcUoZpMxbykdlJpJ2FkSjpnihQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphagxBFAKDVxXY0LYVFnjeTOoDLCNq-OUY7e5lbiCBlxaGJzKWXC42Een5_8qlXEPPYiko2QTXaNuy9JMs68ghtZbmxIDg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaDOi8WJPKn2-6g4uGXCwAgbUUNCYVd2FYn6Jj_kse_4SPP6WtRrpdvFY1Lp3Ea8RBHvX81rb6Pu9p0AMT69p2w9CD4BjOl",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYENzoglB5npcIob6n-4nRSfKLpiTs3zYkWT8u2Zjf3mKMJ8VrKv5OLz8_ZtC-431ftrYbfw3OKv2IbW-WnA17P-f9vIujY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaV2cOBIe_ZI2k_mH3QDI69auj4DRCMgL_tWubzblVF26G2EvpESSlmR9tG_m6k3x3G4PUFnbZpyzKyO2j-lZPXJcL8cKIp"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
     },
     {
-      "slug": "pocketsanta",
+      "slug": "pocketdino",
+      "requestedLocales": [
+        "es"
+      ],
+      "verifiedLocale": "es",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZnLDJwW3GK4Wm955_7-VBgbRnBeafEWOKOwRwRri88URm056YQuc02ajbXYqS-CbmfyQ4aBM5jdbqbJCwAqcipR_BQlac",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ8pIqZNmupYu8iRkU2vKod9kRDQqsbjEiBc5vA-b5NdRw4CnWvT1s4LUlwjXoMqSm0sAVI1hSJAcCklIge_qAn4E_u4A",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha4Ng_VskX3RRD4HaAKrR22TI7zgsFhHfj9A80A2bIvy8MH_nTukSl80nlZxIlWCvoiXz-mH5RQHrSsLHRJF0oDpyhjgD-r",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY9eO78ok4syYG1aTtyQr1bCKhVBAvG23WCCCzKg_aifotL5ppA2NTFJzpdiO-m90ZkOQt0Qq9vggm8WKUeroIiO-JOxx0",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYW3hWmmeAIKgNIf2DukWtGquI5Hri1An_OyVgzRNLfqwhEjYWbcaLv_fJO0KOW3mDO1lvjPLuhNH9WDIHJiGEDLF9bolk"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketdino",
+      "requestedLocales": [
+        "pt"
+      ],
+      "verifiedLocale": "pt",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbhyXbDg-1kcGyKUXHbSJczv4RErLn0UJrM-2xwwKSw9GngcKw7UjoWOSoX7gE60auBjyqOA_UlPYqqwxURcnFNMV1LyzY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZQToEI7Aqhb5dtKOVepbQFl0YYYM_LdSi2VXQhmGz7_90oZUfotSAs3lLtvXgQOm5KpB9JhZzEB-kaPx7xQrBHIF9-Z8kr",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYJLKRUtWknAYA5otuyZVZOkWd8UoOCtfQoJvK9pKinpYaaS697nzcH-EGBuV-rDcY1QsEO9EJnVFMKlr-RlHGBeXVzylg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphanpezhnfERsaoY4ZXvrzGggAXzxEaxczb1AFiByKmMU5PZ-UnzxJA3iEvsHJlOh_buQHmRLkGbPpTREowC_C-XjxXnOEzO",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbHWT2air-oZaXhyOM0eB0IF8OnK1j-fZnsDKc3PXgKKTUXxEZ64vfRpRCr8bRlNs4Ou8qvlEtNNGuNygXnhCZbDbDNqi0a"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketdino",
+      "requestedLocales": [
+        "fr"
+      ],
+      "verifiedLocale": "fr",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbeotWZ319vv8kfo4S7codcM3E_pwKcRgeUxFpSte9bVKIOq7RoIoJAABzGaQO4fQTAgm9djeK8TyhHAVPG8i7w6QAovA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaiMz0RModj-CELd_NHbP9lFy9HjPCcRAA-6dgH-RJvtEWkCDvcJydGBaGuGomdpZwk_PcL3IhvHvylFGFuXlMP8snw43Q",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYKHIPB2uLXf9bSf5PzTo-EInPwXtWB6YMeaO9UmAq1myiL58v0hkcILFbyZeqtp7TfkgaRACsaIBI1pX1a3VxBes9T6Vv5",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY7e4QpKEyRsi5-cD60Y414pHjX4uzO6v8Yib0U_HyFDNn4z68pyKaUE7ogDHI2qZVisOgd8duXWvXimj_LrEjPDacIvg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZiqcQjB330W8eo4wkpnHMjEghkTPPsI1wc23xi3N8p5FIUfbv-MRlL7qPTlWH1J_qUixIclbOtEgZM6iAJCUAeto8dBZEH"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketdino",
       "requestedLocales": [
         "de"
       ],
       "verifiedLocale": "de",
-      "method": "official-storefront+OCR",
+      "method": "official-public-storefront+actual-image-http",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/tkloYSiUvFCT0PZeJDzqfLXPvh5VFQ6PomQVALMWrhM5kLzbqsjGmISAg_-sr4b33fbj1MOhaCoPGw31D2M2iw",
-        "https://play-lh.googleusercontent.com/SAfnOkpiFXYK99pgNuc5tT1Fr_yQh0XlgbIViFDjkzp8la5vVl_I4asnuKunWWFCE7BvUUPoS6M3bMnq88blNw",
-        "https://play-lh.googleusercontent.com/Ngu0Q7MgqXWDEBnVKMw-PusirFUvnX5UcSbmiyJnBN5RbjjCGRO_HhhAIj__VPQe99K2SxPPXnM5rfPQz6SSng",
-        "https://play-lh.googleusercontent.com/hZpwNLovpFybk0WOZj5UnY5aM2tSB6tYluFiM7Er1-Hgwi5QhoTLBdbB6qn1aEpWkmOW64YhiEAHl8jY6CTV6g",
-        "https://play-lh.googleusercontent.com/eWOWwdbw7kKLZSBLBnqnoGdWDc-JLOTmKTWteNAQYD1_0b0p6YpHLCLFPUcGKolMkZJZxpNc_3hcrDU2vdMLBw",
-        "https://play-lh.googleusercontent.com/9FfH1Ja_9qqR-nlmulzeIiO_RtWvkAzR4qA96rOIckoYKVE4DiZxilkxeUXCqZPb4xxPsyM9gn17jJ05x1Pw-r0",
-        "https://play-lh.googleusercontent.com/C0tLk2efCozYV11BKgRjcMoN7yWS00vlmIRO6PFce7LTFSwh-Xea2AzjtVKCyx8jTUgvGtt-Ijyl0KQmvQd-wQ"
-      ]
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaPqyT4B4w-xDAa3PuETvOgKwD-mKsRvG5U5ak-97mBdb71O5TK9OIopUQGfE6M6zuvhK-Cry8vG9g3yrbloPyCMqKjCVE",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaZA7vcAhUCDrISgg-mIWmQHrvGRxi2azTGdstIc855IBZDtKCKPun8ajwanSDs8mcsMAWqmMZJs1NSRDMUkPVHxajfkAA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYUGPbLLTd7TtOv3hRoek87O2qRTUPaXoU2067T5CtM13j6KyW0zFRYcnwmFLzf6tmnxixX0XDMPI_bA_7vXhhFg7R9Kw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZffgUrRhic_U_C9KvZ_ZJ4ma13k0Rgkjv1dHvZElzsrWi8P9Hyq09NhOSjQATWbpD12_YXm0Ibpw8kUO5esId1RLHARObX",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ7Lgj2Zzd2jXENhGcR4nlYFGBbYV4UWFyJZsmY62Cnu8HWZIrmtVUdJGW0NmIh4NdRRWRnjctgy_ku12ikeSxMWJ7OgaqT"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketdino",
+      "requestedLocales": [
+        "id"
+      ],
+      "verifiedLocale": "id",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYLGcy8QXVVp2OsB66f6FvaVwPe5Np2LVAS0NB3W0hWbzI_dXejEu2y3N3AGlQQ8Br-BVf0oZ544BytKgvwRD5L_XNAhBs",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYBaI5deZLAeKy2bIQdfCM68YsdWF8uKhfP8yGLYQHlcNYO3pprCmPR4Op7UyMYdUWZ5LhdKDBQu4sSWm8gjDJG20q9fw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbzxyrg7LrjE_PuPjMTjX-CJO0pzTDRS7kf1VBhM-G12gNE-4S6OLagWeqU47_DiDXmD7RhzZRrAHxj-M3wrXQTcWBaVuBz",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphahSYL3LSqChtz2W2SB_13LXv1zBhB_1sGVerYs8JXQbeC1nBiRE2IRmJ74r_nnkzeVZ-wdIHJQrYKgfMPauE5N243OnA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbBYft5VCjlPnjF-9NJ9EgfFMczyKfWF-gO1PyTlTZNE6Gjsl9wCK0JiuPzib-uIqUq_Ua6NudGXjRbZuRZuDScW40-8g"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketjesus",
+      "requestedLocales": [
+        "ko"
+      ],
+      "verifiedLocale": "ko",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ80_Ls2B-ucYBoms68Xb9UJaa51KaVk41JP3sENJ8w5D1UuGdNhcPDaKK_3XgVfe0sxd7gQGxkuhZPAO1doYGgQH6F8mk",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY5UmwCoDOCVrmyTF_M13Si7rqV7DwS1o5OA9_OZ_1xeRIP3GnG3VW2hkd_d1YhzrNc18bjBrSB2lqAc-gBjY5CGXcEyg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYURjToplsN-4tVWRcjr3s7eMCDxgxLfP-KXIonT1jlNIwfubxwNnZF5VSJyRZiuzq0ouQatZoOGeofM8JORRVQc4e2Ysc",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaUjgIzHF6TNeuLmjBj13ISEBFfQ9ziuW3RPbKO_0wIH01UHezSWuCevF49TcbyXWPabVePHdAEfEFnuaBrPMAWF86SHTal",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYYB2BLwN8eAEW1gnmwpmbAe2Uaa47Xvc2TzK63zFvKGIYEMr6WlMopg3pFi3cP6lTEX-lbHTJfWBxN_DWn6oM0c8qlzQk"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketjesus",
+      "requestedLocales": [
+        "en"
+      ],
+      "verifiedLocale": "en",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZVaaiFRpo-2aMWchbwSe6Ulnj37DxbTl8mgcNLFCcu3jtCfuV05arlq4os_KPh0Wnhu_rHqUwgaI5asrH0ZQ_8vZdpVq8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYvYQzsIL6QF-cVsTVlB8qNlxLi9zTAMXCHnlldlqoZfuPW6C045eDoBI9CQHayPwhYty28i1MSVlDiRFw61iUFcrIWiNI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaBk20RoqJqgjdIZYE5EHKtVKOgentD_E0aDqMfg85HYQfawJb98fZKw3WH2wtpOSYW1BjsylAZY2XxYa5dWTp10YaIePRI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZArjGZXGwBIgqCp-XxCZXmZk11wNNRDExym6C4NCl_VIFWs80_2MMI04NDxvSDMmVLW47iQoAhyCzxszXGhn8QTbK51pg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha1HUIKMyr9Aobm0pmXupTBeMmyIc6VIZQqk8bbJOhp3y79cneFaJknjtVwsxSKHHB-EL_9p8cDp2DjAwQ0PutdHDpDZ9I"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketjesus",
+      "requestedLocales": [
+        "ja"
+      ],
+      "verifiedLocale": "ja",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbq2wnQ-nx9-Brh_N-BoNtkg42BwL3Tm7qME5YYd0zWf_cf0LcCQpNoJaye1loRQDlcexV5jMuM2JLPvGTL-jmwuRRw_Io",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYVY0LGr_LLusy5TBi0RS4iCS77eRZH1E4bJPc5jtur0vU9GhZLWnLfVF8RF6BPnJYGt9R5l9Ug5L2Cv6j06L18g288RQI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYQJeByKMnF5t5I0FjvaqzmgHqHbwd5Lso5Qs1JfgG5wjaD1Riv7uqBq385r3XcoLUqx3ZZpYQ-1h6Bp8V2iS4oDpeuFGc",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbwul90OrDSysQoO_nQItsvGr7R1O6qSqEl6Rxh1R0PeIdUjOCWHv0e7YOjUtLGNnjhmQe2U1tYqZvHnkzjl9FLJfuD73sq",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZQak1XjSzNlY18YEvTQbpwMfqWaqI8tGO4DCj4Z3GZcH4Z5QTdUDlqFu6-7vrU7c00fF-9rOYMvMPzCMyyL7YA5PUHqYTd"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketjesus",
+      "requestedLocales": [
+        "zh"
+      ],
+      "verifiedLocale": "zh",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZCjytLb4Pm3bv6gchiEBZgfGBSH7GWLFI3XcxBX7_mxqcAeB8LbQJuADEd941jl1Hp8UsQdxueJZ7zhjC-zmvWqhN5xAjM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbxz-pCAAlVTC7I8CVoUy5me6NwfI98JyydLlVMkhrYm-mpblWPlvIWkKjn02EXofBJ5zxmO0kjKHgjdO_5kVDNQ1Cu0P4",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY0BXi6IApNfNA7ucWzLoj9Og1y0n6HbuwP7fhXmpDgrGFoqV1f2iI6nW0ZVtIMZUlNAtxzVjUFTR8ahkNZGAysNnONTEY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYT2q6I-W-PVSFgO5--c_6x9RM-Bobcvb4FS1xkD8BP4wFCsydpq3K-Ml5jwHi-ZPWo8JpynctzLIw-dUuNePekSXjEXko",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYmEzsrifA2bEhkAfbCWBhQVj02R0oRwH9Ds1ZsuZkqcsm3aMbE-nFlpHAlOyCDsC3tUJa6Ka3QvfbZG28Z5oLSYgry55Tc"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketjesus",
+      "requestedLocales": [
+        "ru"
+      ],
+      "verifiedLocale": "ru",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaW66B84TMLuGZaSTnm0ZwlgR6P3WFnb_zeK2-v4fWF0uMGHxDG6tKuqNda1yG2vDb8LGzw_vm-8OXiWf9yL_kqkhWmlnlO",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZI73dlswPXpzFaXT__dncOULq9fyWb1chdcOpQ-FeQVDsTq_vZ0xJr7e7ngOfss16Ry9FRmf7KhEZ6k_3krjV20_ZOsTao",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZpjtXpSxXmF7LVjoVJtejvlP4GF3oUlJWuJgdVKQ9nkF0DhVac9nYxApX9I_bOkEyY8W4rfMfSYU-halE7uzpjNv5h7yJs",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYYtI5FS5GI7lAfK5fxNKsTqj1pSt7pbGjLLSTp5b080K0gmvgaLxQIuffdQlYCEkf8pGtcJPanueZwEIbD-QLry41VfhY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYZp_gWznXrjj5OKn8XXsW39ATUWJPtyXWzSf1m0JZVJmKsBYMYpFP76OorfAZZcLAvh-tvBcKYlRZcpahhEe_gpM36EC0"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketjesus",
+      "requestedLocales": [
+        "fil"
+      ],
+      "verifiedLocale": "fil",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZhegYwD6gZ64_H4GGbmdAlkT-ZlRhS5mW379mEaPrUwC78a-QQVSIkuV0Tqf8TJbuWOwVzIOK2psqocZPD8Q29MnBwCg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphalxh-k2t1iouD6hObLmE1U2aPWhPvBoy3cplg5ckn8yi2RIV_q7FjPAmIRttnMM5qxMwUwwzeCWTN1wnikUQ0-bjA4CqWz",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZxG8ls-2piT0VLSBYPcReu4yGnvNT7skThMjnliomxqeUna1E8z4xbTK0i0Fiv41JafCCN3eVNoXXDjYmRoeoALMR2q4Y",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYagquYSBWlgaQTAyXUGYb-xawsXL1diiUFMvmLLg46YnPlJty-4PMU60o-mPh008KFdRXLr88bbAooZhmY2T2xwfMtgdzl",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZRosnxjmFOsaoMTK2Cq4V8S1jOP945dvVpuMZdEEqm18lt7eXKu9gYpYhOmg-03t_Qs5FPHshOf6Lap3fkBKLx1zKGoyvr"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketjesus",
+      "requestedLocales": [
+        "hi"
+      ],
+      "verifiedLocale": "hi",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZVaaiFRpo-2aMWchbwSe6Ulnj37DxbTl8mgcNLFCcu3jtCfuV05arlq4os_KPh0Wnhu_rHqUwgaI5asrH0ZQ_8vZdpVq8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYvYQzsIL6QF-cVsTVlB8qNlxLi9zTAMXCHnlldlqoZfuPW6C045eDoBI9CQHayPwhYty28i1MSVlDiRFw61iUFcrIWiNI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaBk20RoqJqgjdIZYE5EHKtVKOgentD_E0aDqMfg85HYQfawJb98fZKw3WH2wtpOSYW1BjsylAZY2XxYa5dWTp10YaIePRI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZArjGZXGwBIgqCp-XxCZXmZk11wNNRDExym6C4NCl_VIFWs80_2MMI04NDxvSDMmVLW47iQoAhyCzxszXGhn8QTbK51pg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha1HUIKMyr9Aobm0pmXupTBeMmyIc6VIZQqk8bbJOhp3y79cneFaJknjtVwsxSKHHB-EL_9p8cDp2DjAwQ0PutdHDpDZ9I"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketjesus",
+      "requestedLocales": [
+        "es"
+      ],
+      "verifiedLocale": "es",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZCYDhXGdmyGaonlP_HFN1-Y8nclYoC51jv1FpatbCBZHwp5GTmbh2ScYlAE6PgDWuRfTFTGwKaHqFuPouJJZqN_6jqCl4",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYgNAVDJ3oB3EQOAh-vrCKOXyF5FGycI5PAKjB7iel_Imxh1d9Ep5EgvrrTAoMtAWqi1VpnA_ECRrCtk8LVbBLv9vyWd4V8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZf-QJ13RmrpRijmZ18tN1WEgA0FV5yAVxIhYrGcnG-9fnV0A7Eb3io3r0lsJwXzy1uwwR5Yt7X1J6U1B2vaKtEC5yAlcc",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZY1CPpnP-I9wZc4mNiK510l5xRfHU8RO3ys6ufjd4oKkxrfuV6-NLedmCq8y2AfrGMGoAD2JIBHithLc9JTCNtvM5VDVQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbhs9b5wVfC_NoeslMKri7807EL2DdYwmwe_qT3XJKfMXIKPu8UG58oWWYiSmAbYBcBv9aYtuxXL_sQkHpc6KyRBhlmUkdE"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketjesus",
+      "requestedLocales": [
+        "pt"
+      ],
+      "verifiedLocale": "pt",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYGGaYn1SalXaotp03upH8lF1bGYqCf06BidN3kOjL4p8YG3ROlG66h50nr_MOer7v_gbkIw781tprdHr-heUUQA0vXTUrI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZIMFc8UXQcnoFScKhq46aTMJ8JFgt0dBNaRjI2u_4SABr19qYRNXIo0epX9U01HfWAFJwonRNtIL0IqWDfutWBe_uk6A",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaqOQzQZrMxZTIK0Wn8yFT3157yNmuftRDBEgsL12pcU_EqqJ2KYNv7ahWtQ1VNAQ3sqAh_w1gIKVp_pM8fk8jL3WBbxw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphakzvRehDQUTjAlXTgtDGQXM8B5ouM7u1vDKuJQBGewxSDwfS07oMcaM43xbnFmjqKmlYXGx3jFLuR97vbqW92HCDB4vQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYAozDzqzWC832Ju3gutJCWRIyPZjtPUcOtBTl8SUug4jMCirCmQ37Pb-3xxlbBBCHQ211jXfyQz53KPiiPK2wjyL6fBpS3"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketjesus",
+      "requestedLocales": [
+        "fr"
+      ],
+      "verifiedLocale": "fr",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYM0wcvCPssxg_nc49e0OdYcOrP5GagPVfx1_WZhAydlPGKJ2ZlaTr5rMw5c2b18CnTxCD3dMVJ4GANJV5HUfKSEpm_B8E",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphagtrmeo6SMNUda7lLHzDCvXmakBgbX9quPDlV0_Wus61VKMe83pI875HOnTuYJIaD4yVshv1Imac8JABfIlxsVw2PiY1w",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbMM9S-ij3sfrrydHOaBbaKdxYwdyqqFIXBHWqc9bWATWtp_Jf7UN1AaKC5QkPRD9mAeh_IEgshhVkdcyDAYUhFAh3tgQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYJBw2zOop1hDj6f6gWuHmQ0Eol3sN7atVy3piCF3-F05u0NDZ8Fn_rfE9duaBWQ6m6I_GAVD3XfCUknC-PbqIQP2HEIQw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbACOYEzxtpW60oGMqErkuPhqn3eBLSpwVGnM7ALIm1eX9PLDXd_N3nJhCFz4-OkmM1OeYLMTJq22f1o0Iw6vVpX2SAOA"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketjesus",
+      "requestedLocales": [
+        "de"
+      ],
+      "verifiedLocale": "de",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbholvR9YaNrHcqFfbJwjMelc9nht8U_QsL9_yKvEaxaV6QKExNKH-78-4fiK7tqVvaQHrCBcDZm_y4YLxuDygItkayYvqq",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpharQKHYQXsqfJM_nSTUwYTh4_Fst7WmeLrUMHeGPXaVyM6J8UmPeadinePVbyaVGzJbP7lDbZjVwMl0PE_9f61mwfIDs7w",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbsOsEZ-MJhDwSTMp6mSdw0z_iaoQihKmiKXcK71UCMhWU7rW_3k4eVmS4yo_WzZtNsI81kQCPO8szpdpsa2Qztx-wPfpE",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphac24gVLjJbsxU-RWN9NDyYCzRUgObmpcFa_p0VOz-NvEIX2hUOX3ldUg_UsGdAg0-0cY-TbUMQKt3_a0LDOWSaP2oigwU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb-Z-A7tKRiV9jGKV4N7ilra2ibdi-wQAUcbdebOVwUkhVVeMlfZ2wR930808vMbqrRvIx118JzHTj92PLo1AKR36GzfQ"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketjesus",
+      "requestedLocales": [
+        "id"
+      ],
+      "verifiedLocale": "id",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZYXCMJSWwgNsJ4WcDUB16CrNW7OYyyw0PxPEybpk9jpFTyp8LUbXqL1jie1J3filxMkrRj6pmSUxxrKvLFLTE1KRiI08JV",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha4IsLRuaIDvJCIoY3oU0BAUFHQhE6_pin8A2M_MFA6sNzShghq8vhwxdlb6S6jeeqtPMWWHx0JWIDk7KMHh4XODqw-2sI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphasDgKQfl9P4B3GDuJYJHyc9LGOk1P8yOAvOGyn2Ex4qAjr1GmisIeZOw2-F85nZInqEapJ8HpO0mTerVdWT8NZDb_AFq-m",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbxIThEKSaednXhB0DH6xlmfxFa9NyqRNC9F8X8pvNr82XR4KbWKXxIlgM9-qx1ah1oDQPuV2lII9UUZpw1ESePJuvyDA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphavnOld-QSIAzIBnDKHFkqkKCSk-gk8iEKS2a7W6-Gg6HdVJxAmd2xVhpee9X_rRuZO_YKBtTdWecFbl63qa0nPWvAIWE0"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
     },
     {
       "slug": "pocketsanta",
       "requestedLocales": [
-        "en",
-        "fil",
-        "hi",
-        "ru"
+        "ko"
+      ],
+      "verifiedLocale": "ko",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbf9Xg2EoAdbKp_J5HN-3ZPnLFXtvYAN0sC-Lfa1igwGm0OdEks7fNSIeXzmTMGQDwvMN31j3b4HUiH6LKIUbBUE-mgZg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb5L1MNVDx1-AT-UPTKCPJogpPW4cJj9Mqs9fzuHET-c6ogVOyBNhkf_9f7l9euUVxbKlxHo_mdW6gffJ0dw8LTXtvvBL4",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ0hyDM7iwTChEn8ICjX-mcvG8dQq8Pr51I-aZFjAcXfcXVJ9HHDDqPtFdj8Ud6woy_5QmgcsAs0SD0niXePtaoQTrzqQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYA8qHedW2VjqcZEaqgjbV68B7nvKQzDtD0fp3cIjsh6ahh5cqspOWHt1JvzHpRERx7nA6YmnaHJFZra2fEmQg6194mIA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbfYws_BfrZf7lQIorzAx5rUJ4Gm_GMW_QfoS6xcg0KLGNvToCD-YWRADrdeApsxEtCCGK3HdO2DiZfbgL_rqEHvn7K8kU"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketsanta",
+      "requestedLocales": [
+        "en"
       ],
       "verifiedLocale": "en",
-      "method": "official-storefront+OCR",
+      "method": "official-public-storefront+actual-image-http",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/DTMltBuI7I0HQqoaEZ4fFMp-3tXVyOLyUtbn46V54Mi9fBIaYbiN8IH9Uxm4j1uKfJLELuwyZyDwZ-wZAwnviw",
-        "https://play-lh.googleusercontent.com/xGCMWqiWqxvkHchDTeGGrGXFvPJC9fTfK4m3KV4TmNeYnv3YJidE6UbiLXtvRdGv4BTvSTQn3tX9rRezGSDW",
-        "https://play-lh.googleusercontent.com/JSJk0wGAzx9c-gncDU4BPC34HfcabjepaoQTmhbEowPH46dJsP5HSxJnqumR5tnu_-xO_6BSnxfQ8kvMEZZ8EQ",
-        "https://play-lh.googleusercontent.com/QVOAgfeFPb4lRg7W_0gO8JFqFslvY6ii9el_6ClnValQ3vczWHPZnbY3Mg8p7JLWqxoyNnQn4YWTTY_W-3-kow",
-        "https://play-lh.googleusercontent.com/oNu0CTAd3C9Lmc0fMTjC39Yx2c8nySo7MhklDegReMZPSKfkj1SO2wtS8q4QdfVVfQ6wYADm0z3bM66YqeWNYwU",
-        "https://play-lh.googleusercontent.com/WAHeaFrwFs6HvbrkfCpPu0Kt4FDjtgv1LDefzSAaC-2KukRS6ynK51zPd_OyySkqkC7Rhs1KF222fdvZAc1y",
-        "https://play-lh.googleusercontent.com/5Jd_bQZ0vJ_6vUTk3un8pTplONOjveyirNbo21kmeNST4UBItGA2dA-ZhYq6_b3vIIl7Ug2qEPmVS0jNv3QX8g"
-      ]
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbTeZm7acOVJBtgpVFuWA41Dq67F9rbF3ARLW_aMJK4eV5FxJ9sQgXeHeAgvIFCk8IQwyoKANNGnHNiWqTgE-WxplXMDbM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphakKzyL-S3wXQ28a4ZR9mUUeXTo2dEpv38m9vZeOxU23Kuu48F1LvOCLPGrEtLoV3FwK3OxdvlppecWSmYg2KZpadOX9wg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphay3PgzD-R7h_wMpVGUaLBROAfuGM4vBaw5qUicEQJX8mD9O3gN6114czeu3ILRffU5a8UEKwlwbZZFkwXxldq95_IwIw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYP-tqVVtJwcP8ZnCCzR1zqzr8nWbfUBGqPgiOQAdZcu-u6PUlWcv-da_bc3C-Q0QAqX5tilkqVOc8uJmuYRFUJ0DON2II",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY4f5GOFPeS00yi4MMwwxSdt5BOss_ycHgDfRkRFA-uFusvSfEVAnv9oCxxll-zmMCiLt15VLJMi14EzVU2loEKlTscTA"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketsanta",
+      "requestedLocales": [
+        "ja"
+      ],
+      "verifiedLocale": "ja",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYUoQkbTptpTzVVkaQPnnRO0sNw3cQdvCacDOoVUeh-nzUAJ6BiDuTY0HjiVDdGn-PZpWk7sG1nfN6DlprrKYyBYeVOWFo",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZJ2HqNmvFx7gaoF5FBFJ0MjMLRO9EqgAvQ9-3r_Ji1m0fHfk5FgeEY_lZKIIPBj4XmNJp_p8lcqjKZs13PZ_6N5YSbzA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha_yRBaK1rVaiqNtMHVqZzoIEOClQhJISKwO8zbexrCQzD6LSW-T3Q3U8zG1JZUt-0fHBPVkSckcjwcPFmkBSTqVrHHAWr2",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZeYnavynjkPIoTBz60sAEMBXmDE2f2EH1hVauJ-ZsSxjKgG7Wp-sc7R5x5grj5mIwfhy2S0TFKW2buFmIPrSoDgtBnppPt",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbh3pozS09j0-5rfzKxTdUIE4gXDA_ImEO0nN6PFxou973iUyXrlTkFGG5M8WiLYRsvl0jwAGam2zkEVf4bmKSn9r3D1Ho"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketsanta",
+      "requestedLocales": [
+        "zh"
+      ],
+      "verifiedLocale": "zh",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaiB6PbXXfrOVdaKg-U3gnMj3lA4SjhjfcypwreXqctsSW-HaVlPXN3pp6l55btiiN5UqV11sRFgEMjJfuBkVY-NAtx8A",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb8r7KPbOg7UsU4HVvYenjM00un8C_05GRd7wHMqLVeLNKNOgzMJ7VEpNSZIvOLc2kqvyZ7aGv3WVI_SvA6Ror5TNqr978",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYTif7knqUg0k3zZ6CDPkTBmqBp8D5j8wHAXb0CIxanVYzrwFlutF4Dj7k-KDDux-XJGT2vRN5UUymekTRVzrdd_fOB0A",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYpwQkn6ye8BjPdoG8-T4p6PkJnoDqq-T2eQgJNN5yDOg0YOIQbLuUWUS63sCvZg4HuyIdUyK4_TS7GUDkIc8uPLld9Vg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYxC4t0aFThVDX5AZmbI_XbH4kD5z78GsK5Dl6zP3ZshQATLEiY16_0zWE_E59RYUxzet0s_lavLwFEwjQ-I_dd1F_cGM4"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketsanta",
+      "requestedLocales": [
+        "ru"
+      ],
+      "verifiedLocale": "ru",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZwEZ8u0XgGSyjMzhMNNPO-V86GUXZHRD3XMetcBq78F9B0zJ-SwygnvetDpxmcUlWZhD2dhXl2yxjxbUCsXYR24JAkFcs",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbD5IXr2wKTA5tJ45DyWEK-BTSOJTNXhzyNJOTyh7JRR3t69J8I5R_t9gnIGkqX_vdrMUmC2vKdVOy8R30it5qlHggKPZwr",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZIAJVsRY6RbiOsEoBySzlxxXtRwVS0djgZKCEA6kdrJbhIoZ_xkBascGXru9DXvcZl5eJuSlmN3qmng4SN6lZ_Jv9vX1E",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZtqzsMvxi5ookaL-Tz5nNEw3tYtMCD21y1WtJOuASDYIqxlppZyfkKrQeIlVPUIyGrSpgJd3w7JwONArPMO_k4ay3ZebLT",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaAFMpsXevYoIT7WVms-U7xOHB1qBAywC3VHiWi8bVoDiUyuIfFErbhW3NAcnlT_r-s5ez_91uerVj3_NLXsAYTl5DCvA"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketsanta",
+      "requestedLocales": [
+        "fil"
+      ],
+      "verifiedLocale": "fil",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY5u7iQ_rL82RzteMZONifMK7EHmYH3iU-41xkhopQUej0kIHOj9j5dKRIFVQG7sBYKDLAhTdLE9rS4zgJ5s6TFt1rpScQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaIjYQ7NHfX_x76b-b1kasJYYMu7FC9SkIxOXK3khfxQ3j4w4fuzNS1tQL9GTYSkDEuLkyRQUwnjyHLorAZkwM-xhD8q4I",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbtllXIWZISo8UXIjmMpU_jGrq1ThPW9TuQYPxk1IMoqLMX4ukrQVvYeukBobWrNFU6OROJwpFp1D3JrB50QcuB_7RJmw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbDdGbujxe7tzmSRmbPBLmuSG17V6M_UrAqQOJ5RunsRH3chZQlpQB7et4BgYilVC6Rn9T9klU32kiHP_UaJXQMaF9_0Ext",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZE6JbZcsBJdNZ-yAlIMKiX6B9DXVlEfRv60HdGL6qJley7sFaHcpVm1yb5K1u0ZBKs33OpedBPSGxhI7WHjSdJGFOkXjpb"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketsanta",
+      "requestedLocales": [
+        "hi"
+      ],
+      "verifiedLocale": "hi",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbTeZm7acOVJBtgpVFuWA41Dq67F9rbF3ARLW_aMJK4eV5FxJ9sQgXeHeAgvIFCk8IQwyoKANNGnHNiWqTgE-WxplXMDbM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphakKzyL-S3wXQ28a4ZR9mUUeXTo2dEpv38m9vZeOxU23Kuu48F1LvOCLPGrEtLoV3FwK3OxdvlppecWSmYg2KZpadOX9wg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphay3PgzD-R7h_wMpVGUaLBROAfuGM4vBaw5qUicEQJX8mD9O3gN6114czeu3ILRffU5a8UEKwlwbZZFkwXxldq95_IwIw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYP-tqVVtJwcP8ZnCCzR1zqzr8nWbfUBGqPgiOQAdZcu-u6PUlWcv-da_bc3C-Q0QAqX5tilkqVOc8uJmuYRFUJ0DON2II",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY4f5GOFPeS00yi4MMwwxSdt5BOss_ycHgDfRkRFA-uFusvSfEVAnv9oCxxll-zmMCiLt15VLJMi14EzVU2loEKlTscTA"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
     },
     {
       "slug": "pocketsanta",
@@ -5263,84 +5621,16 @@
         "es"
       ],
       "verifiedLocale": "es",
-      "method": "official-storefront+OCR",
+      "method": "official-public-storefront+actual-image-http",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/k8ldezuHwU3c1chWy64jN0cTaMuYrTIaw84xOV3y-ycgWvdI0p9h54XDIw89Eh6Iegz44dWMDyguF2MdUqCTww",
-        "https://play-lh.googleusercontent.com/2oU5NM-4Sbvb7fzbGzb-kXyreU6-iZ9fJcn064iSt_zybqHMETbBksIJ3xC4GYetMAV1u7EmFW5y34oi0cAGfg",
-        "https://play-lh.googleusercontent.com/gqp2k90xq3lOPUDPfKJtRx5u65XpCpmje8QC4etZFfuRGattb2AyGlH5zrUERiPNi3EtYDw59iz6VLsdOcgMtKQ",
-        "https://play-lh.googleusercontent.com/Ef5T4uF6MkEJYDsDHjYSQBTGFlfdgvxGayJPZCe22Dz-FRlc3YGpvCCOdi3CUB641RwOZm8zpD_swGhA9yivHwM",
-        "https://play-lh.googleusercontent.com/Qmz52h0uVMtnNcTp7-yZ0YK0iv-JyhRsjnrbgxdcxcZsG4-FNLfXxjglRsI7pqq6fSJUNpfV2eUq4Uf9ii2w3Dc",
-        "https://play-lh.googleusercontent.com/6Rq4x-fpTn5SY_nEs19QpzcNm8EllyaIZNJ-2IW09_djz2Qw_TE5RhnMQI69W-EWlej9MW1sTE2RdLAv_yqSCw",
-        "https://play-lh.googleusercontent.com/hUpk2ZCzqQ7S24Li7cdbcXuG08sNGm4o-ksVbWeA7l9hSiGYAQP_Ow9Mnppp-eO7-rys5dWtdf0k4y80tylqkw"
-      ]
-    },
-    {
-      "slug": "pocketsanta",
-      "requestedLocales": [
-        "fr"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbZZsc_cWMb0NqM0XI2SzYhik2qGShNOvu-Z3XB86sj_2_WcQch593BmGwwxklJanYLZ0wXJOg-r4qvqaV-N67MmJ6-A3A",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZhFqPjo4no3WoRQ22t5hKOzxtCQpLD8ZMutQo7A48s1ie4ukJhuTQSIf-nNMCOUDGZ9IxdjACGNCyGdpyxy2rp-ABbPrg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYkl3rKTV6byOU1-5G17KsPz-dflKJ_a-tk8xD0aQswkvjDSy2ut9E2Iubed6bDSeRXfZyAyQBM0Z6Po8KRvm-7EQuVa58",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYoH8F0drwTaR0FBNDj8-PWZ9fZePL-XUHgnx-wPeaWPr7_SsLkHM4EfCg3MbBHBkU4UGgd1IpvI9GVHX9YBcH7ql057rQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaSJSo2jga63MTM73DcIptmJHrmIskm-xjkZrep5O-iuQvgW7Zrw8mVRwIrGuZNYVgW0eZ_teaDg6I9obTstXP8B1muOQ"
       ],
-      "verifiedLocale": "fr",
-      "method": "official-storefront+OCR",
-      "sourceImages": [
-        "https://play-lh.googleusercontent.com/4GFjDBL3MPfTjmsaHTC5TQCNVwxNduGEeRFbGSC1ATC7Kbgxk8ce56SV2cJDDr_WncQ_aL0jrvmOE8X0obWBAg",
-        "https://play-lh.googleusercontent.com/XgtPhOFIolGMxVVDIePEfRW8ePXVSkmH_ejWH0uH-my3Lps1MXifJlRCgF8Fu9bcrKs9PTONOpLIQv48WmjLDw",
-        "https://play-lh.googleusercontent.com/oCt612a8m-CaXOaqO656P7NPZXQ9dbBcBqRp_Rnv9sqKvUu3Hm3ARbpaX_92mYoP4SFEhKbYzrlIa2RCDG_ZTdo",
-        "https://play-lh.googleusercontent.com/FNFuDxj4lDW-BwcJRbjWQjX7Tiyk9Qn9q7ttx_4LSQBPJAXUB-7-TAZmPNGv_i57ddGZRg9kuosWu6oICqpw",
-        "https://play-lh.googleusercontent.com/-8S9KWpd0DU3XH9MMylqiml4UHuvFv6A1SfxLLuW7zYtOZ5gS81DFphjHbCmyrY8So3KwXtMMMiNTbzY_0eA",
-        "https://play-lh.googleusercontent.com/2R0F54x-vGZPaEtjO5LSYATB7pF2KX-DQqQGndfnj9mDGt9buVJgTTbXnWPeNI6BG7qumg_6-Enu4DX-LOe5",
-        "https://play-lh.googleusercontent.com/OQ5No_wOLtoPHIDxIME3SZXB1S07WGhW2Zg7bkrIHb6prQhEMlH6ondtG2VH613Lr7CeSiLae7xOQeXRgE_D6g"
-      ]
-    },
-    {
-      "slug": "pocketsanta",
-      "requestedLocales": [
-        "id"
-      ],
-      "verifiedLocale": "id",
-      "method": "official-storefront+OCR",
-      "sourceImages": [
-        "https://play-lh.googleusercontent.com/CgD1brW7_rl88HUQl_4xawsbfpahLdY-WwqtjCwYUyYIdWj4SWvFV3weddZ1kXUkq4x05IvcMaGnbzO_d8X6FQA",
-        "https://play-lh.googleusercontent.com/jwpdf16JfMCvZkae4PBB0BfUIbHVk4GgY41TC0n-FknIkobvzlqeH0JsGH5yRsfk9F4DHZmAZ6I2ZSL7WbhjpA",
-        "https://play-lh.googleusercontent.com/nBKigPUI_gOnOvekubr0R2QbzZNmC79YfS-qzn9_Nvq0N04sWNETA3FDSbf9ZAcVJkX1lBj6OzNuGBNuN_fPfFQ",
-        "https://play-lh.googleusercontent.com/-5vtBrzabbBAFUAP4uPF2NPd8btTl3CSIouNXjHVp8vx80GxpHA27U_jl_V3TGivystyOKZH6kWi0pxEbqQKYA",
-        "https://play-lh.googleusercontent.com/oS5X_Ue1eEyctDtGoqGiJn9HuXQEUOJEodpvrROPvU0NytyEmK5T-15gI4XkBUnyakbksMSIgvdyDADk7SK-",
-        "https://play-lh.googleusercontent.com/kUxDvzOhT5pz_Kjq4m5S35XvPq0UQZmeR_LFGiMCjcGEqJzMaZwupBnmQiZ8mthCalBFp_2bX60AxeXIpc8uBA4",
-        "https://play-lh.googleusercontent.com/onHEWdWPY_gWdLX_3Rav_L5Uc_Wv_-bhZc8oLlobGBbcjmQAoBjgqdmrMxlMTEUR-mTNKefVb72cv6mJle-V"
-      ]
-    },
-    {
-      "slug": "pocketsanta",
-      "requestedLocales": [
-        "ja"
-      ],
-      "verifiedLocale": "ja",
-      "method": "official-storefront+OCR",
-      "sourceImages": [
-        "https://play-lh.googleusercontent.com/47Ke78_FeoVWHgxNyxygR3lfASX6oX_YsFI7p1k5sHI4pQ610ovyMwa_HI-Uvkvy1lO2Vd_DAQtc0IUxMT4chw",
-        "https://play-lh.googleusercontent.com/NPvstUm8QK6vbQ8SkgmS4tFo3YS52e5uvFwFeanFcXM8XukXnq-YGUuCt0Ujgmx_djqPbX3GbU5n84AAJ3I3",
-        "https://play-lh.googleusercontent.com/Pi62lJQl4GzJ70b26vkFTvaaRbrB8vvGrGBsA9Qu-_KMcM4gs9X9oGaabOl8_FuOidPhXBgPosBxAZUbXK7d",
-        "https://play-lh.googleusercontent.com/9fjPTXdbFV0a2jmIjakufd3YoMwh7NA5goNmXK4NO1WWmKmjEVU2pc7cAcEO7c7lweRujfxrTr1fgwjkaTARHQ",
-        "https://play-lh.googleusercontent.com/vyA5jHJyI3QTawZdjgMfkRQGSxw35rQlczhZKiP7KeObWl6iCw5j1u7XsXR_7UloTBMl0DxoLekCNAnmuNYxyw",
-        "https://play-lh.googleusercontent.com/Ns74xDyXwBCqjGFjuGanycus-agklP55JprWiJHV-isOLTwajaOU6rpFoMGFrXwR3KV3UsebN0fMwLnSNe8t",
-        "https://play-lh.googleusercontent.com/2_WMhXVItvLvRIh0KFzXyrie5x97CSdhAGc_YYPRWk-_cjMZFj3tQklA_cA9aUkqjc6G_qcR1zWp1Vsurnvw3Q"
-      ]
-    },
-    {
-      "slug": "pocketsanta",
-      "requestedLocales": [
-        "ko"
-      ],
-      "verifiedLocale": "ko",
-      "method": "official-storefront+OCR",
-      "sourceImages": [
-        "https://play-lh.googleusercontent.com/rhmBLL7hsS6-eaXrHJbAjYe7672NPsEXszdEaiLWHBzU3xpneef_Y0R7twmGlbOW0hmX1BK-H6kUcYTVmu58",
-        "https://play-lh.googleusercontent.com/6XblVMWK79HHUJMP_23N6k9M6iGpaWb_qEqCEYwTBM0Ivv9zh8qYRKWfBavG3fbJF3qfzknXufarxaImKfF0HA",
-        "https://play-lh.googleusercontent.com/B7BvYE2ThpcDUgKnBut6PVndsy-yYsbcijOxqX8DYj1Xg9_ntkJWTEwPLW3CeqwD9etARulf7ssce7SO7YYbbg",
-        "https://play-lh.googleusercontent.com/0xci2T520E1K_LpNBY9Uyhfvws-pWHI-zMYFYlqPydYOu24g4uzSH47RgL2m1uz4MDYb9VD4jaEkB1fVyKoj1Q",
-        "https://play-lh.googleusercontent.com/kBqcA2ik6WClpw76VYvxh43XC0W2u9spMGsu2hwrVZa2N4Wv91Hw3fyqPA_FNyhSlcDaUsCxq3TGG3UfkFqGweM",
-        "https://play-lh.googleusercontent.com/uD4cfpZ6aSSoGjBq-B2I8ptu9zW-z0tpi2pALIw5nK_lwWpDFDQNkkWnKPyvtIs18ou_oYqgi77RUZjgDf6V4Q",
-        "https://play-lh.googleusercontent.com/NkTbq4MZZgOd8LA_5QzWIy3GaRX5-UgoGc02LFcIrUbZoQXGxW5xK6Q8LQci6RiejgRRpUAbZw3-eWe0MdtfDQ"
-      ]
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
     },
     {
       "slug": "pocketsanta",
@@ -5348,33 +5638,67 @@
         "pt"
       ],
       "verifiedLocale": "pt",
-      "method": "official-storefront+OCR",
+      "method": "official-public-storefront+actual-image-http",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/NV_7VDgunk4ylT1Dsh2gN41Tt8sfZYRq73s-6oAfukxOIa9aBnduEmVjHmMgO_HgFldGfI7iXjRSKuMQjlCO",
-        "https://play-lh.googleusercontent.com/5AFFlpv0QDRDkepNRg5xXhgvEsGdPyIAUknw5CKLjLNNAlzlnUyfo5PODhuYxxxj1Ol09_LmtNKhh4OO9hsAchw",
-        "https://play-lh.googleusercontent.com/2hkZ5wGyLnFSBQgNAcETnNTpg735AjdIf2ftjH85-KPcYBK0jZ9pyBTg5I-ji3Lh7iEB77hbzltLldaAq0Gn-w",
-        "https://play-lh.googleusercontent.com/1uWSLYJWDJ2B-DI8fky_QdPahJVDauVK_Twvp6T1x870gQTMCZYpOH5T9iTZEyHr67oLIEkJxrGZ7nvGfBJHgw",
-        "https://play-lh.googleusercontent.com/HksPlEflV8l5LuBIJD9rYYYbXuqhgMsn1HnKeI7pnLDUFDyfLw7Db5n-7vIQxpviQawXVsOSpYWWzjnbzwB1",
-        "https://play-lh.googleusercontent.com/VysbKRRQfK_bXfpTjFssfhhbXXGAeJeThND3uhp2uIdpJWwz1D7y7O4AZgnGpsigtetnD7RaI-aYS_YwD6cgkg",
-        "https://play-lh.googleusercontent.com/9HMO4Hs1ob3q-PMkasGuAhVr3DAjlSwRMW77q1ItP9Fls2Hv-LjHITQvWsRvAg16PnmqkF_5PEe1detdN_tYCw"
-      ]
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbBhOwScfXUTeKYXBwDKS6eiOly0rjI39rIp86kqeWHnJNh1ELTHwUjoEnnbdWMmnvcxk2YKpERNbFa10RCk3axAFtMKk14",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYRxc36JAWrDjlzg6XbPvR-3sNTN7ry7CC6iPTCOL8YDbtk2PZpKgv18USDFIwhMaInndFkJ7pyfSKDfbf_agjk8pV0bhI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphblRIMbEFE1GUPWT5uNQWyEm8rrHpnrQ5L-x_uOn7NkV0wluCZ7AGsT-SLP3sa3J2Fmbsv8h2sigUpOv_XCIxWlhsmoogw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZXbuNhOzMOL24edfgyKzI4ozt9lN2L7ezM-IlZUVppaG1yQ_t-Q9RGG-Q0kIXpXLJGO0saw5QN3BlpaX_2WK3HjWaUAeA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZhmU8rDc0BdH0dZm6J0Q5fyCOvPPi7riTxF1mI3R5xxlNq2eOltQOiUXt3Hld4V-yy0hhlytis0WK2iaJQNaZ5kgyZlW4"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
     },
     {
       "slug": "pocketsanta",
       "requestedLocales": [
-        "zh"
+        "fr"
       ],
-      "verifiedLocale": "zh",
-      "method": "official-storefront+OCR",
+      "verifiedLocale": "fr",
+      "method": "official-public-storefront+actual-image-http",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/DWu6M1oqzOz-e-eDFYsuxMQJ1PoBN6Q4y0YgFGqC4pKvH8VjDzp5jY44d5SgQWt_ELmMANInpvbXK37DEwf_7g",
-        "https://play-lh.googleusercontent.com/2_1MC79-Ft5gkuHrTnEWBE2CZzh8FsfsEsRzp2THqa9tpTX1CXve3lktz8JiZ0kgx8pjQADihHlQJjy7b4sROA",
-        "https://play-lh.googleusercontent.com/P-4rMlXDryPxvg3Rg7O0cPmSe9zxu1Vu-NlG6_ZuoZLIL5k4XSJZOQ_3N1SMXF92Mj2cmM5eHXPKjBPwWG8LEQ",
-        "https://play-lh.googleusercontent.com/2brgg15114tZhUzkHwIgDKG6VmpQdZPf9UWtVNDDNNqRyYgsJdXVePTI0k2Vy_tHTSurmuvrat0LxED4lBROzQ",
-        "https://play-lh.googleusercontent.com/1x_mSJTviUnvyjp1A0auYmRGcXQOQGcbE2dNUF69in6aYN16CRPashTWi-VMBfkCFQPoFpk5LEh3srmUmRdI",
-        "https://play-lh.googleusercontent.com/aYNt0DRxfzRsrvYQZQDZjMTR4rd0c8PHG5NmqG0CYrXrqfBWdNqdDEolCZ8Bcj5-mtdQkNBUdO2V_NaHv_ji",
-        "https://play-lh.googleusercontent.com/uyhW2ZxYWWOTdBfxKcjv4iuH9OYrT5WlhczlCXlu5oDL_2wi_UsoyJDYM6R7GFCqP1Bv8dqoij-3mcB5KSVSxw"
-      ]
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZcG-VjwUpoPxDJp5A4RMVRL84mcpwJP9M8VMsMqNKA98Of9CpFhlWuO3INqe8q9s7FrHLQMZpNBl8z5XYzMFa3_rIksm8C",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha-u4DR7iQwYbbZhhAW8x9EOu-Hf5Q-UvqZ-WEXzufyLPiIKd6e9PL3MLPMXA2eAufjo09hbRBcDIqDHs_p4cnXWJhr3nc",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYKm0uKvhm7mLIgt0WcReZVe43savA88asQ3h8c4RA9oHUuTC45Etn_MgeOgXbdAdDQl_zpoW8kgcVNHHSZqjC9GPT5KQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ-GfsyzbsrgsULvZBRKRrF6mlyK5kx9vGVZ1WSqb1V9KHamPNfhd_Oh0xSrLUuOcu_zdZ31swOcbY61R1PYLYZG6boPhI8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbQzsoJMYzPIRFHhO4LphCiSb7IbHSOh9KgGfFkyeqxcVvNjGd5lxWeWmrf60k5QUbeWlaqqE8OLJYesbxQ8BGb2fFZIFE"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketsanta",
+      "requestedLocales": [
+        "de"
+      ],
+      "verifiedLocale": "de",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaTXSoLzCO8hVRvh8scb43GaHHj8zUO-rpTSXirU7uiVfm5Gcvz2i0QKhzvXl_k4OQyrG8qafGhWUcD3EVFFNCLNV6qoQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbK-y9Mj4iGenTvBBFR1wP1KabtqnoRpRwJR93FokNUDC4aszxsC_gx19IqER2n6Ll6SB9thb4zL5r0jQMPdRu9E-qfMn8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYyuAdjyvsuGIlZ_DFXYXDt_1x2tuY48FcWNsqWHY-dSNSgz2o-wcs47ZWyvdxGz4yd2f90voSySGTz1af_hDD84P0dkSQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbc3nIIdqK4eLnOh8fc-YdSACa5uJ1bHLahbySROdlxtjsFdseVf3_qctuCHuS5UskYeHq8HGPbwPG4_6Rb4MS9aMqDdps",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha77GbEB_49ZSrQTCi_n1SMbfULvH7zaEhHzMbpMBfMNnh4qiV6Ti0ebi4x53cz4oiPJsXkJHxGqvuiZiq9d14A_lH6we4"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "pocketsanta",
+      "requestedLocales": [
+        "id"
+      ],
+      "verifiedLocale": "id",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbYSsIhx0DQQASPiJbYLr-0wPWCrTf5yDB2peQ3rbumINT4tAlTvhXehGrlDd-7abezpJi-BzBwvcYbTce2ofEFlItnIrZG",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYZyu6iy47Hn1lJD0HOVE49VSJZSvfiC8tl_1Cf3Vy5-mCN7CpcJI6KXxUn_s7U5sMoeOQPG8jtP9fO8sHy1nZRzUMB6A",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYYc01Vw8NpCurOJUZpRny8zzb0NPUv_uJsnsGcqRkEbqoz27kWduqE6FvxL-dxpfrd7kbQ_y9T9JbEtqr7CO39CNjGHw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphayAR7goF3ZGGL9RVKsPsYXcGlnLhNJX9puuYW1xvtonDf3BiljW9C71uKfhRGLpVDm8S_FRvzNdJtrWiUAWxz4tpoHoC0",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZudROewfMHu2qk8lus20ih1WTSCUzq1kx6ibz5wW0Lf3SuqdAMAFaer9JbQUvplR-5cTqVBM2cu1vzhvojCc7uwqsHvMk"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
     },
     {
       "slug": "quizaura",
@@ -6080,70 +6404,36 @@
     {
       "slug": "ttirang",
       "requestedLocales": [
-        "de"
+        "ko"
       ],
-      "verifiedLocale": "de",
-      "method": "official-storefront+OCR",
+      "verifiedLocale": "ko",
+      "method": "official-public-storefront+actual-image-http",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/6xbul3K7kck-cspsnl8keeamCRmy8_xIekjqf-8hdB9-cqDVHyqlHL0skoqmpsh4XaxvdIapKPpCugvoWm4IPw",
-        "https://play-lh.googleusercontent.com/1DtYsW5yhA5wgfyZuS9xJWOd3acTJ8y-0uNbstFJPSwpswBEzgR0m9CmCtU0iAbGTscYpjighqXXn62Mx8HvVYg",
-        "https://play-lh.googleusercontent.com/zvMQ-VxKKcotgT7yk4vGNiXHKoCqmttoCJPahSlnu4cI4ejv7F8nkbaBlVQE_r_gRVMJkdyNtvcrAAUFEnKVkQ"
-      ]
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaLcOPkS35WQ8I867LgrsHq-wrZSMlpx23UpeG3ZvhILyowaXP79ufS_oi10YDA6x-Pr_MV0KtZTYcYg9ogpBf_BpevJOY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ-ZCjxzRKIV0JXbOxEsZj7XRpetFE4rYhzlxgx_Zzky_oCwmBQY2LTC21xh8p599XuR2hKw39pquiVrk6pNgWxmv9dNyA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYn2kjxF6AKDaP7RRymwIvprQ4sC0iENrOnhHxiq47NLAfN7WQoIacnU6yyBr40G_VWc_fUvh5R-9KPFx-f3C1cFnNJULA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZZpKZ2uUFk37W0OLR6BSXLe2jBpKnDtueT44FdgA-xEjfU0NoxX-Gqwqfkq6E_wcdv4n5LigEMma3j4XwlyznsMu8T-I0",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYcx-fWk0zjNgAXhffld6PIWTcxc-zsbahIi69vL82QJIZuUjFm-Fp3VtpenC20V52zPbbJdDDMCWwwV8WomP3OWs1HtXGE"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
     },
     {
       "slug": "ttirang",
       "requestedLocales": [
-        "en",
-        "fil",
-        "hi",
-        "ru"
+        "en"
       ],
       "verifiedLocale": "en",
-      "method": "official-storefront+OCR",
+      "method": "official-public-storefront+actual-image-http",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/MjQTmb0UEdYSH5wPrqr_UdTmNNzuTAkINbYlFWb_msfb6JcPflDpvl_Hyy9tSKu_ryAmtZ2uMQ0SJeV0n9GstQ",
-        "https://play-lh.googleusercontent.com/oc5SslJa4N4nDNF-0A6ToYTCh0WfGBLA1XHFFV9UOuljUbJ0cpVrEURoOXWbJCLLjN_7r8iCbgiJctDJJShrOA",
-        "https://play-lh.googleusercontent.com/t05ug1lJAAyvoJiCsutO3IEC6IpLkYJ5QuuSoVFrbXiXVT9EK7MsHAVGRz2JJWVotGCoalYqrcoKgbPQL-xDAAI"
-      ]
-    },
-    {
-      "slug": "ttirang",
-      "requestedLocales": [
-        "es"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaaIBA3PUQImsVGwR1gbUkaHSYPA4bSqRZrVLsYWrfvIHMhrIImUtr3cgBtpvVzjUGFK3Jqj9YRlK25cyVkO7k955DUgQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZaq2-wG23p9CTZrydQSbLHh37FOJejlJ3-S92-tDiBf9ZnR3G33uMeJtHyujoYSJWZc1thQfRooPUZe3Xf-xEzq0APQto",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZRJcl1I6h91F_Sha9xgkADexFcWo52vEDVXsDp-JKV0f2Df1NTGi-QELd7NC4QrKilE6onkgRHPKzJozjUOAXyiMwqA6n8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbu6vA5fRWxMaRIaKppdDAlrh5UxLcg8gn61hd_3Cya2SejUBAo2TWB3OzLEZMUK0HkJBxH8SDRLHh0LN4IWYLkAYx4O1w",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha0uTwUmRMEmpdJHWNNiF9OapmxnWs8lrlBKGOzye_uLEtSbsl5KzPCuthTrv3euB7CWShmIpTT4RjfIFvBhJ06ay5yxF0O"
       ],
-      "verifiedLocale": "es",
-      "method": "official-storefront+OCR",
-      "sourceImages": [
-        "https://play-lh.googleusercontent.com/q8880r65-fwhtfom3_rXcesAAzLWRDyezN0QZwTQcLwCo2Vi17jIS_8gWh0gVE3P7w0uq-DjE-EmT2DZ6lVs-A",
-        "https://play-lh.googleusercontent.com/lWtpHuNuP7nA2NdUSOzoetdS2KWDSalcpaRO8DG46pN_sbmxv9P090tyTwYPQZSGwMR9CatrpYYZ5K3iCMhVxRc",
-        "https://play-lh.googleusercontent.com/aGBtXU48z3UsqxqBQlwQMdehGlCIXDpGqUyUimN8-ooVCJbXoWArUCjVXd41AUPmNKT37PrdMBqM6b7d6lKqHAM"
-      ]
-    },
-    {
-      "slug": "ttirang",
-      "requestedLocales": [
-        "fr"
-      ],
-      "verifiedLocale": "fr",
-      "method": "official-storefront+OCR",
-      "sourceImages": [
-        "https://play-lh.googleusercontent.com/_y4xeZy8QD5vxWcCn56X0sL6W8vQeZwPASGsJWXfyTM0OJieTHHqLT-lRLCVm_fqBoT2DdXLFYUrieFzRTTDUg",
-        "https://play-lh.googleusercontent.com/ScZUwxTOjia2xLGmi5PMdE2AaUUQnCjrxWdcREJOzgs0HcrEqzBTzUsXAo_NSLls-E3aJ6S0oMJrl6vcnnhs4A",
-        "https://play-lh.googleusercontent.com/ueJUrgoiNtFk2yDEUZsflNzvnjr4jVOuffMifHaTeTmsYF8UzTeE3QB3RJqQj9X0mF4KytwBBu2l-z2M9v4Ajg"
-      ]
-    },
-    {
-      "slug": "ttirang",
-      "requestedLocales": [
-        "id"
-      ],
-      "verifiedLocale": "id",
-      "method": "official-storefront+OCR",
-      "sourceImages": [
-        "https://play-lh.googleusercontent.com/yeO4OHJDugUbUPo21Gp8I6gvkuhb92EZ5BqR7l3MgSK6JuCUWrCYruxPueHfQVYF2dAcUHDjdJ8MHE84aOIdRg",
-        "https://play-lh.googleusercontent.com/ebJ-scPytg2PJOykViQdEWzW_ZNkuD7EKX-LJm2KzSyoR5WusWziehHwZbvPtw6dYJzILWHBY3dfDFKt7jSwqVw",
-        "https://play-lh.googleusercontent.com/Qcu7VwPNlSvNR7sIijaVw2fpQpQZLay3Oe03hs73pt25yQvHhicI1yzHCbdQb1j_XMeRV2uYV_aBurRYUu8uBg"
-      ]
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
     },
     {
       "slug": "ttirang",
@@ -6151,38 +6441,16 @@
         "ja"
       ],
       "verifiedLocale": "ja",
-      "method": "official-storefront+OCR",
+      "method": "official-public-storefront+actual-image-http",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/h3BYgL8eJj654sddxgbZVlqCcSwbAlwFuzpECvEsy95mcENWCwz0HVde7wPQdco-w00lWNyY89e42aWoG3foTFE",
-        "https://play-lh.googleusercontent.com/PMF45DH22HM_ikHmVosNC1kKqupKqjJmKSSs1N8K3Yhm9IdjvEYNSkij9VcWtqFqJeoLfPreieosBM1IDQ1k8Q",
-        "https://play-lh.googleusercontent.com/-krh5fpxLfD5KXtV8l4zqgWcXZZRrD_3MYX2jgQFca-2ivJME6QTi9dNYTVE0Buq6PQy68mE7SkPbG0B2ZeEVwA"
-      ]
-    },
-    {
-      "slug": "ttirang",
-      "requestedLocales": [
-        "ko"
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZiyt5UFM4p5IUlbIQWC4YwHBO6OJtgJr9E0G31mfz_ZuZxeC4dSiLhC8CQBAznQG5Nyoxm0DANatdOhseyavm8BH_6AkM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZPZuLltvRN_x8wnWxXNIwCPE3nIp5cCH4zMAsmag_VouzNNxJL8n4Q490cDfsigzHJIGfxm3hJzTgNLguR7qnDCVwVXuU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbQGRPZOF9L_JecwHTPuM9HjuGuXoo0aSJpjpmiNf2YW6DzMDBpUdRTouj_dBpR-2Px6Z-FnSp1zv-iHMMgippcvkM2Saut",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaIowetLOFiu2MmYizLV9_-39JPnFM9oa8okMWNdvBP0NTzXdVpe4hNmioXIDdsgVOmrx2Di9FX6E_-clbmQ8-MN2CL9LM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZvLFqje_kExd3eayJnoGGsOsyHV24Lgr1AjiN2QOFqjWcViNIqqy0dHkltC5KHPwCSsiUY919DspcuGrJbUqDt5rEwyI8"
       ],
-      "verifiedLocale": "ko",
-      "method": "official-storefront+OCR",
-      "sourceImages": [
-        "https://play-lh.googleusercontent.com/4aeNocxtKVnb9jT8uApNOWEYYjdyKqPi77U-x9aBKh4slg6iWVci3P-oVKCkrseurivt4ZLeDEx7N_zjyOVm",
-        "https://play-lh.googleusercontent.com/-4SGg8FvgJspDKnL53DAkplcmqcJMfGTaubVsAEY01vCNixdYlZJ6CGfQeeIGPRGSsQptFoKqjdTqYQDRpb6",
-        "https://play-lh.googleusercontent.com/uXxwMCm-uxAc_7w14muWIMbAw9_D6EKrCbhlPlfLZJSx8Xpu2mx8N5IxIk4Inwg1t_6GbctwRWWJk7Y2cY17nQ"
-      ]
-    },
-    {
-      "slug": "ttirang",
-      "requestedLocales": [
-        "pt"
-      ],
-      "verifiedLocale": "pt",
-      "method": "official-storefront+OCR",
-      "sourceImages": [
-        "https://play-lh.googleusercontent.com/sWXc3oGfeuQhCvSNoShdtcaQg50KrrNGLZIVj3AbrRIHXBPkW11KfKOb5_P0_TqU1pFZYO-m34PDcQMGb3fdMA",
-        "https://play-lh.googleusercontent.com/JoYXndjrl78KV-nhN8PZG-dsJORZCzbzB0MNybY9jysaqN2NwTW0-N86agVGrmcGTg2uM4SMl7qR9BDs6dQw",
-        "https://play-lh.googleusercontent.com/S1KzRBIV_GCkhp2G0lzf6Oh0-onVbHfCn9jaUOUcOSYT48KyRPnab6neK-6AHVlLNssez4K5uE4oWJRzxk6sVQ"
-      ]
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
     },
     {
       "slug": "ttirang",
@@ -6190,12 +6458,152 @@
         "zh"
       ],
       "verifiedLocale": "zh",
-      "method": "official-storefront+OCR",
+      "method": "official-public-storefront+actual-image-http",
       "sourceImages": [
-        "https://play-lh.googleusercontent.com/_yYRK6lpgaa_yxbVhwLP3dQi6HPZrqAX_fQ0sumisydVfXVoK2EWJDaOPOOtIAtj7A6kL5Y3IBynaY23inCjNQ",
-        "https://play-lh.googleusercontent.com/mDKeFN9G8PpE7U_z9dWQANdjopVIglYWEqshz6Sgs7m5ADpSLY54QZ1Y5fKrTlQYBYW4w7_XPOEL3kc6OtK5",
-        "https://play-lh.googleusercontent.com/2AqELICSkITHutHyuWRSMTbQMNgaZMhnbSzeAPVWGdCxTyQW8bt0XrQeys8KfZHY3nt7lPAkhTxGKDIE8z_elg"
-      ]
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYj52lRDUSTnIcNt1YRcinZsk1w_QsDLQSv61yGoPnywI0HybwMk9z6K93LbNjB-QVAXeiniHvur9TtUSVDhIyttIVLSSU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaKUoOSeoGg1agC_HskvoB3zidQyFAR92ulLLjOa9boerPJwII0wfkTpLe9Is5WiR0Ox2oLynOjlKppDx-Bqrx3vMExbOzv",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbTFf0hUpHwulbEfqfFqVrYNc2PMnWnwbG3NvsT7NNnEpWY4QFt4wDmXpZ89piEKvAVsGshQPW88jkLHrXbDeYeAKsKBw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZdJF5FYqzww7zVyRiYFho3tNha-GkK1NDbqlwWAO3UUkFSjZWp8OfuTXeTfRfiOoYCSJaBimG4D3b-393WHVedgCsIUpM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbMZH7I0WYDVtL7PPqTM6l0HWr3AfxbjorPIofRuD3PYv5bMZBXPt8BBfgIbS2KCcpbEoU4M4EfsqAV1H1CPb9jPp8E3A"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "ttirang",
+      "requestedLocales": [
+        "ru"
+      ],
+      "verifiedLocale": "ru",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphajlxOXE58OTH-S6vodjNcbwxCT793m-otCZnoI3GEJJeVfpeZUmcu_cUet6Ycr9kzlLGdalena0joMUc0krTZysqIQQA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZvyM__NKKDCeqPdLoFZJtHTEtyP3QAfonu6hxFOzbqUyoL6hx0ZKFaFXNph3ZGKzZo41QumB-1KJwT_d2MyrZFu-FA9NQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphasaCYLnU3rymIfYew_dIeV7exzgVDWR8wQ4E-L74j-oUSu8raa93ApZEG8Z0tagqdTJGLTp4XzJvNyHC73etVL1Igg0xhm",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZfLOcHGsoejIM3oi6jk_Dc6kWKX3FFDk8IKPcaSMyqXkQ9RHlxbxGKEQ4Z_WJZonRecopVSfyyu3N48xodoP4l_jlrfw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZOeO2QldWHnCPkfFe1hVybPVtn_L4nEyBa1yasZ4wPcDwLNZdcopB0wZFEsf6f9Y1tHiz2fjNX02JH8SOufiandFs2-A"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "ttirang",
+      "requestedLocales": [
+        "fil"
+      ],
+      "verifiedLocale": "fil",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYsPpTwwxq4HwDzh5-sDKztg_OfI-KgxtCKcRFWcYPdmXUkd3Tnh6v-Fez3o7Y2_PGJJgfsQfVlzq65Dc-rcku9lUpEmDQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYdKIhqsBT8m2RDrWL8LNchzB6tn57FMGv9yNwdHKunVQ1oZQ8duyv11gi7jfaCcCGbay9z1kLMV1G4echGJtDW8d3bbA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha89JUtuUFmL0akhc8RhXthqrkp0YsQl6CqJR2mCsSzixvHZ2p8-FEPXJOO0wSlec-_nuFwYyNhp1gaJ8wZk2ebQ2eKqg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbPn69qFz9RUj8snubQF_Cmr7KZ_ljU1dPkAUTqHejenMjwbzg9V43K3rJUUnkZCsacQ7AHsPmRRYzyxahtTjUT78O_vzE",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZMN6JffM70qMpcx9izbwKorx_zzQAVffcCjVvEt3CN5MyuKRklP0OSqBfAhpbfMl9YVAtzlsJ6oqaqqBhNgWQ-acIjBSU"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "ttirang",
+      "requestedLocales": [
+        "hi"
+      ],
+      "verifiedLocale": "hi",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaaIBA3PUQImsVGwR1gbUkaHSYPA4bSqRZrVLsYWrfvIHMhrIImUtr3cgBtpvVzjUGFK3Jqj9YRlK25cyVkO7k955DUgQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZaq2-wG23p9CTZrydQSbLHh37FOJejlJ3-S92-tDiBf9ZnR3G33uMeJtHyujoYSJWZc1thQfRooPUZe3Xf-xEzq0APQto",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZRJcl1I6h91F_Sha9xgkADexFcWo52vEDVXsDp-JKV0f2Df1NTGi-QELd7NC4QrKilE6onkgRHPKzJozjUOAXyiMwqA6n8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbu6vA5fRWxMaRIaKppdDAlrh5UxLcg8gn61hd_3Cya2SejUBAo2TWB3OzLEZMUK0HkJBxH8SDRLHh0LN4IWYLkAYx4O1w",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha0uTwUmRMEmpdJHWNNiF9OapmxnWs8lrlBKGOzye_uLEtSbsl5KzPCuthTrv3euB7CWShmIpTT4RjfIFvBhJ06ay5yxF0O"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "ttirang",
+      "requestedLocales": [
+        "es"
+      ],
+      "verifiedLocale": "es",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbMDIhXPN9lS0bhBCty_pqgmAcvmXObV_dn9x3IvvDVqvobKkhhJ8abvnCDL_uNzgx2XeY4T8LH7OMhvY4dGsxEr0PgN_GO",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZIpo94_GH543cm3NLU4qcZ9h1AkreDQGkyd7mwrkROv948fYRw3iw7yncbCJkbmODXaFLVaVZ6T6TD0zrhBwBstZs_",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha7hxo81ZqHhw4PMCWB0l6fEEJEDM9gC8CkrPA_4imJJW4igqG9M8hYU03YXjO-wni9eDztwy2BV7vdEm5sJOXGjX4qRw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZdjk_q95FGsQcVTiWaczWYu5Yu4CzXF9OYltn0_wt6xfnFS-9A9Uo_Zg8aVBWI9YG8Q7k9rSmfV0kIj9_CVw2pdeyDb9M",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbslYkfIfmfdX8aYuPZ9VG8VMp1EaMBk0nFEBTE5gozCCAkLK5uzFWehecSI9XJyOrz5EwLEzw2IxOh9OEB9Msxphu29g"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "ttirang",
+      "requestedLocales": [
+        "pt"
+      ],
+      "verifiedLocale": "pt",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb7iJ0T3PBLi4Zq4z9BWZTqoenF30zhko4LQ3QRc69LXJUPlS_IWwnRe9KZlHT_B5ZMGP6Wh2k4dX0IHqJ_M0fNeEjNC1k",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaMaR8-pZxC4ApFcb-e8JAL4ZbfxlRmRjO58N3hDX4l71qoWrszVgDIUrohpN6-yU3uYgn9h3wf49AaDKzYGiTPnXlad1M",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpharI61vXRtGjxxeE4v0Mah78Q_7EOCoEyp4XgfYToGyS37-n7tbgJUoi581438uTALhCK8O98VhQAo9-yeHX1H6hrQg-w",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbZm_H1YMpIjipSDSrqgBbUuc9nYf9lPRR2HmtnPdOPA1diH1FsKfDGFycDT7es--7vSOHzIUyMFrufsH33NBmaEEpZHZQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbCQnunzRUONSdh6sEsjocuabjDe6z6kCGsQGBXLKTEYhEMupi0R5ZPgwXcCMf6RrE-KO5npVhHqLzDwXjljSsa-lqLBruv"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "ttirang",
+      "requestedLocales": [
+        "fr"
+      ],
+      "verifiedLocale": "fr",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZDdePQg8MjkdN98pMjrx7xtCpi_rpMoV2dy4QJyySUaoQMWVC01YCSt2C_7I9FbjgR1_oAdnZr3l2kYgWwO4lTgZ8e0CkL",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZb3kEHZ1H0X9Yelj3k3MHPejDrRaKtKOImkSh_z3W-6kbBDs1pua2YKTaO7B9Vm-_wH7uVlOOm6P-1-X7OQL4HWoFlTJo",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaGq9EOJ-6XLlx2X1ec6IdC3XLd0XBrfGiMToJ_BALlliXanW2xEFUqGWzn-P662oUOMhv-suOz20QS-Z8q8S6jWogcpcU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaJEKzpPqUvJAwvfTACi7BkzCSng5whmurOdfS93exeilAVNUuNI3AErK0-EEd6pDxkeCGmNKnc6WhBQzaeBdGyFt6lE35j",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYXcm1IIgCOsHNeRxWfez4npWbyB39uCLYsIAxJ5y1Gzjizdj9mAy-N5q1NaGnwmfyGxSnR3zbEzfc85v6iBcPEhm-RfMc"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "ttirang",
+      "requestedLocales": [
+        "de"
+      ],
+      "verifiedLocale": "de",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZniAkvwZnBCJ38Cy-V12bSr1MUGSz7obKJ4Et6eVQKqt9LUwvD5W7TxeJcGjNUquW9dUFEJIRIwW7KiAFfaU6OhCA3nbg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbE-MWhn9vi6i-FfU59QUdR64ML6opTSGl6yQKV6SWbjBW60q-N6qFIbxBxlyepdNTNGoCvslxd3W41cVthYUXP-W5vvufM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaxziyHTse6hFnfW0xxX2LtLX_NPbtX22-V0IGykMEBpX9g8QpIhF_sS-0900QxV4Dtz4x3LA1n0a_yjDU9LUDOG7ffRI4S",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYr-FFXDe8q7BTR3QxFej4cYElhuACFYRAFcsH2xba4VaP5DPb9-xQ7kfeUvPJx-o2LO0zHSI2fCd4mOWWDu7ZODGDlwRY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZpmuNieJzoMSFkkJtwAwm5LsZSRGzyRaavWn9jPf_QnkyVi31zlixo_PLhQmk35XhBehixrqTzXEwaCQCJKHXvUcvXsMV4"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "ttirang",
+      "requestedLocales": [
+        "id"
+      ],
+      "verifiedLocale": "id",
+      "method": "official-public-storefront+actual-image-http",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZTf8vsxHhaCShVlMwnjgGzs0ulRzhw4UNMMhz6TX2yt8yQ5rr6X4G7C_B-XlYT3cV5Ugw3gCXbAa4NVJSkiffsGqVm2XE",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbrBn_t1I4d13C3BP6Pp512HbXMmEdNjnqmzxPPJMc0QOvK7KD7_QBYWMkjTcgMcV1D7ysoEwG5uh-suFcH4PRp6JNz5A",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYnx_m9WewyxCei_XvZuT61z-L9N43p9Pcu0xW5czBkwFGF3VW2V_bh5pFjD3LxTyfTp89G3eTUH4JhaXM2gWPArSjtB1U",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha2IU8ryAJUZXjXOyvpSKnYNB3WiAvYzmHOEvJxGtfh2gXlR1sbg_kQJEseKztHSJsyWFUJKsA0wSkZKNECFzF18TSK0Fo",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbOKjB26ck9YnGGxK_Bk-ATJrEMOXNOxghUjgZspVoE26aJBU9rEOyeqWnocYnc3Azqq18bB5hlGMYfnzqpafqxwJ4bVQ53"
+      ],
+      "reason": "Five distinct phone gallery images from the publisher’s official storefront for the requested locale.",
+      "verifiedAt": "2026-12-12"
     },
     {
       "slug": "meowbini",

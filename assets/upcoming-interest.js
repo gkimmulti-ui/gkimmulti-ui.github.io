@@ -110,6 +110,84 @@ const appData={
     ]
   }
 };
+Object.assign(appData,{
+  "wearsays": {
+    "icon": "/upcoming/media/wearsays-icon.png",
+    "test": null,
+    "previewOnly": true,
+    "titles": [
+      "Wear Says: 날씨·옷차림",
+      "Wear Says: Weather & Outfit",
+      "Wear Says: 天気と服装",
+      "Wear Says：天气穿搭",
+      "Wear Says: Погода и одежда",
+      "Wear Says: Weather at Damit"
+    ],
+    "shorts": [
+      "오늘 날씨에 맞는 옷과 준비물, 가족 캐릭터의 다정한 한마디",
+      "Weather-based outfit and gear suggestions with a friendly family character.",
+      "天気に合った服装・持ち物と、家族キャラクターからの優しい一言。",
+      "根据天气推荐服装和随身用品，听听家人角色的暖心提醒。",
+      "Советы по одежде и вещам по погоде от доброго семейного персонажа.",
+      "Mga mungkahi sa damit at gamit ayon sa panahon mula sa karakter ng pamilya."
+    ],
+    "screens": [
+      "/upcoming/media/wearsays/ko/01.png",
+      "/upcoming/media/wearsays/ko/02.png"
+    ]
+  },
+  "pausepip": {
+    "icon": "/upcoming/media/pausepip-icon.png",
+    "test": null,
+    "previewOnly": true,
+    "titles": [
+      "PausePip: 스트레칭·휴식",
+      "PausePip: Stretch & Breaks",
+      "PausePip: ストレッチ・休憩",
+      "PausePip：拉伸与休息",
+      "PausePip: Растяжка и перерывы",
+      "PausePip: Stretch at Pahinga"
+    ],
+    "shorts": [
+      "짧은 스트레칭, 물 마시기, 눈 휴식과 자세 알림으로 나만의 쉬는 습관",
+      "Gentle stretch, water, eye-rest and posture reminders for everyday breaks.",
+      "軽いストレッチ、水分補給、目の休憩、姿勢の通知で毎日の休憩習慣。",
+      "轻柔拉伸、饮水、眼睛休息及姿势提醒，培养日常休息习惯。",
+      "Мягкие напоминания о растяжке, воде, отдыхе глаз и осанке в течение дня.",
+      "Banayad na stretch, tubig, pahinga ng mata at postura para sa araw-araw."
+    ],
+    "screens": [
+      "/upcoming/media/pausepip/ko/01.png",
+      "/upcoming/media/pausepip/ko/02.png"
+    ]
+  },
+  "questmio": {
+    "icon": "/upcoming/media/questmio-icon.png",
+    "test": null,
+    "previewOnly": true,
+    "titles": [
+      "QuestMio: 하루 미션",
+      "QuestMio: Daily Missions",
+      "QuestMio: 毎日ミッション",
+      "QuestMio：每日小任务",
+      "QuestMio: Задания дня",
+      "QuestMio: Daily Missions"
+    ],
+    "shorts": [
+      "매일 작은 미션을 선택하고 기록하며 나만의 캐릭터와 컬렉션을 모아요",
+      "Choose a small daily mission, reflect and collect character rewards.",
+      "小さな日替わりミッションを選び、振り返りとキャラクター収集を楽しもう。",
+      "选择每日小任务，记录感想并收集角色奖励。",
+      "Выбирайте небольшие задания дня, записывайте мысли и собирайте персонажей.",
+      "Pumili ng munting daily mission, mag-reflect at mangolekta ng character reward."
+    ],
+    "screens": [
+      "/upcoming/media/questmio/ko/01.png",
+      "/upcoming/media/questmio/ko/02.png"
+    ]
+  }
+});
+const draftCopy=[["Android 비공개 테스트 준비 중","앱 소개","한국어 화면 2장입니다.","출시 알림은 아직 신청할 수 없습니다."],["Android closed testing in preparation","App preview","Two Korean screenshots are shown.","Release notifications are not yet available."],["Android クローズドテスト準備中","アプリ紹介","韓国語の画面を2枚表示しています。","リリース通知はまだ申し込めません。"],["Android 封闭测试筹备中","应用介绍","此处展示两张韩语截图。","暂未开放发布提醒。"],["Готовится закрытый тест Android","Обзор приложения","Показаны два снимка на корейском языке.","Уведомления о выпуске пока недоступны."],["Inihahanda ang Android closed test","Preview ng app","Dalawang Korean screenshot ang ipinapakita.","Hindi pa available ang mga abiso sa release."]];
 const copy=[
   {
     "badge": "Android 비공개 테스트",
@@ -208,32 +286,40 @@ function renderCards(){
  elem('local-interest-note').textContent=words.note;
  cards.forEach(card=>{
   const app=appData[card.dataset.app];if(!app)return;
-  card.querySelector('.coming-badge').textContent=words.badge;
+  const label=app.previewOnly?draftCopy[n][1]:words.open;
+  card.querySelector('.coming-badge').textContent=app.previewOnly?draftCopy[n][0]:words.badge;
   card.querySelector('h2').textContent=app.titles[n];
   card.querySelector('p').textContent=app.shorts[n];
   const b=card.querySelector('.interest-open');
-  b.textContent=words.open;b.disabled=false;
-  b.setAttribute('aria-label',words.open+' · '+app.titles[n]);
+  b.textContent=label;b.disabled=false;
+  b.setAttribute('aria-label',label+' · '+app.titles[n]);
  });
 }
 function renderDialog(){
  if(!currentApp||!appData[currentApp])return;
- const app=appData[currentApp],n=index(),words=t();
- dialog.dataset.alertApp=currentApp;
+ const app=appData[currentApp],n=index(),words=t(),previewOnly=app.previewOnly===true;
+ if(previewOnly)delete dialog.dataset.alertApp;else dialog.dataset.alertApp=currentApp;
+ const unavailable=elem('interest-alert-unavailable'),choices=elem('interest-alert-choices');
+ if(unavailable){unavailable.hidden=!previewOnly;unavailable.textContent=previewOnly?draftCopy[n][3]:'';}
+ if(choices)choices.hidden=previewOnly;
  elem('interest-icon').src=app.icon;elem('interest-title').textContent=app.titles[n];
  elem('interest-short').textContent=app.shorts[n];
- elem('interest-android').textContent=words.android;elem('interest-ios').textContent=words.ios;
+ elem('interest-android').textContent=previewOnly?draftCopy[n][0]:words.android;
+ elem('interest-ios').hidden=previewOnly;elem('interest-ios').textContent=previewOnly?'':words.ios;
  elem('interest-preview-title').textContent=words.preview;
- const previewNotes=[currentApp==='bdayori'?words.rendered:'',app.fallback[n]?words.fallback:''].filter(Boolean);
+ const previewNotes=previewOnly?[draftCopy[n][2]]:[currentApp==='bdayori'?words.rendered:'',app.fallback[n]?words.fallback:''].filter(Boolean);
  elem('interest-preview-note').textContent=previewNotes.join(' ');
  elem('interest-preview-note').hidden=!previewNotes.length;
  const gallery=elem('interest-gallery');
- gallery.replaceChildren(...app.screens[n].map((src,i)=>{
+ gallery.replaceChildren(...(previewOnly?app.screens:app.screens[n]).map((src,i)=>{
   const img=document.createElement('img');
   img.src=src;img.alt=app.titles[n]+' · '+words.alt+' '+(i+1);img.width=1080;img.height=1920;
   img.decoding='async';return img;
  }));
- elem('interest-test').href=app.test;elem('interest-test').textContent=words.test;
+ const test=elem('interest-test');
+ test.parentElement.hidden=!app.test;
+ test.textContent=app.test?words.test:'';
+ if(app.test)test.href=app.test;else test.removeAttribute('href');
  elem('interest-close').textContent=words.close;
  window.dispatchEvent(new Event('kenneth-alert-render'));
 }

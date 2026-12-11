@@ -187,7 +187,7 @@ Object.assign(appData,{
     ]
   }
 });
-const draftCopy=[["Android 비공개 테스트 준비 중","앱 소개","한국어 화면 2장입니다.","출시 알림은 아직 신청할 수 없습니다."],["Android closed testing in preparation","App preview","Two Korean screenshots are shown.","Release notifications are not yet available."],["Android クローズドテスト準備中","アプリ紹介","韓国語の画面を2枚表示しています。","リリース通知はまだ申し込めません。"],["Android 封闭测试筹备中","应用介绍","此处展示两张韩语截图。","暂未开放发布提醒。"],["Готовится закрытый тест Android","Обзор приложения","Показаны два снимка на корейском языке.","Уведомления о выпуске пока недоступны."],["Inihahanda ang Android closed test","Preview ng app","Dalawang Korean screenshot ang ipinapakita.","Hindi pa available ang mga abiso sa release."]];
+const draftCopy=[["Android 비공개 테스트 심사 중","앱 소개","한국어 화면 2장입니다.","출시 알림은 아직 신청할 수 없습니다."],["Android closed test under review","App preview","Two Korean screenshots are shown.","Release notifications are not yet available."],["Android クローズドテスト審査中","アプリ紹介","韓国語の画面を2枚表示しています。","リリース通知はまだ申し込めません。"],["Android 封闭测试审核中","应用介绍","此处展示两张韩语截图。","暂未开放发布提醒。"],["Закрытый тест Android на проверке","Обзор приложения","Показаны два снимка на корейском языке.","Уведомления о выпуске пока недоступны."],["Sinusuri ang Android closed test","Preview ng app","Dalawang Korean screenshot ang ipinapakita.","Hindi pa available ang mga abiso sa release."]];
 const copy=[
   {
     "badge": "Android 비공개 테스트",

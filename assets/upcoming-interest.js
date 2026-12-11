@@ -200,7 +200,7 @@ const copy=[
     "fallback": "영어 화면이 제공됩니다.",
     "close": "닫기",
     "alt": "등록용 Android 화면",
-    "note": "Bdayori와 Christ Miles는 Android/iPhone 정식 출시 알림을 앱 소개에서 신청할 수 있습니다. 공식 스토어 사전 등록은 아닙니다."
+    "note": "앱 소개에서 지원되는 플랫폼의 정식 출시 알림을 신청할 수 있습니다. 공식 스토어 사전 등록은 아닙니다."
   },
   {
     "badge": "Android closed testing",
@@ -213,7 +213,7 @@ const copy=[
     "fallback": "English screenshots are shown.",
     "close": "Close",
     "alt": "Android listing screenshot",
-    "note": "Request Android/iPhone release alerts for Bdayori and Christ Miles inside the app preview. This is not official store pre-registration."
+    "note": "Request release alerts for available platforms inside each app preview. This is not official store pre-registration."
   },
   {
     "badge": "Android クローズドテスト",
@@ -226,7 +226,7 @@ const copy=[
     "fallback": "英語の画面を表示しています。",
     "close": "閉じる",
     "alt": "Android 掲載用画面",
-    "note": "Bdayori と Christ Miles の Android/iPhone リリース通知はアプリ紹介から申し込めます。ストアの公式予約ではありません。"
+    "note": "対応するプラットフォームのリリース通知は各アプリの紹介ページから申し込めます。ストアの公式予約ではありません。"
   },
   {
     "badge": "Android 封闭测试",
@@ -239,7 +239,7 @@ const copy=[
     "fallback": "显示英文界面。",
     "close": "关闭",
     "alt": "Android 上架截图",
-    "note": "可在应用介绍中申请 Bdayori 和 Christ Miles 的 Android/iPhone 发布通知。这不是商店官方预约。"
+    "note": "可在应用介绍中申请支持平台的正式发布通知。这不是商店官方预约。"
   },
   {
     "badge": "Закрытое тестирование Android",
@@ -252,7 +252,7 @@ const copy=[
     "fallback": "Показаны снимки на английском языке.",
     "close": "Закрыть",
     "alt": "Снимок интерфейса Android",
-    "note": "В описании Bdayori и Christ Miles можно подписаться на уведомления о выпуске Android/iPhone. Это не официальный предзаказ магазина."
+    "note": "На странице приложения можно подписаться на уведомления о выпуске для доступных платформ. Это не официальный предзаказ магазина."
   },
   {
     "badge": "Android closed testing",
@@ -265,7 +265,7 @@ const copy=[
     "fallback": "Mga English screenshot ang ipinapakita.",
     "close": "Isara",
     "alt": "Android listing screenshot",
-    "note": "Humiling ng Android/iPhone release alert para sa Bdayori at Christ Miles sa app preview. Hindi ito opisyal na store reservation."
+    "note": "Humiling ng abiso sa release para sa mga suportadong platform sa preview ng bawat app. Hindi ito opisyal na store reservation."
   }
 ];
 const cards=[...document.querySelectorAll('.coming-card[data-local-interest]')];
@@ -286,7 +286,7 @@ function renderCards(){
  elem('local-interest-note').textContent=words.note;
  cards.forEach(card=>{
   const app=appData[card.dataset.app];if(!app)return;
-  const label=app.previewOnly?draftCopy[n][1]:words.open;
+  const label=words.open;
   card.querySelector('.coming-badge').textContent=app.previewOnly?draftCopy[n][0]:words.badge;
   card.querySelector('h2').textContent=app.titles[n];
   card.querySelector('p').textContent=app.shorts[n];
@@ -298,10 +298,10 @@ function renderCards(){
 function renderDialog(){
  if(!currentApp||!appData[currentApp])return;
  const app=appData[currentApp],n=index(),words=t(),previewOnly=app.previewOnly===true;
- if(previewOnly)delete dialog.dataset.alertApp;else dialog.dataset.alertApp=currentApp;
+ dialog.dataset.alertApp=currentApp;
  const unavailable=elem('interest-alert-unavailable'),choices=elem('interest-alert-choices');
- if(unavailable){unavailable.hidden=!previewOnly;unavailable.textContent=previewOnly?draftCopy[n][3]:'';}
- if(choices)choices.hidden=previewOnly;
+ if(unavailable){unavailable.hidden=true;unavailable.textContent='';}
+ if(choices){choices.hidden=false;choices.querySelector('[data-alert-platform="ios"]').hidden=previewOnly;}
  elem('interest-icon').src=app.icon;elem('interest-title').textContent=app.titles[n];
  elem('interest-short').textContent=app.shorts[n];
  elem('interest-android').textContent=previewOnly?draftCopy[n][0]:words.android;

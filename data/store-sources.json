@@ -3,48 +3,48 @@
     "slug": "boopiri",
     "package": "com.kennethapp.boopiri",
     "storeUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=ko&gl=KR",
-    "verifiedAt": "2026-12-10",
+    "verifiedAt": "2026-12-12",
     "storeTitle": "부피리",
     "iconSourceUrl": "https://play-lh.googleusercontent.com/ZPXwKTj7aQCn6M484w8IAcPsvIafqsNQuxhePT7DpzYlUbB_FMcuxI4HxyS869cTouqY34mSL6DBb8prjMiFag",
     "screenshots": [
       {
-        "sourceUrl": "https://play-lh.googleusercontent.com/ta1XfpVbAWL8qAOYuU4emv5QQfxb02rn3QnL0DP0msF4lL00OAjgARcpc2t5Dn-HBj_uo-zss07I3cR1WUxz=w1000",
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZggXvrWVqWk_WG7ueLfqy5HFTGdbAvNmd5i1I3YmsLC0xyvymnvYUOpsCpZ_XR6RtexIjE47-vaYzTGglkd3qaRqoFjO4x=w1000",
         "width": 1000,
         "height": 1778,
-        "src": "images/screenshots/boopiri-play-20261210-01.webp",
-        "thumb": "images/screenshots/boopiri-play-20261210-01-thumb.webp",
+        "src": "images/screenshots/boopiri-play-20261212-ko-01.webp",
+        "thumb": "images/screenshots/boopiri-play-20261212-ko-01-thumb.webp",
         "platform": "Google Play"
       },
       {
-        "sourceUrl": "https://play-lh.googleusercontent.com/ImcqxlEji69YVDQGu-Bqedqiu3m-k3vgal0o1kuARSL5Ro-lvh43xpRRGnOADsA09Eo10JUtJI94jsX0z4YoBnw=w1000",
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZz9WKlc-4Vfpwmixksq7i1PbeWgKKVWvcIwIALYRPDQnvyctpM30gRKfdQqgy00cMgmzRrZunmOSBQ-4U27qq3WD2O9Q=w1000",
         "width": 1000,
         "height": 1778,
-        "src": "images/screenshots/boopiri-play-20261210-02.webp",
-        "thumb": "images/screenshots/boopiri-play-20261210-02-thumb.webp",
+        "src": "images/screenshots/boopiri-play-20261212-ko-02.webp",
+        "thumb": "images/screenshots/boopiri-play-20261212-ko-02-thumb.webp",
         "platform": "Google Play"
       },
       {
-        "sourceUrl": "https://play-lh.googleusercontent.com/o4cW4ayt5ACsNPQQ4lUpXD74MKTfTEVBluNLYxvCpl7QiDcNrLwYlIoL0y-BLUudIPQaycNVjkqjFnVrrqC7vpo=w1000",
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaqiBy5c9FgcZkdsi7adQcoBVSGkmuUVvUyDwQOqV27IAXqGI4FcupYxM9EddTlgHjCaEJqUKfVv7Bk4gfRLyt2uPd6znVd=w1000",
         "width": 1000,
         "height": 1778,
-        "src": "images/screenshots/boopiri-play-20261210-03.webp",
-        "thumb": "images/screenshots/boopiri-play-20261210-03-thumb.webp",
+        "src": "images/screenshots/boopiri-play-20261212-ko-03.webp",
+        "thumb": "images/screenshots/boopiri-play-20261212-ko-03-thumb.webp",
         "platform": "Google Play"
       },
       {
-        "sourceUrl": "https://play-lh.googleusercontent.com/8wdCMffsbJSIejV4qHieQtIBulC1Z4rQEz5Qry7wEXtwt2pbPc0G3UtI7AtO3KIFn5GMeuZeXlqPhDKbJL7fmg=w1000",
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZrKsBV-rjuKlQXVn1lTssPDdo233q1rfVkfmDMUXKip70Eyu8epl8ugIEiLqB6HvIYAONpqgQwQ3BgBbCFb-uFJewr6JVk=w1000",
         "width": 1000,
         "height": 1778,
-        "src": "images/screenshots/boopiri-play-20261210-04.webp",
-        "thumb": "images/screenshots/boopiri-play-20261210-04-thumb.webp",
+        "src": "images/screenshots/boopiri-play-20261212-ko-04.webp",
+        "thumb": "images/screenshots/boopiri-play-20261212-ko-04-thumb.webp",
         "platform": "Google Play"
       },
       {
-        "sourceUrl": "https://play-lh.googleusercontent.com/rlpNozt6QJBzGN-MIbjH5Z_DNnwf0ye3LH5pSJl9oVNn4APf_V6HeWvuEF2qnwgWIGGh11GLf-ASDkhvPxqQww=w1000",
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZjW6uMXcrQZFWMZHliRYM-psB2jefhcr6ShoqFU-FjTULUAmufdNuJ90_24WUc2aL1ReE6qbpGlId2qRrW6Nwz2wVrnKMs=w1000",
         "width": 1000,
         "height": 1778,
-        "src": "images/screenshots/boopiri-play-20261210-05.webp",
-        "thumb": "images/screenshots/boopiri-play-20261210-05-thumb.webp",
+        "src": "images/screenshots/boopiri-play-20261212-ko-05.webp",
+        "thumb": "images/screenshots/boopiri-play-20261212-ko-05-thumb.webp",
         "platform": "Google Play"
       }
     ],

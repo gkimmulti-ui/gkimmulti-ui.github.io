@@ -18,7 +18,10 @@ const upcoming=fs.readFileSync(path.join(root,'upcoming/index.html'),'utf8');
 const upcomingRows=[
  ['bdayori','closed','Bdayori','생일 알림과 사진 카드, 케이크, 음악','Birthday reminders, photo cards, cake and music','誕生日リマインダー、写真カード、ケーキ、音楽','生日提醒、照片贺卡、蛋糕和音乐','Напоминания о днях рождения, фотокарточки, торт и музыка','Mga paalala sa kaarawan, photo card, cake at musika'],
  ['christ-miles','closed','Christ Miles','걸음 기록, 성경 이야기와 음성 묵상','Step records, Bible stories and spoken reflection','歩数記録、聖書の物語と音声の黙想','步数记录、圣经故事和语音默想','Запись шагов, библейские истории и озвученные размышления','Mga hakbang, kuwento ng Bibliya at pagninilay'],
- ['boopiri','pending','Boopiri','귀여운 유령 친구들과 숨바꼭질','Hide-and-seek with ghost companions','おばけの仲間とかくれんぼ','与幽灵伙伴玩捉迷藏','Прятки с друзьями-привидениями','Taguan kasama ang mga kaibigang multo']
+ ['boopiri','pending','Boopiri','귀여운 유령 친구들과 숨바꼭질','Hide-and-seek with ghost companions','おばけの仲間とかくれんぼ','与幽灵伙伴玩捉迷藏','Прятки с друзьями-привидениями','Taguan kasama ang mga kaibigang multo'],
+ ["wearsays","closed","Wear Says","날씨에 맞는 옷차림, 준비물, 가족 캐릭터의 한마디","Weather-based outfit and carry suggestions with family voices","天気に合う服装と持ち物を家族キャラクターが案内","按天气推荐穿搭和携带物品，附家庭角色寄语","Советы по одежде и вещам по погоде от семейных персонажей","Mga mungkahing damit at gamit batay sa panahon"],
+ ["pausepip","closed","PausePip","스트레칭, 물 마시기, 눈 휴식과 자세 알림","Stretching, hydration, eye breaks and posture reminders","ストレッチ、水分補給、目の休憩と姿勢のリマインダー","拉伸、喝水、眼睛休息和姿势提醒","Напоминания о растяжке, воде, отдыхе глаз и осанке","Mga paalala sa pag-stretch, pag-inom at pagpapahinga"],
+ ["questmio","closed","QuestMio","하루 미션을 기록하며 캐릭터와 컬렉션을 모아요","Record daily missions and unlock character collections","毎日のミッションを記録し、キャラクターを集める","记录每日任务并解锁角色收藏","Записывайте ежедневные задания и собирайте персонажей","Itala ang araw-araw na misyon at mangolekta ng mga karakter"]
 ];
 for(const [slug,status,name,...descs] of upcomingRows){
  if(publicRows.has(slug)||!upcoming.includes('class="coming-card" data-app="'+slug+'"'))continue;

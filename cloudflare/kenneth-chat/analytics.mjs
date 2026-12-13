@@ -1,5 +1,7 @@
 // Anonymous aggregate counters only. Optional ideas use separate explicit consent and no identity fields.
-const CATEGORIES=['recommend','compare','guide','troubleshoot','releases','alerts','unknown'];
+const CATEGORIES=['recommend','compare','guide','troubleshoot','releases','alerts','unknown','availability'];
+const OUTCOMES={answer_helpful:'helpful',answer_unhelpful:'unhelpful'};
+const FEEDBACK_KEY=/^answer-(helpful|unhelpful):([a-z]+)$/;
 const PLATFORMS=['detail','play','apple','upcoming','alerts'];
 const ANALYTICS_CAP=1200,IDEA_CAP=30;
 const utcDay=()=>new Date().toISOString().slice(0,10);
@@ -31,6 +33,11 @@ export function clickEvent(input,data){
  if(kind==='play'&&(a.status!=='listed'||!a.play)||kind==='apple'&&(a.status!=='listed'||!a.apple))return null;
  return {metric:'click',key:slug+':'+kind};
 }
+// A response rating is a click in the existing anonymous schema. Its reserved key cannot come from clickEvent().
+export function feedbackEvent(input){
+ if(!input||typeof input!=='object'||Array.isArray(input)||Object.keys(input).length!==2||!Object.hasOwn(input,'category')||!Object.hasOwn(OUTCOMES,input.kind)||!CATEGORIES.includes(input.category))return null;
+ return {metric:'click',key:'answer-'+OUTCOMES[input.kind]+':'+input.category};
+}
 export async function saveIdea(db,data,day=utcDay()){
  if(!await reserve(db,'idea_budget',IDEA_CAP,1,day))return null;
  const id=crypto.randomUUID();
@@ -42,18 +49,29 @@ export async function ownerAnalytics(db,days,now=new Date()){
  if(!db||![7,30].includes(days))throw Error('invalid');
  const end=now.toISOString().slice(0,10),start=new Date(now.valueOf()-(days-1)*86400000).toISOString().slice(0,10);
  const results=await db.batch([
-  db.prepare('SELECT day,metric,SUM(n) AS n FROM analytics_daily WHERE day BETWEEN ? AND ? GROUP BY day,metric').bind(start,end),
+  db.prepare('SELECT day,metric,SUM(n) AS n FROM analytics_daily WHERE day BETWEEN ? AND ? AND NOT (metric=\'click\' AND (key LIKE \'answer-helpful:%\' OR key LIKE \'answer-unhelpful:%\')) GROUP BY day,metric').bind(start,end),
   db.prepare('SELECT key,SUM(n) AS n FROM analytics_daily WHERE day BETWEEN ? AND ? AND metric=\'question\' GROUP BY key ORDER BY n DESC').bind(start,end),
   db.prepare('SELECT key,SUM(n) AS n FROM analytics_daily WHERE day BETWEEN ? AND ? AND metric=\'recommend\' GROUP BY key ORDER BY n DESC').bind(start,end),
-  db.prepare('SELECT key,SUM(n) AS n FROM analytics_daily WHERE day BETWEEN ? AND ? AND metric=\'click\' GROUP BY key ORDER BY n DESC').bind(start,end),
-  db.prepare('SELECT status,COUNT(*) AS n FROM ideas GROUP BY status')
+  db.prepare('SELECT key,SUM(n) AS n FROM analytics_daily WHERE day BETWEEN ? AND ? AND metric=\'click\' AND key NOT LIKE \'answer-helpful:%\' AND key NOT LIKE \'answer-unhelpful:%\' GROUP BY key ORDER BY n DESC').bind(start,end),
+  db.prepare('SELECT status,COUNT(*) AS n FROM ideas GROUP BY status'),
+  db.prepare('SELECT key,SUM(n) AS n FROM analytics_daily WHERE day BETWEEN ? AND ? AND metric=\'click\' AND (key LIKE \'answer-helpful:%\' OR key LIKE \'answer-unhelpful:%\') GROUP BY key').bind(start,end)
  ]);
  const daily=Array.from({length:days},(_,i)=>emptyDay(new Date(now.valueOf()-(days-1-i)*86400000).toISOString().slice(0,10)));
  const map=new Map(daily.map(x=>[x.day,x])),fields={question:'questions',unresolved:'unresolved',idea:'ideas',click:'clicks'};
  for(const r of resultRows(results[0])){const o=map.get(r.day),field=fields[r.metric];if(o&&field)o[field]=Number(r.n)||0;}
  const totals={questions:0,unresolved:0,ideas:0,clicks:0};for(const d of daily)for(const k of Object.keys(totals))totals[k]+=d[k];
  const ideaCounts={pending:0,reviewed:0,dismissed:0};for(const r of resultRows(results[4]))if(r.status in ideaCounts)ideaCounts[r.status]=Number(r.n)||0;
- return {schema:1,range:{days,start,end},totals,daily,categories:resultRows(results[1]).map(r=>({category:r.key,count:Number(r.n)||0})),recommendations:resultRows(results[2]).map(r=>({slug:r.key,count:Number(r.n)||0})),clicks:resultRows(results[3]).map(r=>{const [slug,kind]=r.key.split(':');return {slug,kind,count:Number(r.n)||0}}),ideaCounts};
+ const ratingTotals={helpful:0,unhelpful:0};
+ const ratingRows=new Map();
+ for(const r of resultRows(results[5])){
+  const found=FEEDBACK_KEY.exec(r.key),n=Number(r.n);
+  if(!found||!CATEGORIES.includes(found[2])||!Number.isSafeInteger(n)||n<1)continue;
+  const [,outcome,category]=found;
+  const counts=ratingRows.get(category)||{category,helpful:0,unhelpful:0};
+  counts[outcome]+=n;ratingTotals[outcome]+=n;ratingRows.set(category,counts);
+ }
+ const feedback={totals:ratingTotals,byCategory:[...ratingRows.values()].sort((a,b)=>b.unhelpful-a.unhelpful||b.helpful-a.helpful||a.category.localeCompare(b.category))};
+ return {schema:1,range:{days,start,end},totals,daily,feedback,categories:resultRows(results[1]).map(r=>({category:r.key,count:Number(r.n)||0})),recommendations:resultRows(results[2]).map(r=>({slug:r.key,count:Number(r.n)||0})),clicks:resultRows(results[3]).map(r=>{const [slug,kind]=r.key.split(':');return {slug,kind,count:Number(r.n)||0}}),ideaCounts};
 }
 export async function ownerIdeas(db,status,limit=50){
  if(!['pending','reviewed','dismissed'].includes(status)||!Number.isInteger(limit)||limit<1||limit>50)throw Error('invalid');

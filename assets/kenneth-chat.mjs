@@ -1,6 +1,7 @@
 import {BASE,language,privateText,safeCatalog,words} from './kenneth-chat-core.mjs';
 import {classify,enriched,cleanIdea,extra} from './kenneth-chat-plus.mjs';
 import {socialReply,welcomeCopy} from './kenneth-chat-greeting.mjs';
+import {chatLabels,routeQuestion,contextualAnswer} from './kenneth-chat-navigation.mjs';
 const API='https://kenneth-app-chat.lds-cd5.workers.dev';
 const $=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
 const hint=(document.documentElement.dataset.locale||document.documentElement.lang||'en').split('-')[0],tr=words(hint),x=extra(hint);
@@ -26,6 +27,29 @@ function mount(){
    const kind=u.hostname==='play.google.com'?'play':u.hostname==='apps.apple.com'?'apple':slug==='site'?(category==='alerts'?'alerts':'upcoming'):'detail';
    a.addEventListener('click',()=>eventClick(slug,kind));parent.append(a);}catch{}
  }
+ let feedbackCapability;
+ function canRate(){return feedbackCapability??=fetch(API+'/health',{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(4000)}).then(async response=>response.ok&&(await response.json()).answerFeedback===true).catch(()=>false);}
+ async function answerFeedback(parent,r){
+  if(!await canRate()||!parent.isConnected)return;
+  const labels=chatLabels(r.lang),group=$('div','kc-chips kc-feedback');
+  const status=$('span','kc-feedback-status');status.setAttribute('role','status');
+  const allowed=['recommend','compare','guide','troubleshoot','releases','alerts','unknown','availability'];
+  const category=allowed.includes(r.category)?r.category:'unknown';
+  const buttons=[['answer_helpful',labels[5]],['answer_unhelpful',labels[6]]].map(([kind,label])=>{
+   const b=$('button','kc-chip',label);b.type='button';
+   b.addEventListener('click',async()=>{
+    for(const option of buttons)option.disabled=true;status.textContent='';
+    try{
+     const res=await fetch(API+'/event',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,body:JSON.stringify({kind,category})});
+     if(!res.ok)throw Error('feedback');
+     status.textContent=labels[7];
+    }catch{status.textContent=labels[8];for(const option of buttons)option.disabled=false;}
+   });
+   return b;
+  });
+  group.append(...buttons,status);parent.append(group);
+  if(parent===log.lastElementChild)scroll();
+ }
  function list(parent,label,items,ordered=false){if(!Array.isArray(items)||!items.length)return;parent.append($('p','kc-section-label',label));const list=$(ordered?'ol':'ul','kc-steps');for(const item of items.slice(0,4))list.append($('li','',String(item)));parent.append(list);}
  function purposeChips(l){const T=extra(l),b=$('div','kc-purpose');b.append($('p','kc-section-label',T.purpose));const chips=$('div','kc-chips');for(const p of T.purposes){const c=$('button','kc-chip',p);c.type='button';c.addEventListener('click',()=>ask(T.purposePrompt+p));chips.append(c);}b.append(chips);return b;}
  function render(r,node){
@@ -40,7 +64,7 @@ function mount(){
   }
   if(cards.length)node.append(holder);
   const links=$('div','kc-links');for(const z of (r.links||[]).slice(0,3))link(links,z,'site',r.category);if(links.childElementCount)node.append(links);
-  if(r.purpose)node.append(purposeChips(r.lang));if(cards.length===1)lastApp=cards[0].slug;scroll();
+  if(r.purpose)node.append(purposeChips(r.lang));if(cards.length===1)lastApp=cards[0].slug;else if(cards.length>1)lastApp='';answerFeedback(node,r);scroll();
  }
  function prompt(prefix){input.value=prefix;input.focus({preventScroll:true});}
  function welcome(){
@@ -48,7 +72,7 @@ function mount(){
   const actions=[[x.compare,()=>prompt(x.comparePrompt)],[x.guide,()=>prompt(x.guidePrompt)],[x.trouble,()=>prompt(x.troublePrompt)],[x.releases,()=>ask(x.releasePrompt)],[tr.chips[1],()=>ask(tr.chips[1])],[tr.chips[2],()=>ask(tr.chips[2])],[x.ideas,()=>showIdea()]];
   for(const [label,fn] of actions){const b=$('button','kc-chip',label);b.type='button';b.addEventListener('click',fn);tools.append(b);}log.append(tools);log.scrollTop=0;
  }
- async function getCatalog(){if(!localData){const r=await fetch('/data/chat-catalog.json',{credentials:'omit',cache:'default'});if(!r.ok)throw Error();localData=safeCatalog(await r.json());}return localData;}
+ async function getCatalog(){if(!localData){const r=await fetch('/data/chat-catalog.json?v=20261213-v3',{credentials:'omit',cache:'default'});if(!r.ok)throw Error();localData=safeCatalog(await r.json());}return localData;}
  async function getGuides(){if(!localGuides){const r=await fetch('/data/chat-guides.json',{credentials:'omit',cache:'default'});if(!r.ok)throw Error();const d=await r.json();if(d?.schema!==1||!d.apps)throw Error();localGuides=d;}return localGuides;}
  welcome();
  async function fallback(q,l){
@@ -58,11 +82,16 @@ function mount(){
  async function ask(value){
   const raw=String(value).trim(),l=language(raw,hint);if(busy||!raw)return;if([...raw].length>240){bubble(words(l).input);return;}
   input.value='';if(privateText(raw)){bubble(words(l).private);return;}
-  bubble(raw,true);const social=socialReply(raw,l);if(social){bubble(social);return;}let q=raw;
-  if(lastApp&&/^(다운로드|링크|download|link|ダウンロード|下载|скачать|i-download)[?!. ]*$/iu.test(raw))q=lastApp+' '+raw;
+  bubble(raw,true);const social=socialReply(raw,l);if(social){bubble(social);return;}const q=raw;
   busy=true;send.disabled=true;clear.disabled=true;
   const waiting=bubble(words(l).thinking),controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),9000);
   try{
+   const catalog=await getCatalog().catch(()=>null);
+   const route=catalog&&routeQuestion(q,catalog,lastApp);
+   if(route){
+    const guides=route.availability||route.exact?{}:await getGuides().catch(()=>({}));
+    render(contextualAnswer(route,catalog,guides,l),waiting);return;
+   }
    const r=await fetch(API+'/ask',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',body:JSON.stringify({question:q,lang:l}),signal:controller.signal});
    if(!r.ok)throw Error('unavailable');const data=await r.json();if(!['ai','faq'].includes(data.mode)||typeof data.message!=='string')throw Error('invalid response');render(data,waiting);
   }catch{render(await fallback(q,l),waiting);}

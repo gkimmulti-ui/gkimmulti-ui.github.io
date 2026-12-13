@@ -1,6 +1,6 @@
 import {BASE,language,privateText,rank,safeCatalog,words} from '../../assets/kenneth-chat-core.mjs';
 import {classify,enriched,cleanIdea,extra,strictRank} from '../../assets/kenneth-chat-plus.mjs';
-import {record,questionEvents,clickEvent,saveIdea,ownerAnalytics,ownerIdeas,ownerStatus,authorizedOwner} from './analytics.mjs';
+import {record,questionEvents,clickEvent,feedbackEvent,saveIdea,ownerAnalytics,ownerIdeas,ownerStatus,authorizedOwner} from './analytics.mjs';
 import snapshot from '../../data/chat-catalog.json' with {type:'json'};
 import guideSnapshot from '../../data/chat-guides.json' with {type:'json'};
 const MODEL='@cf/zai-org/glm-4.7-flash',DAILY_CAP=80,ORIGIN=BASE;
@@ -74,7 +74,7 @@ async function owner(req,env,u){
 export default {async fetch(req,env,ctx){
  const u=new URL(req.url),origin=req.headers.get('Origin');
  if(u.pathname.startsWith('/owner/'))return owner(req,env,u);
- if(u.pathname==='/health'&&req.method==='GET')return reply({service:'kenneth-app-chat',version:'2',mode:'ai-with-capped-faq',dailyAiCalls:DAILY_CAP},200,origin);
+ if(u.pathname==='/health'&&req.method==='GET')return reply({service:'kenneth-app-chat',version:'3',mode:'ai-with-capped-faq',dailyAiCalls:DAILY_CAP,answerFeedback:true},200,origin);
  if(!['/ask','/event','/idea'].includes(u.pathname))return reply({error:'not_found'},404,origin);
  if(origin!==ORIGIN)return reply({error:'origin'},403,origin);
  if(req.method==='OPTIONS')return new Response(null,{status:204,headers:{'Access-Control-Allow-Origin':ORIGIN,'Access-Control-Allow-Methods':'POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type','Access-Control-Max-Age':'600','Vary':'Origin'}});
@@ -91,6 +91,11 @@ export default {async fetch(req,env,ctx){
  }
  if(u.pathname==='/event'){
   if(!await rate(env.EVENT_RATE,key))return reply({error:'rate'},429,origin);
+  if(typeof body?.kind==='string'&&body.kind.startsWith('answer_')){
+   const event=feedbackEvent(body);
+   if(!event)return reply({error:'invalid'},400,origin);
+   return await record(env.BUDGET,[event])?reply({ok:true},200,origin):reply({error:'unavailable'},503,origin);
+  }
   const event=clickEvent(body,await catalog());if(!event)return reply({error:'invalid'},400,origin);
   const work=record(env.BUDGET,[event]);if(ctx?.waitUntil)ctx.waitUntil(work);else await work;
   return reply({ok:true},200,origin);

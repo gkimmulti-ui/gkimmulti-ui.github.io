@@ -4,8 +4,8 @@
     "path": "index.html",
     "lang": "ko",
     "app": null,
-    "lastmod": "2026-12-10",
-    "sha256": "9ff33a550aec49f663e3237aa93bc051ef35d2e674d05233216006ae9657c8f2"
+    "lastmod": "2026-12-13",
+    "sha256": "5c386e18d3963639a2148ee664e93a0d13a7e79736982736f1034a66cad51ecb"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/meowbini/",
@@ -348,8 +348,8 @@
     "path": "en/index.html",
     "lang": "en",
     "app": null,
-    "lastmod": "2026-12-10",
-    "sha256": "6537b23e9c1de73b966b747de1ace467afc286a3e72ca98068f549431fdd992e"
+    "lastmod": "2026-12-13",
+    "sha256": "42c8a1d936625998b213aec9fe5b9691bf05fc810dbfadc98612c8bd445eb9ee"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/meowbini/",
@@ -692,8 +692,8 @@
     "path": "ja/index.html",
     "lang": "ja",
     "app": null,
-    "lastmod": "2026-12-10",
-    "sha256": "3e25c8f514b94a356481895a0ac8c22bc1946535bfec88242c28234407b13812"
+    "lastmod": "2026-12-13",
+    "sha256": "bde16c5d75302c4371206f28c0f7f81e84c6ddf61a94b37be37c3bd0520b17db"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/meowbini/",
@@ -1036,8 +1036,8 @@
     "path": "zh/index.html",
     "lang": "zh",
     "app": null,
-    "lastmod": "2026-12-10",
-    "sha256": "3aecea5ad58a6b018c1fedd9eb716dc75e15c65e82eb328742e1d0634112c944"
+    "lastmod": "2026-12-13",
+    "sha256": "c6db9fd572320c2f0b1d46d25093691b6ac6acedb9a2d49a1581160af06d7c80"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/meowbini/",
@@ -1380,8 +1380,8 @@
     "path": "ru/index.html",
     "lang": "ru",
     "app": null,
-    "lastmod": "2026-12-10",
-    "sha256": "2e2899f8bbe22ec4499b35f946a1580703b86225e732d703695f8bff7cb89ae5"
+    "lastmod": "2026-12-13",
+    "sha256": "7b807a36d46b932c25f4a5b574c60fbe6f103a08a16e1c2c3046c065e128f92b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/meowbini/",
@@ -1724,8 +1724,8 @@
     "path": "fil/index.html",
     "lang": "fil",
     "app": null,
-    "lastmod": "2026-12-10",
-    "sha256": "b724ca6da55807d8fcd95e8c6f8cc03b2a3dd26dddaf702872563a626deaee45"
+    "lastmod": "2026-12-13",
+    "sha256": "2211e42653d12254fbbc33fb8504e57a7864f0bd294476cba92621fe64ecf39a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/meowbini/",
@@ -2068,8 +2068,8 @@
     "path": "hi/index.html",
     "lang": "hi",
     "app": null,
-    "lastmod": "2026-12-10",
-    "sha256": "3d3a140997373c1ccb3340804a39be05b63428c149b61d03d05888c2744cc6fb"
+    "lastmod": "2026-12-13",
+    "sha256": "4a18cfa3b3c316ba05ac931677cd18265ffe16c066f3ee56ae5a3d73bc1617cd"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/meowbini/",
@@ -2412,8 +2412,8 @@
     "path": "es/index.html",
     "lang": "es",
     "app": null,
-    "lastmod": "2026-12-10",
-    "sha256": "dea9fd4c65411d99866f4a11463b9ef094a903c82a1c8d8759bdc432a7faddd0"
+    "lastmod": "2026-12-13",
+    "sha256": "c709d450e4bb874a69c0ba2014225a8a2be6417f40a301936ce2cb6e083c1188"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/meowbini/",
@@ -2756,8 +2756,8 @@
     "path": "pt/index.html",
     "lang": "pt",
     "app": null,
-    "lastmod": "2026-12-10",
-    "sha256": "e3394cd562cf61597fcfbd995a262bb8841b5e04b1ad2ba4702492dead6183dc"
+    "lastmod": "2026-12-13",
+    "sha256": "91d61cc567d269bfe187ecb48dd499dcc7b3c3693365787fa95d4500f8d14707"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/meowbini/",
@@ -3100,8 +3100,8 @@
     "path": "fr/index.html",
     "lang": "fr",
     "app": null,
-    "lastmod": "2026-12-10",
-    "sha256": "1f02e87036f0b49601fc36b336510bdad39829c9b7468b8cdb15f49db88717c0"
+    "lastmod": "2026-12-13",
+    "sha256": "ad2ff4de5abd7e5e86921fd22950a12dd6c55ff4a18b612112f009139b0d1a03"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/meowbini/",
@@ -3444,8 +3444,8 @@
     "path": "de/index.html",
     "lang": "de",
     "app": null,
-    "lastmod": "2026-12-10",
-    "sha256": "bd6858798f69b8cec1512870c5ddad6da40b79c4d8a696139ea27b47f61bfe4a"
+    "lastmod": "2026-12-13",
+    "sha256": "24ca11e22e10d6aae7d40a26258cf0ca27f5920a96bc906c3662085688d7980a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/meowbini/",
@@ -3788,8 +3788,8 @@
     "path": "id/index.html",
     "lang": "id",
     "app": null,
-    "lastmod": "2026-12-10",
-    "sha256": "2e9a5746333fa44bc0dd215302a73dccbf537dbbd3e279231e9fe30f330d2e2f"
+    "lastmod": "2026-12-13",
+    "sha256": "cd487c9673f0645b5bf23ac44bf6a76c8275d9ae23390d68751ea3d6c17f912f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/meowbini/",

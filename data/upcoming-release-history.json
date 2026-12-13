@@ -1,5 +1,17 @@
 [
   {
+    "slug": "lightled",
+    "platform": "appstore",
+    "releasedOn": "2026-12-10",
+    "dateLabel": "공개 확인일",
+    "screenshots": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/6c/7c/7a6c7c82-d69d-2b64-14c2-298e2ece3f09/light-led_ko_1206x2622_01_editor.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/9a/31/c29a31ab-35ae-30bc-fa3f-653f78d3db59/light-led_ko_1206x2622_02_message.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/56/2f/f5562fed-2a64-619e-0997-60dec7891992/light-led_ko_1206x2622_03_presets.png/320x480bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/e8/2b/6ce82b5f-87c7-41b6-5151-f4799eeb64d3/light-led_ko_1206x2622_04_settings.png/320x480bb.jpg"
+    ]
+  },
+  {
     "slug": "boopiri",
     "releasedOn": "2026-12-10",
     "dateLabel": "출시일"

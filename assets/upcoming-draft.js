@@ -39,7 +39,7 @@ function render(index, preserveHome=false){
     const home=preserveHome&&originalHomeLocale?(originalHomeLocale==='ko'?'/':'/'+originalHomeLocale+'/'):copy[8];
     detail.href=home+'apps/'+card.dataset.releasedApp+'/';
     detail.textContent=archive[4];
-    card.querySelector('.release-store').textContent=archive[5];
+    card.querySelector('.release-store').textContent=card.dataset.releasePlatform==='appstore'?archive[5].replace('Google Play','App Store'):archive[5];
   });
   select.value=String(index);
 }

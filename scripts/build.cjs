@@ -23,6 +23,7 @@ if(!/^\d{4}-\d{2}-\d{2}$/.test(today))throw Error('BUILD_DATE must be YYYY-MM-DD
 const local=(value,lang)=>typeof value==='object'&&!Array.isArray(value)?value[lang]??value.en??value.ko:value;
 const t=(key,lang)=>translations[lang][key]??translations.en[key]??'';
 const portfolio=require('../data/web-portfolio.json');
+const {records: releases, releaseShots}=require('./release-records.cjs');
 function portfolioFor(lang) {
  const copy=portfolio.copy[lang];
  if(!copy)throw Error('Missing portfolio locale: '+lang);
@@ -95,13 +96,18 @@ function intentNavigation(lang){
 
 // Static announcement built from the latest independently verified public releases.
 function releaseAnnouncement(lang){
- const history=require('../data/upcoming-release-history.json');
- const date=history.map(x=>x.releasedOn).sort().at(-1);
- const newest=history.filter(x=>x.releasedOn===date).map(x=>apps.find(a=>a.slug===x.slug)).filter(Boolean);
+ const date=releases[0]?.releasedOn;
+ const newest=releases.filter(x=>x.releasedOn===date);
  if(!date||!newest.length)return '';
- const heading={ko:'신규 출시 앱',en:'New Google Play releases',ja:'新しい Google Play リリース',zh:'Google Play 新上线',ru:'Новые приложения Google Play',fil:'Bagong labas sa Google Play',hi:'Google Play पर नए ऐप',es:'Novedades en Google Play',pt:'Novos apps no Google Play',fr:'Nouveautés Google Play',de:'Neu bei Google Play',id:'Rilis baru Google Play'}[lang];
+ const heading={ko:'신규 출시 앱',en:'New app releases',ja:'新着アプリ',zh:'新上线应用',ru:'Новые приложения',fil:'Mga bagong app',hi:'नए ऐप',es:'Nuevas aplicaciones',pt:'Novos apps',fr:'Nouvelles applications',de:'Neue Apps',id:'Aplikasi baru'}[lang];
  const historyLabel={ko:'출시 기록',en:'Release history',ja:'リリース履歴',zh:'发布记录',ru:'История выпусков',fil:'Kasaysayan ng paglulunsad',hi:'रिलीज़ इतिहास',es:'Historial de lanzamientos',pt:'Histórico de lançamentos',fr:'Historique des sorties',de:'Veröffentlichungen',id:'Riwayat rilis'}[lang];
- return `<aside class="release-announcement" id="latest-releases" aria-label="${escape(heading)}"><div class="release-announcement-heading"><strong>${escape(heading)}</strong><time datetime="${date}">${date}</time><a href="/upcoming/#released">${escape(historyLabel)} ↗</a></div><div class="release-announcement-apps">${newest.map(a=>`<a href="${appPath(a,lang)}"><img src="/${a.icon}" alt="" width="26" height="26" loading="lazy">${escape(local(a.name,lang))}</a>`).join('')}</div></aside>`;
+ const cards=newest.map(record=>{
+  const {app,store,storeUrl,platform}=record;
+  const name=escape(local(app.name,lang));
+  const shot=releaseShots(record,lang)[0];
+  return `<div class="release-announcement-card" style="display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap" data-release-app="${app.slug}" data-release-platform="${platform}"><a href="${appPath(app,lang)}">${shot?`<img src="${escape(shot)}" alt="" width="28" height="48" loading="lazy" referrerpolicy="no-referrer">`:`<img src="/${app.icon}" alt="" width="26" height="26" loading="lazy">`}${name}</a><a href="${escape(storeUrl)}" target="_blank" rel="noopener noreferrer">${store} ↗</a></div>`;
+ }).join('');
+ return `<aside class="release-announcement" id="latest-releases" aria-label="${escape(heading)}"><div class="release-announcement-heading"><strong>${escape(heading)}</strong><time datetime="${date}">${date}</time><a href="/upcoming/?lang=${lang}#released">${escape(historyLabel)} ↗</a></div><div class="release-announcement-apps">${cards}</div></aside>`;
 }
 
 function verifiedPublicStores(app){
@@ -266,7 +272,8 @@ for(const file of fs.readdirSync(root).filter(f=>f.endsWith('.html')&&!['index.h
  sitemapEntries.push(`  <url><loc>${site}/${escape(file)}</loc>${date?'<lastmod>'+date+'</lastmod>':''}</url>`);
 }
 // The release history has its own canonical public page.
-const releaseDate=require('../data/upcoming-release-history.json').map(x=>x.releasedOn).sort().at(-1);
+const releaseDate=releases[0]?.releasedOn;
+require('./build-upcoming-history.cjs');
 sitemapEntries.push(`<url><loc>${site}/upcoming/</loc>${releaseDate?'<lastmod>'+releaseDate+'</lastmod>':''}</url>`);
 fs.writeFileSync(path.join(root,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'+sitemapEntries.join('\n')+'\n</urlset>\n');
 const feedItems=apps.map(app=>{

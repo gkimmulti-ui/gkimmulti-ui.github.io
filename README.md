@@ -116,3 +116,7 @@ The official Play storefront URLs for each of the 41 apps and 12 site locales, d
 ## New public releases — 2026-12-04
 
 Seven Android apps (Meowbini, Robipip, Drakumi, Sylvomi, Whalopip, Zodimi and Halopip) were verified on public Google Play storefronts and added without changing the previous 34 app mappings. Their public version is 1.1.2; December 4 is the first public verification date, corroborated by the first-public-release notes. Boopiri remains in the upcoming section while its public listing returns 404. The 41-app catalog has 504 static homepage/detail pages in 12 languages; official screenshots are shown only in verified artwork languages, with explicitly labelled English fallback where appropriate. No iOS release is claimed.
+
+### Public release handoff
+
+Confirm public availability for the exact app and platform before changing the site; closed testing, TestFlight and review acceptance are not public release. Save the public catalog entry, existing real screenshots, official storefront URL and matching QR first. Then add one verified slug/platform entry to `data/upcoming-release-history.json` (Play is the default; use `appstore` for iOS). Put the approved original screenshot URLs or paths in `screenshots` when they are not already in the matching public catalog gallery. A single build regenerates the upcoming release history and the newest-release panel in all homepage languages, with the corresponding screenshots and direct store links. Store publication is independent of this website.

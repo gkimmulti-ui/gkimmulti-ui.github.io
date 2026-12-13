@@ -1,5 +1,6 @@
 import {BASE,language,privateText,safeCatalog,words} from './kenneth-chat-core.mjs';
 import {classify,enriched,cleanIdea,extra} from './kenneth-chat-plus.mjs';
+import {socialReply,welcomeCopy} from './kenneth-chat-greeting.mjs';
 const API='https://kenneth-app-chat.lds-cd5.workers.dev';
 const $=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
 const hint=(document.documentElement.dataset.locale||document.documentElement.lang||'en').split('-')[0],tr=words(hint),x=extra(hint);
@@ -43,9 +44,9 @@ function mount(){
  }
  function prompt(prefix){input.value=prefix;input.focus({preventScroll:true});}
  function welcome(){
-  log.replaceChildren();ideaBox=null;bubble(tr.welcome);log.append(purposeChips(hint));const tools=$('div','kc-chips');
+  log.replaceChildren();ideaBox=null;bubble(welcomeCopy(hint));log.append(purposeChips(hint));const tools=$('div','kc-chips');
   const actions=[[x.compare,()=>prompt(x.comparePrompt)],[x.guide,()=>prompt(x.guidePrompt)],[x.trouble,()=>prompt(x.troublePrompt)],[x.releases,()=>ask(x.releasePrompt)],[tr.chips[1],()=>ask(tr.chips[1])],[tr.chips[2],()=>ask(tr.chips[2])],[x.ideas,()=>showIdea()]];
-  for(const [label,fn] of actions){const b=$('button','kc-chip',label);b.type='button';b.addEventListener('click',fn);tools.append(b);}log.append(tools);scroll();
+  for(const [label,fn] of actions){const b=$('button','kc-chip',label);b.type='button';b.addEventListener('click',fn);tools.append(b);}log.append(tools);log.scrollTop=0;
  }
  async function getCatalog(){if(!localData){const r=await fetch('/data/chat-catalog.json',{credentials:'omit',cache:'default'});if(!r.ok)throw Error();localData=safeCatalog(await r.json());}return localData;}
  async function getGuides(){if(!localGuides){const r=await fetch('/data/chat-guides.json',{credentials:'omit',cache:'default'});if(!r.ok)throw Error();const d=await r.json();if(d?.schema!==1||!d.apps)throw Error();localGuides=d;}return localGuides;}
@@ -57,7 +58,7 @@ function mount(){
  async function ask(value){
   const raw=String(value).trim(),l=language(raw,hint);if(busy||!raw)return;if([...raw].length>240){bubble(words(l).input);return;}
   input.value='';if(privateText(raw)){bubble(words(l).private);return;}
-  bubble(raw,true);let q=raw;
+  bubble(raw,true);const social=socialReply(raw,l);if(social){bubble(social);return;}let q=raw;
   if(lastApp&&/^(다운로드|링크|download|link|ダウンロード|下载|скачать|i-download)[?!. ]*$/iu.test(raw))q=lastApp+' '+raw;
   busy=true;send.disabled=true;clear.disabled=true;
   const waiting=bubble(words(l).thinking),controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),9000);

@@ -147,6 +147,8 @@ function mount(){
   draft.focus({preventScroll:true});n.scrollIntoView({block:'nearest'});
  }
  document.getElementById('kenneth-idea-entry')?.addEventListener('click',event=>{event.preventDefault();void showIdea();});
+ const openLinkedIdea=()=>{if(location.hash==='#kenneth-chat')void showIdea();};
+ window.addEventListener('hashchange',openLinkedIdea);openLinkedIdea();
  ideaButton.addEventListener('click',showIdea);
  form.addEventListener('submit',e=>{e.preventDefault();ask(input.value);});
  input.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();ask(input.value);}});

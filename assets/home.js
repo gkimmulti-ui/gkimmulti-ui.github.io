@@ -211,4 +211,4 @@
   }
 })();
 /* Persistent homepage assistant; guarded to keep Node build renderer unchanged. */
-if(typeof window!=='undefined' && document.querySelector('#app-grid')) import('/assets/kenneth-chat.mjs?v=20261213-v3').catch(()=>{});
+if(typeof window!=='undefined' && document.querySelector('#app-grid')) import('/assets/kenneth-chat.mjs?v=20261217-idea').catch(()=>{});

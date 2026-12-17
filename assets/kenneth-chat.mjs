@@ -15,7 +15,7 @@ function mount(){
  const log=$('div','kc-log');log.setAttribute('role','log');log.setAttribute('aria-live','polite');log.setAttribute('aria-relevant','additions');
  const bottom=$('div','kc-bottom'),form=$('form','kc-form'),input=$('textarea','kc-input'),send=$('button','kc-send',tr.send);input.rows=2;input.maxLength=240;input.placeholder=tr.placeholder;input.setAttribute('aria-label',tr.placeholder);send.type='submit';form.append(input,send);
  const privacy=$('p','kc-privacy',tr.privacy+' '+x.analytics+' '),privacyLink=$('a','', 'Privacy / 개인정보');privacyLink.href='/chat-privacy.html';privacyLink.rel='noopener noreferrer';privacyLink.target='_blank';privacy.append(privacyLink);bottom.append(form,privacy);body.append(tools,log,bottom);panel.append(head,body);document.body.append(panel);document.body.classList.add('kc-mounted');
- const desktop=matchMedia('(min-width:1050px)');let manual=false,open=desktop.matches,busy=false,localData=null,localGuides=null,lastApp='',ideaBox=null;
+ const desktop=matchMedia('(min-width:1050px)');let manual=false,open=desktop.matches,busy=false,localData=null,localGuides=null,lastApp='',ideaBox=null,ideaSending=false;
  function setOpen(v){open=v;panel.dataset.open=String(v);toggle.textContent=v?'−':'+';toggle.setAttribute('aria-expanded',String(v));toggle.setAttribute('aria-label',v?tr.close:tr.open);document.body.classList.toggle('kc-open',v);}
  setOpen(open);toggle.addEventListener('click',()=>{manual=true;setOpen(!open);if(open)input.focus({preventScroll:true});});desktop.addEventListener('change',()=>{if(!manual)setOpen(desktop.matches);});
  function scroll(){log.scrollTop=log.scrollHeight;}
@@ -95,32 +95,60 @@ function mount(){
    const r=await fetch(API+'/ask',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',body:JSON.stringify({question:q,lang:l}),signal:controller.signal});
    if(!r.ok)throw Error('unavailable');const data=await r.json();if(!['ai','faq'].includes(data.mode)||typeof data.message!=='string')throw Error('invalid response');render(data,waiting);
   }catch{render(await fallback(q,l),waiting);}
-  finally{clearTimeout(timeout);busy=false;send.disabled=false;clear.disabled=false;}
+  finally{clearTimeout(timeout);busy=false;send.disabled=false;clear.disabled=ideaSending;}
  }
  async function showIdea(){
-  if(ideaBox){ideaBox.scrollIntoView({block:'nearest'});return;}
-  const T=x,n=$('div','kc-msg kc-idea');ideaBox=n;n.append($('h3','',T.ideaTitle));const f=$('form','kc-idea-form');const label=(name,control)=>{const l=$('label','kc-field');l.append($('span','',name),control);return l;};
-  const kind=$('select');for(const [v,name] of [['feature',T.feature],['new-app',T.newApp]]){const o=$('option','',name);o.value=v;kind.append(o);}
+  manual=true;setOpen(true);
+  if(ideaBox){ideaBox.querySelector('textarea')?.focus({preventScroll:true});ideaBox.scrollIntoView({block:'nearest'});return;}
+  const T=x,n=$('div','kc-msg kc-idea');ideaBox=n;n.append($('h3','',T.ideaTitle));const f=$('form','kc-idea-form');
+  f.noValidate=true;
+  const label=(name,control)=>{const l=$('label','kc-field');l.append($('span','',name),control);return l;};
+  const kind=$('select');for(const [v,name] of [['feature',T.feature],['new-app',T.newApp]]){const option=$('option','',name);option.value=v;kind.append(option);}
   const app=$('select'),empty=$('option','',T.none);empty.value='';app.append(empty);
   const draft=$('textarea');draft.rows=4;draft.maxLength=400;draft.minLength=20;draft.placeholder=T.ideaPlaceholder;draft.setAttribute('aria-label',T.ideaPlaceholder);draft.required=true;
+  const help=$('p','kc-idea-count');help.id='kc-idea-count';draft.setAttribute('aria-describedby',help.id+' kc-idea-status');
   const consent=$('input');consent.type='checkbox';consent.required=true;const consentLabel=$('label','kc-consent');consentLabel.append(consent,$('span','',T.consent));
   const actions=$('div','kc-idea-actions'),submit=$('button','kc-send',T.submit),cancel=$('button','kc-chip',T.cancel);submit.type='submit';cancel.type='button';actions.append(submit,cancel);
-  const status=$('p','kc-idea-status');status.setAttribute('role','status');f.append(label(T.ideaType,kind),label(T.app,app),label(T.ideaPlaceholder,draft),consentLabel,actions,status);n.append(f);log.append(n);scroll();
-  let data;try{data=await getCatalog();for(const a of data.apps){const o=$('option','',a.name?.[hint]||a.name?.en||a.slug);o.value=a.slug;app.append(o);}}catch{data={apps:[]};}
-  const validate=()=>{submit.disabled=!cleanIdea({kind:kind.value,appSlug:app.value,text:draft.value,consent:consent.checked},data);};
-  for(const e of [kind,app,draft,consent])e.addEventListener('input',validate);validate();
-  cancel.addEventListener('click',()=>{n.remove();ideaBox=null;});
-  f.addEventListener('submit',async e=>{
-   e.preventDefault();const proposal=cleanIdea({kind:kind.value,appSlug:app.value,text:draft.value,consent:consent.checked},data);
-   if(!proposal){status.textContent=T.ideaBad;return;}
-   submit.disabled=true;cancel.disabled=true;status.textContent=tr.thinking;
-   try{const response=await fetch(API+'/idea',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',body:JSON.stringify({...proposal,consent:true})});if(!response.ok||!(await response.json()).ok)throw Error();n.replaceChildren($('p','',T.submitted));ideaBox=null;}
-   catch{status.textContent=T.ideaUnavailable;cancel.disabled=false;validate();}
-   scroll();
+  const status=$('p','kc-idea-status');status.id='kc-idea-status';status.setAttribute('role','status');
+  f.append(label(T.ideaType,kind),label(T.app,app),label(T.ideaPlaceholder,draft),help,consentLabel,actions,status);n.append(f);log.append(n);scroll();
+  let data={apps:[]},sending=false;
+  const candidate=(agree=consent.checked)=>cleanIdea({kind:kind.value,appSlug:app.value,text:draft.value,consent:agree},data);
+  const count=()=>[...draft.value.normalize('NFKC').replace(/[\u0000-\u001f\u007f]/gu,' ').replace(/\s+/g,' ').trim()].length;
+  const detail={
+   ko:['제안을 20자 이상 적어 주세요.','검토용 저장에 동의해 주세요.','지금은 요청이 많아요. 잠시 후 다시 눌러 주세요. 작성 내용은 남겨뒀어요.'],
+   en:['Enter at least 20 characters.','Agree to save the idea for review.','Too many requests. Wait a moment and try again. Your draft is still here.']
+  }[hint];
+  function validate(clearError=false){
+   const n=count(),problem=n<20?(detail?.[0]||T.ideaPlaceholder):!consent.checked?(detail?.[1]||T.consent):!candidate()?T.ideaBad:'';help.textContent=n+' / 400'+(problem?' · '+problem:'');
+   if(clearError&&!sending)status.textContent='';
+   submit.disabled=sending||!candidate();
+   return !submit.disabled;
+  }
+  for(const el of [kind,app,draft,consent]){el.addEventListener('input',()=>validate(true));el.addEventListener('change',()=>validate(true));}
+  draft.addEventListener('compositionend',()=>validate(true));validate();
+  cancel.addEventListener('click',()=>{if(sending)return;n.remove();ideaBox=null;ideaButton.focus({preventScroll:true});});
+  f.addEventListener('submit',async event=>{
+   event.preventDefault();if(sending)return;
+   const proposal=candidate();
+   if(!proposal){status.textContent=count()<20?(detail?.[0]||T.ideaPlaceholder):!consent.checked?(detail?.[1]||T.consent):T.ideaBad;(consent.checked||count()<20?draft:consent).focus();validate();return;}
+   sending=ideaSending=true;clear.disabled=true;for(const el of [kind,app,draft,consent,cancel])el.disabled=true;
+   validate();status.textContent=tr.thinking;
+   const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),12000);
+   try{
+    const response=await fetch(API+'/idea',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',body:JSON.stringify({...proposal,consent:true}),signal:controller.signal});
+    if(response.status===429){status.textContent=detail?.[2]||T.ideaUnavailable;return;}
+    if(response.status===400){status.textContent=T.ideaBad;return;}
+    if(!response.ok||!(await response.json()).ok)throw Error('unavailable');
+    n.replaceChildren($('p','',T.submitted));n.setAttribute('role','status');ideaBox=null;
+   }catch{status.textContent=T.ideaUnavailable;}
+   finally{clearTimeout(timeout);sending=ideaSending=false;clear.disabled=busy;for(const el of [kind,app,draft,consent,cancel])el.disabled=false;if(ideaBox===n)validate();scroll();}
   });
+  void getCatalog().then(catalog=>{if(ideaBox!==n)return;data=catalog;for(const a of data.apps){const option=$('option','',a.name?.[hint]||a.name?.en||a.slug);option.value=a.slug;app.append(option);}validate();}).catch(()=>{});
+  draft.focus({preventScroll:true});n.scrollIntoView({block:'nearest'});
  }
+ document.getElementById('kenneth-idea-entry')?.addEventListener('click',event=>{event.preventDefault();void showIdea();});
  ideaButton.addEventListener('click',showIdea);
  form.addEventListener('submit',e=>{e.preventDefault();ask(input.value);});
  input.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();ask(input.value);}});
- clear.addEventListener('click',()=>{if(!busy){lastApp='';input.value='';welcome();}});
+ clear.addEventListener('click',()=>{if(!busy&&!ideaSending){lastApp='';input.value='';welcome();}});
 }

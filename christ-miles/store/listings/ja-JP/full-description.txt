@@ -10,5 +10,5 @@ Christ Milesは、毎日の歩みとイエスの生涯の物語をつなぐAndro
 歩数記録には対応センサーと権限が必要で、遅延や記録漏れが生じることがあります。ライブ壁紙を適用すると背景が置き換わります。開発版はテスト広告を使用し、実際の購入は無効です。一部の設定や物語は韓国語または英語です。医療機器、精密な距離計、信仰の評価ではありません。
 
 Kenneth App
-gkimmulti@gmail.com
+support@kennethapps.com
 https://gkimmulti-ui.github.io/christ-miles/

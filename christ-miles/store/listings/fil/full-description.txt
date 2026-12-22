@@ -10,5 +10,5 @@ Ang Christ Miles ay isang Android app para sa virtual na paglalakbay na nag-uugn
 Kailangan ang angkop na sensor at pahintulot; maaaring may pagkaantala o hindi mabilang na hakbang. Papalitan ng live wallpaper ang kasalukuyang background. Test ads ang gamit ng development version at naka-off ang tunay na pagbili. May mga setting at kuwentong Korean o English pa rin. Hindi ito kagamitang medikal, eksaktong panukat o pagsusukat ng pananampalataya.
 
 Kenneth App
-gkimmulti@gmail.com
+support@kennethapps.com
 https://gkimmulti-ui.github.io/christ-miles/

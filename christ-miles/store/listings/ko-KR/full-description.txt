@@ -10,5 +10,5 @@ Christ Miles는 일상의 걸음을 성경 이야기와 연결하는 Android 가
 걸음 센서와 권한이 필요하며 감지에 지연·누락이 있을 수 있습니다. 라이브 배경화면은 기존 배경을 교체하며 직접 적용해야 합니다. 현재 개발 버전에는 테스트 광고가 있고 실제 구매는 비활성화되어 있습니다. 일부 설정·이야기는 한국어 또는 영어로 표시됩니다. 의료기기, 정확한 거리 측정기 또는 신앙 평가 서비스가 아닙니다.
 
 Kenneth App
-gkimmulti@gmail.com
+support@kennethapps.com
 https://gkimmulti-ui.github.io/christ-miles/

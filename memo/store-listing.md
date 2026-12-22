@@ -62,4 +62,4 @@
 복잡한 삶, 이제 챙김이 대신 기억해 드릴게요.
 지금 바로 시작해 보세요!
 
-문의: gkimmulti@gmail.com
+문의: support@kennethapps.com

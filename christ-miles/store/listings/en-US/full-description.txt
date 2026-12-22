@@ -10,5 +10,5 @@ Bring a moment of reflection to your daily walk. Christ Miles is an Android virt
 A compatible sensor and permission are required for tracking; delays and missed steps are possible. Applying the live wallpaper replaces your background. This development version uses test ads and disables real purchases. Some settings and stories remain in Korean or English. This is not a medical device, precision distance meter or measure of faith.
 
 Kenneth App
-gkimmulti@gmail.com
+support@kennethapps.com
 https://gkimmulti-ui.github.io/christ-miles/

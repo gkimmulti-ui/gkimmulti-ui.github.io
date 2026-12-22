@@ -10,5 +10,5 @@ Christ Miles 是一款 Android 虚拟朝圣应用，将日常步行与耶稣生�
 计步需要兼容传感器和权限，可能出现延迟或漏记。应用动态壁纸会替换原背景。当前开发版使用测试广告，实际购买已禁用。部分设置和故事仍为韩语或英语。本应用不是医疗器械、精密测距仪或信仰评分工具。
 
 Kenneth App
-gkimmulti@gmail.com
+support@kennethapps.com
 https://gkimmulti-ui.github.io/christ-miles/

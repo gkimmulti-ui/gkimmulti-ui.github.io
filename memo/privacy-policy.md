@@ -85,7 +85,7 @@ Kenneth App(이하 "개발사")은 모바일 애플리케이션 챙김(이하 "�
 
 제11조 (개인정보 보호책임자 및 문의처)
 개발사: Kenneth App
-이메일: gkimmulti@gmail.com
+이메일: support@kennethapps.com
 개인정보 관련 문의는 위 이메일로 접수하실 수 있으며, 영업일 기준 3일 이내 답변드립니다.
 
 제12조 (고지 의무)
@@ -98,7 +98,7 @@ Kenneth App(이하 "개발사")은 모바일 애플리케이션 챙김(이하 "�
 
 이전받는 자: Google LLC (Firebase Authentication, Cloud Firestore, Firebase Cloud Messaging, Google AdMob)
 연락처: googlekrsupport@google.com / https://support.google.com/policies/contact/general_privacy_form
-개발사 문의: Kenneth App, gkimmulti@gmail.com
+개발사 문의: Kenneth App, support@kennethapps.com
 
 1. 선택: 로그인·클라우드 백업
 항목·목적: 이름, 이메일, 프로필 사진 URL, 계정 식별자·인증 토큰, IP·접속 정보는 로그인·계정 보안에 사용됩니다. 이용자가 기록한 항목·메모·프로필·사진 경로·백업 시각은 백업·동기화·복원에 사용됩니다. 사진·음성 파일 자체와 음성 파일 경로는 업로드하지 않습니다.
@@ -159,6 +159,6 @@ Firebase 처리·보유 기준: https://firebase.google.com/support/privacy
 기기 및 Apple 계정 접근 권한을 안전하게 관리해주세요. 앱 PIN은 기기 내 접근 보호 기능이며 별도 백업 암호가 아닙니다. 이용자는 앱에서 정보를 열람·수정·삭제할 수 있고 아래 연락처로 개인정보 관련 요청을 보낼 수 있습니다. 타인 또는 아동의 정보는 필요한 동의를 받고 입력해주세요. 본 앱은 만 14세 미만 아동을 주 대상으로 하지 않습니다.
 
 개발사: Kenneth App
-이메일: gkimmulti@gmail.com
+이메일: support@kennethapps.com
 웹사이트: https://gkimmulti-ui.github.io/
 변경사항은 앱 또는 공지 페이지를 통해 안내합니다.

@@ -18,7 +18,7 @@ for(const {code} of langs){
  assert.ok(html.includes('value="translate:ta"'));
  assert.ok(!html.includes('[object Object]'));
  assert.ok(!html.includes('101동 809호'));
- assert.ok(html.includes('support@kennethapps.com'));
+ assert.ok(html.includes('href="mailto:support@kennethapps.com"'),code+' contact link');
 }
 // Exercise actual language navigation with URL construction and a constrained fake DOM.
 let destination='';

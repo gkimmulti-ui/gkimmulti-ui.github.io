@@ -1,6 +1,6 @@
 // Only fixed actions, public catalog keys and topics leave the browser automatically.
 function optedOut(){
- try{return /(?:^|;\s*)__Host-KennethNoStats=1(?:;|$)/.test(document.cookie)}
+ try{return document.querySelector('meta[name="site-stats"]')?.content==='off'||/(?:^|;\s*)__Host-KennethNoStats=1(?:;|$)/.test(document.cookie)}
  catch{return true}
 }
 function enabled(){
@@ -11,7 +11,7 @@ async function send(kind,code,app='',shared){
  const body={kind,code,app};
  if(kind==='share')Object.assign(body,{text:shared,consent:true});
  try{
-  const result=await fetch('/stats/record',{method:'POST',headers:{'Content-Type':'application/json','X-Site-Event':'1'},credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,body:JSON.stringify(body)});
+  const result=await fetch('/stats/record',{method:'POST',headers:{'Content-Type':'application/json','X-Site-Event':'2'},credentials:'same-origin',referrerPolicy:'no-referrer',keepalive:true,body:JSON.stringify(body)});
   return result.status===204;
  }catch{return false}
 }

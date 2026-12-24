@@ -5,10 +5,10 @@ import {socialReply,welcomeCopy} from './kenneth-chat-greeting.mjs';
 import {chatLabels,routeQuestion,contextualAnswer} from './kenneth-chat-navigation.mjs';
 // This preference never grants access and no site cookie goes to the chatbot.
 function noMetrics(){
- try{return navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true||window.doNotTrack==='1'||/(?:^|;\s*)__Host-KennethNoStats=1(?:;|$)/.test(document.cookie)}
+ try{return document.querySelector('meta[name="site-stats"]')?.content==='off'||navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true||window.doNotTrack==='1'||/(?:^|;\s*)__Host-KennethNoStats=1(?:;|$)/.test(document.cookie)}
  catch{return true}
 }
-const usage=noMetrics()?Promise.resolve(null):import('./site-use.mjs?v=2').catch(()=>null);
+const usage=noMetrics()?Promise.resolve(null):import('./site-use.mjs?v=3').catch(()=>null);
 const measure=fn=>{void usage.then(m=>m&&fn(m)).catch(()=>{})};
 const API='https://kenneth-app-chat.kenneth-app-omk.workers.dev';
 const $=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};

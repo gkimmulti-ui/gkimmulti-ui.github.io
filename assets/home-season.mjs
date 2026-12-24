@@ -1,4 +1,4 @@
-import {renderLandscape,watchClock} from './hero-calendar.mjs?v=rotate1';
+import {renderLandscape,watchClock} from './hero-calendar.mjs?v=holiday2';
 import {ic} from './seasonal.mjs?v=24d';
 import {copy} from './season-copy.mjs';
 import {storeName,events,merge,load,validate,storeAnswer,recent,withStores,releaseNote,localMidnight} from './store-feed.mjs?v=quarter1';
@@ -79,9 +79,23 @@ export function start(){
   if(b.dataset.slot){time=Number(b.dataset.slot);pinned=true;update()}
   if(b.id==='all-news'){expanded=!expanded;news()}
  });
+ async function refreshDesign(){
+  if(location.hostname!=='kennethapps.com')return;
+  try{
+   const r=await fetch('/assets/season-config.json',{cache:'no-store',credentials:'omit'});
+   if(!r.ok)return;
+   const c=await r.json();
+   if(!/^[123]{4}$/.test(c.choices)||!/^[01]{4}$/.test(c.rotation)||!/^[0-4]{4}$/.test(c.holidays))return;
+   if(root.dataset.themes===c.choices&&root.dataset.rotation===c.rotation&&root.dataset.holidays===c.holidays)return;
+   Object.assign(root.dataset,{themes:c.choices,rotation:c.rotation,holidays:c.holidays});
+   update();
+  }catch{/* Keep the latest valid configuration. */}
+ }
  const checkTime=(now=new Date())=>{
+  const slotChanged=lastArt&&lastArt!==artSlot(now);
   const s=manualSeason?season:seasonNow(),h=pinned?time:activeTime();
   if(s!==season||h!==time||artSlot(now)!==lastArt){time=h;season=s;update()}
+  if(slotChanged&&root.dataset.holiday&&now.getHours()>=3)refreshDesign();
  };
  watchClock(checkTime);decorate();
  feed={schema:1,listings:apps.flatMap(a=>['play','ios'].filter(store=>a.updates?.some(e=>e.store===store)).map(store=>({slug:a.slug,name:a.name[lang],summary:a.desc[lang],store,url:store==='play'?a.playUrl:a.appStoreUrl,history:a.updates.filter(e=>e.store===store)})))};
@@ -105,14 +119,7 @@ export function start(){
  }).catch(()=>{});
  refreshStores();
  localMidnight(()=>{
-  manualSeason=false;pinned=false;lastArt=null;checkTime();refreshStores();
-  if(location.hostname==='kennethapps.com'){
-   fetch('/assets/season-config.json',{cache:'no-store',credentials:'omit'}).then(r=>r.json()).then(c=>{
-    if(/^[123]{4}$/.test(c.choices)&&/^[01]{4}$/.test(c.rotation)){
-     root.dataset.themes=c.choices;root.dataset.rotation=c.rotation;update();
-    }
-   }).catch(()=>{});
-  }
+  manualSeason=false;pinned=false;lastArt=null;checkTime();refreshStores();refreshDesign();
  });
 }
 

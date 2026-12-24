@@ -188,3 +188,41 @@ test('all twelve homepages use the rotating template on first paint and agree wi
   }
  }
 });
+
+test('each holiday can pin any design all day, independently of the other holidays and quarters',()=>{
+ for(const [i,[m,d,key]] of occasions.entries()){
+  for(let fixed=1;fixed<=4;fixed++){
+   const root=hero();
+   root.dataset.holidays='0000'.split('').map((_,idx)=>idx===i?fixed:0).join('');
+   const other=occasions[(i+1)%4],surprise=new Set();
+   for(let h=0;h<24;h++){
+    renderLandscape(root,new Date(2028,m-1,d,h,59,59),Math.floor((m-1)/3),false,'ko');
+    assert.equal(root.dataset.art,String(fixed-1));
+    assert.equal(root.dataset.holiday,key);
+    const season=Math.floor((other[0]-1)/3);
+    renderLandscape(root,new Date(2028,other[0]-1,other[1],h),season,false,'ja');
+    surprise.add(root.dataset.art);
+   }
+   assert.equal(surprise.size,4);
+   renderLandscape(root,new Date(2028,m-1,d+1,0),Math.floor((m-1)/3),false,'en');
+   assert.equal(root.dataset.art,undefined);
+   assert.equal(root.dataset.holiday,undefined);
+  }
+ }
+});
+test('the prerendered homepage respects pinned designs before modules load',()=>{
+ for(const lang of ['ko','en','ja','zh','es','fr','de','pt','ru','id','fil','hi']){
+  const html=read((lang==='ko'?'':lang+'/')+'index.html');
+  assert.match(html,/data-holidays="0000"/);
+  const script=html.match(/<script>(\(function\(renderLandscape\)[\s\S]*?)<\/script>/)[1];
+  for(const [i,[m,d]] of occasions.entries()){
+   const root=hero(),ctrl={classList:{add(){}},addEventListener(){}};
+   root.dataset.holidays='4321';
+   root.querySelector=s=>s==='.land'?root.image:ctrl;
+   root.querySelectorAll=()=>[ctrl,ctrl,ctrl,ctrl];
+   class Clock extends Date{constructor(){super(2027,m-1,d,18)}}
+   vm.runInNewContext(script,{Date:Clock,innerWidth:380,document:{documentElement:{dataset:{locale:lang}},getElementById:()=>root,body:ctrl},setTimeout(){}});
+   assert.equal(root.dataset.art,String(3-i));
+  }
+ }
+});

@@ -55,7 +55,8 @@ function renderLandscape(root,now,season,manual,lang){
  const key=['newyear','valentine','halloween','christmas'][event];
  root.dataset.template='1';
  root.dataset.holiday=key;
- root.dataset.art=String(schedule(now.getFullYear()*10000+date,4)[slot]);
+ const fixed=root.dataset.holidays?.[event];
+ root.dataset.art=String(/^[1-4]$/.test(fixed)?Number(fixed)-1:schedule(now.getFullYear()*10000+date,4)[slot]);
  setImage('/images/holiday-'+key+'.webp');
  return (labels[lang]||labels.en)[event];
 }

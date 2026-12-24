@@ -4,6 +4,19 @@ import vm from 'node:vm';
 import fs from 'node:fs';
 import {releaseNote,dayAt,merge,events} from '../assets/store-feed.mjs';
 const read=p=>fs.readFileSync(new URL('../'+p,import.meta.url),'utf8');
+test('visitor midnight refreshes once across tabs resuming and a quarter boundary',()=>{
+ const handlers={},listeners={addEventListener:(type,fn)=>{handlers[type]=fn}};
+ let now=new Date(2027,2,31,23,59,59).getTime(),next,count=0;
+ class LocalClock extends Date{constructor(...args){super(...(args.length?args:[now]))}}
+ const context={Date:LocalClock,window:listeners,document:listeners,clearTimeout(){},setTimeout(fn,ms){next={fn,ms}}};
+ vm.runInNewContext(read('assets/store-feed.mjs').replace(/^export /gm,''),context);
+ context.localMidnight(()=>count++);
+ assert(next.ms>=1000&&next.ms<1500);
+ now+=next.ms;next.fn();handlers.visibilitychange();handlers.pageshow();
+ assert.equal(count,1);
+ now=new Date(2027,3,3,10).getTime();handlers.pageshow();next.fn();
+ assert.equal(count,2);
+});
 test('first paint follows local quarters for all twelve choices',()=>{
  for(let m=0;m<12;m++)for(const template of [1,2,3]){
   const ctrl={classList:{add(){}},addEventListener(){}};

@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {validate,imageURL,storeAnswer,events,merge,platformCatalog,withStores} from '../assets/store-feed.mjs';
-import {addEntry} from './store-sync.mjs';
+import {addEntry,addPlayEntry} from './store-sync.mjs';
 const data=name=>JSON.parse(fs.readFileSync(new URL('../data/'+name+'.json',import.meta.url)));
 const feed=validate(data('store-history')),apps=data('apps');
 test('owned catalog listings, official media and no private address footers',()=>{
@@ -19,6 +19,17 @@ test('owned catalog listings, official media and no private address footers',()=
 test('repeat imports do not duplicate releases or rewrite the original date',()=>{
  for(const o of feed.listings){const copy=structuredClone(o);for(const e of o.history)addEntry(copy,e);assert.deepEqual(copy,o)}
  assert(events(feed).length>=67);
+});
+test('a regional date shift cannot attach an update to the initial release',()=>{
+ const release={date:'2026-11-28',kind:'release',version:'',notes:''};
+ const update={date:'2026-11-29',kind:'update',version:'1.2.2',notes:'Updated'};
+ const obj={history:[structuredClone(update),structuredClone(release)]};
+ addPlayEntry(obj,{...update,date:release.date},{releasedOn:release.date},false);
+ assert.deepEqual(obj.history,[update,release]);
+ for(const o of feed.listings){
+   const versions=o.history.map(e=>e.version).filter(Boolean);
+   assert.equal(new Set(versions).size,versions.length,o.slug);
+ }
 });
 test('same catalog in chat, platform-specific notes and newly released apps',()=>{
  merge(apps,feed,'ko',data('store-media/ko'),data('store-media/ios'));

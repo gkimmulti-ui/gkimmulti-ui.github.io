@@ -1056,8 +1056,8 @@
           "kind": "release",
           "date": "2026-11-28",
           "verified": false,
-          "version": "1.2.2",
-          "notes": "배너 및 전면광고를 추가하고 개인정보처리방침을 업데이트했습니다. 핵심 기능은 계속 오프라인에서 사용할 수 있습니다."
+          "version": "",
+          "notes": ""
         }
       ],
       "name": "RoomNobi: 가구 배치 메모",

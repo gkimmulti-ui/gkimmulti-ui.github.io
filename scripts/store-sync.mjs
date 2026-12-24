@@ -77,12 +77,29 @@ function recordLocale(event,lang,note){
  if(lang==='en')delete event.englishSource;
  event.translations??={};event.translations[lang]=note;
 }
+function updateEntry(old,e){
+  if(!old.version&&e.version)old.version=e.version;
+  if(e.notes&&old.notes!==e.notes){
+    if(old.englishSource==='editorial'){delete old.translations.en;delete old.englishSource}
+    old.notes=e.notes;
+  }
+}
 export function addEntry(obj,e){
   if(!safeDay(e.date))throw Error('Invalid date');
-  const old=obj.history.find(v=>(e.version&&v.version===e.version)||(!v.version||!e.version)&&v.date===e.date);
-  if(old){if(!old.version&&e.version)old.version=e.version;if(e.notes&&old.notes!==e.notes){if(old.englishSource==='editorial'){delete old.translations.en;delete old.englishSource}old.notes=e.notes;}return}
+  const old=(e.version&&obj.history.find(v=>v.version===e.version))||obj.history.find(v=>(!v.version||!e.version)&&v.date===e.date);
+  if(old)return updateEntry(old,e);
   obj.history.push(e);
   obj.history.sort((a,b)=>b.date.localeCompare(a.date)||b.version.localeCompare(a.version,'en',{numeric:true}))
+}
+export function addPlayEntry(obj,{date,version:v,notes},known,launch){
+ // Storefront dates can differ by one day between regions. Match the published
+ // version before assigning a note to a release that has only a date.
+ const matched=v&&obj.history.find(e=>e.version===v);
+ const initial=obj.history.find(e=>e.kind==='release');
+ const seen=obj.history.find(e=>e.verified&&e.storeDate===date&&(!v||!e.version||e.version===v));
+ const existing=matched||seen||(known&&date<=known.releasedOn&&initial&&(!initial.version||!v)&&initial);
+ if(existing)return updateEntry(existing,{version:v,notes});
+ addEntry(obj,{date:launch?today:date,kind:launch?'release':'update',...(launch?{verified:true,storeDate:date}:{}),version:v,notes});
 }
 async function main(){
 fs.mkdirSync(mediaDir,{recursive:true});
@@ -119,21 +136,15 @@ await Promise.all(Array.from({length:3},async()=>{
    try{result=parsePlay(await get(urlPlay(id)+'&hl=ko&gl='+region),id);break}
    catch(err){if(region==='US')throw err}
  }
- const {date,version:v,notes,name,summary,icon}=result;
+ const {notes,name,summary,icon}=result;
  const slug=play.get(id)||match(id,name)||'android-'+id.replaceAll('.','-');
  play.set(id,slug);
  media[id]=result.media;
  const known=releases.find(x=>x.slug===slug&&x.platform!=='appstore');
  const first=!map.has('play:'+id),obj=getListing('play',id,slug,{name,summary,icon,url:urlPlay(id)});
  if(known&&!obj.history.some(v=>v.kind==='release'))addEntry(obj,{kind:'release',date:known.releasedOn,verified:known.dateLabel==='공개 확인일',version:'',notes:''});
- if(!first&&obj.history.some(e=>e.verified&&e.storeDate===date&&(!v||e.version===v))){
-   const entry=obj.history.find(e=>e.verified&&e.storeDate===date);if(v)entry.version=v;if(notes)entry.notes=notes;
- }else if(known&&date<=known.releasedOn){
-   const initial=obj.history.find(x=>x.kind==='release');if(!initial.version)initial.version=v;if(notes)initial.notes=notes;
- }else{
-   const launch=first&&!known&&(!apps.some(a=>a.slug===slug&&a.playUrl)||/첫 정식 출시|첫 출시|최초 출시|first (public )?release/i.test(notes));
-   addEntry(obj,{date:launch?today:date,kind:launch?'release':'update',...(launch?{verified:true,storeDate:date}:{}),version:v,notes});
- }
+ const launch=first&&!known&&(!apps.some(a=>a.slug===slug&&a.playUrl)||/첫 정식 출시|첫 출시|최초 출시|first (public )?release/i.test(notes));
+ addPlayEntry(obj,result,known,launch);
  pc++;
  }catch(e){if(!candidates[id]||play.has(id))miss(id,e)}
  }

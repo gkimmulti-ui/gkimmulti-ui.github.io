@@ -1,0 +1,40 @@
+name: Sync Kenneth storefronts
+on:
+  schedule:
+    - cron: '17 0,12 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: homepage-catalog-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch official app listings and published media
+        run: |
+          code=0
+          node scripts/store-sync.mjs || code=$?
+          if [ "$code" = 2 ]; then
+            echo "::warning::Some storefronts unavailable, keeping their last good data"
+            echo "PARTIAL=true" >> "$GITHUB_ENV"
+          elif [ "$code" != 0 ]; then exit "$code"; fi
+      - name: Verify and publish changed data
+        run: |
+          node --test scripts/store-sync.test.mjs
+          git add data/store-history.json data/store-media
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh public store descriptions, screenshots and release history'
+            git push origin HEAD:main
+          fi
+          if [ "${PARTIAL:-false}" = true ]; then exit 1; fi

@@ -216,4 +216,4 @@
   }
 })();
 /* Persistent homepage assistant; guarded to keep Node build renderer unchanged. */
-if(typeof window!=='undefined' && document.querySelector('#app-grid')) import('/assets/home-season.mjs?v=24d').then(m=>m.start()).catch(console.warn);
+if(typeof window!=='undefined' && document.querySelector('#app-grid')) import('/assets/home-season.mjs?v=24e').then(m=>m.start()).catch(console.warn);

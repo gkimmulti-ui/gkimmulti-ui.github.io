@@ -4,7 +4,7 @@ import {record,questionEvents,clickEvent,feedbackEvent,saveIdea,ownerAnalytics,o
 import snapshot from '../../data/chat-catalog.json' with {type:'json'};
 import guideSnapshot from '../../data/chat-guides.json' with {type:'json'};
 import history from '../../data/store-history.json' with {type:'json'};
-import {validate,storeAnswer} from '../../assets/store-feed.mjs';
+import {validate,storeAnswer,withStores,platformCatalog} from '../../assets/store-feed.mjs';
 const MODEL='@cf/zai-org/glm-4.7-flash',DAILY_CAP=80,ORIGINS=new Set([BASE,'https://kennethapps.com']);
 const cache=new Map();
 const header=(origin)=>({'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer',...(ORIGINS.has(origin)?{'Access-Control-Allow-Origin':origin,'Vary':'Origin'}:{})});
@@ -31,6 +31,8 @@ async function fixedData(file,fallback,validator,max=300000) {
  }catch{cache.set(file,{value:prev.value,expires:Date.now()+60000});return prev.value;}
 }
 const catalog=()=>fixedData('chat-catalog.json',snapshot,safeCatalog);
+const latestStores=()=>fixedData('store-history.json',history,validate,1500000);
+async function publicCatalog(){const [data,feed]=await Promise.all([catalog(),latestStores()]);return withStores(data,feed)}
 const guides=()=>fixedData('chat-guides.json',guideSnapshot,x=>{if(x?.schema!==1||!x.apps||Object.keys(x.apps).length>100)throw Error('guides');return x},350000);
 export async function reserve(env,day=new Date().toISOString().slice(0,10)){
  if(!env.BUDGET)return false;
@@ -44,6 +46,7 @@ function parseSelection(result,allowed){
 }
 async function rate(binding,key){if(!binding||!key)return false;try{return !!(await binding.limit({key})).success}catch{return false}}
 export async function answer(q,l,data,env,clientKey,guideData=guideSnapshot){
+ if(classify(q)==='recommend')data=platformCatalog(data,q);
  const basic=()=>enriched(q,data,guideData,l,null,'faq');
  if(classify(q)!=='recommend'||privateText(q))return basic();
  const candidates=strictRank(q,data,l);
@@ -87,7 +90,7 @@ export default {async fetch(req,env,ctx){
  const key=req.headers.get('CF-Connecting-IP')||'';
  if(u.pathname==='/idea'){
   if(!await rate(env.IDEA_RATE,key))return reply({error:'rate'},429,origin);
-  const data=await catalog(),clean=cleanIdea(body,data);
+  const data=await publicCatalog(),clean=cleanIdea(body,data);
   if(!clean)return reply({error:'invalid'},400,origin);
   const id=await saveIdea(env.BUDGET,clean);
   return id?reply({ok:true},201,origin):reply({error:'unavailable'},503,origin);
@@ -99,7 +102,7 @@ export default {async fetch(req,env,ctx){
    if(!event)return reply({error:'invalid'},400,origin);
    return await record(env.BUDGET,[event])?reply({ok:true},200,origin):reply({error:'unavailable'},503,origin);
   }
-  const event=clickEvent(body,await catalog());if(!event)return reply({error:'invalid'},400,origin);
+  const event=clickEvent(body,await publicCatalog());if(!event)return reply({error:'invalid'},400,origin);
   const work=record(env.BUDGET,[event]);if(ctx?.waitUntil)ctx.waitUntil(work);else await work;
   return reply({ok:true},200,origin);
  }
@@ -107,11 +110,9 @@ export default {async fetch(req,env,ctx){
  const q=body.question.trim(),l=language(q,typeof body.lang==='string'?body.lang:'en');
  if(privateText(q))return reply({mode:'faq',lang:l,message:words(l).private,cards:[],links:[],category:'unknown'},200,origin);
  if(!await rate(env.QUESTION_RATE,key))return reply({error:'rate'},429,origin);
- const data=await catalog(),kind=classify(q),guideData=['guide','troubleshoot','releases'].includes(kind)?await guides():guideSnapshot;
- const latest=await fixedData('store-history.json',history,validate,1500000);
- const apps=[...data.apps];
- for(const o of latest.listings)if(!apps.some(a=>a.slug===o.slug&&a.status!=='closed'))apps.unshift({slug:o.slug,live:true,name:{ko:o.name,en:o.name}});
- const r=storeAnswer(q,l,apps,latest)||await answer(q,l,data,env,key,guideData),work=record(env.BUDGET,questionEvents(r));
+ const [source,latest]=await Promise.all([catalog(),latestStores()]);
+ const data=withStores(source,latest),kind=classify(q),guideData=['guide','troubleshoot','releases'].includes(kind)?await guides():guideSnapshot;
+ const r=storeAnswer(q,l,data.apps,latest)||await answer(q,l,data,env,key,guideData),work=record(env.BUDGET,questionEvents(r));
  if(ctx?.waitUntil)ctx.waitUntil(work);else await work;
  return reply(r,200,origin);
 }};

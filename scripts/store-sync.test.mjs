@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {validate,imageURL,storeAnswer,events,merge} from '../assets/store-feed.mjs';
+import {validate,imageURL,storeAnswer,events,merge,platformCatalog,withStores} from '../assets/store-feed.mjs';
 import {addEntry} from './store-sync.mjs';
 const data=name=>JSON.parse(fs.readFileSync(new URL('../data/'+name+'.json',import.meta.url)));
 const feed=validate(data('store-history')),apps=data('apps');
@@ -28,4 +28,13 @@ test('same catalog in chat, platform-specific notes and newly released apps',()=
  assert.equal(storeAnswer('출시 예정 앱 알려줘','ko',apps,feed),null);
  assert.equal(storeAnswer('Snap Clean 업데이트 오류','ko',apps,feed),null);
  const f=structuredClone(feed);f.listings[0].url='https://example.org';assert.throws(()=>validate(f));
+});
+
+test('App Store recommendations exclude Android-only apps',()=>{
+ const catalog=withStores(data('chat-catalog'),feed);
+ const only=platformCatalog(catalog,'아이폰에 쓸 앱 추천');
+ assert(only.apps.length>0&&only.apps.every(a=>a.apple&&!a.play));
+ assert(!only.apps.some(a=>a.slug==='snapclean'));
+ const newListing={...feed.listings[0],slug:'new-app'};
+ assert(withStores(catalog,{listings:[newListing]}).apps.some(a=>a.slug==='new-app'&&a.status==='listed'));
 });

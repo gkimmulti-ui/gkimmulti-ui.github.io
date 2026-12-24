@@ -21,6 +21,30 @@ export async function load(name){
 export function events(feed){
  return feed.listings.flatMap(o=>o.history.map(e=>({...e,listing:o}))).sort((a,b)=>b.date.localeCompare(a.date)||b.version.localeCompare(a.version,'en',{numeric:true}));
 }
+// Promote pending apps only after a trusted storefront returns a matching public ID.
+export function withStores(catalog,feed){
+ if(!feed)return catalog;
+ const rows=new Map(catalog.apps.map(a=>[a.slug,{...a}]));
+ for(const o of feed.listings){
+  let a=rows.get(o.slug);
+  if(!a||a.status==='closed'){
+   a={slug:o.slug,name:{...a?.name,ko:o.name,en:a?.name?.en||o.name},group:a?.group||'tools',category:a?.category||{},description:{ko:o.summary,en:o.summary},tag:{},status:'listed',live:true};
+   rows.set(o.slug,a);
+  }
+  const key=o.store==='play'?'play':'apple';
+  a[key]=a[key]||o.url;
+  const latest=o.history[0];
+  if(!a.storeDate||latest.date>a.storeDate)a.storeDate=latest.date;
+ }
+ return {...catalog,apps:[...rows.values()]};
+}
+export function platformCatalog(catalog,q){
+ const apple=/아이\s*(?:폰|패드)|애플|앱\s*스토어|\bios\b|iphone|ipad|app\s*store|苹果手机|айфон/i.test(q);
+ const android=/안드로이드|구글\s*플레이|android|google\s*play/i.test(q);
+ if(apple===android)return catalog;
+ const key=apple?'apple':'play',other=apple?'play':'apple';
+ return {...catalog,apps:catalog.apps.filter(a=>a.status==='listed'&&a[key]).map(a=>({...a,[other]:null}))};
+}
 export const recent=(date,days=30)=>{const age=Date.now()+32400000-Date.parse(date);return age>=0&&age<days*86400000};
 export function merge(apps,feed,lang,play,apple){
  for(const o of feed.listings){
@@ -58,7 +82,8 @@ export function storeAnswer(q,lang,apps,feed,last='',given=''){
   const desc=(o.store==='ios'?a?.iosDescription:a?.playDescription?.[lang])||o.summary;
   const links=[{url:o.url,label:storeName(o)}];
   if(a&&!a.live)links.unshift({url:prod+(lang==='ko'?'/':'/'+lang+'/')+'apps/'+o.slug+'/',label:ko?'설명과 스크린샷':'Details & screenshots'});
-  cards.push({slug:o.slug,name:a?.name?.[lang]||o.name,description:detail&&!update&&!release?desc.slice(0,650):e.notes||(e.kind==='release'?o.summary:(ko?'스토어에 변경 내용이 제공되지 않았습니다.':'No release notes supplied.')),status:storeName(o)+' · '+(e.verified?(ko?'공개 확인일':'First seen'):e.kind==='release'?(ko?'출시':'Release'):(ko?'업데이트':'Update'))+' · '+e.date,version:e.version?'v'+e.version:'',links});
+  const screenshots=detail?(o.store==='ios'?a?.iosShots:a?.localizedScreenshots?.[lang])?.map(s=>s.sourceUrl):undefined;
+  cards.push({slug:o.slug,screenshots,name:a?.name?.[lang]||o.name,description:detail&&!update&&!release?desc.slice(0,650):e.notes||(e.kind==='release'?o.summary:(ko?'스토어에 변경 내용이 제공되지 않았습니다.':'No release notes supplied.')),status:storeName(o)+' · '+(e.verified?(ko?'공개 확인일':'First seen'):e.kind==='release'?(ko?'출시':'Release'):(ko?'업데이트':'Update'))+' · '+e.date,version:e.version?'v'+e.version:'',links});
   if(cards.length===(slug?(detail&&!update?1:8):4))break;
  }
  return {mode:'faq',lang,category:'releases',message:cards.length?(ko?(detail&&!update?'스토어에 등록된 앱 설명이에요.':release&&!update?'최근 공개된 앱이에요.':'스토어에 공개된 변경 기록이에요.'):(release&&!update?'New arrivals':'Store information')):(ko?'해당 스토어에서 확인된 기록이 없어요.':'No verified entries.'),cards,links:[{url:prod+'/#news',label:ko?'전체 소식':'All releases'}]};

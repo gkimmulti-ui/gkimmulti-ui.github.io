@@ -1,3 +1,4 @@
+import {platformCatalog,imageURL} from './store-feed.mjs?v=24e';
 import {BASE,language,privateText,safeCatalog,words} from './kenneth-chat-core.mjs';
 import {classify,enriched,cleanIdea,extra} from './kenneth-chat-plus.mjs';
 import {socialReply,welcomeCopy} from './kenneth-chat-greeting.mjs';
@@ -61,6 +62,13 @@ function mount(){
   const cards=Array.isArray(r.cards)?r.cards.slice(0,8):[],holder=$('div',r.comparison?'kc-compare':'kc-card-stack');
   for(const c of cards){
    const article=$('article','kc-card');article.append($('h3','',String(c.name||'')),$('p','kc-status',String(c.status||'')),$('p','',String(c.description||'')));
+   if(Array.isArray(c.screenshots)){
+    const strip=$('div','kc-screenshots');
+    for(const url of c.screenshots.filter(imageURL).slice(0,5)){
+     const img=$('img');img.loading='lazy';img.src=url;img.alt=c.name;img.referrerPolicy='no-referrer';strip.append(img);
+    }
+    article.append(strip);
+   }
    list(article,T.steps,c.steps,true);list(article,T.limit,c.limits);
    if(c.releasedOn)article.append($('p','kc-section-label',T.date+': '+c.releasedOn));
    if(c.version)article.append($('p','kc-version',String(c.version)));
@@ -78,11 +86,11 @@ function mount(){
   const actions=[[x.compare,()=>prompt(x.comparePrompt)],[x.guide,()=>prompt(x.guidePrompt)],[x.trouble,()=>prompt(x.troublePrompt)],[x.releases,()=>ask(x.releasePrompt)],[tr.chips[1],()=>ask(tr.chips[1])],[tr.chips[2],()=>ask(tr.chips[2])],[x.ideas,()=>showIdea()]];
   for(const [label,fn] of actions){const b=$('button','kc-chip',label);b.type='button';b.addEventListener('click',fn);tools.append(b);}log.append(tools);log.scrollTop=0;
  }
- async function getCatalog(){if(!localData){const r=await fetch('/data/chat-catalog.json?v=20261213-v3',{credentials:'omit',cache:'default'});if(!r.ok)throw Error();localData=safeCatalog(await r.json());}return localData;}
+ async function getCatalog(){if(!localData){const r=await fetch('/data/chat-catalog.json?v=20261213-v3',{credentials:'omit',cache:'default'});if(!r.ok)throw Error();localData=safeCatalog(await r.json());}return window.kennethStores?.(localData)||localData;}
  async function getGuides(){if(!localGuides){const r=await fetch('/data/chat-guides.json',{credentials:'omit',cache:'default'});if(!r.ok)throw Error();const d=await r.json();if(d?.schema!==1||!d.apps)throw Error();localGuides=d;}return localGuides;}
  welcome();
  async function fallback(q,l){
-  try{const d=await getCatalog(),g=['guide','troubleshoot','releases'].includes(classify(q))?await getGuides().catch(()=>({apps:{}})):{apps:{}};return enriched(q,d,g,l,null,'faq');}
+  try{const d=await getCatalog(),g=['guide','troubleshoot','releases'].includes(classify(q))?await getGuides().catch(()=>({apps:{}})):{apps:{}};return enriched(q,classify(q)==='recommend'?platformCatalog(d,q):d,g,l,null,'faq');}
   catch{return {mode:'faq',lang:l,message:words(l).unknown,cards:[],links:[{label:words(l).detail,url:BASE+'/'}],category:'unknown'};}
  }
  async function ask(value){

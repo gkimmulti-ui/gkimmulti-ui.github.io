@@ -1,6 +1,6 @@
 import {ic} from './seasonal.mjs?v=24d';
 import {copy} from './season-copy.mjs';
-import {storeName,events,merge,load,validate,storeAnswer,recent} from './store-feed.mjs';
+import {storeName,events,merge,load,validate,storeAnswer,recent,withStores} from './store-feed.mjs?v=24e';
 export function start(){
  const {apps}=KENNETH_DATA,lang=document.documentElement.dataset.locale||'ko',ko=lang==='ko';
  const t=(copy[lang]||copy.en).split('|');
@@ -12,24 +12,16 @@ export function start(){
  const seasonNow=()=>Math.floor((new Date().getMonth()+10)%12/3);
  let season=seasonNow(),time=activeTime(),pinned=false,feed,expanded=false;
  const seasons=['spring','summer','autumn','winter'],symbols=['flower','sun','leaf','snow'],clock=['dawn','sun','moon'];
- const root=document.createElement('div');root.id='ka';root.className=seasons[season];
+ const root=el('#ka')||document.createElement('div');root.id='ka';root.className=seasons[season];
  const theme=t.slice(14,18), slots=t.slice(11,14);
  const language=el('#lang-picker');
  const extra=[...document.querySelectorAll('.site-header .nav-links a')].filter(x=>['#about','#portfolio','#contact'].includes(x.hash)).map(x=>x.outerHTML).join('');
- root.innerHTML=`<header><div class="shell nav"><a class="brand" href="#ka"><img alt="" src="/images/kenneth-logo.png">Kenneth App</a><nav class="navlist">
- <a class="on" href="#ka">${t[0]}</a><a href="#apps">${t[1]}</a><a href="#news">${t[2]}<i></i></a><a href="/upcoming/?lang=${lang}">${t[3]}</a></nav>
- <div class="toolbar"><label class="language">${ic('globe',19)}<span>${escape(language.selectedOptions[0]?.textContent)}</span>${ic('down',14)}</label><span class="vr"></span><button id="saved" aria-expanded="false" aria-label="${t[4]}">${ic('book',20)}<span>${t[4]}</span></button><button id="menu" aria-label="Menu" aria-expanded="false">${ic('bars',23)}</button></div></div>
- <nav class="shell navmore" hidden></nav><div class="shell" id="bookmarks" hidden></div></header>
- <section class="scene"><img class="land" fetchpriority="high" alt=""><div class="hero-main"><button class="pill" aria-expanded="false"></button>
- <div class="season-options" hidden>${theme.map((n,i)=>`<button data-season="${i}">${n}</button>`).join('')}<button data-season="auto">${ko?'자동':'Auto'}</button></div>
- <h1>${ko?'오늘은 <em>어떤 앱</em>이 필요하세요?':t[5]}</h1><p class="sub">${t[6]}</p>
- <form id="ask-kenneth" class="search">${ic('spark',27)}<input class="hint" autocomplete="off" maxlength="240" aria-label="${t[7]}" placeholder="${ko&&innerWidth<500?'궁금한 앱을 물어보세요':t[7]}"><button type="submit" class="send" aria-label="${ko?'질문 보내기':'Send'}">${ic('arrow',26)}</button></form>
- <div class="tags">${['coffee','star','refresh'].map((k,i)=>`<button class="tag" data-q="${i}">${ic(k,16)}${t[i+8]}</button>`).join('')}</div></div></section>
- <div id="chat-host"></div><section class="shell recommend"><div class="head"><h2></h2><div class="times">${slots.map((n,i)=>`<button class="time" data-slot="${i}">${ic(clock[i])}${n}</button>`).join('')}</div></div><div class="grid"></div></section>
- <section class="shell feed" id="news"><div class="head"><h2>${t[19]}</h2><button id="all-news" class="more" aria-expanded="false">${t[20]} ${ic('right',16)}</button></div><div id="entries"></div></section>`;
- el('#main').prepend(root);root.querySelector('.language').append(language);
+ if(!root.firstElementChild)root.innerHTML=frame(lang,escape(language.selectedOptions[0]?.textContent));
+ if(ko&&innerWidth<500)root.querySelector('input').placeholder='궁금한 앱을 물어보세요';
+ root.hidden=false;
+  if(!root.isConnected)el('#main').prepend(root);root.querySelector('.language').append(language);
  el('#ka .navmore').innerHTML=el('#ka .navlist').innerHTML+extra;
- document.body.classList.add('seasons');
+ document.body.classList.add('seasons');root.dataset.ready='true';
  let saved=new Set();
  try{saved=new Set(JSON.parse(localStorage.getItem('kenneth:saved')||'[]'))}catch{}
  const flag=kind=>`<span class="badge ${kind==='update'?'update':''}">${kind==='update'?t[2]:t[22]}</span>`;
@@ -85,17 +77,36 @@ export function start(){
  update();decorate();
  feed={schema:1,listings:apps.flatMap(a=>['play','ios'].filter(store=>a.updates?.some(e=>e.store===store)).map(store=>({slug:a.slug,name:a.name[lang],summary:a.desc[lang],store,url:store==='play'?a.playUrl:a.appStoreUrl,history:a.updates.filter(e=>e.store===store)})))};
  news();
+ window.kennethStores=data=>withStores(data,feed);
  window.kennethAnswer=(q,l,last)=>{
   const i=t.slice(8,11).indexOf(q);
-  if(i===0||/^(아침|점심|저녁|지금).*(추천|어울리)/.test(q)){
+  if(i===0||!/아이폰|안드로이드|애플|ios|iphone|android|앱스토어/i.test(q)&&/^(아침|점심|저녁|지금).*(추천|어울리)/.test(q)){
    const slot=slots.findIndex(n=>q.startsWith(n));
    const list=i===0?['boopiri','pocketdino','meowbini'].map(app):recs(slot>=0?slot:time);
    return {mode:'faq',category:'recommend',lang:l,message:i===0?t[8]:slots[slot>=0?slot:time]+' · '+t[18],cards:list.map(a=>({slug:a.slug,name:a.name[lang],description:a.desc[lang],links:[{url:'https://kennethapps.com'+(lang==='ko'?'/':'/'+lang+'/')+'apps/'+a.slug+'/',label:t[1]}]}))};
   }
   return storeAnswer(q,l,apps,feed,last,['','release','update'][i]||'');
  };
- import('/assets/kenneth-chat.mjs?v=24d');
+ import('/assets/kenneth-chat.mjs?v=24e').then(()=>{
+   const q=el('#ask-kenneth .hint');
+   if(document.activeElement===q)q.dispatchEvent(new Event('focus'));
+ });
  Promise.all([load('store-history').then(validate),load('store-media/'+lang).catch(()=>null),load('store-media/ios').catch(()=>null)]).then(([data,p,a])=>{
   feed=data;merge(apps,feed,lang,p,a);update();news();window.dispatchEvent(new Event('kenneth:data'));
  }).catch(()=>{});
+}
+
+export function frame(lang,languageName){
+ const ko=lang==='ko',t=(copy[lang]||copy.en).split('|'),theme=t.slice(14,18),slots=t.slice(11,14),clock=['dawn','sun','moon'];
+ return `<header><div class="shell nav"><a class="brand" href="#ka"><img alt="" src="/images/kenneth-logo.png">Kenneth App</a><nav class="navlist">
+ <a class="on" href="#ka">${t[0]}</a><a href="#apps">${t[1]}</a><a href="#news">${t[2]}<i></i></a><a href="/upcoming/?lang=${lang}">${t[3]}</a></nav>
+ <div class="toolbar"><label class="language">${ic('globe',19)}<span>${languageName}</span>${ic('down',14)}</label><span class="vr"></span><button id="saved" aria-expanded="false" aria-label="${t[4]}">${ic('book',20)}<span>${t[4]}</span></button><button id="menu" aria-label="Menu" aria-expanded="false">${ic('bars',23)}</button></div></div>
+ <nav class="shell navmore" hidden></nav><div class="shell" id="bookmarks" hidden></div></header>
+ <section class="scene"><img class="land" fetchpriority="high" alt=""><div class="hero-main"><button class="pill" aria-expanded="false"></button>
+ <div class="season-options" hidden>${theme.map((n,i)=>`<button data-season="${i}">${n}</button>`).join('')}<button data-season="auto">${ko?'자동':'Auto'}</button></div>
+ <h1>${ko?'오늘은 <em>어떤 앱</em>이 필요하세요?':t[5]}</h1><p class="sub">${t[6]}</p>
+ <form id="ask-kenneth" class="search">${ic('spark',27)}<input class="hint" autocomplete="off" maxlength="240" aria-label="${t[7]}" placeholder="${t[7]}"><button type="submit" class="send" aria-label="${ko?'질문 보내기':'Send'}">${ic('arrow',26)}</button></form>
+ <div class="tags">${['coffee','star','refresh'].map((k,i)=>`<button class="tag" data-q="${i}">${ic(k,16)}${t[i+8]}</button>`).join('')}</div></div></section>
+ <div id="chat-host"></div><section class="shell recommend"><div class="head"><h2></h2><div class="times">${slots.map((n,i)=>`<button class="time" data-slot="${i}">${ic(clock[i])}${n}</button>`).join('')}</div></div><div class="grid"></div></section>
+ <section class="shell feed" id="news"><div class="head"><h2>${t[19]}</h2><button id="all-news" class="more" aria-expanded="false">${t[20]} ${ic('right',16)}</button></div><div id="entries"></div></section>`;
 }

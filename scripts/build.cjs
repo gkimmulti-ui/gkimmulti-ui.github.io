@@ -196,7 +196,11 @@ function render(lang,app){
   html=html.replace(/href="#(apps|about|contact)"/g,`href="${homePath(lang)}#$1"`);
  }else{
   html=html.replace(/<a class="button-primary" href="mailto:[^"]+"><span data-i18n="contact.button">[^<]*<\/span>/,'<a class="button-primary" id="kenneth-idea-entry" href="#kenneth-chat" aria-controls="kenneth-chat"><span>'+escape(require('../data/idea-labels.json')[lang])+'</span>');
-  html=html.replace('</head>','  <link rel="stylesheet" href="/assets/seasonal.css?v=24d">\n</head>');
+  const {frame}=require('../assets/home-season.mjs');
+  const boot=fs.readFileSync(path.join(root,'assets/season-boot.js'),'utf8');
+  const preloads=['home-season.mjs?v=24e','season-copy.mjs','seasonal.mjs?v=24d','store-feed.mjs?v=24e','kenneth-chat.mjs?v=24e'].map(f=>'<link rel="modulepreload" href="/assets/'+f+'">').join('\n');
+  html=html.replace('</head>',preloads+'\n<link rel="stylesheet" href="/assets/seasonal.css?v=24e">\n</head>');
+  html=html.replace('<main id="main">',()=>'<main id="main"><div id="ka" hidden>'+frame(lang,escape(languageNames[lang]))+'</div><script>'+boot+'</script>');
   html=html.replace('assets/home.js?v=20261125-admin','assets/home.js?v='+crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/home.js'))).digest('hex').slice(0,16));
   html=html.replace('{{CARDS}}',apps.map(a=>card(a,lang)).join('\n')).replace('{{FILTERS}}',filters(lang));
   html=html.replace('{{NEW_RELEASE_ANNOUNCEMENT}}',releaseAnnouncement(lang));

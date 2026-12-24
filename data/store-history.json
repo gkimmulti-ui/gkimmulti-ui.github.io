@@ -180,6 +180,12 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-24",
+          "kind": "update",
+          "version": "1.0.16",
+          "notes": "고객센터, 이용약관 및 개인정보처리방침 링크를 최신화했습니다. 하단 배너 표시와 재시도 처리, 초기 실행 안정성을 개선했습니다."
+        },
+        {
           "date": "2026-12-21",
           "kind": "update",
           "version": "1.0.15",
@@ -259,6 +265,19 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-24",
+          "kind": "update",
+          "version": "1.1.6",
+          "notes": "캐릭터 디자인과 홈 화면 동행 조작을 새롭게 바꿨어요. 설정 항목 바로 아래에서 공지사항, 1:1 문의, 이용약관과 개인정보처리방침을 열 수 있어요. 선택형 앱 내 광고를 추가했어요.",
+          "translations": {
+            "en": "New character artwork and home screen companion controls. Open notices, support, terms and privacy right below each setting. Added optional in-app ads.",
+            "ja": "キャラクターのデザインとホーム画面での操作を一新。設定の各項目からお知らせ、お問い合わせ、利用規約、プライバシーポリシーを開けます。任意のアプリ内広告を追加しました。",
+            "zh": "更新角色设计和主屏幕陪伴操作。现在可以在设置项下方展开公告、一对一客服、服务条款和隐私政策。新增可选的应用内广告。",
+            "ru": "Обновили персонажей и управление спутником на главном экране. Новости, поддержка, условия и политика конфиденциальности теперь открываются прямо в настройках. Добавили необязательную рекламу в приложении.",
+            "fil": "Bagong disenyo ng mga karakter at kontrol sa home screen. Makikita na sa Mga Setting ang mga anunsyo, suporta, tuntunin at privacy. May opsyonal na mga ad sa app."
+          }
+        },
+        {
           "kind": "release",
           "date": "2026-12-04",
           "verified": true,
@@ -285,6 +304,19 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-24",
+          "kind": "update",
+          "version": "1.1.6",
+          "notes": "캐릭터 디자인과 홈 화면 동행 조작을 새롭게 바꿨어요. 설정 항목 바로 아래에서 공지사항, 1:1 문의, 이용약관과 개인정보처리방침을 열 수 있어요. 선택형 앱 내 광고를 추가했어요.",
+          "translations": {
+            "en": "New character artwork and home screen companion controls. Open notices, support, terms and privacy right below each setting. Added optional in-app ads.",
+            "ja": "キャラクターのデザインとホーム画面での操作を一新。設定の各項目からお知らせ、お問い合わせ、利用規約、プライバシーポリシーを開けます。任意のアプリ内広告を追加しました。",
+            "zh": "更新角色设计和主屏幕陪伴操作。现在可以在设置项下方展开公告、一对一客服、服务条款和隐私政策。新增可选的应用内广告。",
+            "ru": "Обновили персонажей и управление спутником на главном экране. Новости, поддержка, условия и политика конфиденциальности теперь открываются прямо в настройках. Добавили необязательную рекламу в приложении.",
+            "fil": "Bagong disenyo ng mga karakter at kontrol sa home screen. Makikita na sa Mga Setting ang mga anunsyo, suporta, tuntunin at privacy. May opsyonal na mga ad sa app."
+          }
+        },
+        {
           "kind": "release",
           "date": "2026-12-04",
           "verified": true,
@@ -310,6 +342,18 @@
       "slug": "holyground",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-24",
+          "kind": "update",
+          "version": "1.1.4",
+          "notes": "앱 내 고객센터·공지사항을 추가하고 개인정보처리방침 및 이용약관 링크를 최신화했습니다. 화면 표시와 이미지 메모리 사용을 개선했습니다.",
+          "translations": {
+            "en": "Added in-app customer support and notices; updated links to privacy policy and terms of service. Improved display compatibility and image memory use.",
+            "ja": "アプリ内のサポート・お知らせを追加し、プライバシーポリシーと利用規約へのリンクを更新しました。画面表示と画像のメモリ使用を改善しました。",
+            "zh": "新增应用内客服和公告，更新隐私政策及服务条款链接，改善屏幕显示和图片内存使用。",
+            "ru": "Добавлены поддержка и объявления в приложении, обновлены ссылки на политику конфиденциальности и условия использования. Улучшены отображение и использование памяти изображениями."
+          }
+        },
         {
           "date": "2026-12-21",
           "kind": "update",
@@ -462,6 +506,19 @@
       "slug": "lightled",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-24",
+          "kind": "update",
+          "version": "1.0.10",
+          "notes": "고객센터, 이용약관 및 개인정보처리방침 링크를 최신화하고 화면 레이아웃과 성능을 개선했습니다.",
+          "translations": {
+            "en": "Updated customer support, terms and privacy links, improved display layout and optimized performance.",
+            "ja": "サポート、利用規約、プライバシーポリシーのリンクを更新し、画面レイアウトとパフォーマンスを改善しました。",
+            "zh": "更新了客服、服务条款和隐私政策链接，改善了显示布局和性能。",
+            "ru": "Обновлены ссылки поддержки, условий использования и политики конфиденциальности. Улучшены компоновка экрана и производительность.",
+            "fil": "Na-update ang mga link sa suporta, mga tuntunin at patakaran sa privacy. Pinahusay ang layout at pagganap."
+          }
+        },
         {
           "date": "2026-12-03",
           "kind": "update",
@@ -773,6 +830,19 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-24",
+          "kind": "update",
+          "version": "1.1.6",
+          "notes": "캐릭터 디자인과 홈 화면 동행 조작을 새롭게 바꿨어요. 설정 항목 바로 아래에서 공지사항, 1:1 문의, 이용약관과 개인정보처리방침을 열 수 있어요. 선택형 앱 내 광고를 추가했어요.",
+          "translations": {
+            "en": "New character artwork and home screen companion controls. Open notices, support, terms and privacy right below each setting. Added optional in-app ads.",
+            "ja": "キャラクターのデザインとホーム画面での操作を一新。設定の各項目からお知らせ、お問い合わせ、利用規約、プライバシーポリシーを開けます。任意のアプリ内広告を追加しました。",
+            "zh": "更新角色设计和主屏幕陪伴操作。现在可以在设置项下方展开公告、一对一客服、服务条款和隐私政策。新增可选的应用内广告。",
+            "ru": "Обновили персонажей и управление спутником на главном экране. Новости, поддержка, условия и политика конфиденциальности теперь открываются прямо в настройках. Добавили необязательную рекламу в приложении.",
+            "fil": "Bagong disenyo ng mga karakter at kontrol sa home screen. Makikita na sa Mga Setting ang mga anunsyo, suporta, tuntunin at privacy. May opsyonal na mga ad sa app."
+          }
+        },
+        {
           "kind": "release",
           "date": "2026-12-04",
           "verified": true,
@@ -1014,6 +1084,19 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-24",
+          "kind": "update",
+          "version": "1.1.6",
+          "notes": "캐릭터 디자인과 홈 화면 동행 조작을 새롭게 바꿨어요. 설정 항목 바로 아래에서 공지사항, 1:1 문의, 이용약관과 개인정보처리방침을 열 수 있어요. 선택형 앱 내 광고를 추가했어요.",
+          "translations": {
+            "en": "New character artwork and home screen companion controls. Open notices, support, terms and privacy right below each setting. Added optional in-app ads.",
+            "ja": "キャラクターのデザインとホーム画面での操作を一新。設定の各項目からお知らせ、お問い合わせ、利用規約、プライバシーポリシーを開けます。任意のアプリ内広告を追加しました。",
+            "zh": "更新角色设计和主屏幕陪伴操作。现在可以在设置项下方展开公告、一对一客服、服务条款和隐私政策。新增可选的应用内广告。",
+            "ru": "Обновили персонажей и управление спутником на главном экране. Новости, поддержка, условия и политика конфиденциальности теперь открываются прямо в настройках. Добавили необязательную рекламу в приложении.",
+            "fil": "Bagong disenyo ng mga karakter at kontrol sa home screen. Makikita na sa Mga Setting ang mga anunsyo, suporta, tuntunin at privacy. May opsyonal na mga ad sa app."
+          }
+        },
+        {
           "kind": "release",
           "date": "2026-12-04",
           "verified": true,
@@ -1152,6 +1235,19 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-24",
+          "kind": "update",
+          "version": "1.0.13",
+          "notes": "앱 내 고객센터·공지사항을 추가하고 개인정보처리방침 및 이용약관 링크를 최신화했습니다. 최초 동의 후 진행되지 않던 문제를 수정하고 화면 표시를 개선했습니다.",
+          "translations": {
+            "en": "Added in-app customer support and notices, updated privacy policy and terms links, and fixed an issue with continuing after first-run consent. Improved display compatibility.",
+            "ja": "アプリ内サポートとお知らせを追加し、プライバシーポリシーと利用規約のリンクを更新しました。初回同意後に進めない問題を修正し、画面表示を改善しました。",
+            "zh": "新增应用内客服和公告，更新隐私政策及服务条款链接，修复首次同意后无法继续的问题，并改善屏幕显示。",
+            "ru": "Добавлены поддержка и объявления, обновлены ссылки на политику конфиденциальности и условия. Исправлен переход после первого согласия, улучшено отображение.",
+            "fil": "Idinagdag ang suporta at mga anunsyo sa app, in-update ang mga link ng patakaran sa privacy at mga tuntunin, at inayos ang problema sa unang pahintulot. Pinahusay ang display."
+          }
+        },
+        {
           "date": "2026-12-21",
           "kind": "update",
           "version": "1.0.12",
@@ -1176,6 +1272,17 @@
       "slug": "snaplog",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-24",
+          "kind": "update",
+          "version": "1.6.13",
+          "notes": "갤러리 썸네일 메모리 관리 및 슬라이드쇼 안정성을 개선했습니다. 고객센터, 서비스 이용약관 및 개인정보처리방침 링크를 최신화했습니다.",
+          "translations": {
+            "en": "Improved gallery thumbnail memory handling and slideshow stability. Updated customer support, Terms of Service and Privacy Policy links.",
+            "ja": "ギャラリーのサムネイルのメモリ管理とスライドショーの安定性を改善しました。サポート、利用規約、プライバシーポリシーのリンクを更新しました。",
+            "zh": "优化了图库缩略图内存管理和幻灯片播放的稳定性。更新了客户支持、服务条款和隐私政策链接。"
+          }
+        },
         {
           "date": "2026-12-20",
           "kind": "update",
@@ -1224,6 +1331,19 @@
       "slug": "sylvomi",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-24",
+          "kind": "update",
+          "version": "1.1.6",
+          "notes": "캐릭터 디자인과 홈 화면 동행 조작을 새롭게 바꿨어요. 설정 항목 바로 아래에서 공지사항, 1:1 문의, 이용약관과 개인정보처리방침을 열 수 있어요. 선택형 앱 내 광고를 추가했어요.",
+          "translations": {
+            "en": "New character artwork and home screen companion controls. Open notices, support, terms and privacy right below each setting. Added optional in-app ads.",
+            "ja": "キャラクターのデザインとホーム画面での操作を一新。設定の各項目からお知らせ、お問い合わせ、利用規約、プライバシーポリシーを開けます。任意のアプリ内広告を追加しました。",
+            "zh": "更新角色设计和主屏幕陪伴操作。现在可以在设置项下方展开公告、一对一客服、服务条款和隐私政策。新增可选的应用内广告。",
+            "ru": "Обновили персонажей и управление спутником на главном экране. Новости, поддержка, условия и политика конфиденциальности теперь открываются прямо в настройках. Добавили необязательную рекламу в приложении.",
+            "fil": "Bagong disenyo ng mga karakter at kontrol sa home screen. Makikita na sa Mga Setting ang mga anunsyo, suporta, tuntunin at privacy. May opsyonal na mga ad sa app."
+          }
+        },
         {
           "kind": "release",
           "date": "2026-12-04",
@@ -1304,6 +1424,19 @@
       "slug": "zodimi",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-24",
+          "kind": "update",
+          "version": "1.1.6",
+          "notes": "캐릭터 디자인과 홈 화면 동행 조작을 새롭게 바꿨어요. 설정 항목 바로 아래에서 공지사항, 1:1 문의, 이용약관과 개인정보처리방침을 열 수 있어요. 선택형 앱 내 광고를 추가했어요.",
+          "translations": {
+            "en": "New character artwork and home screen companion controls. Open notices, support, terms and privacy right below each setting. Added optional in-app ads.",
+            "ja": "キャラクターのデザインとホーム画面での操作を一新。設定の各項目からお知らせ、お問い合わせ、利用規約、プライバシーポリシーを開けます。任意のアプリ内広告を追加しました。",
+            "zh": "更新角色设计和主屏幕陪伴操作。现在可以在设置项下方展开公告、一对一客服、服务条款和隐私政策。新增可选的应用内广告。",
+            "ru": "Обновили персонажей и управление спутником на главном экране. Новости, поддержка, условия и политика конфиденциальности теперь открываются прямо в настройках. Добавили необязательную рекламу в приложении.",
+            "fil": "Bagong disenyo ng mga karakter at kontrol sa home screen. Makikita na sa Mga Setting ang mga anunsyo, suporta, tuntunin at privacy. May opsyonal na mga ad sa app."
+          }
+        },
         {
           "kind": "release",
           "date": "2026-12-04",

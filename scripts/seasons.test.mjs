@@ -138,7 +138,10 @@ test('three-hour season rotation covers all three styles and never repeats acros
     order.push(last);
     assert.equal(root.image.src,'/images/'+['season','mini','night'][+last-1]+'-'+name+'.webp');
     const copy=hero();delete copy.dataset.rotation;
-    renderLandscape(copy,new Date(2028,s*3,day,h+2,59,59),s,true,'en');
+    // The local 02:59 may not exist on a spring-forward day.
+    const end=new Date(new Date(2028,s*3,day,h+3).getTime()-1);
+    assert.equal(Math.floor(end.getHours()/3),Math.floor(first.getHours()/3));
+    renderLandscape(copy,end,s,true,'en');
     assert.equal(copy.image.src,root.image.src);
    }
    assert.deepEqual(['1','2','3'].map(t=>order.filter(v=>v===t).length).sort(),[2,3,3]);

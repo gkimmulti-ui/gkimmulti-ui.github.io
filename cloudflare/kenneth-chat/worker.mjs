@@ -93,6 +93,7 @@ export default {async fetch(req,env,ctx){
  }
  if(!jsonReq(req))return reply({error:'invalid'},400,origin);
  let body;try{body=await readBody(req)}catch{return reply({error:'invalid'},400,origin);}
+ const countUsage=body?.metrics!==false&&req.headers.get('DNT')!=='1'&&req.headers.get('Sec-GPC')!=='1';
  const key=req.headers.get('CF-Connecting-IP')||'';
  const blocked=async(reason,status=400)=>{
   const source={'/idea':'idea','/ask':'question','/event':'event'}[u.pathname];
@@ -111,7 +112,7 @@ export default {async fetch(req,env,ctx){
   try{
    const signature=await claimIdea(env.BUDGET,clean);
    if(!signature)return blocked('duplicate',409);
-   const id=await saveIdea(env.BUDGET,clean);
+   const id=await saveIdea(env.BUDGET,clean,undefined,countUsage);
    if(id)return reply({ok:true},201,origin);
    await env.BUDGET.prepare('DELETE FROM idea_guard WHERE signature=?').bind(signature).run();
   }catch{}
@@ -119,6 +120,7 @@ export default {async fetch(req,env,ctx){
  }
  if(u.pathname==='/event'){
   if(!await rate(env.EVENT_RATE,key))return blocked('rate',429);
+  if(!countUsage)return reply({ok:true},200,origin);
   if(typeof body?.kind==='string'&&body.kind.startsWith('answer_')){
    const event=feedbackEvent(body);
    if(!event)return reply({error:'invalid'},400,origin);
@@ -135,7 +137,9 @@ export default {async fetch(req,env,ctx){
  if(!await rate(env.QUESTION_RATE,key))return blocked('rate',429);
  const [source,latest]=await Promise.all([catalog(),latestStores()]);
  const data=withStores(source,latest),kind=classify(q),guideData=['guide','troubleshoot','releases'].includes(kind)?await guides():guideSnapshot;
- const r=storeAnswer(q,l,data.apps,latest)||await answer(q,l,data,env,key,guideData),work=record(env.BUDGET,questionEvents(r));
+ const r=storeAnswer(q,l,data.apps,latest)||await answer(q,l,data,env,key,guideData);
+ if(!countUsage)return reply(r,200,origin);
+ const work=record(env.BUDGET,questionEvents(r));
  if(ctx?.waitUntil)ctx.waitUntil(work);else await work;
  return reply(r,200,origin);
 }};

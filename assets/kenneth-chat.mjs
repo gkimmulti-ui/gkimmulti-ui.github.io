@@ -3,7 +3,12 @@ import {BASE,language,privateText,safeCatalog,words} from './kenneth-chat-core.m
 import {classify,enriched,cleanIdea,extra} from './kenneth-chat-plus.mjs';
 import {socialReply,welcomeCopy} from './kenneth-chat-greeting.mjs';
 import {chatLabels,routeQuestion,contextualAnswer} from './kenneth-chat-navigation.mjs';
-const usage=import('./site-use.mjs?v=1').catch(()=>null);
+// This preference never grants access and no site cookie goes to the chatbot.
+function noMetrics(){
+ try{return navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true||window.doNotTrack==='1'||/(?:^|;\s*)__Host-KennethNoStats=1(?:;|$)/.test(document.cookie)}
+ catch{return true}
+}
+const usage=noMetrics()?Promise.resolve(null):import('./site-use.mjs?v=2').catch(()=>null);
 const measure=fn=>{void usage.then(m=>m&&fn(m)).catch(()=>{})};
 const API='https://kenneth-app-chat.kenneth-app-omk.workers.dev';
 const $=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
@@ -27,7 +32,7 @@ function mount(){
  panel.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false)});
   function scroll(){log.scrollTop=log.scrollHeight;}
  function bubble(text,isUser=false){const n=$('div','kc-msg'+(isUser?' kc-user':''));n.textContent=text;log.append(n);scroll();return n;}
- function eventClick(slug,kind){fetch(API+'/event',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,body:JSON.stringify({slug,kind})}).catch(()=>{});}
+ function eventClick(slug,kind){if(noMetrics())return;fetch(API+'/event',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,body:JSON.stringify({slug,kind})}).catch(()=>{});}
  function link(parent,item,slug='site',category=''){
   try{const u=new URL(item.url);if(u.protocol!=='https:'||!['gkimmulti-ui.github.io','kennethapps.com','play.google.com','apps.apple.com'].includes(u.hostname)||u.username||u.password)return;
    const a=$('a','',String(item.label||u.hostname));a.href=u.hostname==='gkimmulti-ui.github.io'||u.hostname==='kennethapps.com'?u.pathname+u.search+u.hash:u.href;a.rel='noopener noreferrer';
@@ -37,7 +42,7 @@ function mount(){
  let feedbackCapability;
  function canRate(){return feedbackCapability??=fetch(API+'/health',{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(4000)}).then(async response=>response.ok&&(await response.json()).answerFeedback===true).catch(()=>false);}
  async function answerFeedback(parent,r){
-  if(!await canRate()||!parent.isConnected)return;
+  if(noMetrics()||!await canRate()||!parent.isConnected)return;
   const labels=chatLabels(r.lang),group=$('div','kc-chips kc-feedback');
   const status=$('span','kc-feedback-status');status.setAttribute('role','status');
   const allowed=['recommend','compare','guide','troubleshoot','releases','alerts','unknown','availability'];
@@ -45,6 +50,7 @@ function mount(){
   const buttons=[['answer_helpful',labels[5]],['answer_unhelpful',labels[6]]].map(([kind,label])=>{
    const b=$('button','kc-chip',label);b.type='button';
    b.addEventListener('click',async()=>{
+    if(noMetrics()){group.remove();return}
     for(const option of buttons)option.disabled=true;status.textContent='';
     try{
      const res=await fetch(API+'/event',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,body:JSON.stringify({kind,category})});
@@ -111,7 +117,7 @@ function mount(){
     const guides=route.availability||route.exact?{}:await getGuides().catch(()=>({}));
     show(contextualAnswer(route,catalog,guides,l),route);return;
    }
-   const r=await fetch(API+'/ask',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',body:JSON.stringify({question:q,lang:l}),signal:controller.signal});
+   const r=await fetch(API+'/ask',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',body:JSON.stringify({question:q,lang:l,...(noMetrics()?{metrics:false}:{})}),signal:controller.signal});
    if(!r.ok)throw Error('unavailable');const data=await r.json();if(!['ai','faq'].includes(data.mode)||typeof data.message!=='string')throw Error('invalid response');show(data);
   }catch{show(await fallback(q,l));}
   finally{clearTimeout(timeout);busy=false;send.disabled=false;clear.disabled=ideaSending;}
@@ -155,7 +161,7 @@ function mount(){
    validate();status.textContent=tr.thinking;
    const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),12000);
    try{
-    const response=await fetch(API+'/idea',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',body:JSON.stringify({...proposal,consent:true,website:website.value}),signal:controller.signal});
+    const response=await fetch(API+'/idea',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',body:JSON.stringify({...proposal,consent:true,website:website.value,...(noMetrics()?{metrics:false}:{})}),signal:controller.signal});
     if(response.status===409){status.textContent=hint==='ko'?'24시간 이내에 같은 제안이 접수됐습니다. 추가 의견이 있다면 내용을 수정해 주세요.':'This suggestion was already received in the last 24 hours.';return;}
     if(response.status===429){status.textContent=detail?.[2]||T.ideaUnavailable;return;}
     if(response.status===400){status.textContent=T.ideaBad;return;}

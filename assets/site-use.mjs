@@ -1,6 +1,10 @@
 // Only fixed actions, public catalog keys and topics leave the browser automatically.
+function optedOut(){
+ try{return /(?:^|;\s*)__Host-KennethNoStats=1(?:;|$)/.test(document.cookie)}
+ catch{return true}
+}
 function enabled(){
- return typeof window!=='undefined'&&location.origin==='https://kennethapps.com'&&navigator.doNotTrack!=='1'&&!navigator.globalPrivacyControl&&window.doNotTrack!=='1';
+ return typeof window!=='undefined'&&location.origin==='https://kennethapps.com'&&navigator.doNotTrack!=='1'&&!navigator.globalPrivacyControl&&window.doNotTrack!=='1'&&!optedOut();
 }
 async function send(kind,code,app='',shared){
  if(!enabled())return false;

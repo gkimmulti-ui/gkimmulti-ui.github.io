@@ -38,10 +38,10 @@ export function feedbackEvent(input){
  if(!input||typeof input!=='object'||Array.isArray(input)||Object.keys(input).length!==2||!Object.hasOwn(input,'category')||!Object.hasOwn(OUTCOMES,input.kind)||!CATEGORIES.includes(input.category))return null;
  return {metric:'click',key:'answer-'+OUTCOMES[input.kind]+':'+input.category};
 }
-export async function saveIdea(db,data,day=utcDay()){
+export async function saveIdea(db,data,day=utcDay(),countUsage=true){
  if(!await reserve(db,'idea_budget',IDEA_CAP,1,day))return null;
  const id=crypto.randomUUID();
- try{await db.prepare('INSERT INTO ideas(id,day,kind,app_slug,text,status) VALUES (?,?,?,?,?,\'pending\')').bind(id,day,data.kind,data.appSlug,data.text).run();await record(db,[{metric:'idea',key:data.kind}],day);return id;}catch{return null;}
+ try{await db.prepare('INSERT INTO ideas(id,day,kind,app_slug,text,status) VALUES (?,?,?,?,?,\'pending\')').bind(id,day,data.kind,data.appSlug,data.text).run();if(countUsage)await record(db,[{metric:'idea',key:data.kind}],day);return id;}catch{return null;}
 }
 const resultRows=o=>Array.isArray(o?.results)?o.results:[];
 const emptyDay=day=>({day,questions:0,unresolved:0,ideas:0,clicks:0});

@@ -21,7 +21,7 @@ test('visitor midnight refreshes once across tabs resuming and a quarter boundar
 test('first paint follows local quarters for all twelve choices',()=>{
  for(let m=0;m<12;m++)for(const template of [1,2,3]){
   const ctrl={classList:{add(){}},addEventListener(){},getAttribute(){return null}};
-  const root={dataset:{themes:String(template).repeat(4)},querySelector:()=>ctrl,querySelectorAll:()=>Array(4).fill(ctrl)};
+  const root={dataset:{themes:String(template).repeat(4),rotation:'0000'},querySelector:()=>ctrl,querySelectorAll:()=>Array(4).fill(ctrl)};
   class Clock extends Date{constructor(){super(2027,m,2,0,0)}}
   vm.runInNewContext(read('assets/season-boot.js').replace('/* renderLandscape */','renderLandscape'),{renderLandscape,Date:Clock,innerWidth:1280,document:{documentElement:{dataset:{locale:'ko'}},getElementById:()=>root,body:ctrl},setTimeout(){}});
   const s=['spring','summer','autumn','winter'][Math.floor(m/3)];
@@ -50,7 +50,7 @@ test('replacing screenshots without a release still refreshes the gallery',()=>{
 const occasions=[[1,1,'newyear','새해'],[2,14,'valentine','발렌타인데이'],[10,31,'halloween','할로윈'],[12,25,'christmas','크리스마스']];
 function hero(){
  const image={getAttribute(){return this.src}};
- return {dataset:{themes:'2323'},querySelector:()=>image,image};
+ return {dataset:{themes:'2323',rotation:'0000'},querySelector:()=>image,image};
 }
 test('each holiday follows the local clock, with four views twice per day, stable on reload, reverting to configured quarters',()=>{
  for(const [month,day,key,label] of occasions){
@@ -120,4 +120,68 @@ test('an open tab updates on a three-hour boundary, resume and local midnight',(
  assert.notEqual(root.dataset.art,first);
  now=new Date(2026,11,26,0,0).getTime();handlers.pageshow();
  assert.equal(root.image.src,'/images/night-winter.webp');
+});
+
+test('three-hour season rotation covers all three styles and never repeats across midnight or locale reloads',()=>{
+ const root=hero();
+ root.dataset.rotation='1111';
+ for(let s=0;s<4;s++){
+  const patterns=new Set(),name=['spring','summer','autumn','winter'][s];
+  let last='';
+  for(let day=1;day<=92;day++){
+   const order=[];
+   for(let h=0;h<24;h+=3){
+    const first=new Date(2028,s*3,day,h,0);
+    renderLandscape(root,first,s,true,'ko');
+    assert.notEqual(root.dataset.template,last);
+    last=root.dataset.template;
+    order.push(last);
+    assert.equal(root.image.src,'/images/'+['season','mini','night'][+last-1]+'-'+name+'.webp');
+    const copy=hero();delete copy.dataset.rotation;
+    renderLandscape(copy,new Date(2028,s*3,day,h+2,59,59),s,true,'en');
+    assert.equal(copy.image.src,root.image.src);
+   }
+   assert.deepEqual(['1','2','3'].map(t=>order.filter(v=>v===t).length).sort(),[2,3,3]);
+   patterns.add(order.join(''));
+  }
+  assert.ok(patterns.size>10);
+ }
+});
+test('local midnight, quarter boundaries, holiday overrides, and fixed choices remain independent',()=>{
+ const root=hero();root.dataset.rotation='1010';
+ for(let h=0;h<24;h+=3){
+  const before=new Date(2027,2,31,h);
+  renderLandscape(root,before,0,false,'ko');
+  assert.match(root.image.src,/-spring\.webp$/);
+  renderLandscape(root,new Date(2027,3,1,h),1,false,'ko');
+  assert.equal(root.image.src,'/images/night-summer.webp');
+  for(const [m,d,k] of occasions){
+   const s=Math.floor((m-1)/3);
+   renderLandscape(root,new Date(2027,m-1,d,h),s,false,'en');
+   assert.equal(root.image.src,'/images/holiday-'+k+'.webp');
+   renderLandscape(root,new Date(2027,m-1,d+1,h),s,false,'en');
+   assert.equal(root.dataset.holiday,undefined);
+   assert.equal(root.dataset.art,undefined);
+   if(s===3)assert.equal(root.image.src,'/images/night-winter.webp');
+  }
+ }
+});
+test('all twelve homepages use the rotating template on first paint and agree with automatic updates',()=>{
+ for(const lang of ['ko','en','ja','zh','es','fr','de','pt','ru','id','fil','hi']){
+  const html=read((lang==='ko'?'':lang+'/')+'index.html');
+  assert.match(html,/data-themes="1111" data-rotation="1111"/);
+  const script=html.match(/<script>(\(function\(renderLandscape\)[\s\S]*?)<\/script>/)[1];
+  for(let s=0;s<4;s++)for(let h=0;h<24;h+=3){
+   const root=hero(),ctrl={classList:{add(){}},addEventListener(){}};
+   root.dataset.rotation='1111';
+   root.querySelector=s=>s==='.land'?root.image:ctrl;
+   root.querySelectorAll=()=>[ctrl,ctrl,ctrl,ctrl];
+   class Clock extends Date{constructor(){super(2027,s*3,3,h,0)}}
+   vm.runInNewContext(script,{Date:Clock,innerWidth:370,document:{documentElement:{dataset:{locale:lang}},getElementById:()=>root,body:ctrl},setTimeout(){}});
+   const live=hero();live.dataset.rotation='1111';
+   renderLandscape(live,new Clock(),s,false,lang);
+   assert.equal(live.image.src,root.image.src);
+   assert.equal(live.dataset.template,root.dataset.template);
+  }
+ }
 });

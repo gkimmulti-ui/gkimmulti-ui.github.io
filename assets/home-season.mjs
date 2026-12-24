@@ -1,4 +1,4 @@
-import {renderLandscape,watchClock} from './hero-calendar.mjs?v=holiday1';
+import {renderLandscape,watchClock} from './hero-calendar.mjs?v=rotate1';
 import {ic} from './seasonal.mjs?v=24d';
 import {copy} from './season-copy.mjs';
 import {storeName,events,merge,load,validate,storeAnswer,recent,withStores,releaseNote,localMidnight} from './store-feed.mjs?v=quarter1';
@@ -104,7 +104,16 @@ export function start(){
   feed=data;merge(apps,feed,lang,p,a);update();news();window.dispatchEvent(new Event('kenneth:data'));
  }).catch(()=>{});
  refreshStores();
- localMidnight(()=>{manualSeason=false;pinned=false;lastArt=null;checkTime();refreshStores();if(location.hostname==='kennethapps.com')fetch('/assets/season-config.json',{cache:'no-store',credentials:'omit'}).then(r=>r.json()).then(c=>{if(/^[123]{4}$/.test(c.choices)){root.dataset.themes=c.choices;update()}}).catch(()=>{});});
+ localMidnight(()=>{
+  manualSeason=false;pinned=false;lastArt=null;checkTime();refreshStores();
+  if(location.hostname==='kennethapps.com'){
+   fetch('/assets/season-config.json',{cache:'no-store',credentials:'omit'}).then(r=>r.json()).then(c=>{
+    if(/^[123]{4}$/.test(c.choices)&&/^[01]{4}$/.test(c.rotation)){
+     root.dataset.themes=c.choices;root.dataset.rotation=c.rotation;update();
+    }
+   }).catch(()=>{});
+  }
+ });
 }
 
 export function frame(lang,languageName){

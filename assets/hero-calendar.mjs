@@ -4,12 +4,36 @@ function renderLandscape(root,now,season,manual,lang){
  root.className=name;
  const date=(now.getMonth()+1)*100+now.getDate();
  const event=manual?-1:[101,214,1031,1225].indexOf(date);
+ const slot=Math.floor(now.getHours()/3);
+ // Seeded shuffles keep all tabs and translations in the same local time slot.
+ function schedule(seed,count){
+  const result=[];
+  while(result.length<8){
+   const pool=Array.from({length:count},(_,i)=>i),order=[];
+   while(pool.length){
+    seed=(Math.imul(seed,1664525)+1013904223)>>>0;
+    order.push(pool.splice(Math.floor(seed/4294967296*pool.length),1)[0]);
+   }
+   if(result[result.length-1]===order[0])[order[0],order[1]]=[order[1],order[0]];
+   result.push(...order);
+  }
+  return result;
+ }
  const image=root.querySelector('.land');
  const setImage=path=>{if(image.getAttribute('src')!==path)image.src=path};
  if(event<0){
   delete root.dataset.holiday;
   delete root.dataset.art;
-  const template=root.dataset.themes?.[season]||'1';
+  let template=root.dataset.themes?.[season]||'1';
+  if(root.dataset.rotation?.[season]!=='0'){
+   // Use the civil date as an ordinal. A DST change must not shift the next slot.
+   const day=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())/86400000;
+   const order=d=>schedule(Math.imul(d,0x9e3779b1)+Math.imul(season,0x85ebca6b),3);
+   const today=order(day);
+   // The last slot never depends on this swap, so no stored state is needed.
+   if(today[0]===order(day-1)[7])[today[0],today[1]]=[today[1],today[0]];
+   template=String(today[slot]+1);
+  }
   root.dataset.template=template;
   setImage('/images/'+['season','mini','night'][Number(template)-1]+'-'+name+'.webp');
   return '';
@@ -28,23 +52,10 @@ function renderLandscape(root,now,season,manual,lang){
   fil:['Bagong Taon','Araw ng mga Puso','Halloween','Pasko'],
   hi:['नव वर्ष','वैलेंटाइन डे','हैलोवीन','क्रिसमस']
  };
- // The local date seeds two shuffles, stable across refreshes, languages and tabs.
- let seed=now.getFullYear()*10000+date;
- const draw=n=>{
-  seed=(Math.imul(seed,1664525)+1013904223)>>>0;
-  return Math.floor(seed/4294967296*n);
- };
- const shuffle=()=>{
-  const pool=[0,1,2,3],order=[];
-  while(pool.length)order.push(pool.splice(draw(pool.length),1)[0]);
-  return order;
- };
- const am=shuffle(),pm=shuffle();
- if(am[3]===pm[0])[pm[0],pm[1]]=[pm[1],pm[0]];
  const key=['newyear','valentine','halloween','christmas'][event];
  root.dataset.template='1';
  root.dataset.holiday=key;
- root.dataset.art=String([...am,...pm][Math.floor(now.getHours()/3)]);
+ root.dataset.art=String(schedule(now.getFullYear()*10000+date,4)[slot]);
  setImage('/images/holiday-'+key+'.webp');
  return (labels[lang]||labels.en)[event];
 }

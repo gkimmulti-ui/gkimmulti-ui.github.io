@@ -41,3 +41,52 @@
  #ka[data-template="3"] .scene:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#06093150,#14163844 76%,transparent);z-index:-1}
  #ka[data-template="3"] .scene{min-height:355px}
 }
+
+/* Only the current holiday's four-scene sheet loads. Each strip leaves a few pixels for the seam. */
+#ka .land-frame{display:contents}
+#ka[data-holiday] .land-frame{display:block;position:absolute;inset:0;overflow:hidden;z-index:-1;pointer-events:none}
+#ka[data-holiday] .land{inset:auto 0 auto;top:calc(-100% * var(--start) / var(--strip));height:calc(140200% / var(--strip));width:100%;max-height:none;mask-image:none;object-fit:fill}
+#ka[data-holiday] .scene{--strip:342;--ink:var(--theme);--line:color-mix(in srgb,var(--theme) 22%,white);background:var(--wash)}
+#ka[data-art="0"] .scene{--start:4}
+#ka[data-art="1"] .scene{--start:355}
+#ka[data-art="2"] .scene{--start:705}
+#ka[data-art="3"] .scene{--start:1056}
+#ka[data-holiday="newyear"] .scene{--strip:365;--theme:#007da9;--wash:#f6eee9}
+#ka[data-holiday="newyear"][data-art="1"] .scene{--start:379;--strip:355;--theme:#ce381f;--wash:#fdf2e9}
+#ka[data-holiday="newyear"][data-art="2"] .scene{--start:744;--strip:319;--theme:#1b55c9;--wash:#dbeaff}
+#ka[data-holiday="newyear"][data-art="3"] .scene{--start:1074;--strip:324;--theme:#00797b;--wash:#fff1e6}
+#ka[data-holiday="valentine"] .scene{--theme:#cd184b;--wash:#fff0f3}
+#ka[data-holiday="valentine"][data-art="1"] .scene{--theme:#ad143a}
+#ka[data-holiday="valentine"][data-art="2"] .scene{--theme:#8f216a}
+#ka[data-holiday="valentine"][data-art="3"] .scene{--theme:#ca322d;--wash:#fff3e7}
+#ka[data-holiday="halloween"] .scene{--theme:#7826bc;--wash:#f5e7ff}
+#ka[data-holiday="halloween"][data-art="1"] .scene{--theme:#b54a00;--wash:#ffede0}
+#ka[data-holiday="halloween"][data-art="2"] .scene{--theme:#006f78;--wash:#dcfbf2}
+#ka[data-holiday="halloween"][data-art="3"] .scene{--theme:#872583;--wash:#fff0dc}
+#ka[data-holiday="christmas"] .scene{--theme:#007349;--wash:#edf5ff}
+#ka[data-holiday="christmas"][data-art="1"] .scene{--theme:#b31838}
+#ka[data-holiday="christmas"][data-art="2"] .scene{--theme:#bb1820;--wash:#fff4e8}
+#ka[data-holiday="christmas"][data-art="3"] .scene{--theme:#005749;--wash:#e5f8fa}
+#ka[data-holiday] .hero-main{text-shadow:0 1px 6px #ffffffbd}
+#ka[data-holiday] .tag,#ka[data-holiday] .pill{background:#fffffff0}
+#ka[data-holiday] .sub{color:#32435b}
+@media(min-width:761px){
+ #ka[data-holiday] .scene{height:clamp(382px,31.25vw,550px)}
+ #ka[data-holiday] .scene h1{font-size:clamp(30px,3.62vw,54px);text-wrap:balance}
+ #ka[data-holiday] .land-frame:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 35% 55% at center,#fff4,transparent)}
+}
+@media(min-width:761px) and (max-width:1150px){
+ #ka[data-holiday] .search{max-width:min(68%,700px)}
+ #ka[data-holiday] .hero-main{background:radial-gradient(ellipse 43% 74% at center,#fffc 0%,#ffffff85 54%,transparent 100%)}
+}
+@media(max-width:760px){
+ #ka[data-holiday] .scene{padding-bottom:clamp(92px,23vw,143px);background:linear-gradient(160deg,var(--wash),white)}
+ #ka[data-holiday] .land-frame{inset:auto 0 0;height:clamp(124px,32vw,202px);mask-image:linear-gradient(transparent,#000 32%)}
+ #ka[data-holiday] .pill{max-width:95%}
+ #ka[data-holiday] .tags{margin-bottom:0}
+}
+
+/* The secondary fallback hero appears only when the interactive homepage is unavailable. */
+.hero #hero-title{font-size:clamp(37px,4vw,59px);letter-spacing:-.05em;line-height:1.28;font-weight:750;margin:22px 0;word-break:keep-all}
+.hero #hero-title .accent{color:var(--orange)}
+html[lang=hi] .hero #hero-title{letter-spacing:0;line-height:1.55}

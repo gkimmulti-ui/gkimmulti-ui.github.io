@@ -1,3 +1,4 @@
+import {renderLandscape,watchClock} from './hero-calendar.mjs?v=holiday1';
 import {ic} from './seasonal.mjs?v=24d';
 import {copy} from './season-copy.mjs';
 import {storeName,events,merge,load,validate,storeAnswer,recent,withStores,releaseNote,localMidnight} from './store-feed.mjs?v=quarter1';
@@ -43,12 +44,14 @@ export function start(){
   const ids=[['levelday','chaengkim','lumiday'],['boopiri','snapclean',['meowbini','pocketdino','lumascape','pocketsanta'][season]],['snaplog','lightwall','hushmio']];
   return ids[slot].map(app).filter(Boolean)
  }
+ const artSlot=now=>[now.getFullYear(),now.getMonth(),now.getDate(),Math.floor(now.getHours()/3)].join('-');
+ let lastArt;
  function update(){
-  root.className=seasons[season];
-  root.dataset.template=root.dataset.themes?.[season]||'1';
-  el('#ka .land').src='/images/'+['season','mini','night'][Number(root.dataset.template)-1]+'-'+seasons[season]+'.webp';
+  const now=new Date();
+  lastArt=artSlot(now);
+  const holiday=renderLandscape(root,now,season,manualSeason,lang);
   root.querySelectorAll('[data-season]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.season===(manualSeason?String(season):'auto'))));
-  el('#ka .pill').innerHTML=ic(symbols[season],16)+theme[season]+' <span>·</span> '+slots[time]+ic('down',14);
+  el('#ka .pill').innerHTML=ic(holiday?'star':symbols[season],16)+(holiday||theme[season])+' <span>·</span> '+slots[time]+ic('down',14);
   el('#ka .head h2').innerHTML=ic(clock[time],30,['#e68e29','#f29a17','#6366bb'][time])+(ko?['아침을 시작하는 앱','점심시간에 어울리는 앱','하루를 마무리하는 앱'][time]:slots[time]+' · '+t[18]);
   root.querySelectorAll('[data-slot]').forEach((b,i)=>{b.classList.toggle('sel',i===time);b.setAttribute('aria-pressed',i===time)});
   const blurbs={boopiri:'유령 친구들과 가볍게 숨바꼭질',snapclean:'비슷한 사진을 한눈에 비교하고 정리',pocketsanta:'산타와 루돌프가 내 화면 위를 산책해요'};
@@ -76,10 +79,11 @@ export function start(){
   if(b.dataset.slot){time=Number(b.dataset.slot);pinned=true;update()}
   if(b.id==='all-news'){expanded=!expanded;news()}
  });
- const checkTime=()=>{const s=manualSeason?season:seasonNow(),h=pinned?time:activeTime();if(s!==season||h!==time){time=h;season=s;update()}};
- setInterval(checkTime,60000);
- document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkTime()});
- update();decorate();
+ const checkTime=(now=new Date())=>{
+  const s=manualSeason?season:seasonNow(),h=pinned?time:activeTime();
+  if(s!==season||h!==time||artSlot(now)!==lastArt){time=h;season=s;update()}
+ };
+ watchClock(checkTime);decorate();
  feed={schema:1,listings:apps.flatMap(a=>['play','ios'].filter(store=>a.updates?.some(e=>e.store===store)).map(store=>({slug:a.slug,name:a.name[lang],summary:a.desc[lang],store,url:store==='play'?a.playUrl:a.appStoreUrl,history:a.updates.filter(e=>e.store===store)})))};
  news();
  window.kennethStores=data=>withStores(data,feed);
@@ -100,7 +104,7 @@ export function start(){
   feed=data;merge(apps,feed,lang,p,a);update();news();window.dispatchEvent(new Event('kenneth:data'));
  }).catch(()=>{});
  refreshStores();
- localMidnight(()=>{manualSeason=false;pinned=false;checkTime();refreshStores();if(location.hostname==='kennethapps.com')fetch('/assets/season-config.json',{cache:'no-store',credentials:'omit'}).then(r=>r.json()).then(c=>{if(/^[123]{4}$/.test(c.choices)){root.dataset.themes=c.choices;update()}}).catch(()=>{});});
+ localMidnight(()=>{manualSeason=false;pinned=false;lastArt=null;checkTime();refreshStores();if(location.hostname==='kennethapps.com')fetch('/assets/season-config.json',{cache:'no-store',credentials:'omit'}).then(r=>r.json()).then(c=>{if(/^[123]{4}$/.test(c.choices)){root.dataset.themes=c.choices;update()}}).catch(()=>{});});
 }
 
 export function frame(lang,languageName){
@@ -109,7 +113,7 @@ export function frame(lang,languageName){
  <a class="on" href="#ka">${t[0]}</a><a href="#apps">${t[1]}</a><a href="#news">${t[2]}<i></i></a><a href="/upcoming/?lang=${lang}">${t[3]}</a></nav>
  <div class="toolbar"><label class="language">${ic('globe',19)}<span>${languageName}</span>${ic('down',14)}</label><span class="vr"></span><button id="saved" aria-expanded="false" aria-label="${t[4]}">${ic('book',20)}<span>${t[4]}</span></button><button id="menu" aria-label="Menu" aria-expanded="false">${ic('bars',23)}</button></div></div>
  <nav class="shell navmore" hidden></nav><div class="shell" id="bookmarks" hidden></div></header>
- <section class="scene"><img class="land" fetchpriority="high" alt=""><div class="hero-main"><button class="pill" aria-expanded="false"></button>
+ <section class="scene"><div class="land-frame"><img class="land" fetchpriority="high" alt=""></div><div class="hero-main"><button class="pill" aria-expanded="false"></button>
  <div class="season-options" hidden>${theme.map((n,i)=>`<button data-season="${i}">${n}</button>`).join('')}<button data-season="auto">${ko?'자동':'Auto'}</button></div>
  <h1>${ko?'오늘은 <em>어떤 앱</em>이 필요하세요?':t[5]}</h1><p class="sub">${t[6]}</p>
  <form id="ask-kenneth" class="search">${ic('spark',27)}<input class="hint" autocomplete="off" maxlength="240" aria-label="${t[7]}" placeholder="${t[7]}"><button type="submit" class="send" aria-label="${ko?'질문 보내기':'Send'}">${ic('arrow',26)}</button></form>

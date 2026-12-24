@@ -13,6 +13,26 @@ APPS={a['slug']:a for a in json.loads((ROOT/'data/apps.json').read_text())}
 TRANSLATIONS=json.loads((ROOT/'data/translations.json').read_text())
 LANGS={l['code']:l['hreflang'] for l in json.loads((ROOT/'data/languages.json').read_text(encoding='utf-8'))}
 SEO_COPY=json.loads((ROOT/'data/seo-copy.json').read_text())
+
+def store_shots():
+    """Read the same official store snapshots that apply-store.cjs overlays on the catalog."""
+    listings=json.loads((ROOT/'data/store-history.json').read_text(encoding='utf-8'))['listings']
+    ids={(row['slug'],row['store']):row['id'] for row in listings}
+    media={lang:json.loads((ROOT/f'data/store-media/{lang}.json').read_text(encoding='utf-8')) for lang in [*LANGS,'ios']}
+    for slug,app in APPS.items():
+        localized=app.setdefault('localizedScreenshots',{})
+        for lang in LANGS:
+            listing=media[lang].get(ids.get((slug,'play')))
+            if listing:localized[lang]=listing['shots']
+        apple=media['ios'].get(ids.get((slug,'ios')))
+        if apple:app['iosShots']=apple['shots']
+
+def gallery(app,lang):
+    localized=app.get('localizedScreenshots',{})
+    ios=app.get('iosShots') or []
+    play=localized.get(lang) or ([] if ios else localized.get('en') or [])
+    return [s.get('src') or s['sourceUrl'] for s in play]+[s['sourceUrl'] for s in ios]
+
 class Document(HTMLParser):
     def __init__(self,source):
         super().__init__(convert_charrefs=True);self.tags=[];self.feed(source)
@@ -27,6 +47,7 @@ def local_file(url):
     return ROOT/(pathname.lstrip('/')+('index.html' if pathname.endswith('/') else ''))
 
 def main():
+    store_shots()
     documents={};titles=[];descriptions=[]
     robot=RobotFileParser();robot.parse((ROOT/'robots.txt').read_text().splitlines())
     for page in PAGES:
@@ -57,16 +78,15 @@ def main():
             app=APPS[page['app']];software=next(g for g in graph if g['@type']=='MobileApplication')
             ensure(software['installUrl']==[u for u in [app['playUrl'],app.get('appStoreUrl')] if u],context+' store destinations')
             ensure(__import__('html').escape(app['desc'][page['lang']],quote=True).replace('&#x27;','&#39;') in source,context+' static translated description')
-            localized=app.get('localizedScreenshots',{}); shots=localized.get(page['lang']) or localized.get('en') or []
-            shots=[dict(s,src=s.get('src') or s['sourceUrl']) for s in shots]
+            shots=gallery(app,page['lang'])
             asset=lambda url: url if url.startswith('https://') else '/'+url
             screenshot_url=lambda url: url if url.startswith('https://') else SITE+'/'+url
-            ensure([a['href'] for a in d.find('a') if 'data-shot' in a]==[asset(s['src']) for s in shots],context+' screenshots in locale order')
-            ensure(software['screenshot']==[screenshot_url(s['src']) for s in shots],context+' localized screenshot schema')
+            ensure([a['href'] for a in d.find('a') if 'data-shot' in a]==[asset(src) for src in shots],context+' screenshots in locale order')
+            ensure(software['screenshot']==[screenshot_url(src) for src in shots],context+' localized screenshot schema')
             ensure('aggregateRating' not in software and 'review' not in software,context+' no invented reviews')
         else:
             ensure(len([a for a in d.find('article') if a.get('id','').startswith('app-')])==len(APPS),context+' full static catalog')
-            expected_hero=sum(bool(app.get('localizedScreenshots',{}).get(page['lang']) or app.get('localizedScreenshots',{}).get('en')) for app in APPS.values())
+            expected_hero=sum(bool(gallery(app,page['lang'])) for app in APPS.values())
             ensure(len([a for a in d.find('a') if a.get('class')=='hero-screen'])==expected_hero,context+' verified localized hero retained')
         ids=[a['id'] for _,a in d.tags if a.get('id')];ensure(len(ids)==len(set(ids)),context+' unique IDs')
         for tag,attrs in d.tags:

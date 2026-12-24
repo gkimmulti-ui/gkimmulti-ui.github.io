@@ -58,7 +58,7 @@ def dual(ko,en,tag='span'):
     return f'<{tag} lang="ko">{e(ko)}</{tag}><{tag} lang="en">{e(en)}</{tag}>'
 cards=''
 for code,ko,en,native,kot,ent,label,url in regions:
-    cards+=f'<section class="region" id="{code}" aria-labelledby="title-{code}"><div class="eyebrow">{e(native)}</div><h2 id="title-{code}">{dual(ko,en)}</h2><p>{dual(kot,ent)}</p><a class="source" href="{e(url)}">{dual("공식 참고 자료","Official reference")} ↗ {e(label)}</a></section>'
+    cards+=f'<section class="region" id="{code}" aria-labelledby="title-{code}"><p data-kenneth-international-transfer="2026-12-24" lang="ko"><a href="https://kennethapps.com/international-transfers.html#ko">개인정보 국외이전 안내</a></p><p data-kenneth-international-transfer="2026-12-24" lang="en"><a href="https://kennethapps.com/international-transfers.html#en">International transfers of personal data</a></p><div class="eyebrow">{e(native)}</div><h2 id="title-{code}">{dual(ko,en)}</h2><p>{dual(kot,ent)}</p><a class="source" href="{e(url)}">{dual("공식 참고 자료","Official reference")} ↗ {e(label)}</a></section>'
 body=''.join(f'<section id="section-{i}"><h3><span class="number">{i:02}</span>{dual(ko,en)}</h3><p>{dual(kot,ent)}</p></section>' for i,(ko,en,kot,ent) in enumerate(sections,1))
 options=''.join(f'<option value="{c}" data-ko="{e(k)}" data-en="{e(en)}">{e(k)}</option>' for c,k,en,*_ in regions)
 tabs=''.join(f'<a href="#{c}" class="country" data-country="{c}">{dual(k,en)}</a>' for c,k,en,*_ in regions)

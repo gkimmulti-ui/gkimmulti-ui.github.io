@@ -118,6 +118,7 @@ function mount(){
   if(ideaBox){ideaBox.querySelector('textarea')?.focus({preventScroll:true});ideaBox.scrollIntoView({block:'nearest'});return;}
   const T=x,n=$('div','kc-msg kc-idea');ideaBox=n;n.append($('h3','',T.ideaTitle));const f=$('form','kc-idea-form');
   f.noValidate=true;
+  const website=$('input');website.type='text';website.name='website';website.autocomplete='off';website.hidden=true;website.tabIndex=-1;website.setAttribute('aria-hidden','true');website.style.display='none';f.append(website);
   const label=(name,control)=>{const l=$('label','kc-field');l.append($('span','',name),control);return l;};
   const kind=$('select');for(const [v,name] of [['feature',T.feature],['new-app',T.newApp]]){const option=$('option','',name);option.value=v;kind.append(option);}
   const app=$('select'),empty=$('option','',T.none);empty.value='';app.append(empty);
@@ -151,7 +152,8 @@ function mount(){
    validate();status.textContent=tr.thinking;
    const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),12000);
    try{
-    const response=await fetch(API+'/idea',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',body:JSON.stringify({...proposal,consent:true}),signal:controller.signal});
+    const response=await fetch(API+'/idea',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',body:JSON.stringify({...proposal,consent:true,website:website.value}),signal:controller.signal});
+    if(response.status===409){status.textContent=hint==='ko'?'24시간 이내에 같은 제안이 접수됐습니다. 추가 의견이 있다면 내용을 수정해 주세요.':'This suggestion was already received in the last 24 hours.';return;}
     if(response.status===429){status.textContent=detail?.[2]||T.ideaUnavailable;return;}
     if(response.status===400){status.textContent=T.ideaBad;return;}
     if(!response.ok||!(await response.json()).ok)throw Error('unavailable');

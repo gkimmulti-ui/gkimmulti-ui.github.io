@@ -1,6 +1,8 @@
 import {BASE,language,privateText,rank,safeCatalog,words} from '../../assets/kenneth-chat-core.mjs';
 import {classify,enriched,cleanIdea,extra,strictRank} from '../../assets/kenneth-chat-plus.mjs';
 import {record,questionEvents,clickEvent,feedbackEvent,saveIdea,ownerAnalytics,ownerIdeas,ownerStatus,authorizedOwner} from './analytics.mjs';
+import {background,countBlock,spamReason,claimIdea} from './protection.mjs';
+import {blockedAddress} from './access.mjs';
 import snapshot from '../../data/chat-catalog.json' with {type:'json'};
 import guideSnapshot from '../../data/chat-guides.json' with {type:'json'};
 import history from '../../data/store-history.json' with {type:'json'};
@@ -85,18 +87,38 @@ export default {async fetch(req,env,ctx){
  if(!ORIGINS.has(origin))return reply({error:'origin'},403,origin);
  if(req.method==='OPTIONS')return new Response(null,{status:204,headers:{'Access-Control-Allow-Origin':origin,'Access-Control-Allow-Methods':'POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type','Access-Control-Max-Age':'600','Vary':'Origin'}});
  if(req.method!=='POST')return reply({error:'method'},405,origin);
+ if(req.cf){
+  try{if(await blockedAddress(req,env.BUDGET))return reply({error:'denied'},403,origin)}
+  catch{return reply({error:'unavailable'},503,origin)}
+ }
  if(!jsonReq(req))return reply({error:'invalid'},400,origin);
  let body;try{body=await readBody(req)}catch{return reply({error:'invalid'},400,origin);}
  const key=req.headers.get('CF-Connecting-IP')||'';
+ const blocked=async(reason,status=400)=>{
+  const source={'/idea':'idea','/ask':'question','/event':'event'}[u.pathname];
+  await background(ctx,countBlock(env.BUDGET,source,reason));
+  const r=reply({error:status===429?'rate':status===409?'duplicate':'invalid'},status,origin);
+  if(status===429)r.headers.set('Retry-After','60');
+  return r;
+ };
  if(u.pathname==='/idea'){
-  if(!await rate(env.IDEA_RATE,key))return reply({error:'rate'},429,origin);
+  if(!await rate(env.IDEA_RATE,key))return blocked('rate',429);
+  if(body?.website)return blocked('trap');
+  if(body?.consent!==true)return reply({error:'invalid'},400,origin);
+  const spam=spamReason(body.text);if(spam)return blocked(spam);
   const data=await publicCatalog(),clean=cleanIdea(body,data);
   if(!clean)return reply({error:'invalid'},400,origin);
-  const id=await saveIdea(env.BUDGET,clean);
-  return id?reply({ok:true},201,origin):reply({error:'unavailable'},503,origin);
+  try{
+   const signature=await claimIdea(env.BUDGET,clean);
+   if(!signature)return blocked('duplicate',409);
+   const id=await saveIdea(env.BUDGET,clean);
+   if(id)return reply({ok:true},201,origin);
+   await env.BUDGET.prepare('DELETE FROM idea_guard WHERE signature=?').bind(signature).run();
+  }catch{}
+  return reply({error:'unavailable'},503,origin);
  }
  if(u.pathname==='/event'){
-  if(!await rate(env.EVENT_RATE,key))return reply({error:'rate'},429,origin);
+  if(!await rate(env.EVENT_RATE,key))return blocked('rate',429);
   if(typeof body?.kind==='string'&&body.kind.startsWith('answer_')){
    const event=feedbackEvent(body);
    if(!event)return reply({error:'invalid'},400,origin);
@@ -109,7 +131,8 @@ export default {async fetch(req,env,ctx){
  if(!body||typeof body.question!=='string'||!body.question.trim()||[...body.question].length>240)return reply({error:'invalid'},400,origin);
  const q=body.question.trim(),l=language(q,typeof body.lang==='string'?body.lang:'en');
  if(privateText(q))return reply({mode:'faq',lang:l,message:words(l).private,cards:[],links:[],category:'unknown'},200,origin);
- if(!await rate(env.QUESTION_RATE,key))return reply({error:'rate'},429,origin);
+ const spam=spamReason(q);if(spam)return blocked(spam);
+ if(!await rate(env.QUESTION_RATE,key))return blocked('rate',429);
  const [source,latest]=await Promise.all([catalog(),latestStores()]);
  const data=withStores(source,latest),kind=classify(q),guideData=['guide','troubleshoot','releases'].includes(kind)?await guides():guideSnapshot;
  const r=storeAnswer(q,l,data.apps,latest)||await answer(q,l,data,env,key,guideData),work=record(env.BUDGET,questionEvents(r));

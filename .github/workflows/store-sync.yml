@@ -1,7 +1,8 @@
 name: Sync Kenneth storefronts
 on:
   schedule:
-    - cron: '17 0,12 * * *'
+    # Midnight in Asia/Seoul (UTC+09:00).
+    - cron: '0 15 * * *'
   workflow_dispatch:
 permissions:
   contents: write

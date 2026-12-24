@@ -10,6 +10,7 @@ async function send(kind,code,app='',shared){
  if(!enabled())return false;
  const body={kind,code,app};
  if(kind==='share')Object.assign(body,{text:shared,consent:true});
+ if(kind==='action'&&['play','apple'].includes(code)&&shared)body.storeId=shared;
  try{
   const result=await fetch('/stats/record',{method:'POST',headers:{'Content-Type':'application/json','X-Site-Event':'2'},credentials:'same-origin',referrerPolicy:'no-referrer',keepalive:true,body:JSON.stringify(body)});
   return result.status===204;
@@ -75,7 +76,14 @@ function clickInfo(el){
  if(id==='kenneth-idea-entry'||el.matches('.kc-idea-open'))return ['menu','idea'];
  if(!a)return;
  const url=new URL(a.href,location.href);
- if(['play.google.com','apps.apple.com'].includes(url.hostname))return ['action',url.hostname==='play.google.com'?'play':'apple',slug];
+ if(url.protocol==='https:'&&url.hostname==='play.google.com'&&url.pathname==='/store/apps/details'){
+  const pkg=url.searchParams.get('id')||'';
+  if(/^[a-z][\w]*(?:\.[\w]+)+$/i.test(pkg)&&pkg.length<=160)return ['action','play','',pkg];
+ }
+ if(url.protocol==='https:'&&url.hostname==='apps.apple.com'){
+  const apple=url.pathname.match(/\/id(\d{5,18})\/?$/)?.[1];
+  if(apple)return ['action','apple','',apple];
+ }
  if(url.origin!==location.origin)return;
  const path=url.pathname;
  if(path.startsWith('/support/'))return ['menu',url.searchParams.get('tab')==='inquiry'?'inquiry':'notice',path.split('/')[2]||''];
@@ -87,12 +95,15 @@ function clickInfo(el){
  if(target)return ['menu',target];
 }
 if(enabled()){
- document.addEventListener('click',event=>{
+ function observe(event){
+  if(event.type==='auxclick'&&event.button!==1)return;
   try{
    const info=clickInfo(event.target.closest('a,button,summary'));
-   if(info&&info[1])void send(...info);
+   if(info&&info[1]&&(event.type==='click'||['play','apple'].includes(info[1])))void send(...info);
   }catch{}
- },true);
+ }
+ document.addEventListener('click',observe,true);
+ document.addEventListener('auxclick',observe,true);
  document.addEventListener('change',event=>{
   const code={platform:'platform','app-search':'search','lang-picker':'language'}[event.target.id];
   if(code)void send('menu',code);

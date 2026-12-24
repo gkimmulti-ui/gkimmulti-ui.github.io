@@ -11,7 +11,13 @@
           "date": "2026-11-13",
           "version": "1.0.13",
           "notes": "기존 배너 위치를 유지하면서 광고 연동을 개선했습니다. 전면광고는 세션 완료 후 자연스러운 전환 시점에만 제한적으로 표시됩니다. 필요한 경우 광고 개인정보 선택을 변경할 수 있는 메뉴를 추가하고 개인정보 안내를 갱신했습니다.",
-          "kind": "update"
+          "kind": "update",
+          "translations": {
+            "en": "Updated advertising support while keeping the existing banner layout. Full-screen ads are limited to natural breaks after completed sessions. Added access to advertising privacy choices when required and updated privacy information.",
+            "ja": "既存のバナー配置を維持しながら広告連携を改善しました。全画面広告はセッション完了後の自然な区切りに限って表示されます。必要に応じて広告のプライバシー設定を変更できるメニューを追加し、プライバシー情報を更新しました。",
+            "zh": "在保留现有横幅广告位置的同时改进了广告集成。全屏广告仅在会话完成后的自然间歇适量展示。新增按需访问广告隐私选项的菜单，并更新了隐私说明。",
+            "ru": "Улучшена интеграция рекламы с сохранением прежнего расположения баннера. Полноэкранная реклама показывается ограниченно, только в естественных паузах после завершения сеанса. Добавлен доступ к настройкам конфиденциальности рекламы, когда это требуется, и обновлена информация о конфиденциальности."
+          }
         },
         {
           "date": "2026-11-09",
@@ -35,7 +41,13 @@
           "date": "2026-12-20",
           "kind": "update",
           "version": "1.0.14",
-          "notes": "앱 안정성과 Android 호환성을 개선했습니다."
+          "notes": "앱 안정성과 Android 호환성을 개선했습니다.",
+          "translations": {
+            "en": "Improved app stability and compatibility with Android.",
+            "ja": "アプリの安定性とAndroidとの互換性を改善しました。",
+            "zh": "提升了应用稳定性和 Android 兼容性。",
+            "ru": "Улучшены стабильность приложения и совместимость с Android."
+          }
         }
       ],
       "name": "MBTI 16MODE",
@@ -53,7 +65,14 @@
           "date": "2026-12-01",
           "kind": "update",
           "version": "1.2.3",
-          "notes": "앱을 열자마자 종료될 수 있는 문제를 수정했습니다."
+          "notes": "앱을 열자마자 종료될 수 있는 문제를 수정했습니다.",
+          "translations": {
+            "en": "Fixed an issue that could cause the app to close immediately on launch.",
+            "ja": "アプリの起動直後に終了することがある問題を修正しました。",
+            "zh": "修复了应用启动后可能立即退出的问题。",
+            "ru": "Исправлена ошибка, из-за которой приложение могло закрываться сразу после запуска.",
+            "fil": "Inayos ang problemang maaaring magpasara agad sa app pagkabukas."
+          }
         },
         {
           "kind": "release",
@@ -79,7 +98,14 @@
           "date": "2026-12-10",
           "verified": false,
           "version": "1.1.2",
-          "notes": "첫 정식 출시입니다. 움직이는 유령 친구들과 숨바꼭질을 즐겨보세요."
+          "notes": "첫 정식 출시입니다. 움직이는 유령 친구들과 숨바꼭질을 즐겨보세요.",
+          "translations": {
+            "en": "First public release. Enjoy moving ghost companions and hide-and-seek.",
+            "ja": "初回正式リリース。動くゴーストの仲間とかくれんぼを楽しめます。",
+            "zh": "首次正式发布。与会移动的幽灵伙伴一起享受捉迷藏。",
+            "ru": "Первый открытый выпуск. Подвижные призраки-компаньоны и игра в прятки.",
+            "fil": "Unang pampublikong bersyon. Maglaro ng taguan kasama ang mga gumagalaw na multo."
+          }
         }
       ],
       "name": "부피리",
@@ -97,7 +123,14 @@
           "date": "2026-12-21",
           "kind": "update",
           "version": "1.2.2",
-          "notes": "토너먼트 화면의 안정성을 개선하고 앱 아이콘을 업데이트했습니다."
+          "notes": "토너먼트 화면의 안정성을 개선하고 앱 아이콘을 업데이트했습니다.",
+          "translations": {
+            "en": "Improved tournament screen stability and updated the app icon.",
+            "ja": "トーナメント画面の安定性を改善し、アプリアイコンを更新しました。",
+            "zh": "改善了锦标赛界面的稳定性，并更新了应用图标。",
+            "ru": "Повысили стабильность экрана турнира и обновили значок приложения.",
+            "fil": "Pinahusay ang katatagan ng screen ng paligsahan at na-update ang icon ng app."
+          }
         },
         {
           "kind": "release",
@@ -122,7 +155,11 @@
           "date": "2026-11-19",
           "version": "1.0.6",
           "notes": "• 오늘, 보관함, 캘린더 화면을 정리해 생활 일정과 자주 쓰는 기능을 더 쉽게 찾을 수 있어요.\n• 물건 빌림장부, 가전 보증기간, 냉장고, 반복 청소, 식물 관리 화면을 개선했어요.\n• 새 iCloud 수동 백업은 일부 일정 정보만 저장해 메모·사진·비밀번호를 제외해요. 기존 기기 기록과 이전 백업은 그대로 유지돼요.",
-          "kind": "update"
+          "kind": "update",
+          "translations": {
+            "en": "The Today, Library and Calendar screens are easier to navigate. Lending records, appliance warranties, fridge inventory, recurring cleaning and plant care have been improved. New manual iCloud backups include selected schedule information only and exclude notes, photos and passwords. Existing records and backups are unchanged."
+          },
+          "englishSource": "editorial"
         },
         {
           "date": "2026-11-10",
@@ -146,7 +183,11 @@
           "date": "2026-12-21",
           "kind": "update",
           "version": "1.0.15",
-          "notes": "앱 시작과 화면 복귀 시 안정성을 개선했습니다."
+          "notes": "앱 시작과 화면 복귀 시 안정성을 개선했습니다.",
+          "translations": {
+            "en": "Improved stability when launching the app and returning to it."
+          },
+          "englishSource": "editorial"
         }
       ],
       "name": "챙김 - 생활 기록과 일정 관리",
@@ -164,7 +205,14 @@
           "date": "2026-12-20",
           "kind": "update",
           "version": "1.2.3",
-          "notes": "Android에서 게임 시작 시 발생하던 오류를 수정하고, 카메라 구멍 주변의 화면 배치를 개선했습니다. 게임 아이콘도 새로 바꿨습니다."
+          "notes": "Android에서 게임 시작 시 발생하던 오류를 수정하고, 카메라 구멍 주변의 화면 배치를 개선했습니다. 게임 아이콘도 새로 바꿨습니다.",
+          "translations": {
+            "en": "Fixed a startup error on Android, improved the layout around camera cutouts, and updated the game icon.",
+            "ja": "Androidで起動時に発生するエラーを修正し、カメラの切り欠き周辺の表示を改善しました。ゲームアイコンも更新しました。",
+            "zh": "修复了 Android 上启动游戏时的错误，优化了前置摄像头开孔周围的界面布局，并更新了游戏图标。",
+            "ru": "Исправили ошибку при запуске игры на Android, улучшили отображение в области выреза камеры и обновили значок игры.",
+            "fil": "Inayos ang isang error sa pagbukas ng laro sa Android, pinahusay ang layout sa paligid ng camera, at pinalitan ang icon ng laro."
+          }
         }
       ],
       "name": "Deep Dig",
@@ -182,7 +230,14 @@
           "date": "2026-12-01",
           "kind": "update",
           "version": "1.2.3",
-          "notes": "앱을 열자마자 종료될 수 있는 문제를 수정했습니다."
+          "notes": "앱을 열자마자 종료될 수 있는 문제를 수정했습니다.",
+          "translations": {
+            "en": "Fixed an issue that could cause the app to close immediately on launch.",
+            "ja": "アプリの起動直後に終了することがある問題を修正しました。",
+            "zh": "修复了应用启动后可能立即退出的问题。",
+            "ru": "Исправлена ошибка, из-за которой приложение могло закрываться сразу после запуска.",
+            "fil": "Inayos ang problemang maaaring magpasara agad sa app pagkabukas."
+          }
         },
         {
           "kind": "release",
@@ -208,7 +263,14 @@
           "date": "2026-12-04",
           "verified": true,
           "version": "1.1.2",
-          "notes": "첫 정식 공개 버전입니다."
+          "notes": "첫 정식 공개 버전입니다.",
+          "translations": {
+            "en": "First public release.",
+            "ja": "初の一般公開版です。",
+            "zh": "首次公开发布。",
+            "ru": "Первый публичный выпуск.",
+            "fil": "Unang pampublikong release."
+          }
         }
       ],
       "name": "드라쿠미",
@@ -227,7 +289,14 @@
           "date": "2026-12-04",
           "verified": true,
           "version": "1.1.2",
-          "notes": "첫 정식 출시입니다. 움직이는 천사 친구와 응원 카드를 즐겨보세요."
+          "notes": "첫 정식 출시입니다. 움직이는 천사 친구와 응원 카드를 즐겨보세요.",
+          "translations": {
+            "en": "First public release. Enjoy moving angel companions and encouraging cards.",
+            "ja": "初回正式リリース。動く天使の仲間と励ましのカードを楽しめます。",
+            "zh": "首次正式发布。享受会移动的天使伙伴和鼓励卡片。",
+            "ru": "Первый открытый выпуск. Подвижные ангелы-компаньоны и карточки с поддержкой.",
+            "fil": "Unang pampublikong bersyon. Makasama ang gumagalaw na anghel at mga kard ng pampalakas ng loob."
+          }
         }
       ],
       "name": "Halopip",
@@ -245,7 +314,13 @@
           "date": "2026-12-21",
           "kind": "update",
           "version": "1.1.3",
-          "notes": "홈 화면과 같은 레이아웃으로 위젯 미리보기를 개선하고 시계 위젯의 글자가 잘리는 문제를 수정했습니다."
+          "notes": "홈 화면과 같은 레이아웃으로 위젯 미리보기를 개선하고 시계 위젯의 글자가 잘리는 문제를 수정했습니다.",
+          "translations": {
+            "en": "Widget previews now follow the home screen layout. Fixed clipped text on the clock widget.",
+            "ja": "ホーム画面に合わせてウィジェットのプレビューを改善し、時計の文字が切れる問題を修正しました。",
+            "zh": "优化了小组件预览，使其与主屏幕布局一致，并修复了时钟文字被截断的问题。",
+            "ru": "Предпросмотр виджетов теперь соответствует их расположению на главном экране. Исправили обрезку текста в виджете часов."
+          }
         }
       ],
       "name": "Holy Ground",
@@ -263,7 +338,15 @@
           "date": "2026-12-21",
           "kind": "update",
           "version": "1.0.9",
-          "notes": "내 날짜에서 저장한 날짜를 선택하고 홈 화면에 표시할 디데이 위젯을 미리 확인할 수 있습니다."
+          "notes": "내 날짜에서 저장한 날짜를 선택하고 홈 화면에 표시할 디데이 위젯을 미리 확인할 수 있습니다.",
+          "translations": {
+            "en": "Choose a saved date in My Dates and preview a countdown widget for your home screen.",
+            "ja": "保存した日付を選び、ホーム画面用のカウントダウンウィジェットをプレビューできるようになりました。",
+            "zh": "选择已保存的日期，即可预览主屏幕倒计时小组件。",
+            "ru": "Выберите сохранённую дату и посмотрите, как будет выглядеть виджет обратного отсчёта на главном экране.",
+            "fr": "Dans Mes dates, choisissez une date enregistrée et prévisualisez le widget de compte à rebours pour votre écran d’accueil.",
+            "id": "Pilih tanggal tersimpan di Tanggal Saya dan lihat pratinjau widget hitung mundur untuk layar utama."
+          }
         }
       ],
       "name": "HowLong? - 디데이 날짜 계산기",
@@ -281,7 +364,14 @@
           "date": "2026-12-01",
           "kind": "update",
           "version": "1.2.3",
-          "notes": "앱을 열자마자 종료될 수 있는 문제를 수정했습니다."
+          "notes": "앱을 열자마자 종료될 수 있는 문제를 수정했습니다.",
+          "translations": {
+            "en": "Fixed an issue that could cause the app to close immediately on launch.",
+            "ja": "アプリの起動直後に終了することがある問題を修正しました。",
+            "zh": "修复了应用启动后可能立即退出的问题。",
+            "ru": "Исправлена ошибка, из-за которой приложение могло закрываться сразу после запуска.",
+            "fil": "Inayos ang problemang maaaring magpasara agad sa app pagkabukas."
+          }
         },
         {
           "kind": "release",
@@ -306,7 +396,16 @@
           "date": "2026-12-23",
           "kind": "update",
           "version": "2.1.6",
-          "notes": "동의 화면에서 케네스앱 홈페이지를 열거나 고객지원 이메일을 작성할 수 있습니다. 개인정보처리방침과 서비스 이용약관은 새 도메인에서 게임 언어에 맞춰 열립니다."
+          "notes": "동의 화면에서 케네스앱 홈페이지를 열거나 고객지원 이메일을 작성할 수 있습니다. 개인정보처리방침과 서비스 이용약관은 새 도메인에서 게임 언어에 맞춰 열립니다.",
+          "translations": {
+            "en": "Open the Kenneth App website or start a support email from the consent screens. The privacy policy and terms of service now open on our new domain in your app language.",
+            "ja": "同意画面からKenneth Appの公式サイトを開いたり、サポート宛てのメールを作成したりできるようになりました。プライバシーポリシーと利用規約は、新しいドメインでアプリの言語に合わせて表示されます。",
+            "zh": "现在可以从同意页面访问 Kenneth App 官网或撰写客服邮件。隐私政策和服务条款已迁至新域名，并按游戏语言显示。",
+            "fil": "Mula sa mga screen ng pahintulot, maaari mong buksan ang website ng Kenneth App o magsulat ng email sa suporta. Sa bagong domain mababasa ang patakaran sa privacy at mga tuntunin ng serbisyo sa wika ng app.",
+            "hi": "सहमति स्क्रीन से Kenneth App की वेबसाइट खोलें या सहायता के लिए ईमेल लिखें। निजता नीति और सेवा की शर्तें अब नए डोमेन पर ऐप की भाषा में खुलती हैं।",
+            "es": "Desde las pantallas de consentimiento puedes visitar la web de Kenneth App o escribir a soporte. La política de privacidad y las condiciones del servicio se abren en el nuevo dominio en el idioma de la aplicación.",
+            "pt": "Agora você pode acessar o site da Kenneth App ou escrever um e-mail ao suporte nas telas de consentimento. A Política de Privacidade e os Termos de Serviço abrem no novo domínio no idioma do app."
+          }
         }
       ],
       "name": "1분 왕국: 미니게임 세계정복",
@@ -324,7 +423,14 @@
           "date": "2026-12-20",
           "kind": "update",
           "version": "1.2.3",
-          "notes": "앱 성능과 안정성을 개선했습니다."
+          "notes": "앱 성능과 안정성을 개선했습니다.",
+          "translations": {
+            "en": "Improved app performance and stability.",
+            "ja": "アプリのパフォーマンスと安定性を改善しました。",
+            "zh": "优化了应用性能和稳定性。",
+            "ru": "Улучшены производительность и стабильность приложения.",
+            "fil": "Pinahusay ang pagganap at katatagan ng app."
+          }
         }
       ],
       "name": "LEVEL DAY: 데일리 플래너 & 일기",
@@ -360,7 +466,14 @@
           "date": "2026-12-03",
           "kind": "update",
           "version": "1.0.9",
-          "notes": "연락처 접근 권한 차단 강화, 평생 광고 제거 및 가로·세로 모드 지원."
+          "notes": "연락처 접근 권한 차단 강화, 평생 광고 제거 및 가로·세로 모드 지원.",
+          "translations": {
+            "en": "Privacy hardening to prevent address book permissions, lifetime ad removal, and portrait/landscape support.",
+            "ja": "連絡先へのアクセスを防ぐプライバシー対策、買い切り広告削除、縦横画面対応。",
+            "zh": "加强防止通讯录权限的隐私保护，支持一次付费永久去广告和横竖屏。",
+            "ru": "Усилена защита от доступа к контактам, пожизненное отключение рекламы, поддержка обеих ориентаций.",
+            "fil": "Mas pinahusay na privacy laban sa access sa contacts, panghabambuhay na pagtanggal ng ads, at portrait at landscape."
+          }
         }
       ],
       "name": "Light LED",
@@ -378,13 +491,22 @@
           "date": "2026-12-12",
           "version": "1.1.3",
           "notes": "iPhone 사진 셔플 설정 안내를 추가했습니다. 성전 사진을 Light Wall Photo Shuffle 앨범에 저장하고 iOS 배경화면 설정에서 해당 앨범과 잠글 때 변경을 선택할 수 있습니다. 사진 접근 권한 및 내보내기 결과 안내를 개선했습니다. 배경화면 변경 순서와 시점은 iOS가 관리합니다.",
-          "kind": "update"
+          "kind": "update",
+          "translations": {
+            "en": "Added guided Photo Shuffle setup for iPhone. Export eligible temple photos into the Light Wall Photo Shuffle album, then select the album in iOS Wallpaper settings and choose On Lock. Improved permission and export-result feedback. Wallpaper rotation is managed by iOS.",
+            "ja": "iPhoneの写真シャッフル設定ガイドを追加しました。対象写真をLight Wall Photo Shuffleアルバムに保存し、iOSの壁紙設定でアルバムと「ロック時」を選択できます。写真へのアクセス許可と書き出し結果の表示を改善しました。切り替えはiOSが管理します。",
+            "zh": "新增 iPhone 照片随机播放设置指南。将符合条件的圣殿照片保存至 Light Wall Photo Shuffle 相册，在 iOS 墙纸设置中选择相册及锁定时切换。改进照片权限和导出结果提示。墙纸切换由 iOS 管理。",
+            "ru": "Добавлено руководство по перемешиванию фотографий на iPhone. Сохраните доступные фотографии в альбом Light Wall Photo Shuffle, выберите его в настройках обоев iOS и включите смену при блокировке. Улучшены подсказки о разрешениях и результатах экспорта. Сменой обоев управляет iOS."
+          }
         },
         {
           "date": "2026-08-29",
           "version": "1.0.22",
           "notes": "temple image",
-          "kind": "update"
+          "kind": "update",
+          "translations": {
+            "en": "temple image"
+          }
         },
         {
           "date": "2026-08-27",
@@ -408,7 +530,17 @@
           "date": "2026-12-20",
           "kind": "update",
           "version": "1.1.5",
-          "notes": "앱 성능과 안정성을 개선했습니다."
+          "notes": "앱 성능과 안정성을 개선했습니다.",
+          "translations": {
+            "en": "Improved app performance and stability.",
+            "ja": "アプリのパフォーマンスと安定性を改善しました。",
+            "zh": "优化了应用性能和稳定性。",
+            "ru": "Улучшены производительность и стабильность приложения.",
+            "fil": "Pinahusay ang pagganap at katatagan ng app.",
+            "hi": "ऐप के प्रदर्शन और स्थिरता में सुधार किया गया है।",
+            "fr": "Amélioration des performances et de la stabilité de l’application.",
+            "de": "Leistung und Stabilität der App wurden verbessert."
+          }
         }
       ],
       "name": "LightWall",
@@ -426,7 +558,13 @@
           "date": "2026-12-21",
           "kind": "update",
           "version": "1.6.1",
-          "notes": "화면 크기와 방향에 맞게 게임 화면의 여백과 배너 위치를 조정했습니다."
+          "notes": "화면 크기와 방향에 맞게 게임 화면의 여백과 배너 위치를 조정했습니다.",
+          "translations": {
+            "en": "Improved spacing and banner placement across screen sizes and orientations.",
+            "ja": "画面のサイズや向きに合わせて、余白とバナーの位置を調整しました。",
+            "zh": "优化了不同屏幕尺寸和方向下的游戏界面边距和横幅位置。",
+            "ru": "Настроили отступы и положение баннера для разных размеров и ориентаций экрана."
+          }
         }
       ],
       "name": "작은 영웅단: 왕국 탈환",
@@ -444,25 +582,41 @@
           "date": "2026-10-15",
           "version": "1.0.12",
           "notes": "QR코드 당첨번호등록 및 조회기능추가",
-          "kind": "update"
+          "kind": "update",
+          "translations": {
+            "en": "Added QR code support for registering and checking winning numbers."
+          },
+          "englishSource": "editorial"
         },
         {
           "date": "2026-09-25",
           "version": "1.0.11",
           "notes": "애드몹 광고 오류 개선",
-          "kind": "update"
+          "kind": "update",
+          "translations": {
+            "en": "Fixed an issue with AdMob ads."
+          },
+          "englishSource": "editorial"
         },
         {
           "date": "2026-09-17",
           "version": "1.0.8",
           "notes": "알람기능 개선",
-          "kind": "update"
+          "kind": "update",
+          "translations": {
+            "en": "Improved alarms."
+          },
+          "englishSource": "editorial"
         },
         {
           "date": "2026-09-12",
           "version": "1.0.7",
           "notes": "알림 오작동 개선, 애드몹 광고추가",
-          "kind": "update"
+          "kind": "update",
+          "translations": {
+            "en": "Fixed notification issues and added AdMob ads."
+          },
+          "englishSource": "editorial"
         },
         {
           "date": "2026-09-09",
@@ -492,7 +646,11 @@
           "date": "2026-12-20",
           "kind": "update",
           "version": "1.0.15",
-          "notes": "첫 화면을 건너뛸 때 알림 권한 처리로 앱이 멈출 수 있는 문제를 수정했습니다."
+          "notes": "첫 화면을 건너뛸 때 알림 권한 처리로 앱이 멈출 수 있는 문제를 수정했습니다.",
+          "translations": {
+            "en": "Fixed a freeze when handling notification permissions after skipping the first screen."
+          },
+          "englishSource": "editorial"
         }
       ],
       "name": "나도 로또 당첨되고 싶어",
@@ -510,7 +668,14 @@
           "date": "2026-12-02",
           "kind": "update",
           "version": "1.2.1",
-          "notes": "풍경 사진과 문구 공유, 평생 광고 제거, 인트로 포함 가로·세로 화면 지원."
+          "notes": "풍경 사진과 문구 공유, 평생 광고 제거, 인트로 포함 가로·세로 화면 지원.",
+          "translations": {
+            "en": "Share scenic images and quotes, lifetime ad removal, and portrait/landscape support including the intro.",
+            "ja": "風景画像と名言の共有、買い切り広告非表示、イントロを含む縦横画面対応。",
+            "zh": "分享风景图片和语录、永久去广告，支持包括启动介绍在内的横竖屏。",
+            "ru": "Делитесь пейзажами и цитатами, отключайте рекламу навсегда; поддержка обеих ориентаций, включая заставку.",
+            "hi": "दृश्य चित्र और उद्धरण साझा करें, आजीवन विज्ञापन हटाएँ और परिचय सहित पोर्ट्रेट व लैंडस्केप समर्थन।"
+          }
         }
       ],
       "name": "Luma Scape: 풍경 잠금화면",
@@ -528,7 +693,13 @@
           "date": "2026-12-20",
           "kind": "update",
           "version": "1.0.7",
-          "notes": "앱 성능과 안정성을 개선했습니다."
+          "notes": "앱 성능과 안정성을 개선했습니다.",
+          "translations": {
+            "en": "Improved app performance and stability.",
+            "ja": "アプリのパフォーマンスと安定性を改善しました。",
+            "zh": "优化了应用性能和稳定性。",
+            "ru": "Улучшены производительность и стабильность приложения."
+          }
         }
       ],
       "name": "LUMI DAY - 감성 일기",
@@ -546,13 +717,21 @@
           "date": "2026-11-09",
           "version": "1.0.13",
           "notes": "• 사진 속 이름과 금액을 기기에서 인식하도록 변경하고, 인식 결과 확인 절차를 보완했습니다.\n• 광고 개인정보 설정을 추가했습니다.\n• 서비스 이용약관과 개인정보처리방침을 최신 내용으로 정리했습니다.\n• 약관 화면의 닫기 버튼과 하단 여백을 개선했습니다.",
-          "kind": "update"
+          "kind": "update",
+          "translations": {
+            "en": "Names and amounts in photos are now recognized on your device, and the review step has been improved. Added ad privacy controls, updated the terms and privacy policy, and improved the close button and bottom spacing on the terms screen."
+          },
+          "englishSource": "editorial"
         },
         {
           "date": "2026-07-18",
           "version": "1.0.6",
           "notes": "버그 개선 및 광고추가",
-          "kind": "update"
+          "kind": "update",
+          "translations": {
+            "en": "Fixed bugs and added ads."
+          },
+          "englishSource": "editorial"
         },
         {
           "date": "2026-07-12",
@@ -576,7 +755,10 @@
           "date": "2026-12-20",
           "kind": "update",
           "version": "1.0.19",
-          "notes": "Improved app stability and Android compatibility for managing your records."
+          "notes": "Improved app stability and Android compatibility for managing your records.",
+          "translations": {
+            "en": "Improved app stability and Android compatibility for managing your records."
+          }
         }
       ],
       "name": "부조금관리 by 마음장부",
@@ -595,7 +777,14 @@
           "date": "2026-12-04",
           "verified": true,
           "version": "1.1.2",
-          "notes": "첫 정식 공개 버전입니다."
+          "notes": "첫 정식 공개 버전입니다.",
+          "translations": {
+            "en": "First public release.",
+            "ja": "初の一般公開版です。",
+            "zh": "首次公开发布。",
+            "ru": "Первый публичный выпуск.",
+            "fil": "Unang pampublikong release."
+          }
         }
       ],
       "name": "먀오비니",
@@ -613,7 +802,14 @@
           "date": "2026-12-01",
           "kind": "update",
           "version": "1.2.3",
-          "notes": "앱을 열자마자 종료될 수 있는 문제를 수정했습니다."
+          "notes": "앱을 열자마자 종료될 수 있는 문제를 수정했습니다.",
+          "translations": {
+            "en": "Fixed an issue that could cause the app to close immediately on launch.",
+            "ja": "アプリの起動直後に終了することがある問題を修正しました。",
+            "zh": "修复了应用启动后可能立即退出的问题。",
+            "ru": "Исправлена ошибка, из-за которой приложение могло закрываться сразу после запуска.",
+            "fil": "Inayos ang problemang maaaring magpasara agad sa app pagkabukas."
+          }
         },
         {
           "kind": "release",
@@ -638,7 +834,17 @@
           "date": "2026-12-20",
           "kind": "update",
           "version": "1.7.3",
-          "notes": "앱 성능과 안정성을 개선했습니다."
+          "notes": "앱 성능과 안정성을 개선했습니다.",
+          "translations": {
+            "en": "Improved app performance and stability.",
+            "ja": "アプリのパフォーマンスと安定性を改善しました。",
+            "zh": "优化了应用性能和稳定性。",
+            "es": "Se han mejorado el rendimiento y la estabilidad de la aplicación.",
+            "pt": "Melhoramos o desempenho e a estabilidade do aplicativo.",
+            "fr": "Amélioration des performances et de la stabilité de l’application.",
+            "de": "Leistung und Stabilität der App wurden verbessert.",
+            "id": "Performa dan stabilitas aplikasi ditingkatkan."
+          }
         }
       ],
       "name": "Moonmori: Night Market",
@@ -656,7 +862,14 @@
           "date": "2026-12-01",
           "kind": "update",
           "version": "1.2.3",
-          "notes": "앱을 열자마자 종료될 수 있는 문제를 수정했습니다."
+          "notes": "앱을 열자마자 종료될 수 있는 문제를 수정했습니다.",
+          "translations": {
+            "en": "Fixed an issue that could cause the app to close immediately on launch.",
+            "ja": "アプリの起動直後に終了することがある問題を修正しました。",
+            "zh": "修复了应用启动后可能立即退出的问题。",
+            "ru": "Исправлена ошибка, из-за которой приложение могло закрываться сразу после запуска.",
+            "fil": "Inayos ang problemang maaaring magpasara agad sa app pagkabukas."
+          }
         },
         {
           "kind": "release",
@@ -681,7 +894,12 @@
           "date": "2026-12-02",
           "kind": "update",
           "version": "1.1.8",
-          "notes": "가로·세로 화면 개선, 개인정보 및 결제 안내 최신화, 앱 리뷰 링크 개선."
+          "notes": "가로·세로 화면 개선, 개인정보 및 결제 안내 최신화, 앱 리뷰 링크 개선.",
+          "translations": {
+            "en": "Improved portrait and landscape layouts, updated privacy and payment disclosures, and improved the review link.",
+            "ja": "縦横画面の改善、プライバシーと決済に関する案内の更新、レビューリンクの改善。",
+            "zh": "优化横竖屏布局，更新隐私与付款说明，改进评价链接。"
+          }
         }
       ],
       "name": "포켓 디노",
@@ -699,7 +917,12 @@
           "date": "2026-12-02",
           "kind": "update",
           "version": "1.0.11",
-          "notes": "가로·세로 화면 개선, 개인정보 및 결제 안내 최신화, 앱 리뷰 링크 개선."
+          "notes": "가로·세로 화면 개선, 개인정보 및 결제 안내 최신화, 앱 리뷰 링크 개선.",
+          "translations": {
+            "en": "Improved portrait and landscape layouts, updated privacy and payment disclosures, and improved the review link.",
+            "ja": "縦横画面の改善、プライバシーと決済に関する案内の更新、レビューリンクの改善。",
+            "zh": "优化横竖屏布局，更新隐私与付款说明，改进评价链接。"
+          }
         }
       ],
       "name": "포켓 지저스",
@@ -717,7 +940,19 @@
           "date": "2026-12-21",
           "kind": "update",
           "version": "1.8.2",
-          "notes": "안드로이드 내비게이션 바가 하단 메뉴를 가리는 문제를 수정했습니다."
+          "notes": "안드로이드 내비게이션 바가 하단 메뉴를 가리는 문제를 수정했습니다.",
+          "translations": {
+            "en": "Fixed an issue where the Android navigation bar could cover the bottom menu.",
+            "ja": "Android のナビゲーションバーで下部メニューが隠れることがある問題を修正しました。",
+            "zh": "修复了 Android 导航栏可能遮挡底部菜单的问题。",
+            "ru": "Исправлена ошибка, из-за которой панель навигации Android могла перекрывать нижнее меню.",
+            "fil": "Inayos ang isyu kung saan maaaring matakpan ng navigation bar ng Android ang menu sa ibaba.",
+            "es": "Se corrigió un problema por el que la barra de navegación de Android podía ocultar el menú inferior.",
+            "pt": "Corrigimos um problema que fazia a barra de navegação do Android cobrir o menu inferior.",
+            "fr": "Correction d’un problème qui pouvait masquer le menu du bas derrière la barre de navigation Android.",
+            "de": "Die Android-Navigationsleiste verdeckt das untere Menü jetzt nicht mehr.",
+            "id": "Memperbaiki masalah bilah navigasi Android yang dapat menutupi menu bawah."
+          }
         }
       ],
       "name": "포켓 산타",
@@ -735,7 +970,14 @@
           "date": "2026-12-21",
           "kind": "update",
           "version": "1.0.8",
-          "notes": "앱 시작 시 발생할 수 있는 오류를 수정하고 첫 설정 화면의 이미지 로딩을 개선했습니다."
+          "notes": "앱 시작 시 발생할 수 있는 오류를 수정하고 첫 설정 화면의 이미지 로딩을 개선했습니다.",
+          "translations": {
+            "en": "Fixed a startup crash and improved image loading during setup.",
+            "ja": "起動時にアプリが終了する問題を修正し、初期設定画面の画像読み込みを改善しました。",
+            "zh": "修复了启动时可能发生的崩溃，并优化了首次设置时的图片加载。",
+            "ru": "Исправили сбой при запуске и улучшили загрузку изображений при первом открытии.",
+            "fil": "Inayos ang pag-crash sa pagbukas ng app at pinahusay ang pag-load ng mga larawan sa paunang pag-setup."
+          }
         }
       ],
       "name": "Quiz Aura: 심리테스트·MBTI",
@@ -753,7 +995,11 @@
           "date": "2026-11-06",
           "kind": "update",
           "version": "1.0.0",
-          "notes": "앱 코드와 리소스를 최적화했습니다. 긴 월별 PDF 보고서를 한 페이지씩 처리해 메모리 부담을 줄이고, 백그라운드에서 사용하지 않는 광고 자원을 해제합니다. 앱 시작 연결과 오류 분석용 정보를 개선했습니다."
+          "notes": "앱 코드와 리소스를 최적화했습니다. 긴 월별 PDF 보고서를 한 페이지씩 처리해 메모리 부담을 줄이고, 백그라운드에서 사용하지 않는 광고 자원을 해제합니다. 앱 시작 연결과 오류 분석용 정보를 개선했습니다.",
+          "translations": {
+            "en": "Optimized app code and resources. Long monthly PDF reports are processed one page at a time to reduce memory use. Unused ads are released in the background. Improved app startup handling and crash diagnostics.",
+            "ja": "アプリのコードとリソースを最適化しました。長い月別PDFレポートを1ページずつ処理してメモリ使用量を抑え、バックグラウンドで未使用の広告リソースを解放します。起動処理とエラー解析用の情報を改善しました。"
+          }
         }
       ],
       "name": "RateShift 금리·대출 계산기",
@@ -772,7 +1018,14 @@
           "date": "2026-12-04",
           "verified": true,
           "version": "1.1.2",
-          "notes": "첫 정식 공개 버전입니다."
+          "notes": "첫 정식 공개 버전입니다.",
+          "translations": {
+            "en": "First public release.",
+            "ja": "初の一般公開版です。",
+            "zh": "首次公开发布。",
+            "ru": "Первый публичный выпуск.",
+            "fil": "Unang pampublikong release."
+          }
         }
       ],
       "name": "로비핍",
@@ -790,7 +1043,14 @@
           "date": "2026-11-29",
           "kind": "update",
           "version": "1.2.2",
-          "notes": "배너 및 전면광고를 추가하고 개인정보처리방침을 업데이트했습니다. 핵심 기능은 계속 오프라인에서 사용할 수 있습니다."
+          "notes": "배너 및 전면광고를 추가하고 개인정보처리방침을 업데이트했습니다. 핵심 기능은 계속 오프라인에서 사용할 수 있습니다.",
+          "translations": {
+            "en": "Added banner and full-screen ads and updated our privacy disclosures. Core features remain available offline.",
+            "ja": "バナー広告と全画面広告を追加し、プライバシーに関する説明を更新しました。主な機能は引き続きオフラインで使えます。",
+            "zh": "新增横幅广告和全屏广告，并更新隐私说明。核心功能仍可离线使用。",
+            "ru": "Добавлена баннерная и полноэкранная реклама, обновлена информация о конфиденциальности. Основные функции по-прежнему доступны офлайн.",
+            "fil": "Nagdagdag ng banner at full-screen na mga ad at in-update ang impormasyon sa privacy. Magagamit pa rin offline ang mga pangunahing feature."
+          }
         },
         {
           "kind": "release",
@@ -815,7 +1075,14 @@
           "date": "2026-12-01",
           "kind": "update",
           "version": "1.2.3",
-          "notes": "앱을 열자마자 종료될 수 있는 문제를 수정했습니다."
+          "notes": "앱을 열자마자 종료될 수 있는 문제를 수정했습니다.",
+          "translations": {
+            "en": "Fixed an issue that could cause the app to close immediately on launch.",
+            "ja": "アプリの起動直後に終了することがある問題を修正しました。",
+            "zh": "修复了应用启动后可能立即退出的问题。",
+            "ru": "Исправлена ошибка, из-за которой приложение могло закрываться сразу после запуска.",
+            "fil": "Inayos ang problemang maaaring magpasara agad sa app pagkabukas."
+          }
         },
         {
           "kind": "release",
@@ -840,7 +1107,13 @@
           "date": "2026-12-20",
           "kind": "update",
           "version": "1.0.6",
-          "notes": "앱 성능과 안정성을 개선했습니다."
+          "notes": "앱 성능과 안정성을 개선했습니다.",
+          "translations": {
+            "en": "Improved app performance and stability.",
+            "ja": "アプリのパフォーマンスと安定性を改善しました。",
+            "zh": "优化了应用性能和稳定性。",
+            "ru": "Улучшены производительность и стабильность приложения."
+          }
         }
       ],
       "name": "세이브시티: 절약하고 도시 키우기",
@@ -858,7 +1131,13 @@
           "date": "2026-12-20",
           "kind": "update",
           "version": "1.0.13",
-          "notes": "앱 성능과 안정성을 개선했습니다."
+          "notes": "앱 성능과 안정성을 개선했습니다.",
+          "translations": {
+            "en": "Improved app performance and stability.",
+            "ja": "アプリのパフォーマンスと安定性を改善しました。",
+            "zh": "优化了应用性能和稳定性。",
+            "ru": "Улучшены производительность и стабильность приложения."
+          }
         }
       ],
       "name": "Slim Joy",
@@ -876,7 +1155,14 @@
           "date": "2026-12-21",
           "kind": "update",
           "version": "1.0.12",
-          "notes": "Android에서 창 크기를 바꿀 때 화면이 더 잘 맞도록 개선했습니다."
+          "notes": "Android에서 창 크기를 바꿀 때 화면이 더 잘 맞도록 개선했습니다.",
+          "translations": {
+            "en": "Improved layout support for resizable Android windows.",
+            "ja": "Androidでウィンドウのサイズを変更したときの画面表示を改善しました。",
+            "zh": "改进了在 Android 上调整窗口大小时的界面布局。",
+            "ru": "Улучшено отображение интерфейса при изменении размера окна на Android.",
+            "fil": "Pinahusay ang layout kapag binabago ang laki ng window sa Android."
+          }
         }
       ],
       "name": "Snap Clean: 사진 정리",
@@ -894,7 +1180,12 @@
           "date": "2026-12-20",
           "kind": "update",
           "version": "1.6.12",
-          "notes": "카메라와 사진 저장 기능의 안정성 및 Android 호환성을 개선했습니다."
+          "notes": "카메라와 사진 저장 기능의 안정성 및 Android 호환성을 개선했습니다.",
+          "translations": {
+            "en": "Improved stability and Android compatibility for the camera and saving photos.",
+            "ja": "カメラの使用時と写真の保存時の安定性とAndroidとの互換性を改善しました。",
+            "zh": "改善了相机和照片保存功能的稳定性及 Android 兼容性。"
+          }
         }
       ],
       "name": "Snap Log",
@@ -912,7 +1203,14 @@
           "date": "2026-12-21",
           "kind": "update",
           "version": "2.1.4",
-          "notes": "기기를 회전하거나 창 크기를 바꿀 때 게임 화면이 더 잘 맞도록 개선했습니다."
+          "notes": "기기를 회전하거나 창 크기를 바꿀 때 게임 화면이 더 잘 맞도록 개선했습니다.",
+          "translations": {
+            "en": "Improved the game layout when rotating the device or resizing the window.",
+            "ja": "画面の回転やウィンドウサイズの変更時にゲームの表示を改善しました。",
+            "zh": "优化了设备旋转和窗口大小变化时的游戏布局。",
+            "ru": "Улучшили отображение игры при повороте устройства и изменении размера окна.",
+            "fil": "Mas maayos na ang layout ng laro kapag iniikot ang device o binabago ang laki ng window."
+          }
         }
       ],
       "name": "Star Stock",
@@ -931,7 +1229,14 @@
           "date": "2026-12-04",
           "verified": true,
           "version": "1.1.2",
-          "notes": "첫 정식 공개 버전입니다."
+          "notes": "첫 정식 공개 버전입니다.",
+          "translations": {
+            "en": "First public release.",
+            "ja": "初の一般公開版です。",
+            "zh": "首次公开发布。",
+            "ru": "Первый публичный выпуск.",
+            "fil": "Unang pampublikong release."
+          }
         }
       ],
       "name": "Sylvomi",
@@ -949,7 +1254,17 @@
           "date": "2026-12-02",
           "kind": "update",
           "version": "1.6.11",
-          "notes": "가로·세로 화면 개선, 개인정보 및 결제 안내 최신화, 앱 리뷰 링크 개선."
+          "notes": "가로·세로 화면 개선, 개인정보 및 결제 안내 최신화, 앱 리뷰 링크 개선.",
+          "translations": {
+            "en": "Improved portrait and landscape layouts, updated privacy and payment disclosures, and improved the review link.",
+            "ja": "縦横画面の改善、プライバシーと決済に関する案内の更新、レビューリンクの改善。",
+            "zh": "优化横竖屏布局，更新隐私与付款说明，改进评价链接。",
+            "es": "Mejoras de diseño vertical y horizontal, avisos de privacidad y pagos actualizados y enlace de valoración.",
+            "pt": "Melhorias nos modos retrato e paisagem, avisos de privacidade e pagamentos atualizados e link de avaliação.",
+            "fr": "Amélioration des modes portrait et paysage, informations de confidentialité et de paiement actualisées, lien d’avis.",
+            "de": "Verbesserte Hoch- und Querformatansicht, aktualisierte Datenschutz- und Zahlungsinformationen sowie Bewertungslink.",
+            "id": "Perbaikan tampilan potret dan lanskap, pembaruan privasi dan pembayaran, serta tautan ulasan."
+          }
         }
       ],
       "name": "띠랑 — 나의 작은 띠 친구",
@@ -968,7 +1283,14 @@
           "date": "2026-12-04",
           "verified": true,
           "version": "1.1.2",
-          "notes": "첫 정식 출시입니다. 움직이는 고래 친구와 수족관 꾸미기를 즐겨보세요."
+          "notes": "첫 정식 출시입니다. 움직이는 고래 친구와 수족관 꾸미기를 즐겨보세요.",
+          "translations": {
+            "en": "First public release. Enjoy moving whale companions and aquarium decoration.",
+            "ja": "初回正式リリース。動くクジラの仲間と水槽の飾り付けを楽しめます。",
+            "zh": "首次正式发布。享受会移动的鲸鱼伙伴和水族箱装饰。",
+            "ru": "Первый открытый выпуск. Подвижные киты-компаньоны и украшение аквариума.",
+            "fil": "Unang pampublikong bersyon. Masiyahan sa gumagalaw na mga balyena at dekorasyon ng aquarium."
+          }
         }
       ],
       "name": "Whalopip",
@@ -987,7 +1309,14 @@
           "date": "2026-12-04",
           "verified": true,
           "version": "1.1.2",
-          "notes": "첫 정식 출시입니다. 별자리 친구와 함께 별을 모으고 도감을 살펴보세요."
+          "notes": "첫 정식 출시입니다. 별자리 친구와 함께 별을 모으고 도감을 살펴보세요.",
+          "translations": {
+            "en": "First public release. Enjoy zodiac companions, collect stars and explore the atlas.",
+            "ja": "初回正式リリース。星座の仲間を楽しみ、星を集めて図鑑を探索しましょう。",
+            "zh": "首次正式发布。与星座伙伴一起收集星星、探索图鉴。",
+            "ru": "Первый открытый выпуск. Зодиакальные спутники, сбор звёзд и изучение атласа.",
+            "fil": "Unang pampublikong bersyon. Masiyahan sa mga kasama sa zodiac, mangolekta ng bituin at galugarin ang atlas."
+          }
         }
       ],
       "name": "Zodimi",

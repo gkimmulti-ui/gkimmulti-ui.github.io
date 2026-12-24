@@ -63,7 +63,7 @@
       ${app.note?.[lang]?`<details class="app-note"><summary>${escape(t('details',lang))}</summary><p>${escape(local(app.note,lang))}</p></details>`:''}
       ${app.playDescription?.[lang]?`<details class="app-note store-description"><summary>Google Play · ${escape(t('details',lang))}</summary><p>${escape(app.playDescription[lang])}</p></details>`:''}
       ${app.iosDescription?'<details class="app-note store-description"><summary>App Store · '+escape(t('details',lang))+'</summary><p>'+escape(app.iosDescription)+'</p></details>':''}
-      ${app.updates?.length?'<details class="app-note updates"><summary>'+ (lang==='ko'?'출시 및 업데이트 기록':'Version history')+' ('+app.updates.length+')</summary>'+app.updates.map(e=>'<p><strong>'+escape(e.date)+' · '+(e.store==='play'?'Google Play':'App Store')+' '+escape(e.version)+'</strong><br>'+escape(e.notes||(e.kind==='release'?(lang==='ko'?'출시':'Release'):'—'))+'</p>').join('')+'</details>':''}
+      ${app.updates?.length?'<details class="app-note updates"><summary>'+ (lang==='ko'?'출시 및 업데이트 기록':'Version history')+' ('+app.updates.length+')</summary>'+app.updates.map(e=>'<p><strong>'+escape(e.date)+' · '+(e.store==='play'?'Google Play':'App Store')+' '+escape(e.version)+'</strong><br>'+escape((lang==='ko'?e.notes:e.translations?.[lang])||e.translations?.en||(e.kind==='release'?(lang==='ko'?'출시':'Release'):'—'))+'</p>').join('')+'</details>':''}
       <a class="app-detail-link" href="${appPath(app,lang)}" aria-label="${name} · ${escape(t('hero.open',lang))}">${escape(t('hero.open',lang))} <span aria-hidden="true">↗</span></a>
       <div class="app-downloads"><p class="download-hint">${escape(t('store.hint',lang))}</p>${app.storeNotice?`<p class="store-notice">${escape(local(app.storeNotice,lang))}</p>`:''}<div class="store-options">${app.appStoreUrl?storeOption(app,'appstore',lang)+storeOption(app,'play',lang):storeOption(app,'play',lang)+storeOption(app,'appstore',lang)}</div></div></div></article>`;
   }
@@ -216,4 +216,4 @@
   }
 })();
 /* Persistent homepage assistant; guarded to keep Node build renderer unchanged. */
-if(typeof window!=='undefined' && document.querySelector('#app-grid')) import('/assets/home-season.mjs?v=24e').then(m=>m.start()).catch(console.warn);
+if(typeof window!=='undefined' && document.querySelector('#app-grid')) import('/assets/home-season.mjs?v=quarter1').then(m=>m.start()).catch(console.warn);

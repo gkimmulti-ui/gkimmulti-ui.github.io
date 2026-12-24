@@ -1,4 +1,4 @@
-import {load,validate,events,imageURL,storeName} from './store-feed.mjs';
+import {load,validate,events,imageURL,storeName,releaseNote,localMidnight} from './store-feed.mjs?v=quarter1';
 async function refresh(){
  const lang=document.documentElement.dataset.locale||'ko',slug=document.body.dataset.app;
  const [feed,p,i]=await Promise.all([load('store-history').then(validate),load('store-media/'+lang),load('store-media/ios')]);
@@ -37,7 +37,7 @@ async function refresh(){
  for(const e of history){
   const row=document.createElement('p'),version=document.createElement('strong');
   version.textContent=e.date+' · '+storeName(e.listing)+' '+e.version;
-  row.append(version,document.createElement('br'),e.notes||(e.kind==='release'?(lang==='ko'?'출시':'Release'):'—'));rows.push(row)
+  row.append(version,document.createElement('br'),releaseNote(e,lang));rows.push(row)
  }
  log.replaceChildren(summary,...rows);
  const dialog=document.getElementById('screenshot-dialog');
@@ -45,3 +45,4 @@ async function refresh(){
  if(dialog.open)dialog.addEventListener('close',swap,{once:true});else swap();
 }
 refresh().catch(()=>{});
+localMidnight(()=>refresh().catch(()=>{}));

@@ -1,6 +1,6 @@
 import {ic} from './seasonal.mjs?v=24d';
 import {copy} from './season-copy.mjs';
-import {storeName,events,merge,load,validate,storeAnswer,recent,withStores} from './store-feed.mjs?v=24e';
+import {storeName,events,merge,load,validate,storeAnswer,recent,withStores,releaseNote,localMidnight} from './store-feed.mjs?v=quarter1';
 export function start(){
  const {apps}=KENNETH_DATA,lang=document.documentElement.dataset.locale||'ko',ko=lang==='ko';
  const t=(copy[lang]||copy.en).split('|');
@@ -9,7 +9,7 @@ export function start(){
  const app=id=>apps.find(a=>a.slug===id);
  const pic=a=>`<img class="appicon" src="${escape(a.icon.startsWith('https:')?a.icon:'/'+a.icon)}" alt="">`;
  const activeTime=()=>{const n=new Date().getHours();return n>=5&&n<11?0:n>=11&&n<17?1:2};
- const seasonNow=()=>Math.floor((new Date().getMonth()+10)%12/3);
+ const seasonNow=()=>Math.floor(new Date().getMonth()/3);
  let season=seasonNow(),time=activeTime(),pinned=false,feed,expanded=false;
  const seasons=['spring','summer','autumn','winter'],symbols=['flower','sun','leaf','snow'],clock=['dawn','sun','moon'];
  const root=el('#ka')||document.createElement('div');root.id='ka';root.className=seasons[season];
@@ -44,7 +44,10 @@ export function start(){
   return ids[slot].map(app).filter(Boolean)
  }
  function update(){
-  root.className=seasons[season];el('#ka .land').src='/images/season-'+seasons[season]+'.webp';
+  root.className=seasons[season];
+  root.dataset.template=root.dataset.themes?.[season]||'1';
+  el('#ka .land').src='/images/'+['season','mini','night'][Number(root.dataset.template)-1]+'-'+seasons[season]+'.webp';
+  root.querySelectorAll('[data-season]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.season===(manualSeason?String(season):'auto'))));
   el('#ka .pill').innerHTML=ic(symbols[season],16)+theme[season]+' <span>·</span> '+slots[time]+ic('down',14);
   el('#ka .head h2').innerHTML=ic(clock[time],30,['#e68e29','#f29a17','#6366bb'][time])+(ko?['아침을 시작하는 앱','점심시간에 어울리는 앱','하루를 마무리하는 앱'][time]:slots[time]+' · '+t[18]);
   root.querySelectorAll('[data-slot]').forEach((b,i)=>{b.classList.toggle('sel',i===time);b.setAttribute('aria-pressed',i===time)});
@@ -57,7 +60,7 @@ export function start(){
   el('#all-news').innerHTML=t[expanded?21:20]+ic(expanded?'up':'right',16);el('#all-news').setAttribute('aria-expanded',expanded);
   el('#entries').innerHTML=entries.slice(0,expanded?entries.length:3).map(e=>{
    const o=e.listing,a=app(o.slug);if(!a)return '';
-   const note=escape(e.notes||(e.kind==='release'?o.summary:(ko?'스토어에 변경 내용이 제공되지 않았습니다.':'No release notes supplied.')));
+   const note=escape(releaseNote(e,lang,a));
    return `<details><summary class="news">${pic(a)}<span class="name">${name(a)} ${flag(e.kind)}</span><span class="summary">${note}</span><span class="date">${e.verified?(ko?'공개 확인 ':'First seen '):''}${e.date.replaceAll('-','.')}</span><span class="more">${ic('right')}</span></summary><div class="log-entry"><b>${storeName(o)} ${escape(e.version)}</b><p>${note}</p><a href="#app-${a.slug}">${name(a)} ↗</a>　<a href="${escape(o.url)}">${storeName(o)} ↗</a></div></details>`
   }).join('')
  }
@@ -73,7 +76,9 @@ export function start(){
   if(b.dataset.slot){time=Number(b.dataset.slot);pinned=true;update()}
   if(b.id==='all-news'){expanded=!expanded;news()}
  });
- setInterval(()=>{const s=manualSeason?season:seasonNow(),h=pinned?time:activeTime();if(s!==season||h!==time){time=h;season=s;update()}},60000);
+ const checkTime=()=>{const s=manualSeason?season:seasonNow(),h=pinned?time:activeTime();if(s!==season||h!==time){time=h;season=s;update()}};
+ setInterval(checkTime,60000);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkTime()});
  update();decorate();
  feed={schema:1,listings:apps.flatMap(a=>['play','ios'].filter(store=>a.updates?.some(e=>e.store===store)).map(store=>({slug:a.slug,name:a.name[lang],summary:a.desc[lang],store,url:store==='play'?a.playUrl:a.appStoreUrl,history:a.updates.filter(e=>e.store===store)})))};
  news();
@@ -85,15 +90,17 @@ export function start(){
    const list=i===0?['boopiri','pocketdino','meowbini'].map(app):recs(slot>=0?slot:time);
    return {mode:'faq',category:'recommend',lang:l,message:i===0?t[8]:slots[slot>=0?slot:time]+' · '+t[18],cards:list.map(a=>({slug:a.slug,name:a.name[lang],description:a.desc[lang],links:[{url:'https://kennethapps.com'+(lang==='ko'?'/':'/'+lang+'/')+'apps/'+a.slug+'/',label:t[1]}]}))};
   }
-  return storeAnswer(q,l,apps,feed,last,['','release','update'][i]||'');
+  return storeAnswer(q,lang,apps,feed,last,['','release','update'][i]||'');
  };
- import('/assets/kenneth-chat.mjs?v=24e').then(()=>{
+ import('/assets/kenneth-chat.mjs?v=quarter1').then(()=>{
    const q=el('#ask-kenneth .hint');
    if(document.activeElement===q)q.dispatchEvent(new Event('focus'));
  });
- Promise.all([load('store-history').then(validate),load('store-media/'+lang).catch(()=>null),load('store-media/ios').catch(()=>null)]).then(([data,p,a])=>{
+ const refreshStores=()=>Promise.all([load('store-history').then(validate),load('store-media/'+lang).catch(()=>null),load('store-media/ios').catch(()=>null)]).then(([data,p,a])=>{
   feed=data;merge(apps,feed,lang,p,a);update();news();window.dispatchEvent(new Event('kenneth:data'));
  }).catch(()=>{});
+ refreshStores();
+ localMidnight(()=>{manualSeason=false;pinned=false;checkTime();refreshStores();if(location.hostname==='kennethapps.com')fetch('/assets/season-config.json',{cache:'no-store',credentials:'omit'}).then(r=>r.json()).then(c=>{if(/^[123]{4}$/.test(c.choices)){root.dataset.themes=c.choices;update()}}).catch(()=>{});});
 }
 
 export function frame(lang,languageName){

@@ -1,0 +1,43 @@
+#ka[data-template="2"] .scene{background:linear-gradient(113deg,var(--pale) 15%,var(--bg));position:relative}
+#ka[data-template="2"] .hero-main{width:83%;max-width:1180px;text-align:left;margin-top:0}
+#ka[data-template="2"] .pill{margin-left:0;line-height:31px}
+#ka[data-template="2"] .season-options{left:0;transform:none}
+#ka[data-template="2"] h1{font-size:clamp(36px,3.12vw,48px);max-width:56%;text-wrap:balance;letter-spacing:-.04em}
+#ka[data-template="2"] .search{margin-left:0;width:55%;max-width:630px;border-radius:20px}
+#ka[data-template="2"] .tags{justify-content:flex-start;flex-wrap:wrap;max-width:58%}
+#ka[data-template="2"] .land{width:43%;height:96%;inset:2% max(3%,calc((100% - 1340px)/2)) auto auto;max-width:620px;object-fit:contain;filter:drop-shadow(0 20px 16px #5038261c)}
+#ka[data-template="2"] .tag{font-size:14px;line-height:34px;padding:0 14px}
+#ka[data-template="3"] .scene{background:#111a3c;isolation:isolate}
+#ka[data-template="3"] .scene h1{color:white;text-shadow:0 2px 10px #120b4533}
+#ka[data-template="3"] .scene h1 em{color:var(--stars,#acf3ff)}
+#ka[data-template="3"].spring{--stars:#ffbace}
+#ka[data-template="3"].autumn{--stars:#ffda8a}
+#ka[data-template="3"].summer{--stars:#93fae9}
+#ka[data-template="3"] .scene .sub{color:white;text-shadow:0 1px 5px #171040}
+#ka[data-template="3"] .tag,#ka[data-template="3"] .pill{background:#10193366;color:white;border:1px solid #ffffff69;backdrop-filter:blur(12px)}
+#ka[data-template="3"] .tag svg{color:var(--stars,#acf3ff)}
+#ka[data-template="3"] .search{border-radius:48px;background:#fffffffa;box-shadow:0 0 35px #deeeff42}
+#ka[data-template="3"] .send{border-radius:50%}
+#ka .season-options{max-width:90vw}
+#ka .season-options [aria-pressed="true"]{font-weight:760;color:var(--theme);background:var(--tone);border-radius:14px}
+@media(max-width:1050px) and (min-width:761px){
+ #ka[data-template="2"] .hero-main{width:92%}
+ #ka[data-template="2"] .scene .tag{font-size:12px;padding:0 9px}
+ #ka[data-template="2"] .scene .tag svg{display:none}
+ #ka[data-template="2"] .land{right:0}
+ #ka[data-template="2"] h1{font-size:3.6vw}
+}
+@media(max-width:760px){
+ #ka[data-template="2"] .scene{min-height:434px;padding-bottom:146px}
+ #ka[data-template="2"] .hero-main{text-align:center;width:100%;margin-top:20px}
+ #ka[data-template="2"] .pill{margin-left:auto}
+ #ka[data-template="2"] .season-options{left:50%;transform:translateX(-50%)}
+ #ka[data-template="2"] .land{width:100%;height:160px;inset:auto 0 6px;margin:auto;mask-image:none}
+ #ka[data-template="2"] h1{max-width:none;font-size:clamp(22px,6.75vw,34px)}
+ #ka[data-template="2"] .search{margin-left:auto;width:calc(100% - 36px)}
+ #ka[data-template="2"] .tags{max-width:none;justify-content:center}
+ #ka[data-template="2"] .tag{font-size:12px;padding:0 9px;line-height:29px}
+ #ka[data-template="3"] .land{height:100%;mask-image:none;object-fit:cover}
+ #ka[data-template="3"] .scene:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#06093150,#14163844 76%,transparent);z-index:-1}
+ #ka[data-template="3"] .scene{min-height:355px}
+}

@@ -61,17 +61,26 @@ function saveMedia(lang,items){
  fs.writeFileSync(path+'.tmp',json);fs.renameSync(path+'.tmp',path);
 }
 export function iosHistory(html){
-  const list=html.match(/(?:버전 기록|Version History)<\/h[12]>[\s\S]*?<ul[^>]*>([\s\S]*?)<\/ul>/i)?.[1]||'';
+  const list=[...html.matchAll(/(?:<h[12] data-testid="content-modal-title"[^>]*>[^<]+|버전 기록|Version History)<\/h[12]>[\s\S]{0,400}?<ul[^>]*>([\s\S]*?)<\/ul>/gi)].find(m=>m[1].includes('<time datetime="'))?.[1]||'';
   return [...list.matchAll(/<li[^>]*>([\s\S]+?)<\/li>/g)].flatMap(m=>{
     const a=m[1].match(/<span[^>]*>([\d.]+)<\/span>\s*<time datetime="([\d-]+)"/);
     if(!a||!version(a[1])||!safeDay(a[2]))return [];
     return [{date:a[2],version:a[1],notes:plain(m[1].match(/<p[^>]*>([\s\S]*?)<\/p>/)?.[1])}];
   })
 }
+const regions={en:'us',ja:'jp',zh:'cn',ru:'ru',fil:'ph',hi:'in',es:'es',pt:'br',fr:'fr',de:'de',id:'id'};
+function recordLocale(event,lang,note){
+ if(!event||!note)return;
+ if(/[가-힣]/.test(note)){if(lang!=='en'&&event.translations)delete event.translations[lang];return}
+ if(lang==='en'&&/[ぁ-ゟァ-ヿ一-鿿А-Яа-яऀ-ॿ]/.test(note))return;
+ if(lang!=='en'&&event.translations?.en===note){delete event.translations[lang];return}
+ if(lang==='en')delete event.englishSource;
+ event.translations??={};event.translations[lang]=note;
+}
 export function addEntry(obj,e){
   if(!safeDay(e.date))throw Error('Invalid date');
   const old=obj.history.find(v=>(e.version&&v.version===e.version)||(!v.version||!e.version)&&v.date===e.date);
-  if(old){if(!old.version&&e.version)old.version=e.version;if(e.notes&&old.notes!==e.notes)old.notes=e.notes;return}
+  if(old){if(!old.version&&e.version)old.version=e.version;if(e.notes&&old.notes!==e.notes){if(old.englishSource==='editorial'){delete old.translations.en;delete old.englishSource}old.notes=e.notes;}return}
   obj.history.push(e);
   obj.history.sort((a,b)=>b.date.localeCompare(a.date)||b.version.localeCompare(a.version,'en',{numeric:true}))
 }
@@ -80,7 +89,7 @@ fs.mkdirSync(mediaDir,{recursive:true});
 const media=loadMedia('ko'), ios=loadMedia('ios');
 const apps=read('data/apps.json'),releases=read('data/upcoming-release-history.json');
 const previous=fs.existsSync(file)?read('data/store-history.json'):{schema:1,listings:[]};
-const map=new Map(previous.listings.map(x=>[x.store+':'+x.id,x]));
+const map=new Map(previous.listings.map(x=>[x.store+':'+x.id,structuredClone(x)]));
 const play=new Map(apps.filter(a=>a.playUrl).map(a=>[new URL(a.playUrl).searchParams.get('id'),a.slug]));
 const apple=new Map(apps.filter(a=>a.appStoreUrl).map(a=>[a.appStoreUrl.match(/\/id(\d+)/)[1],a.slug]));
 const candidates=Object.fromEntries(read('data/chat-catalog.json').apps.filter(a=>a.status==='closed').map(a=>['com.kennethapp.'+a.slug.replaceAll('-',''),a.slug]));
@@ -177,10 +186,24 @@ if(!process.argv.includes('--primary-only')){
       const html=await get(urlPlay(id)+'&hl='+hl+'&gl=KR');
       if(!html.includes('href="/store/apps/dev?id='+playOwner+'"'))throw Error('Unknown publisher');
       target[id]=playMedia(html);
+      const listing=map.get('play:'+id);
+      const ver=html.match(/\[\[\["(\d[\w.+-]{0,38})"\]\],\[\[\[\d+\]\],\[\[\[\d+,/)?.[1];
+      const note=plain(html.match(/<div itemprop="description">([\s\S]{0,6500}?)<\/div>/)?.[1]);
+      if(ver&&listing)recordLocale(listing.history.find(e=>e.version===ver),locale,note);
      }catch(e){miss(locale+' '+id,e)}
     }
   }));
   saveMedia(locale,target);console.log(locale,Object.keys(target).length);
+  const iosQueue=[...foundApple.keys()];
+  await Promise.all(Array.from({length:2},async()=>{
+   while(iosQueue.length){
+    const id=iosQueue.shift(),obj=map.get('ios:'+id);
+    try{
+     const page=await get(urlApple(id,regions[locale])+'?l='+hl);
+     for(const e of iosHistory(page))recordLocale(obj.history.find(old=>old.version===e.version),locale,e.notes);
+    }catch{/* Local storefront may not distribute this app. Keep verified history. */}
+   }
+  }));
  }
 }
 const listings=[...map.values()].sort((a,b)=>a.slug.localeCompare(b.slug,'en')||a.store.localeCompare(b.store));

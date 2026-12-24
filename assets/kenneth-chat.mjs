@@ -1,4 +1,4 @@
-import {platformCatalog,imageURL} from './store-feed.mjs?v=24e';
+import {platformCatalog,imageURL} from './store-feed.mjs?v=quarter1';
 import {BASE,language,privateText,safeCatalog,words} from './kenneth-chat-core.mjs';
 import {classify,enriched,cleanIdea,extra} from './kenneth-chat-plus.mjs';
 import {socialReply,welcomeCopy} from './kenneth-chat-greeting.mjs';

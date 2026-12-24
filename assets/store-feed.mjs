@@ -12,10 +12,47 @@ export function validate(feed){
  return feed;
 }
 const raw='https://raw.githubusercontent.com/gkimmulti-ui/gkimmulti-ui.github.io/main/data/';
+export const dayAt=d=>[d.getFullYear(),d.getMonth()+1,d.getDate()].join('-');
+export function localMidnight(fn){
+ let current=dayAt(new Date()),timer;
+ const check=()=>{
+  const now=new Date(),today=dayAt(now);
+  clearTimeout(timer);
+  const midnight=new Date(now.getFullYear(),now.getMonth(),now.getDate()+1);
+  timer=setTimeout(check,Math.max(50,Math.min(60000,midnight-now+50)));
+  if(current!==today){current=today;fn()}
+ };
+ check();
+ window.addEventListener('pageshow',check);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});
+}
+export function releaseNote(e,lang,app){
+ const text=lang==='ko'?e.notes:e.translations?.[lang];
+ if(text)return text;
+ if(e.translations?.en)return e.translations.en;
+ if(e.kind==='release')return app?.desc?.[lang]||app?.desc?.en||(lang==='ko'?'정식 출시':'Initial release');
+ return lang==='ko'?'공개된 변경 내용이 없습니다.':'No release notes supplied.';
+}
 export async function load(name){
+ // One public snapshot per local day. Only public JSON is cached, never chats or login data.
+ const day=dayAt(new Date()),key=location.origin+'/data/'+name+'.json';
+ let cache,old;
+ try{
+  cache=await caches.open('kenneth-public-catalog-v2');old=await cache.match(key);
+  if(old?.headers.get('X-Local-Day')===day)return await old.clone().json();
+ }catch{}
  for(const base of (location.hostname==='kennethapps.com'||location.hostname==='gkimmulti-ui.github.io'?[raw,'/data/']:['/data/'])){
-  try{const r=await fetch(base+name+'.json',{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(5000)});if(r.ok)return await r.json()}catch{}
+  try{
+   const r=await fetch(base+name+'.json',{credentials:'omit',cache:'no-cache',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(7000)});
+   if(!r.ok)continue;
+   const value=await r.json();
+   if(name==='store-history')validate(value);
+   else if(!Object.keys(value).length)continue;
+   if(cache&&day===dayAt(new Date()))await cache.put(key,new Response(JSON.stringify(value),{headers:{'Content-Type':'application/json','X-Local-Day':day}})).catch(()=>{});
+   return value;
+  }catch{}
  }
+ if(old)return old.json();
  throw Error('Missing '+name)
 }
 export function events(feed){
@@ -83,7 +120,7 @@ export function storeAnswer(q,lang,apps,feed,last='',given=''){
   const links=[{url:o.url,label:storeName(o)}];
   if(a&&!a.live)links.unshift({url:prod+(lang==='ko'?'/':'/'+lang+'/')+'apps/'+o.slug+'/',label:ko?'설명과 스크린샷':'Details & screenshots'});
   const screenshots=detail?(o.store==='ios'?a?.iosShots:a?.localizedScreenshots?.[lang])?.map(s=>s.sourceUrl):undefined;
-  cards.push({slug:o.slug,screenshots,name:a?.name?.[lang]||o.name,description:detail&&!update&&!release?desc.slice(0,650):e.notes||(e.kind==='release'?o.summary:(ko?'스토어에 변경 내용이 제공되지 않았습니다.':'No release notes supplied.')),status:storeName(o)+' · '+(e.verified?(ko?'공개 확인일':'First seen'):e.kind==='release'?(ko?'출시':'Release'):(ko?'업데이트':'Update'))+' · '+e.date,version:e.version?'v'+e.version:'',links});
+  cards.push({slug:o.slug,screenshots,name:a?.name?.[lang]||o.name,description:detail&&!update&&!release?desc.slice(0,650):releaseNote(e,lang,a),status:storeName(o)+' · '+(e.verified?(ko?'공개 확인일':'First seen'):e.kind==='release'?(ko?'출시':'Release'):(ko?'업데이트':'Update'))+' · '+e.date,version:e.version?'v'+e.version:'',links});
   if(cards.length===(slug?(detail&&!update?1:8):4))break;
  }
  return {mode:'faq',lang,category:'releases',message:cards.length?(ko?(detail&&!update?'스토어에 등록된 앱 설명이에요.':release&&!update?'최근 공개된 앱이에요.':'스토어에 공개된 변경 기록이에요.'):(release&&!update?'New arrivals':'Store information')):(ko?'해당 스토어에서 확인된 기록이 없어요.':'No verified entries.'),cards,links:[{url:prod+'/#news',label:ko?'전체 소식':'All releases'}]};

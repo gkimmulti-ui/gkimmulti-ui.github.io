@@ -9,7 +9,7 @@
  });
  const shots=[...document.querySelectorAll('[data-shot]')];
  window.addEventListener('kenneth:photos',()=>shots.splice(0,shots.length,...document.querySelectorAll('[data-shot]')));
- if(document.body.dataset.app)import('/assets/store-detail.mjs?v=24d').catch(()=>{});
+ if(document.body.dataset.app)import('/assets/store-detail.mjs?v=quarter1').catch(()=>{});
  const dialog=document.getElementById('screenshot-dialog');
  const image=document.getElementById('viewer-image');
  let index=0,trigger=null;

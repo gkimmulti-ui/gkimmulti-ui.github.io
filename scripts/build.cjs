@@ -4,6 +4,7 @@ const crypto=require('node:crypto');
 const {execFileSync}=require('node:child_process');
 const root=path.join(__dirname,'..');
 const apps=require('../data/apps.json');
+require('./apply-store.cjs')(apps);
 const translations=require('../data/translations.json');
 const hero=require('../data/hero.json');
 const sources=require('../data/store-sources.json');
@@ -194,6 +195,8 @@ function render(lang,app){
   html=html.replace('<body data-homepage-version="2026-10-redesign">',`<body data-app="${app.slug}">`);
   html=html.replace(/href="#(apps|about|contact)"/g,`href="${homePath(lang)}#$1"`);
  }else{
+  html=html.replace(/<a class="button-primary" href="mailto:[^"]+"><span data-i18n="contact.button">[^<]*<\/span>/,'<a class="button-primary" id="kenneth-idea-entry" href="#kenneth-chat" aria-controls="kenneth-chat"><span>'+escape(require('../data/idea-labels.json')[lang])+'</span>');
+  html=html.replace('</head>','  <link rel="stylesheet" href="/assets/seasonal.css?v=24d">\n</head>');
   html=html.replace('assets/home.js?v=20261125-admin','assets/home.js?v='+crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/home.js'))).digest('hex').slice(0,16));
   html=html.replace('{{CARDS}}',apps.map(a=>card(a,lang)).join('\n')).replace('{{FILTERS}}',filters(lang));
   html=html.replace('{{NEW_RELEASE_ANNOUNCEMENT}}',releaseAnnouncement(lang));
@@ -260,7 +263,7 @@ const sitemapEntries=pages.map(page=>{
  return `  <url>\n    <loc>${escape(page.url)}</loc>\n    <lastmod>${page.lastmod}</lastmod>\n${alternates}\n${images}\n  </url>`;
 });
 // Existing app privacy/terms documents retain their paths and actual git dates.
-for(const file of fs.readdirSync(root).filter(f=>f.endsWith('.html')&&!['index.html','404.html'].includes(f)&&!/^google|^naver/.test(f))){
+for(const file of fs.readdirSync(root).filter(f=>f.endsWith('.html')&&!['index.html','404.html','noris-night-mart.html','deepdig-delete.html'].includes(f)&&!/^google|^naver/.test(f))){
  let date;
  if(shallow){
   const marker='<loc>'+site+'/'+escape(file)+'</loc>';

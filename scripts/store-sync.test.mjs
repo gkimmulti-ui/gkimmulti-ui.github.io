@@ -1,0 +1,31 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {validate,imageURL,storeAnswer,events,merge} from '../assets/store-feed.mjs';
+import {addEntry} from './store-sync.mjs';
+const data=name=>JSON.parse(fs.readFileSync(new URL('../data/'+name+'.json',import.meta.url)));
+const feed=validate(data('store-history')),apps=data('apps');
+test('owned catalog listings, official media and no private address footers',()=>{
+ for(const a of apps)for(const [key,store] of [['playUrl','play'],['appStoreUrl','ios']])if(a[key])assert(feed.listings.some(o=>o.store===store&&o.slug===a.slug));
+ for(const l of [...data('languages').map(x=>x.code),'ios']){
+  const media=data('store-media/'+l);
+  for(const o of feed.listings.filter(x=>x.store===(l==='ios'?'ios':'play'))){
+   const m=media[o.id];assert(m?.description&&m.shots.length,o.slug+' '+l);
+   assert(!/개발자 연락처\s*[:：]|[가-힣]{2,}(로|길) \d+.*호|[\w.+-]+@[\w.-]+\.[a-z]+/i.test(m.description));
+   for(const s of m.shots)assert(imageURL(s.sourceUrl)&&s.width>0&&s.height>0);
+  }
+ }
+});
+test('repeat imports do not duplicate releases or rewrite the original date',()=>{
+ for(const o of feed.listings){const copy=structuredClone(o);for(const e of o.history)addEntry(copy,e);assert.deepEqual(copy,o)}
+ assert(events(feed).length>=67);
+});
+test('same catalog in chat, platform-specific notes and newly released apps',()=>{
+ merge(apps,feed,'ko',data('store-media/ko'),data('store-media/ios'));
+ const r=storeAnswer('Light Wall 아이폰 업데이트','ko',apps,feed);
+ assert(r.cards.length>0&&r.cards.every(c=>c.status.startsWith('App Store')));
+ assert(storeAnswer('새로 나온 앱','ko',apps,feed).cards.length);
+ assert.equal(storeAnswer('출시 예정 앱 알려줘','ko',apps,feed),null);
+ assert.equal(storeAnswer('Snap Clean 업데이트 오류','ko',apps,feed),null);
+ const f=structuredClone(feed);f.listings[0].url='https://example.org';assert.throws(()=>validate(f));
+});

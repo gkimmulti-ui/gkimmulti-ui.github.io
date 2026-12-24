@@ -2,28 +2,32 @@ import {BASE,language,privateText,safeCatalog,words} from './kenneth-chat-core.m
 import {classify,enriched,cleanIdea,extra} from './kenneth-chat-plus.mjs';
 import {socialReply,welcomeCopy} from './kenneth-chat-greeting.mjs';
 import {chatLabels,routeQuestion,contextualAnswer} from './kenneth-chat-navigation.mjs';
-const API='https://kenneth-app-chat.lds-cd5.workers.dev';
+const API='https://kenneth-app-chat.kenneth-app-omk.workers.dev';
 const $=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
 const hint=(document.documentElement.dataset.locale||document.documentElement.lang||'en').split('-')[0],tr=words(hint),x=extra(hint);
 if(document.querySelector('#app-grid')&&!document.getElementById('kenneth-chat'))mount();
 function mount(){
- const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/kenneth-chat.css?v=20261209-v2';document.head.append(css);
+ const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/kenneth-chat.css?v=24d';document.head.append(css);
  const panel=$('aside');panel.id='kenneth-chat';panel.setAttribute('aria-label',tr.title);
  const head=$('div','kc-head'),brand=$('span','kc-brand','k'),heading=$('div','kc-heading'),title=$('h2','',tr.title);title.id='kenneth-chat-title';brand.setAttribute('aria-hidden','true');heading.append(title,$('p','',tr.sub));
  const toggle=$('button','kc-toggle');toggle.type='button';toggle.setAttribute('aria-controls','kc-body');head.append(brand,heading,toggle);
  const body=$('div','kc-body');body.id='kc-body';const tools=$('div','kc-tools'),clear=$('button','kc-clear',tr.clear),ideaButton=$('button','kc-clear kc-idea-open',x.ideas);clear.type=ideaButton.type='button';tools.append(ideaButton,clear);
  const log=$('div','kc-log');log.setAttribute('role','log');log.setAttribute('aria-live','polite');log.setAttribute('aria-relevant','additions');
- const bottom=$('div','kc-bottom'),form=$('form','kc-form'),input=$('textarea','kc-input'),send=$('button','kc-send',tr.send);input.rows=2;input.maxLength=240;input.placeholder=tr.placeholder;input.setAttribute('aria-label',tr.placeholder);send.type='submit';form.append(input,send);
- const privacy=$('p','kc-privacy',tr.privacy+' '+x.analytics+' '),privacyLink=$('a','', 'Privacy / 개인정보');privacyLink.href='/chat-privacy.html';privacyLink.rel='noopener noreferrer';privacyLink.target='_blank';privacy.append(privacyLink);bottom.append(form,privacy);body.append(tools,log,bottom);panel.append(head,body);document.body.append(panel);document.body.classList.add('kc-mounted');
- const desktop=matchMedia('(min-width:1050px)');let manual=false,open=desktop.matches,busy=false,localData=null,localGuides=null,lastApp='',ideaBox=null,ideaSending=false;
- function setOpen(v){open=v;panel.dataset.open=String(v);toggle.textContent=v?'−':'+';toggle.setAttribute('aria-expanded',String(v));toggle.setAttribute('aria-label',v?tr.close:tr.open);document.body.classList.toggle('kc-open',v);}
- setOpen(open);toggle.addEventListener('click',()=>{manual=true;setOpen(!open);if(open)input.focus({preventScroll:true});});desktop.addEventListener('change',()=>{if(!manual)setOpen(desktop.matches);});
- function scroll(){log.scrollTop=log.scrollHeight;}
+ const bottom=$('div','kc-bottom'),form=document.getElementById('ask-kenneth'),input=form.querySelector('input'),send=form.querySelector('button');
+  const privacy=$('p','kc-privacy',tr.privacy+' '+x.analytics+' '),privacyLink=$('a','', 'Privacy / 개인정보');privacyLink.href='/chat-privacy.html';privacyLink.rel='noopener noreferrer';privacyLink.target='_blank';privacy.append(privacyLink);bottom.append(privacy);body.append(tools,log,bottom);panel.append(head,body);document.getElementById('chat-host').append(panel);
+ const desktop=matchMedia('(min-width:1050px)');let manual=false,open=false,busy=false,localData=null,localGuides=null,lastApp='',ideaBox=null,ideaSending=false;
+ function setOpen(v){open=v;panel.dataset.open=String(v);toggle.textContent=hint==='ko'?'대화 접기 ⌃':tr.close;toggle.setAttribute('aria-expanded',String(v));toggle.setAttribute('aria-label',v?tr.close:tr.open);panel.hidden=!v;input.setAttribute('aria-expanded',String(v));}
+ setOpen(open);toggle.addEventListener('click',()=>{manual=true;setOpen(!open);if(open)input.focus({preventScroll:true});});
+ input.addEventListener('focus',()=>setOpen(true));
+ input.addEventListener('click',()=>setOpen(true));
+ document.querySelectorAll('#ka [data-q]').forEach(b=>b.addEventListener('click',()=>ask(b.textContent.trim())));
+ panel.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false)});
+  function scroll(){log.scrollTop=log.scrollHeight;}
  function bubble(text,isUser=false){const n=$('div','kc-msg'+(isUser?' kc-user':''));n.textContent=text;log.append(n);scroll();return n;}
  function eventClick(slug,kind){fetch(API+'/event',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,body:JSON.stringify({slug,kind})}).catch(()=>{});}
  function link(parent,item,slug='site',category=''){
-  try{const u=new URL(item.url);if(u.protocol!=='https:'||!['gkimmulti-ui.github.io','play.google.com','apps.apple.com'].includes(u.hostname)||u.username||u.password)return;
-   const a=$('a','',String(item.label||u.hostname));a.href=u.href;a.rel='noopener noreferrer';a.target='_blank';
+  try{const u=new URL(item.url);if(u.protocol!=='https:'||!['gkimmulti-ui.github.io','kennethapps.com','play.google.com','apps.apple.com'].includes(u.hostname)||u.username||u.password)return;
+   const a=$('a','',String(item.label||u.hostname));a.href=u.hostname==='gkimmulti-ui.github.io'||u.hostname==='kennethapps.com'?u.pathname+u.search+u.hash:u.href;a.rel='noopener noreferrer';
    const kind=u.hostname==='play.google.com'?'play':u.hostname==='apps.apple.com'?'apple':slug==='site'?(category==='alerts'?'alerts':'upcoming'):'detail';
    a.addEventListener('click',()=>eventClick(slug,kind));parent.append(a);}catch{}
  }
@@ -48,7 +52,7 @@ function mount(){
    return b;
   });
   group.append(...buttons,status);parent.append(group);
-  if(parent===log.lastElementChild)scroll();
+  if(parent===log.lastElementChild&&!r.cards?.length)scroll();
  }
  function list(parent,label,items,ordered=false){if(!Array.isArray(items)||!items.length)return;parent.append($('p','kc-section-label',label));const list=$(ordered?'ol':'ul','kc-steps');for(const item of items.slice(0,4))list.append($('li','',String(item)));parent.append(list);}
  function purposeChips(l){const T=extra(l),b=$('div','kc-purpose');b.append($('p','kc-section-label',T.purpose));const chips=$('div','kc-chips');for(const p of T.purposes){const c=$('button','kc-chip',p);c.type='button';c.addEventListener('click',()=>ask(T.purposePrompt+p));chips.append(c);}b.append(chips);return b;}
@@ -65,6 +69,8 @@ function mount(){
   if(cards.length)node.append(holder);
   const links=$('div','kc-links');for(const z of (r.links||[]).slice(0,3))link(links,z,'site',r.category);if(links.childElementCount)node.append(links);
   if(r.purpose)node.append(purposeChips(r.lang));if(cards.length===1)lastApp=cards[0].slug;else if(cards.length>1)lastApp='';answerFeedback(node,r);scroll();
+  if(cards.length){log.scrollTop+=node.getBoundingClientRect().top-log.getBoundingClientRect().top-10;}
+  if(node.getBoundingClientRect().top>innerHeight-100)head.scrollIntoView({block:"start"});
  }
  function prompt(prefix){input.value=prefix;input.focus({preventScroll:true});}
  function welcome(){
@@ -80,12 +86,14 @@ function mount(){
   catch{return {mode:'faq',lang:l,message:words(l).unknown,cards:[],links:[{label:words(l).detail,url:BASE+'/'}],category:'unknown'};}
  }
  async function ask(value){
+  setOpen(true);
   const raw=String(value).trim(),l=language(raw,hint);if(busy||!raw)return;if([...raw].length>240){bubble(words(l).input);return;}
   input.value='';if(privateText(raw)){bubble(words(l).private);return;}
   bubble(raw,true);const social=socialReply(raw,l);if(social){bubble(social);return;}const q=raw;
   busy=true;send.disabled=true;clear.disabled=true;
   const waiting=bubble(words(l).thinking),controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),9000);
   try{
+   const result=window.kennethAnswer?.(q,l,lastApp);if(result){render(result,waiting);return;}
    const catalog=await getCatalog().catch(()=>null);
    const route=catalog&&routeQuestion(q,catalog,lastApp);
    if(route){
@@ -98,7 +106,7 @@ function mount(){
   finally{clearTimeout(timeout);busy=false;send.disabled=false;clear.disabled=ideaSending;}
  }
  async function showIdea(){
-  manual=true;setOpen(true);
+  manual=true;setOpen(true);panel.scrollIntoView({block:'center'});
   if(ideaBox){ideaBox.querySelector('textarea')?.focus({preventScroll:true});ideaBox.scrollIntoView({block:'nearest'});return;}
   const T=x,n=$('div','kc-msg kc-idea');ideaBox=n;n.append($('h3','',T.ideaTitle));const f=$('form','kc-idea-form');
   f.noValidate=true;

@@ -1,0 +1,66 @@
+// Storefront content is untrusted. Keep the URL allowlist shared with the Worker.
+export const imageURL=s=>typeof s==='string'&&/^https:\/\/(?:play-lh\.googleusercontent\.com|is\d+-ssl\.mzstatic\.com)\/[\w./=+-]+$/.test(s);
+export const storeName=o=>o.store==='ios'?'App Store':'Google Play';
+export const prod='https://kennethapps.com';
+export function validate(feed){
+ if(feed?.schema!==1||!Array.isArray(feed.listings)||!feed.listings.length)throw Error('Invalid feed');
+ for(const o of feed.listings){
+  if(!/^[a-zA-Z0-9_-]+$/.test(o.slug)||!Array.isArray(o.history)||!o.history.length||!imageURL(o.icon))throw Error('Invalid listing '+o.slug);
+  if(o.store==='play'?(!/^[\w.]+$/.test(o.id)||o.url!=='https://play.google.com/store/apps/details?id='+o.id):
+   (o.store!=='ios'||!/^\d+$/.test(o.id)||!['kr','us'].some(c=>o.url==='https://apps.apple.com/'+c+'/app/id'+o.id)))throw Error('Invalid store');
+ }
+ return feed;
+}
+const raw='https://raw.githubusercontent.com/gkimmulti-ui/gkimmulti-ui.github.io/main/data/';
+export async function load(name){
+ for(const base of (location.hostname==='kennethapps.com'||location.hostname==='gkimmulti-ui.github.io'?[raw,'/data/']:['/data/'])){
+  try{const r=await fetch(base+name+'.json',{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(5000)});if(r.ok)return await r.json()}catch{}
+ }
+ throw Error('Missing '+name)
+}
+export function events(feed){
+ return feed.listings.flatMap(o=>o.history.map(e=>({...e,listing:o}))).sort((a,b)=>b.date.localeCompare(a.date)||b.version.localeCompare(a.version,'en',{numeric:true}));
+}
+export const recent=(date,days=30)=>{const age=Date.now()+32400000-Date.parse(date);return age>=0&&age<days*86400000};
+export function merge(apps,feed,lang,play,apple){
+ for(const o of feed.listings){
+  let a=apps.find(a=>a.slug===o.slug);
+  if(!a){
+   a={slug:o.slug,live:true,icon:o.icon,name:{en:o.name},headline:{en:o.summary},desc:{en:o.summary},group:'tools',category:{en:storeName(o)},tone:'blue',tags:{en:[]},localizedScreenshots:{},playDescription:{}};
+   apps.unshift(a);
+  }
+  const ios=o.store==='ios',key=ios?'appStoreUrl':'playUrl';
+  if(!a[key]){a[key]=o.url;a.noQR={...a.noQR,[key]:true}}
+  const media=(ios?apple:play)?.[o.id];
+  if(media?.shots?.length&&media.shots.every(s=>imageURL(s.sourceUrl)&&Number.isInteger(s.width)&&Number.isInteger(s.height))){
+   if(ios){a.iosShots=media.shots;a.iosDescription=media.description}
+   else{a.localizedScreenshots[lang]=media.shots;a.playDescription[lang]=media.description}
+  }
+  a.updates=(a.updates||[]).filter(x=>x.store!==o.store).concat(o.history.map(e=>({...e,store:o.store}))).sort((a,b)=>b.date.localeCompare(a.date));
+ }
+}
+const norm=s=>String(s||'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+export function storeAnswer(q,lang,apps,feed,last='',given=''){
+ if(!feed)return null;
+ const query=norm(q),ko=lang==='ko',ios=/아이폰|애플|ios|iphone|app\s*store|앱스토어/i.test(q),android=/안드로이드|구글|android|play/i.test(q);
+ const names=apps.flatMap(a=>[a.slug,a.name?.ko,a.name?.en,a.name?.[lang]].map(n=>[norm(n),a.slug])).filter(([n])=>n.length>=2&&query.includes(n)).sort((a,b)=>b[0].length-a[0].length);
+ const update=given==='update'||/최신|업데이트|바뀌|변경|패치|버전|이력|뭐가.?달라|update|what.s new|version|更新|actualiza|aktualis|mise à jour/i.test(q);
+ const release=given==='release'||/신규|새로.?나온|새.?앱|신작|신상|최근.*출시|new app|latest release|新着|新应用/i.test(q);
+ const detail=/스크린샷|앱.?설명|무슨 앱|어떤 앱|screenshot|description/i.test(q);
+ if(!given&&(/예정|upcoming|비교|compare|알림|notification|오류|오작동|실패|안.?돼|trouble|error/i.test(q)))return null;
+ const slug=given?'':names[0]?.[1]||(/그 앱|이 앱|그거|해당 앱|that app|버전은|그런데/.test(q)?last:'');
+ if(!update&&!release&&!(slug&&(detail||apps.some(a=>a.slug===slug&&a.live))))return null;
+ const all=events(feed).filter(e=>(!slug||slug===e.listing.slug)&&(!ios||android||e.listing.store==='ios')&&(!android||ios||e.listing.store==='play')&&(!release||update||e.kind==='release')&&(!update||slug||e.kind==='update'));
+ const seen=new Set(),cards=[];
+ for(const e of all){
+  const o=e.listing,a=apps.find(a=>a.slug===o.slug);
+  if(!slug&&seen.has(o.slug))continue;seen.add(o.slug);
+  const desc=(o.store==='ios'?a?.iosDescription:a?.playDescription?.[lang])||o.summary;
+  const links=[{url:o.url,label:storeName(o)}];
+  if(a&&!a.live)links.unshift({url:prod+(lang==='ko'?'/':'/'+lang+'/')+'apps/'+o.slug+'/',label:ko?'설명과 스크린샷':'Details & screenshots'});
+  cards.push({slug:o.slug,name:a?.name?.[lang]||o.name,description:detail&&!update&&!release?desc.slice(0,650):e.notes||(e.kind==='release'?o.summary:(ko?'스토어에 변경 내용이 제공되지 않았습니다.':'No release notes supplied.')),status:storeName(o)+' · '+(e.verified?(ko?'공개 확인일':'First seen'):e.kind==='release'?(ko?'출시':'Release'):(ko?'업데이트':'Update'))+' · '+e.date,version:e.version?'v'+e.version:'',links});
+  if(cards.length===(slug?(detail&&!update?1:8):4))break;
+ }
+ return {mode:'faq',lang,category:'releases',message:cards.length?(ko?(detail&&!update?'스토어에 등록된 앱 설명이에요.':release&&!update?'최근 공개된 앱이에요.':'스토어에 공개된 변경 기록이에요.'):(release&&!update?'New arrivals':'Store information')):(ko?'해당 스토어에서 확인된 기록이 없어요.':'No verified entries.'),cards,links:[{url:prod+'/#news',label:ko?'전체 소식':'All releases'}]};
+}
+

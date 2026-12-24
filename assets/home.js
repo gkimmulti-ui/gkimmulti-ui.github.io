@@ -10,13 +10,13 @@
   const local = (value, lang) => typeof value === 'object' && !Array.isArray(value) ? value[lang] ?? value.en ?? value.ko : value;
   const t = (key, lang) => data.translations[lang][key] ?? data.translations.en[key] ?? '';
   const homePath = lang => lang==='ko'?'/':'/'+lang+'/';
-  const appPath = (app,lang) => homePath(lang)+'apps/'+app.slug+'/';
-  const asset = value => /^https:\/\/play-lh\.googleusercontent\.com\//.test(value) ? value : '/'+value.replace(/^\/+/, '');
+  const appPath = (app,lang) => app.live?(app.playUrl||app.appStoreUrl):homePath(lang)+'apps/'+app.slug+'/';
+  const asset = value => /^https:\/\/(?:play-lh\.googleusercontent\.com|is\d+-ssl\.mzstatic\.com)\//.test(value) ? value : '/'+value.replace(/^\/+/, '');
   const arrow = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-  const screenshotLocale = (app,lang) => app.localizedScreenshots?.[lang]?.length ? lang : app.localizedScreenshots?.en?.length ? 'en' : null;
+  const screenshotLocale = (app,lang) => (app.iosShots?.length||app.localizedScreenshots?.[lang]?.length) ? lang : app.localizedScreenshots?.en?.length ? 'en' : null;
   const shotsFor = (app,lang) => (app.localizedScreenshots?.[screenshotLocale(app,lang)] ?? []).map(shot=>({
     ...shot,platform:'Google Play',src:shot.src??shot.sourceUrl,thumb:shot.thumb??shot.sourceUrl.replace(/=w1000$/,'=w400')
-  }));
+  })).concat((app.iosShots||[]).map(shot=>({...shot,platform:'App Store',src:shot.sourceUrl,thumb:shot.sourceUrl})));
   function screenshotNotice(app,lang){
     const actual=screenshotLocale(app,lang);
     if(!actual)return '<p class="gallery-language-message" role="status">'+escape(t('gallery.unavailable',lang))+'</p>';
@@ -42,6 +42,7 @@
     const name = escape(local(app.name,lang));
     const url = store==='play'?app.playUrl:app.appStoreUrl;
     if(!url) return `<div class="store-option store-upcoming"><div class="upcoming-symbol" aria-hidden="true">◷</div><h5>${label}</h5><strong>${escape(t('store.soon',lang))}</strong><p>${escape(t('store.soonDetail',lang))}</p></div>`;
+    if(app.live||app.noQR?.[store==='play'?'playUrl':'appStoreUrl'])return '<div class="store-option"><a class="app-detail-link" href="'+escape(url)+'">'+label+' ↗</a></div>';
     const qr = `/assets/store-qr/${app.slug}-${store}.png?v=20261018-apps`;
     const badgeLang = ['ko','en','ja','zh','ru','fil'].includes(lang)?lang:'en';
     const badge = `/assets/store-badges/${store}-${badgeLang}.${store==='play'?'png':'svg'}`;
@@ -61,6 +62,8 @@
       <div class="app-copy">${detail?`<h4>${escape(headline)}</h4>${intro}`:''}<ul class="app-tags">${(local(app.tags,lang)||[]).map(tag=>`<li>${escape(tag)}</li>`).join('')}</ul>
       ${app.note?.[lang]?`<details class="app-note"><summary>${escape(t('details',lang))}</summary><p>${escape(local(app.note,lang))}</p></details>`:''}
       ${app.playDescription?.[lang]?`<details class="app-note store-description"><summary>Google Play · ${escape(t('details',lang))}</summary><p>${escape(app.playDescription[lang])}</p></details>`:''}
+      ${app.iosDescription?'<details class="app-note store-description"><summary>App Store · '+escape(t('details',lang))+'</summary><p>'+escape(app.iosDescription)+'</p></details>':''}
+      ${app.updates?.length?'<details class="app-note updates"><summary>'+ (lang==='ko'?'출시 및 업데이트 기록':'Version history')+' ('+app.updates.length+')</summary>'+app.updates.map(e=>'<p><strong>'+escape(e.date)+' · '+(e.store==='play'?'Google Play':'App Store')+' '+escape(e.version)+'</strong><br>'+escape(e.notes||(e.kind==='release'?(lang==='ko'?'출시':'Release'):'—'))+'</p>').join('')+'</details>':''}
       <a class="app-detail-link" href="${appPath(app,lang)}" aria-label="${name} · ${escape(t('hero.open',lang))}">${escape(t('hero.open',lang))} <span aria-hidden="true">↗</span></a>
       <div class="app-downloads"><p class="download-hint">${escape(t('store.hint',lang))}</p>${app.storeNotice?`<p class="store-notice">${escape(local(app.storeNotice,lang))}</p>`:''}<div class="store-options">${app.appStoreUrl?storeOption(app,'appstore',lang)+storeOption(app,'play',lang):storeOption(app,'play',lang)+storeOption(app,'appstore',lang)}</div></div></div></article>`;
   }
@@ -89,6 +92,7 @@
     grid.innerHTML=apps.map(app=>card(app,lang)).join('');
     document.getElementById('result-count').textContent=apps.length+' '+t('results',lang);
     document.getElementById('empty-state').hidden=apps.length!==0;
+    window.dispatchEvent(new Event('kenneth:cards'));
   }
   function render() {
     document.querySelectorAll('[data-i18n]').forEach(el=>el.textContent=t(el.dataset.i18n,lang));
@@ -202,6 +206,7 @@
     if(link&&!document.getElementById(link.hash.slice(1))){activeGroup='all';search.value='';platform.value='all';document.getElementById('app-filters').innerHTML=filters(lang);renderApps();}
   });
   render();
+  window.addEventListener('kenneth:data',()=>{document.getElementById('app-filters').innerHTML=filters(lang,activeGroup);renderApps();renderHero()});
   // Public upcoming catalog: no notification or subscription calls.
   const upcomingLabels={ko:'출시 예정 앱',en:'Upcoming apps',ja:'近日公開アプリ',zh:'即将推出的应用',ru:'Скоро в продаже',fil:'Mga paparating na app',hi:'आगामी ऐप्स',es:'Próximas aplicaciones',pt:'Aplicativos em breve',fr:'Applications à venir',de:'Kommende Apps',id:'Aplikasi mendatang'};
   const upcomingHref='/upcoming/?lang='+encodeURIComponent(lang);
@@ -211,4 +216,4 @@
   }
 })();
 /* Persistent homepage assistant; guarded to keep Node build renderer unchanged. */
-if(typeof window!=='undefined' && document.querySelector('#app-grid')) import('/assets/kenneth-chat.mjs?v=20261217-idea').catch(()=>{});
+if(typeof window!=='undefined' && document.querySelector('#app-grid')) import('/assets/home-season.mjs?v=24d').then(m=>m.start()).catch(console.warn);

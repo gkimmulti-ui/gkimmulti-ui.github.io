@@ -1,0 +1,999 @@
+{
+  "schema": 1,
+  "listings": [
+    {
+      "store": "ios",
+      "id": "6806786879",
+      "slug": "16mode",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-11-13",
+          "version": "1.0.13",
+          "notes": "기존 배너 위치를 유지하면서 광고 연동을 개선했습니다. 전면광고는 세션 완료 후 자연스러운 전환 시점에만 제한적으로 표시됩니다. 필요한 경우 광고 개인정보 선택을 변경할 수 있는 메뉴를 추가하고 개인정보 안내를 갱신했습니다.",
+          "kind": "update"
+        },
+        {
+          "date": "2026-11-09",
+          "version": "1.0.12",
+          "notes": "",
+          "kind": "release"
+        }
+      ],
+      "name": "MBTI 16MODE",
+      "summary": "MBTI 16MODE는 성격유형을 '고정된 라벨'이 아니라 '깨우고 키울 수 있는 16개의 모드(능력)'로 바라보는 게임형 자기계발 앱입니다.\n\n■ 상황에 맞는 모드 추천\n집중·결정·발표·위로·갈등 해결… 지금 필요한 상황을 고르면 가장 잘 맞는 모드를 추천해 드립니다. 전략가·지도자·옹호자·모",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/02/94/68029429-7fb2-c61f-6e1c-d845af7087ab/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/kr/app/id6806786879"
+    },
+    {
+      "store": "play",
+      "id": "com.sixteenmode.app",
+      "slug": "16mode",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "kind": "update",
+          "version": "1.0.14",
+          "notes": "앱 안정성과 Android 호환성을 개선했습니다."
+        }
+      ],
+      "name": "MBTI 16MODE",
+      "summary": "성격을 16개의 능력으로. 현실 퀘스트로 매일 나를 성장시키는 자기계발 RPG.",
+      "icon": "https://play-lh.googleusercontent.com/eTWDrcCVOx25O-c6DvQmb_NL-tazCTZFRzrkyGBPlmv6vs9WKVtEVMuXDwQIwnaaXLwMPXzQXRVSAzGZHZuhmw",
+      "url": "https://play.google.com/store/apps/details?id=com.sixteenmode.app"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.bagsum",
+      "slug": "bagsum",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "kind": "update",
+          "version": "1.2.3",
+          "notes": "앱을 열자마자 종료될 수 있는 문제를 수정했습니다."
+        },
+        {
+          "kind": "release",
+          "date": "2026-11-27",
+          "verified": false,
+          "version": "",
+          "notes": ""
+        }
+      ],
+      "name": "Bag Sum: 수하물 무게 계산",
+      "summary": "여행별 짐 목록을 만들고 가방 무게·수량·허용 중량을 함께 확인하세요.",
+      "icon": "https://play-lh.googleusercontent.com/pKPEhsbI9zDetj-DOkSu_OpZ8kfKCNU7jTy9PJkMBlcnkrEfQ3WjGXpustiGxblWjBYd5FTexfLVLtXHUq2F_CY",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.bagsum"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.boopiri",
+      "slug": "boopiri",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "kind": "release",
+          "date": "2026-12-10",
+          "verified": false,
+          "version": "1.1.2",
+          "notes": "첫 정식 출시입니다. 움직이는 유령 친구들과 숨바꼭질을 즐겨보세요."
+        }
+      ],
+      "name": "부피리",
+      "summary": "다섯 유령과 숨바꼭질하고 소품을 꾸며 발견 도감을 채워 보세요.",
+      "icon": "https://play-lh.googleusercontent.com/ZPXwKTj7aQCn6M484w8IAcPsvIafqsNQuxhePT7DpzYlUbB_FMcuxI4HxyS869cTouqY34mSL6DBb8prjMiFag",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.bracketbud",
+      "slug": "bracketbud",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "kind": "update",
+          "version": "1.2.2",
+          "notes": "토너먼트 화면의 안정성을 개선하고 앱 아이콘을 업데이트했습니다."
+        },
+        {
+          "kind": "release",
+          "date": "2026-12-03",
+          "verified": false,
+          "version": "",
+          "notes": ""
+        }
+      ],
+      "name": "Bracket Bud: 토너먼트 대진표",
+      "summary": "2~32팀 대진표를 만들고 점수·승자를 기록한 뒤 PNG로 공유하세요.",
+      "icon": "https://play-lh.googleusercontent.com/e7qXMS5KfLLHas2iSozxfCPUzKjEjbk2qDj4XMiDszv_c-GO6ZSN4ePCaYRDwfywhqXzas7EFQ017WHM5r-mhuw",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.bracketbud"
+    },
+    {
+      "store": "ios",
+      "id": "6788755505",
+      "slug": "chaengkim",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-11-19",
+          "version": "1.0.6",
+          "notes": "• 오늘, 보관함, 캘린더 화면을 정리해 생활 일정과 자주 쓰는 기능을 더 쉽게 찾을 수 있어요.\n• 물건 빌림장부, 가전 보증기간, 냉장고, 반복 청소, 식물 관리 화면을 개선했어요.\n• 새 iCloud 수동 백업은 일부 일정 정보만 저장해 메모·사진·비밀번호를 제외해요. 기존 기기 기록과 이전 백업은 그대로 유지돼요.",
+          "kind": "update"
+        },
+        {
+          "date": "2026-11-10",
+          "version": "1.0.5",
+          "notes": "",
+          "kind": "release"
+        }
+      ],
+      "name": "챙겨보자(챙김)",
+      "summary": "깜빡하기 쉬운 내 삶의 모든 것, '챙김' 하나면 충분해요.\n보험 만기일, 적금 납입일, 구독 결제일, 약 먹는 시간, 차 정기점검, 부모님 생신까지…\n머릿속으로만 기억하기엔 너무 많죠. 챙김은 흩어진 일정과 정보를 한 곳에 모아 두고, 중요한 순간이 오기 전에 알림으로 챙겨주는 생활 관리 앱입",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/10/68/26106887-47be-24b2-e068-06a70a23e12a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/kr/app/id6788755505"
+    },
+    {
+      "store": "play",
+      "id": "com.chaengkim1.app",
+      "slug": "chaengkim",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "kind": "update",
+          "version": "1.0.15",
+          "notes": "앱 시작과 화면 복귀 시 안정성을 개선했습니다."
+        }
+      ],
+      "name": "챙김 - 생활 기록과 일정 관리",
+      "summary": "빌린 물건, 보증기간, 냉장고 재료부터 청소와 식물 물주기까지. 생활 속 작은 기록을 한곳에서 챙겨요.",
+      "icon": "https://play-lh.googleusercontent.com/BcKqvtqvlQXwpIsPJGKTqgBV1Bf6jxxUrYoLKJ57lEyBhYRaaEeE7f5249JiusWo7KriY4WKJ306xFTijzEgM1s",
+      "url": "https://play.google.com/store/apps/details?id=com.chaengkim1.app"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.deepdig",
+      "slug": "deepdig",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "kind": "update",
+          "version": "1.2.3",
+          "notes": "Android에서 게임 시작 시 발생하던 오류를 수정하고, 카메라 구멍 주변의 화면 배치를 개선했습니다. 게임 아이콘도 새로 바꿨습니다."
+        }
+      ],
+      "name": "Deep Dig",
+      "summary": "100개의 광산을 탐험하고 희귀 광물을 모으세요. 장비와 광부를 키우는 채굴 모험",
+      "icon": "https://play-lh.googleusercontent.com/hkjI8-xRTZQ08Tp7J2nLSYNeydKRi9JVJ-S2Rke36q85DAc7TvRxe8h_2Lp0TqoOu6RJe_om4qCjb5ol9q9ZTw",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.deepdig"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.dottomint",
+      "slug": "dottomint",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "kind": "update",
+          "version": "1.2.3",
+          "notes": "앱을 열자마자 종료될 수 있는 문제를 수정했습니다."
+        },
+        {
+          "kind": "release",
+          "date": "2026-11-28",
+          "verified": false,
+          "version": "",
+          "notes": ""
+        }
+      ],
+      "name": "DottoMint: 도트 그림 그리기",
+      "summary": "픽셀을 찍고 색을 채워 나만의 도트 그림을 투명 PNG로 저장하세요.",
+      "icon": "https://play-lh.googleusercontent.com/eoCKAlM5SQ3Dm_7gRX22ifffEr1n-dcRqmTSzBv3hcYO0jVBkdXfHhQzunhhlyFNkBv3V8jKb_IND3AGpWce",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.dottomint"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.drakumi",
+      "slug": "drakumi",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "kind": "release",
+          "date": "2026-12-04",
+          "verified": true,
+          "version": "1.1.2",
+          "notes": "첫 정식 공개 버전입니다."
+        }
+      ],
+      "name": "드라쿠미",
+      "summary": "다섯 판타지 용의 알을 돌보고, 성장과 화면 속 동행을 즐겨 보세요.",
+      "icon": "https://play-lh.googleusercontent.com/uJB7w8lewQqazIfdCz_PpMhK_vnLYxhkQBS4OiUN5dN06WCBgslhzX2z0LYU9G1fmJgtdaPdQqlvVSaCKXOq",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.drakumi"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.halopip",
+      "slug": "halopip",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "kind": "release",
+          "date": "2026-12-04",
+          "verified": true,
+          "version": "1.1.2",
+          "notes": "첫 정식 출시입니다. 움직이는 천사 친구와 응원 카드를 즐겨보세요."
+        }
+      ],
+      "name": "Halopip",
+      "summary": "기분과 감사 일기를 기록하고, 응원 카드와 다섯 천사 친구를 만나세요.",
+      "icon": "https://play-lh.googleusercontent.com/weubnkEJ2dXjliaP4-w0ueZfzQfG4CI1Wh3CJhkE8cj7X3CVrGoq1HqFVkmJ8QfdL4jBbHQEqvwiGJQ3OTIhlQ",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.halopip"
+    },
+    {
+      "store": "play",
+      "id": "holyground.myapp",
+      "slug": "holyground",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "kind": "update",
+          "version": "1.1.3",
+          "notes": "홈 화면과 같은 레이아웃으로 위젯 미리보기를 개선하고 시계 위젯의 글자가 잘리는 문제를 수정했습니다."
+        }
+      ],
+      "name": "Holy Ground",
+      "summary": "경전 공부, 성전 방문, 교회 소식과 신앙 일정을 홈 화면 위젯으로 관리하세요.",
+      "icon": "https://play-lh.googleusercontent.com/nxn0x_ddJ8zo5o-QRD6wiR_c_GNKTmy66NeCHs1QbUY4E7hWSRWstlv-PLOuByjclrjOeUUYcTB2AldTf1BC",
+      "url": "https://play.google.com/store/apps/details?id=holyground.myapp"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.howlong",
+      "slug": "howlong",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "kind": "update",
+          "version": "1.0.9",
+          "notes": "내 날짜에서 저장한 날짜를 선택하고 홈 화면에 표시할 디데이 위젯을 미리 확인할 수 있습니다."
+        }
+      ],
+      "name": "HowLong? - 디데이 날짜 계산기",
+      "summary": "기념일부터 D-Day, 만 나이까지 계산하고 예쁜 카드로 공유하세요.",
+      "icon": "https://play-lh.googleusercontent.com/xsrg0PRJ43xWCbEWaMIdxktKVrGKf4tdXZgLRrYbjKu7Y7eYl_VegVfnMgrfP41iN1BpPrVMLaLZ6GFc3RA",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.howlong"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.hushmio",
+      "slug": "hushmio",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "kind": "update",
+          "version": "1.2.3",
+          "notes": "앱을 열자마자 종료될 수 있는 문제를 수정했습니다."
+        },
+        {
+          "kind": "release",
+          "date": "2026-11-28",
+          "verified": false,
+          "version": "",
+          "notes": ""
+        }
+      ],
+      "name": "HushMio: 휴식과 집중 소리",
+      "summary": "6가지 합성 환경음을 섞고 믹스를 저장하세요. 오프라인 재생과 종료 타이머.",
+      "icon": "https://play-lh.googleusercontent.com/FJyPcH5KYBj2l15EdwVwxGHeqp9_TdB7IgGpBcud25-5ldB2A-lgNNiBuhvz8_NcDJeIsOUU7clFs0ZGDr2jXw",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.hushmio"
+    },
+    {
+      "store": "play",
+      "id": "oneminutekingdom.myapp",
+      "slug": "kingdom",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-23",
+          "kind": "update",
+          "version": "2.1.6",
+          "notes": "동의 화면에서 케네스앱 홈페이지를 열거나 고객지원 이메일을 작성할 수 있습니다. 개인정보처리방침과 서비스 이용약관은 새 도메인에서 게임 언어에 맞춰 열립니다."
+        }
+      ],
+      "name": "1분 왕국: 미니게임 세계정복",
+      "summary": "활시위를 당기고 아기 용과 날아보세요. 60초 미니게임 6개로 나만의 왕국을 키워요.",
+      "icon": "https://play-lh.googleusercontent.com/9xPEmRrwoU3KWpgLD_ijjTzY2sIb27h2PIRtHo3_JRTlZ67ntEuk-MnC8dvYLV2gMcXn85Jcogeby1lxA_kHYTU",
+      "url": "https://play.google.com/store/apps/details?id=oneminutekingdom.myapp"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.levelday",
+      "slug": "levelday",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "kind": "update",
+          "version": "1.2.3",
+          "notes": "앱 성능과 안정성을 개선했습니다."
+        }
+      ],
+      "name": "LEVEL DAY: 데일리 플래너 & 일기",
+      "summary": "할 일 계획부터 기분·습관 기록, 일기까지. 매일 레벨업하는 데일리 플래너",
+      "icon": "https://play-lh.googleusercontent.com/oRwodTT1gmX0IrUkkaNaQPvTtTqM8iHg_9lns6XrlPAEWwnO7u1oR5a0mfVwhbV3rGUBdo4FbweGY1XitZlZ",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.levelday"
+    },
+    {
+      "store": "ios",
+      "id": "6806601890",
+      "slug": "lightled",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-10",
+          "version": "1.0.0",
+          "notes": "",
+          "kind": "release"
+        }
+      ],
+      "name": "Light-LED",
+      "summary": "Light LED는 iPhone과 iPad 화면을 스크롤 LED 전광판으로 바꾸는 앱입니다. 문구를 입력하고 색상과 효과를 꾸민 뒤 재생하면 전체 화면에서 메시지를 보여줄 수 있습니다.\n\n주요 기능\n• 도트 매트릭스, 네온, 세그먼트 스타일\n• 글자 색상, 배경, 글꼴, 효과 설정\n• 이동 방향",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/f7/78/94f778c0-fb60-beaf-d384-fd44855d86be/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/kr/app/id6806601890"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.lightled",
+      "slug": "lightled",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "kind": "update",
+          "version": "1.0.9",
+          "notes": "연락처 접근 권한 차단 강화, 평생 광고 제거 및 가로·세로 모드 지원."
+        }
+      ],
+      "name": "Light LED",
+      "summary": "스마트폰을 밝고 자유롭게 꾸미는 스크롤 LED 전광판으로 만들어 보세요.",
+      "icon": "https://play-lh.googleusercontent.com/VMwTZZ-1T9S0sfpkWtcHva5F3DYc0__7Uy3C_entFcS34APdyHBJKuMYD1e6o32soxy33j6G0i9TigKscW9d6g",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.lightled"
+    },
+    {
+      "store": "ios",
+      "id": "6787111203",
+      "slug": "lightwall",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "version": "1.1.3",
+          "notes": "iPhone 사진 셔플 설정 안내를 추가했습니다. 성전 사진을 Light Wall Photo Shuffle 앨범에 저장하고 iOS 배경화면 설정에서 해당 앨범과 잠글 때 변경을 선택할 수 있습니다. 사진 접근 권한 및 내보내기 결과 안내를 개선했습니다. 배경화면 변경 순서와 시점은 iOS가 관리합니다.",
+          "kind": "update"
+        },
+        {
+          "date": "2026-08-29",
+          "version": "1.0.22",
+          "notes": "temple image",
+          "kind": "update"
+        },
+        {
+          "date": "2026-08-27",
+          "version": "1.0.7",
+          "notes": "",
+          "kind": "release"
+        }
+      ],
+      "name": "LightWal",
+      "summary": "LightWall은 성전 사진과 말씀을 일상에 더해 줍니다. 성전 갤러리에서 사진과 묵상 말씀을 살펴보고 홈 화면 위젯을 이용할 수 있습니다. 사진 셔플 설정 안내를 통해 내보내기 가능한 성전 사진을 사진 앱의 앨범에 저장한 뒤 iPhone의 배경화면 설정에서 사진 셔플을 설정할 수 있습니다. ",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/96/d2/b996d283-fe6d-0d01-e1cb-89122548f154/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/kr/app/id6787111203"
+    },
+    {
+      "store": "play",
+      "id": "com.lightwall",
+      "slug": "lightwall",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "kind": "update",
+          "version": "1.1.5",
+          "notes": "앱 성능과 안정성을 개선했습니다."
+        }
+      ],
+      "name": "LightWall",
+      "summary": "성전 사진과 말씀, 신앙의 묵상으로 안드로이드 잠금화면을 채워보세요.",
+      "icon": "https://play-lh.googleusercontent.com/qGytrhwwZa0VPrSIrcWVJuMMHFjtdzjsmtgcd1bqcTVXb0_MVOQ7SS2DHdj8FI8mrBmYZxESlRjYS74XgtwN",
+      "url": "https://play.google.com/store/apps/details?id=com.lightwall"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.littleheroes",
+      "slug": "littleheroes",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "kind": "update",
+          "version": "1.6.1",
+          "notes": "화면 크기와 방향에 맞게 게임 화면의 여백과 배너 위치를 조정했습니다."
+        }
+      ],
+      "name": "작은 영웅단: 왕국 탈환",
+      "summary": "도트 영웅과 100개 던전을 탐험하는 RPG. 전투, 장비 제작과 일일 퀘스트로 성장하세요",
+      "icon": "https://play-lh.googleusercontent.com/AIdTb5_2uXpHCf2vZzm-rEK_ww1O_paIcN9Tefb4i-ELdlyJ6U26cE2s_0nzyDyE5XJu8mv_k2sb8sjAxGn5",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.littleheroes"
+    },
+    {
+      "store": "ios",
+      "id": "6806789389",
+      "slug": "lotto",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-10-15",
+          "version": "1.0.12",
+          "notes": "QR코드 당첨번호등록 및 조회기능추가",
+          "kind": "update"
+        },
+        {
+          "date": "2026-09-25",
+          "version": "1.0.11",
+          "notes": "애드몹 광고 오류 개선",
+          "kind": "update"
+        },
+        {
+          "date": "2026-09-17",
+          "version": "1.0.8",
+          "notes": "알람기능 개선",
+          "kind": "update"
+        },
+        {
+          "date": "2026-09-12",
+          "version": "1.0.7",
+          "notes": "알림 오작동 개선, 애드몹 광고추가",
+          "kind": "update"
+        },
+        {
+          "date": "2026-09-09",
+          "kind": "release",
+          "version": "",
+          "notes": ""
+        },
+        {
+          "date": "2026-09-04",
+          "version": "1.0.3",
+          "notes": "",
+          "kind": "update"
+        }
+      ],
+      "name": "나도 로또 당첨되고싶어",
+      "summary": "나도 로또 당첨되고 싶어는 로또 6/45 번호를 쉽고 재미있게 생성하고, 구매한 번호를 회차별로 저장해 당첨 결과까지 확인할 수 있는 로또 번호 도우미 앱입니다.\n\n버튼 한 번으로 번호를 빠르게 만들거나, 원하는 조건을 설정하여 나만의 번호 조합을 생성해 보세요. 구매한 번호를 저장해 두면 최신",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/4f/05/894f05e0-9679-a0d0-71c7-c64bbb5dfb8e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/us/app/id6806789389"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.lotto",
+      "slug": "lotto",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "kind": "update",
+          "version": "1.0.15",
+          "notes": "첫 화면을 건너뛸 때 알림 권한 처리로 앱이 멈출 수 있는 문제를 수정했습니다."
+        }
+      ],
+      "name": "나도 로또 당첨되고 싶어",
+      "summary": "이번 주에는 어떤 번호를 선택할지 고민되시나요?",
+      "icon": "https://play-lh.googleusercontent.com/VYBZTME2UfqPEs8BoA5OGkwYySaaAukOj_orS3NkV9cclmcPF0Nz1S5owPZn2DCe5Oa9wDxpicwEqREXUj6I",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.lotto"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.lumascape",
+      "slug": "lumascape",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "kind": "update",
+          "version": "1.2.1",
+          "notes": "풍경 사진과 문구 공유, 평생 광고 제거, 인트로 포함 가로·세로 화면 지원."
+        }
+      ],
+      "name": "Luma Scape: 풍경 잠금화면",
+      "summary": "시간대별 풍경과 창작 문구로 채우는 잠금화면, 필요한 시간에는 쉬어 가세요",
+      "icon": "https://play-lh.googleusercontent.com/vYxaP4EfUB7tPsrR3_wJNy361ZeuL5WeGlKDeQhGV7uI2B-FXY2I9-Uaipb1me-GZ8_DiaPCC_YHmcDq581ol64",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.lumascape"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.lumiday",
+      "slug": "lumiday",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "kind": "update",
+          "version": "1.0.7",
+          "notes": "앱 성능과 안정성을 개선했습니다."
+        }
+      ],
+      "name": "LUMI DAY - 감성 일기",
+      "summary": "하루 한 가지 질문으로 채우는 감성 일기. 기분·사진·태그는 내 폰에만.",
+      "icon": "https://play-lh.googleusercontent.com/v4f8N2Yg7RMyJ5zz0RLlJqM_CXWsZOBHkSspeVJogkrCO94aUMzsF-wsbaoCKW4xgmxqDXGT-EbEytN7yPPZuQ",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.lumiday"
+    },
+    {
+      "store": "ios",
+      "id": "6787304594",
+      "slug": "maeum",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-11-09",
+          "version": "1.0.13",
+          "notes": "• 사진 속 이름과 금액을 기기에서 인식하도록 변경하고, 인식 결과 확인 절차를 보완했습니다.\n• 광고 개인정보 설정을 추가했습니다.\n• 서비스 이용약관과 개인정보처리방침을 최신 내용으로 정리했습니다.\n• 약관 화면의 닫기 버튼과 하단 여백을 개선했습니다.",
+          "kind": "update"
+        },
+        {
+          "date": "2026-07-18",
+          "version": "1.0.6",
+          "notes": "버그 개선 및 광고추가",
+          "kind": "update"
+        },
+        {
+          "date": "2026-07-12",
+          "version": "1.0.5",
+          "notes": "",
+          "kind": "release"
+        }
+      ],
+      "name": "부조금관리 by 마음장부",
+      "summary": "마음장의 축의금(결혼식, 돌잔치), 조의금(장례식), 그 외 경조사 부조금을 수동으로 관리하는 앱입니다.\n\n누군가에게 축의금, 준 조의금... 기억하기 시작했습니까?\n마음장은 모든 것을 부조금 기록을 한곳에 모으고 정리하고, 언제든지 쉽게 받을 수 있게 해줍니다.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/54/37/86543795-6b02-5ec0-ecda-8d69cba97871/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/kr/app/id6787304594"
+    },
+    {
+      "store": "play",
+      "id": "com.bujo.myapp",
+      "slug": "maeum",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "kind": "update",
+          "version": "1.0.19",
+          "notes": "Improved app stability and Android compatibility for managing your records."
+        }
+      ],
+      "name": "부조금관리 by 마음장부",
+      "summary": "축의금·조의금을 쉽게 기록하고 관리하세요",
+      "icon": "https://play-lh.googleusercontent.com/-1V3hWih9S9fVxRWw-xBJz1S5eYc8Zb29iLrcKk50cFNZWdd2wHFc_0jBgd9LFNICejyBhQttr6KYAE_u9Knl5g",
+      "url": "https://play.google.com/store/apps/details?id=com.bujo.myapp"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.meowbini",
+      "slug": "meowbini",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "kind": "release",
+          "date": "2026-12-04",
+          "verified": true,
+          "version": "1.1.2",
+          "notes": "첫 정식 공개 버전입니다."
+        }
+      ],
+      "name": "먀오비니",
+      "summary": "다섯 마리 고양이와 놀고, 내 화면 위 작은 동행을 만나 보세요.",
+      "icon": "https://play-lh.googleusercontent.com/dB4rOJUGYBRh9gvuYW5ZAagK7w_oG6f3u3QA90QlnIbSK8opvLsWVg0fMNNSrA3cBFygh2DBLOq4mJJbiOhvfA",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.meowbini"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.morsepip",
+      "slug": "morsepip",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "kind": "update",
+          "version": "1.2.3",
+          "notes": "앱을 열자마자 종료될 수 있는 문제를 수정했습니다."
+        },
+        {
+          "kind": "release",
+          "date": "2026-11-28",
+          "verified": false,
+          "version": "",
+          "notes": ""
+        }
+      ],
+      "name": "MorsePip: 모스부호 연습",
+      "summary": "영문과 숫자를 모스부호로 변환하고 소리와 빛으로 연습하세요.",
+      "icon": "https://play-lh.googleusercontent.com/3mq-E-QHYMvhVTcCze3lij-DNxiBmwmGvppLvFR0FKrA2SJKjQuKzVPbSasXTsVUMuhSGjsEVipeGqmoQ1_p",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.morsepip"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.bustlingnightmarket",
+      "slug": "nightmarket",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "kind": "update",
+          "version": "1.7.3",
+          "notes": "앱 성능과 안정성을 개선했습니다."
+        }
+      ],
+      "name": "Moonmori: Night Market",
+      "summary": "귀여운 도트 야시장에서 요리하고 손님을 맞이하며 나만의 가게를 키워요",
+      "icon": "https://play-lh.googleusercontent.com/HkVbCEiTO35n5h_G-vM5hKM7pvBeiIFZQpmyD20s7lr3MGxNh1I0Sq90ASam9m1jBJnVTQjKWzdeuWWz9z7YefU",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.bustlingnightmarket"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.phrasepip",
+      "slug": "phrasepip",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "kind": "update",
+          "version": "1.2.3",
+          "notes": "앱을 열자마자 종료될 수 있는 문제를 수정했습니다."
+        },
+        {
+          "kind": "release",
+          "date": "2026-11-28",
+          "verified": false,
+          "version": "",
+          "notes": ""
+        }
+      ],
+      "name": "PhrasePip: 여행 회화 카드",
+      "summary": "6개 언어 여행 문장 36개를 오프라인 카드로. 즐겨찾기와 큰 글씨로 편하게 소통하세요.",
+      "icon": "https://play-lh.googleusercontent.com/8mTgTJfF4u6_qebEjXWcRcmICzi1txLny91v68k3bx-al8pZyHcvcMwPPymTn22F83tlaesORpnAZ4b-2gy4",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.phrasepip"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.pocket_dino",
+      "slug": "pocketdino",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "kind": "update",
+          "version": "1.1.8",
+          "notes": "가로·세로 화면 개선, 개인정보 및 결제 안내 최신화, 앱 리뷰 링크 개선."
+        }
+      ],
+      "name": "포켓 디노",
+      "summary": "화면 위를 걷는 공룡 친구와 함께하는 하루, 다정한 말과 날씨 안내",
+      "icon": "https://play-lh.googleusercontent.com/wyxxLDJ8Uil0EylfRYtv8nG-4eTzpFNOnS_LvzqE5BqUkkmj568RkJNQsYCtEXZmLaWirYAYndKqdH4PCvVKEA",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.pocket_dino"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.pocket_jesus",
+      "slug": "pocketjesus",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "kind": "update",
+          "version": "1.0.11",
+          "notes": "가로·세로 화면 개선, 개인정보 및 결제 안내 최신화, 앱 리뷰 링크 개선."
+        }
+      ],
+      "name": "포켓 지저스",
+      "summary": "세 가지 예수 캐릭터, 구약 성경 구절과 함께하는 화면 위 동행",
+      "icon": "https://play-lh.googleusercontent.com/_Ascm0I1_GYMeABgv4986lT4iWIzMtw6cE6apis4uLcti5h0yKLsO_RESlwZA4k19w328kSsoEaGTlM9_VqHQg",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.pocket_jesus"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.pocketsanta",
+      "slug": "pocketsanta",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "kind": "update",
+          "version": "1.8.2",
+          "notes": "안드로이드 내비게이션 바가 하단 메뉴를 가리는 문제를 수정했습니다."
+        }
+      ],
+      "name": "포켓 산타",
+      "summary": "크리스마스 친구 1~4명과 함께 산책해요. 100레벨에서 50종 친구를 만나세요.",
+      "icon": "https://play-lh.googleusercontent.com/N8tQhxLxglnbTInHPI93WJQoEsHiTS75P3LOh_AjGiSi-PMubQBvojt-12FUgWx-Hk2nxkvo5tuNYsIvmId5sw",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.pocketsanta"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.simquiz",
+      "slug": "quizaura",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "kind": "update",
+          "version": "1.0.8",
+          "notes": "앱 시작 시 발생할 수 있는 오류를 수정하고 첫 설정 화면의 이미지 로딩을 개선했습니다."
+        }
+      ],
+      "name": "Quiz Aura: 심리테스트·MBTI",
+      "summary": "MBTI·연애·동물상까지 심리테스트 1165개! 진짜 나를 발견하고 공유하세요",
+      "icon": "https://play-lh.googleusercontent.com/ffN921rblOGNVU8nBuDV3oU3XvRQKj_t841_Uvb47OMoBxhX6rELKQ-mRkZXvQHCASorEhfHraKXS0XSD3cRDwA",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.simquiz"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.rateshift",
+      "slug": "rateshift",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-11-06",
+          "kind": "update",
+          "version": "1.0.0",
+          "notes": "앱 코드와 리소스를 최적화했습니다. 긴 월별 PDF 보고서를 한 페이지씩 처리해 메모리 부담을 줄이고, 백그라운드에서 사용하지 않는 광고 자원을 해제합니다. 앱 시작 연결과 오류 분석용 정보를 개선했습니다."
+        }
+      ],
+      "name": "RateShift 금리·대출 계산기",
+      "summary": "금리 변화와 대출 상환, 중도상환, 적금 복리를 계산하고 저장한 조건을 비교하세요",
+      "icon": "https://play-lh.googleusercontent.com/hfrt1YeK9Z_6cH318EuFqabfH-c_JAs2Yfb2S-1bqUg1YQkaMcFDjZaGOuL9ZSUYZel9MEbJsCuNdaiUX46RRg",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.rateshift"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.robipip",
+      "slug": "robipip",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "kind": "release",
+          "date": "2026-12-04",
+          "verified": true,
+          "version": "1.1.2",
+          "notes": "첫 정식 공개 버전입니다."
+        }
+      ],
+      "name": "로비핍",
+      "summary": "로봇과 함께 집중 타이머, 할 일, 오늘의 기록을 관리해 보세요.",
+      "icon": "https://play-lh.googleusercontent.com/R4LoD05zxyPZQBrww4KYu_Y-LGcKUM-x0N1hgErz8Cd5ND0D353u0Dh43HnipnpnGkQWCqKSwQnc2XzrxUdVQdk",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.robipip"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.roomnobi",
+      "slug": "roomnobi",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-11-29",
+          "kind": "update",
+          "version": "1.2.2",
+          "notes": "배너 및 전면광고를 추가하고 개인정보처리방침을 업데이트했습니다. 핵심 기능은 계속 오프라인에서 사용할 수 있습니다."
+        },
+        {
+          "kind": "release",
+          "date": "2026-11-28",
+          "verified": false,
+          "version": "",
+          "notes": ""
+        }
+      ],
+      "name": "RoomNobi: 가구 배치 메모",
+      "summary": "방과 가구 치수를 입력하고, 배치를 옮겨 보며 나만의 평면도를 만들어요.",
+      "icon": "https://play-lh.googleusercontent.com/CguhqxKVaYiAfOaYpoExR1zJCz4YfOvDuWNuyRUcGkcPOSAxEvbEIgNsZyu5dcg3UrmD9diVkdeXm8IMS0eV_Q",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.roomnobi"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.rowmio",
+      "slug": "rowmio",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "kind": "update",
+          "version": "1.2.3",
+          "notes": "앱을 열자마자 종료될 수 있는 문제를 수정했습니다."
+        },
+        {
+          "kind": "release",
+          "date": "2026-11-27",
+          "verified": false,
+          "version": "",
+          "notes": ""
+        }
+      ],
+      "name": "RowMio: 뜨개질 단수 카운터",
+      "summary": "뜨개질 단수를 세고 프로젝트별 목표·반복·메모를 한곳에서 관리하세요.",
+      "icon": "https://play-lh.googleusercontent.com/c-OAKhNejQCpOsGEKBdq1vbzHXawjBxmYXCXGs2xlEOPxamG_deIgAUUrhS2BYrINurPyp2Ufgepzq4PnFGSbg",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.rowmio"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.savecity",
+      "slug": "savecity",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "kind": "update",
+          "version": "1.0.6",
+          "notes": "앱 성능과 안정성을 개선했습니다."
+        }
+      ],
+      "name": "세이브시티: 절약하고 도시 키우기",
+      "summary": "안 쓴 돈을 기록하면 코인이 쌓이고, 그만큼 내 도시가 자라납니다.",
+      "icon": "https://play-lh.googleusercontent.com/HxFiMwNJ4oCrUhriXTIDep9IdIIe9R5fSuGW8yY1whHbYwa7o79NrSvT3dQyaGPxiYvi1eXyhXqh_r3HAcCa",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.savecity"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.slimjoy",
+      "slug": "slimjoy",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "kind": "update",
+          "version": "1.0.13",
+          "notes": "앱 성능과 안정성을 개선했습니다."
+        }
+      ],
+      "name": "Slim Joy",
+      "summary": "사진 속 얼굴과 체형을 자연스럽게 보정하고 비교·저장하는 사진 편집 앱",
+      "icon": "https://play-lh.googleusercontent.com/p9bCfei4FzavNnsPiRqIZ-behKjwudfoICesKOvA_xPxv7uE6o4uca5C2z5OYaZUhgHhpj-0UfVoW1NcYlkY",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.slimjoy"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.snapclean",
+      "slug": "snapclean",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "kind": "update",
+          "version": "1.0.12",
+          "notes": "Android에서 창 크기를 바꿀 때 화면이 더 잘 맞도록 개선했습니다."
+        }
+      ],
+      "name": "Snap Clean: 사진 정리",
+      "summary": "중복·비슷한 사진, 스크린샷, 대용량 파일을 찾아 저장공간을 확보하세요.",
+      "icon": "https://play-lh.googleusercontent.com/0EFvITu2nBbXg6bZEDnYiJ3gTzVKdxDP3IK4UPAZNWPWb4VKycpMeZcAUNgWcAWhpDHmP7fYVjnfFPhNtPZOy68",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.snapclean"
+    },
+    {
+      "store": "play",
+      "id": "com.snaplog.myapp",
+      "slug": "snaplog",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-20",
+          "kind": "update",
+          "version": "1.6.12",
+          "notes": "카메라와 사진 저장 기능의 안정성 및 Android 호환성을 개선했습니다."
+        }
+      ],
+      "name": "Snap Log",
+      "summary": "셔터음 없는 무음 카메라로 순간을 조용히 기록하세요.",
+      "icon": "https://play-lh.googleusercontent.com/AYYx6tffaNJvCnL5rJIRBPWsT0IPzmvJ3H-zsUpaUj0qu0ETteQfQbOzoC-M50lQz6fPJaNAp8mer72DosAjJA",
+      "url": "https://play.google.com/store/apps/details?id=com.snaplog.myapp"
+    },
+    {
+      "store": "play",
+      "id": "com.starstock.app",
+      "slug": "starstock",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "kind": "update",
+          "version": "2.1.4",
+          "notes": "기기를 회전하거나 창 크기를 바꿀 때 게임 화면이 더 잘 맞도록 개선했습니다."
+        }
+      ],
+      "name": "Star Stock",
+      "summary": "가상 주식 거래와 IPO, 미션, 사무실 꾸미기를 즐기는 투자 시뮬레이션 게임",
+      "icon": "https://play-lh.googleusercontent.com/tK84rDXkP0inygBJJO_aMPcEniEuSijteAyq3yEsT6kTPH4QwuCDALALy15VJZL3nfVxhc203J3Duu65uROM2w",
+      "url": "https://play.google.com/store/apps/details?id=com.starstock.app"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.sylvomi",
+      "slug": "sylvomi",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "kind": "release",
+          "date": "2026-12-04",
+          "verified": true,
+          "version": "1.1.2",
+          "notes": "첫 정식 공개 버전입니다."
+        }
+      ],
+      "name": "Sylvomi",
+      "summary": "숲을 꾸미고 동물을 관찰해 도감을 모으는 오프라인 숲속 친구",
+      "icon": "https://play-lh.googleusercontent.com/OnyMgwFdMGn2oQxw5V7wrWBhBMGRAwo4w-ADXDzuR8Sb4x-nD7y0lTgDIj_ojcKOT_4sfKsWZIu1zoPg8MUVaw",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.sylvomi"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.ttirang",
+      "slug": "ttirang",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "date": "2026-12-02",
+          "kind": "update",
+          "version": "1.6.11",
+          "notes": "가로·세로 화면 개선, 개인정보 및 결제 안내 최신화, 앱 리뷰 링크 개선."
+        }
+      ],
+      "name": "띠랑 — 나의 작은 띠 친구",
+      "summary": "12가지 띠 동물, 36명의 작은 친구와 함께하고 오늘의 추억을 일기에 남겨요.",
+      "icon": "https://play-lh.googleusercontent.com/fIxUgI5m1TtTCiut53IiCgV1SlC-hTCVQGDKEWE3RMLWLeybEuqBuc3XxQVFkF1qr-zinCR88mqRgW3ovTBTVKk",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.ttirang"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.whalopip",
+      "slug": "whalopip",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "kind": "release",
+          "date": "2026-12-04",
+          "verified": true,
+          "version": "1.1.2",
+          "notes": "첫 정식 출시입니다. 움직이는 고래 친구와 수족관 꾸미기를 즐겨보세요."
+        }
+      ],
+      "name": "Whalopip",
+      "summary": "다섯 바다 친구와 수조를 꾸미고, 먹이 반응과 화면 속 동행을 즐겨요.",
+      "icon": "https://play-lh.googleusercontent.com/4zGy48CbJk_TvUcPdbxWM50rUxmJY11FgXRtWMYDTrG9nLrmYNDRS1mLzhuSu7prJSZmMESNdnqHFnZGPI0w",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.whalopip"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.zodimi",
+      "slug": "zodimi",
+      "firstSeen": "2026-12-24",
+      "history": [
+        {
+          "kind": "release",
+          "date": "2026-12-04",
+          "verified": true,
+          "version": "1.1.2",
+          "notes": "첫 정식 출시입니다. 별자리 친구와 함께 별을 모으고 도감을 살펴보세요."
+        }
+      ],
+      "name": "Zodimi",
+      "summary": "12별자리 점 잇기와 별이야기, 나만의 밤 꾸미기와 화면 속 동행",
+      "icon": "https://play-lh.googleusercontent.com/FudvjWm5YcZx6IkULcCqOhqI3I02j25jumzJCUH0vHMSVyXnxQSDcOs8YCZRmV5peGJ08VW9qcgPeq7O9JNFJw",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.zodimi"
+    }
+  ]
+}

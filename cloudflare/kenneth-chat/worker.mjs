@@ -3,9 +3,11 @@ import {classify,enriched,cleanIdea,extra,strictRank} from '../../assets/kenneth
 import {record,questionEvents,clickEvent,feedbackEvent,saveIdea,ownerAnalytics,ownerIdeas,ownerStatus,authorizedOwner} from './analytics.mjs';
 import snapshot from '../../data/chat-catalog.json' with {type:'json'};
 import guideSnapshot from '../../data/chat-guides.json' with {type:'json'};
-const MODEL='@cf/zai-org/glm-4.7-flash',DAILY_CAP=80,ORIGIN=BASE;
+import history from '../../data/store-history.json' with {type:'json'};
+import {validate,storeAnswer} from '../../assets/store-feed.mjs';
+const MODEL='@cf/zai-org/glm-4.7-flash',DAILY_CAP=80,ORIGINS=new Set([BASE,'https://kennethapps.com']);
 const cache=new Map();
-const header=(origin)=>({'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer',...(origin===ORIGIN?{'Access-Control-Allow-Origin':ORIGIN,'Vary':'Origin'}:{})});
+const header=(origin)=>({'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer',...(ORIGINS.has(origin)?{'Access-Control-Allow-Origin':origin,'Vary':'Origin'}:{})});
 const reply=(o,status,origin)=>new Response(JSON.stringify(o),{status,headers:header(origin)});
 async function readBody(req) {
  const reader=req.body?.getReader();if(!reader)throw Error('empty');
@@ -19,7 +21,8 @@ async function fixedData(file,fallback,validator,max=300000) {
  const prev=cache.get(file)||{value:fallback,expires:0};
  if(prev.expires>Date.now())return prev.value;
  try{
-  const res=await fetch(BASE+'/data/'+file,{redirect:'error',cf:{cacheEverything:true,cacheTtl:300}});
+  const source=file==='store-history.json'?'https://raw.githubusercontent.com/gkimmulti-ui/gkimmulti-ui.github.io/main':BASE;
+  const res=await fetch(source+'/data/'+file,{redirect:'error',cf:{cacheEverything:true,cacheTtl:300}});
   if(!res.ok||Number(res.headers.get('Content-Length')||0)>max)throw Error('data size');
   const reader=res.body.getReader();let n=0,chunks=[];
   try{while(true){const {done,value}=await reader.read();if(done)break;n+=value.length;if(n>max)throw Error('data size');chunks.push(value);}}finally{if(n>max)await reader.cancel().catch(()=>{});reader.releaseLock();}
@@ -76,8 +79,8 @@ export default {async fetch(req,env,ctx){
  if(u.pathname.startsWith('/owner/'))return owner(req,env,u);
  if(u.pathname==='/health'&&req.method==='GET')return reply({service:'kenneth-app-chat',version:'3',mode:'ai-with-capped-faq',dailyAiCalls:DAILY_CAP,answerFeedback:true},200,origin);
  if(!['/ask','/event','/idea'].includes(u.pathname))return reply({error:'not_found'},404,origin);
- if(origin!==ORIGIN)return reply({error:'origin'},403,origin);
- if(req.method==='OPTIONS')return new Response(null,{status:204,headers:{'Access-Control-Allow-Origin':ORIGIN,'Access-Control-Allow-Methods':'POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type','Access-Control-Max-Age':'600','Vary':'Origin'}});
+ if(!ORIGINS.has(origin))return reply({error:'origin'},403,origin);
+ if(req.method==='OPTIONS')return new Response(null,{status:204,headers:{'Access-Control-Allow-Origin':origin,'Access-Control-Allow-Methods':'POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type','Access-Control-Max-Age':'600','Vary':'Origin'}});
  if(req.method!=='POST')return reply({error:'method'},405,origin);
  if(!jsonReq(req))return reply({error:'invalid'},400,origin);
  let body;try{body=await readBody(req)}catch{return reply({error:'invalid'},400,origin);}
@@ -105,7 +108,10 @@ export default {async fetch(req,env,ctx){
  if(privateText(q))return reply({mode:'faq',lang:l,message:words(l).private,cards:[],links:[],category:'unknown'},200,origin);
  if(!await rate(env.QUESTION_RATE,key))return reply({error:'rate'},429,origin);
  const data=await catalog(),kind=classify(q),guideData=['guide','troubleshoot','releases'].includes(kind)?await guides():guideSnapshot;
- const r=await answer(q,l,data,env,key,guideData),work=record(env.BUDGET,questionEvents(r));
+ const latest=await fixedData('store-history.json',history,validate,1500000);
+ const apps=[...data.apps];
+ for(const o of latest.listings)if(!apps.some(a=>a.slug===o.slug&&a.status!=='closed'))apps.unshift({slug:o.slug,live:true,name:{ko:o.name,en:o.name}});
+ const r=storeAnswer(q,l,apps,latest)||await answer(q,l,data,env,key,guideData),work=record(env.BUDGET,questionEvents(r));
  if(ctx?.waitUntil)ctx.waitUntil(work);else await work;
  return reply(r,200,origin);
 }};

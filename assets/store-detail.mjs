@@ -1,0 +1,47 @@
+import {load,validate,events,imageURL,storeName} from './store-feed.mjs';
+async function refresh(){
+ const lang=document.documentElement.dataset.locale||'ko',slug=document.body.dataset.app;
+ const [feed,p,i]=await Promise.all([load('store-history').then(validate),load('store-media/'+lang),load('store-media/ios')]);
+ const items=feed.listings.filter(o=>o.slug===slug).sort((a,b)=>b.store.localeCompare(a.store));
+ const grid=document.querySelector('.app-card .screenshot-track'),log=document.querySelector('.app-card .updates');
+ const template=grid?.querySelector('[data-shot]');if(!template||!log||!items.length)return;
+ const photos=[],rows=[];
+ for(const o of items){
+  const apple=o.store==='ios',m=(apple?i:p)[o.id];
+  if(!m?.shots?.length||!m.shots.every(s=>imageURL(s.sourceUrl)))return;
+  const source=storeName(o);
+  let desc=[...document.querySelectorAll('.app-card .store-description')].find(el=>el.querySelector('summary')?.textContent.includes(source));
+  if(!desc){
+   desc=document.createElement('details');desc.className='app-note store-description';
+   const label=document.createElement('summary');label.textContent=source;
+   desc.append(label,document.createElement('p'));log.before(desc);
+  }
+  desc.querySelector('p').textContent=m.description;
+  if(!document.querySelector('.store-options a[href*="'+(apple?'apps.apple.com':'play.google.com')+'"]')){
+   const link=document.createElement('a');link.href=o.url;link.className='app-detail-link';link.textContent=source+' ↗';
+   document.querySelector('.app-downloads').prepend(link);
+  }
+  for(const shot of m.shots){
+   const a=template.cloneNode(true),img=a.querySelector('img');
+   a.href=shot.sourceUrl;a.dataset.shot=photos.length;a.dataset.storeUrl=o.url;
+   a.classList.toggle('is-landscape',shot.width>shot.height);
+   img.src=shot.sourceUrl.replace(/=w1000$/,'=w400');img.width=shot.width;img.height=shot.height;
+   img.alt=source+' · '+document.getElementById('detail-title').textContent+' '+(photos.length+1);
+   a.setAttribute('aria-label',img.alt);a.querySelector('.screen-platform')?.remove();
+   if(apple){const tag=document.createElement('span');tag.className='screen-platform';tag.textContent='iPhone';a.append(tag)}
+   photos.push(a)
+  }
+ }
+ const history=events({listings:items}),summary=log.querySelector('summary');
+ summary.textContent=summary.textContent.replace(/\(\d+\)/,'('+history.length+')');
+ for(const e of history){
+  const row=document.createElement('p'),version=document.createElement('strong');
+  version.textContent=e.date+' · '+storeName(e.listing)+' '+e.version;
+  row.append(version,document.createElement('br'),e.notes||(e.kind==='release'?(lang==='ko'?'출시':'Release'):'—'));rows.push(row)
+ }
+ log.replaceChildren(summary,...rows);
+ const dialog=document.getElementById('screenshot-dialog');
+ const swap=()=>{grid.replaceChildren(...photos);window.dispatchEvent(new Event('kenneth:photos'))};
+ if(dialog.open)dialog.addEventListener('close',swap,{once:true});else swap();
+}
+refresh().catch(()=>{});

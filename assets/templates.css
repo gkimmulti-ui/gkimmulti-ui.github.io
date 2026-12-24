@@ -90,3 +90,19 @@
 .hero #hero-title{font-size:clamp(37px,4vw,59px);letter-spacing:-.05em;line-height:1.28;font-weight:750;margin:22px 0;word-break:keep-all}
 .hero #hero-title .accent{color:var(--orange)}
 html[lang=hi] .hero #hero-title{letter-spacing:0;line-height:1.55}
+
+/* Region-specific sheets have individual measured crop bounds. */
+#ka[data-local-art] .land{top:var(--crop-top);height:var(--crop-height)}
+#ka[data-local-art="0"] .scene{--theme:#006d83;--wash:#eef7fb}
+#ka[data-local-art="1"] .scene{--theme:#ab3e21;--wash:#fff0de}
+#ka[data-local-art="2"] .scene{--theme:#a02650;--wash:#fff2ed}
+#ka[data-local-art="3"] .scene{--theme:#5144ab;--wash:#edeaff}
+#ka[data-local-art] .pill{font-size:clamp(12px,1.06vw,15px);max-width:94%;line-height:1.4;padding:6px 12px;text-wrap:balance}
+#ka[data-local-art] .hero-main{background:radial-gradient(ellipse 36% 60% at 50% 34%,#fffc 0%,#ffffff63 63%,transparent)}
+@media(min-width:761px) and (max-width:1150px){
+ #ka[data-local-art] .hero-main{background:radial-gradient(ellipse 47% 73% at 50% 40%,#fffffff2 0%,#ffffff97 60%,transparent)}
+}
+@media(max-width:760px){
+ #ka[data-local-art] .hero-main{background:none}
+ #ka[data-local-art] .scene{padding-bottom:clamp(103px,27vw,157px)}
+}

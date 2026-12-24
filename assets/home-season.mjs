@@ -1,4 +1,4 @@
-import {renderLandscape,watchClock} from './hero-calendar.mjs?v=holiday2';
+import {renderLandscape,watchClock} from './hero-calendar.mjs?v=region1';
 import {ic} from './seasonal.mjs?v=24d';
 import {copy} from './season-copy.mjs';
 import {storeName,events,merge,load,validate,storeAnswer,recent,withStores,releaseNote,localMidnight} from './store-feed.mjs?v=quarter1';
@@ -51,7 +51,7 @@ export function start(){
   lastArt=artSlot(now);
   const holiday=renderLandscape(root,now,season,manualSeason,lang);
   root.querySelectorAll('[data-season]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.season===(manualSeason?String(season):'auto'))));
-  el('#ka .pill').innerHTML=ic(holiday?'star':symbols[season],16)+(holiday||theme[season])+' <span>·</span> '+slots[time]+ic('down',14);
+  el('#ka .pill').innerHTML=ic(holiday?'star':symbols[season],16)+escape(holiday||theme[season])+' <span>·</span> '+slots[time]+ic('down',14);
   el('#ka .head h2').innerHTML=ic(clock[time],30,['#e68e29','#f29a17','#6366bb'][time])+(ko?['아침을 시작하는 앱','점심시간에 어울리는 앱','하루를 마무리하는 앱'][time]:slots[time]+' · '+t[18]);
   root.querySelectorAll('[data-slot]').forEach((b,i)=>{b.classList.toggle('sel',i===time);b.setAttribute('aria-pressed',i===time)});
   const blurbs={boopiri:'유령 친구들과 가볍게 숨바꼭질',snapclean:'비슷한 사진을 한눈에 비교하고 정리',pocketsanta:'산타와 루돌프가 내 화면 위를 산책해요'};
@@ -86,8 +86,9 @@ export function start(){
    if(!r.ok)return;
    const c=await r.json();
    if(!/^[123]{4}$/.test(c.choices)||!/^[01]{4}$/.test(c.rotation)||!/^[0-4]{4}$/.test(c.holidays))return;
-   if(root.dataset.themes===c.choices&&root.dataset.rotation===c.rotation&&root.dataset.holidays===c.holidays)return;
-   Object.assign(root.dataset,{themes:c.choices,rotation:c.rotation,holidays:c.holidays});
+   const regional=JSON.stringify(Array.isArray(c.regional)?c.regional:[]);
+   if(root.dataset.themes===c.choices&&root.dataset.rotation===c.rotation&&root.dataset.holidays===c.holidays&&root.dataset.regional===regional)return;
+   Object.assign(root.dataset,{themes:c.choices,rotation:c.rotation,holidays:c.holidays,regional});
    update();
   }catch{/* Keep the latest valid configuration. */}
  }
@@ -97,6 +98,7 @@ export function start(){
   if(s!==season||h!==time||artSlot(now)!==lastArt){time=h;season=s;update()}
   if(slotChanged&&root.dataset.holiday&&now.getHours()>=3)refreshDesign();
  };
+ window.addEventListener('pageshow',e=>{if(e.persisted)refreshDesign()});
  watchClock(checkTime);decorate();
  feed={schema:1,listings:apps.flatMap(a=>['play','ios'].filter(store=>a.updates?.some(e=>e.store===store)).map(store=>({slug:a.slug,name:a.name[lang],summary:a.desc[lang],store,url:store==='play'?a.playUrl:a.appStoreUrl,history:a.updates.filter(e=>e.store===store)})))};
  news();

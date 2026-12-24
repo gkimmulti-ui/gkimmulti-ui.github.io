@@ -226,3 +226,37 @@ test('the prerendered homepage respects pinned designs before modules load',()=>
   }
  }
 });
+
+test('regional artwork respects local dates, fixed choices, default shuffle and holiday fallback',()=>{
+ const root=hero(),style={setProperty(k,v){this[k]=v},removeProperty(k){delete this[k]}};
+ root.image.style=style;
+ const entry={id:'xx-local',labels:{en:'Local day',ko:'지역 기념일'},layout:[1600,[6,390],[406,390],[806,390],[1206,390]],windows:[[20271225,20271225]],choice:0};
+ const show=(hour,lang='en',manual=false)=>renderLandscape(root,new Date(2027,11,25,hour),3,manual,lang);
+ assert.equal(show(0),'Christmas');
+ root.dataset.regional=JSON.stringify([entry]);
+ const sequence=[];
+ for(let h=0;h<24;h+=3){
+  assert.equal(show(h,'ko'),'지역 기념일');assert.equal(root.image.src,'/images/festivals/xx-local.webp');
+  const art=root.dataset.art;
+  assert.notEqual(sequence.at(-1),art);sequence.push(art);
+  assert.equal(show(h+2,'de'),'Local day');assert.equal(root.dataset.art,art);
+  assert.equal(style['--crop-top'],-entry.layout[+art+1][0]/390*100+'%');
+ }
+ assert.equal(new Set(sequence.slice(0,4)).size,4);
+ assert.equal(new Set(sequence.slice(4)).size,4);
+ for(let choice=1;choice<=4;choice++){
+  root.dataset.regional=JSON.stringify([{...entry,choice}]);
+  for(let hour=0;hour<24;hour++){show(hour);assert.equal(root.dataset.art,String(choice-1))}
+ }
+ show(0,'en',true);assert.equal(root.dataset.holiday,undefined);
+ assert.equal(style['--crop-top'],undefined);
+ for(const value of [undefined,'[]','invalid','[null]',JSON.stringify([{...entry,id:'../other'}])]){
+  root.dataset.regional=value;
+  assert.equal(show(1),'Christmas');
+  assert.equal(root.image.src,'/images/holiday-christmas.webp');
+  assert.equal(root.dataset.localArt,undefined);
+ }
+ root.dataset.regional=JSON.stringify([entry]);show(23);
+ assert.equal(renderLandscape(root,new Date(2027,11,26),3,false,'en'),'');
+ assert.equal(root.dataset.holiday,undefined);assert.equal(style['--crop-height'],undefined);
+});

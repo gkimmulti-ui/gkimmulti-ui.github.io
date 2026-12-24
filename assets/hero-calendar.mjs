@@ -21,6 +21,42 @@ function renderLandscape(root,now,season,manual,lang){
  }
  const image=root.querySelector('.land');
  const setImage=path=>{if(image.getAttribute('src')!==path)image.src=path};
+ // The edge only sends this visitor's country entries. The browser decides the local day.
+ if(!manual&&root.dataset.regional){
+  let list=[];
+  try{list=JSON.parse(root.dataset.regional)}catch{}
+  const day=now.getFullYear()*10000+date;
+  let winner=null,span=Infinity;
+  if(Array.isArray(list))for(const item of list){
+   if(!/^[a-z]{2}-[a-z0-9-]+$/.test(item?.id||'')||!Array.isArray(item.windows)||!Array.isArray(item.layout))continue;
+   for(const period of item.windows){
+    if(!Array.isArray(period))continue;
+    const [first,last]=period;
+    if(first<=day&&day<=last&&last-first<span){
+     winner=item;span=last-first;
+    }
+   }
+  }
+  if(winner){
+   const {id,labels,choice,layout}=winner;
+   const art=Number.isInteger(choice)&&choice>=1&&choice<=4?choice-1:schedule(day,4)[slot];
+   const [start,height]=Array.isArray(layout[art+1])?layout[art+1]:[];
+   const label=labels?.[lang]||labels?.en||labels?.ko;
+   if(typeof label==='string'&&label&&[layout[0],start,height].every(Number.isFinite)&&start>=0&&height>0&&start+height<=layout[0]){
+    root.dataset.template='1';root.dataset.holiday=id;root.dataset.art=String(art);
+    root.dataset.localArt=String(art);
+    image.style.setProperty('--crop-top',(-start/height*100)+'%');
+    image.style.setProperty('--crop-height',(layout[0]/height*100)+'%');
+    setImage('/images/festivals/'+id+'.webp');
+    return label;
+   }
+  }
+ }
+ if(root.dataset.localArt!==undefined){
+  delete root.dataset.localArt;
+  image.style.removeProperty('--crop-top');
+  image.style.removeProperty('--crop-height');
+ }
  if(event<0){
   delete root.dataset.holiday;
   delete root.dataset.art;

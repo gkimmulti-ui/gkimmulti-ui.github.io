@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "bdayori",
+    "name": {
+      "ko": "Bdayori",
+      "en": "Bdayori",
+      "ja": "Bdayori",
+      "zh": "Bdayori",
+      "ru": "Bdayori",
+      "fil": "Bdayori",
+      "hi": "Bdayori",
+      "es": "Bdayori",
+      "pt": "Bdayori",
+      "fr": "Bdayori",
+      "de": "Bdayori",
+      "id": "Bdayori",
+      "ar": "Bdayori"
+    },
+    "icon": "upcoming/media/bdayori-icon.png",
+    "android": "com.kennethapp.bdayori",
+    "ios": ""
+  },
+  {
+    "slug": "christ-miles",
+    "name": {
+      "ko": "Christ Miles: Walk with Jesus",
+      "en": "Christ Miles: Walk with Jesus",
+      "ja": "Christ Miles: Walk with Jesus",
+      "zh": "Christ Miles: Walk with Jesus",
+      "ru": "Christ Miles: Walk with Jesus",
+      "fil": "Christ Miles: Walk with Jesus",
+      "hi": "Christ Miles: Walk with Jesus",
+      "es": "Christ Miles: Walk with Jesus",
+      "pt": "Christ Miles: Walk with Jesus",
+      "fr": "Christ Miles: Walk with Jesus",
+      "de": "Christ Miles: Walk with Jesus",
+      "id": "Christ Miles: Walk with Jesus",
+      "ar": "Christ Miles: Walk with Jesus"
+    },
+    "icon": "upcoming/media/christ-miles-icon.png",
+    "android": "com.kennethapp.christmiles",
+    "ios": ""
+  }
+]

@@ -119,3 +119,5 @@ button.save[aria-pressed="true"] svg{fill:#2664e6;stroke:#2664e6}
  #ka .kc-launch-label{display:none}
  #ka #kenneth-chat:not([hidden]){inset:auto 10px calc(10px + env(safe-area-inset-bottom)) 10px;width:auto;height:min(640px,calc(100dvh - var(--ka-nav-height) - 20px - env(safe-area-inset-bottom)));border-radius:18px}
 }
+
+@media(max-width:1200px){#ka .navlist,#ka .vr{display:none}#ka #menu{display:block}}

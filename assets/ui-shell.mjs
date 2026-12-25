@@ -11,7 +11,7 @@ if(region==='upcoming'||region==='support'){
  if(host){
   const nav=document.createElement('nav'),toggle=document.createElement('button');nav.className='ka-primary-nav';nav.id='ka-primary-nav';nav.setAttribute('aria-label','Kenneth App');toggle.className='ka-primary-toggle';toggle.type='button';toggle.textContent='☰';toggle.setAttribute('aria-label','Menu');toggle.setAttribute('aria-controls',nav.id);
   host.querySelector('.coming-back')?.classList.add('ka-home-back');
-  const mobile=matchMedia('(max-width:1000px)');
+  const mobile=matchMedia('(max-width:1200px)');
   const fold=()=>{nav.hidden=mobile.matches;toggle.setAttribute('aria-expanded',String(!nav.hidden));};
   function links(){const raw=(document.documentElement.dataset.locale||document.documentElement.lang||'en').split('-')[0],lang=raw==='tl'?'fil':raw,l=copy[lang]?lang:'en',t=copy[l].split('|'),home=l==='ko'?'/':'/'+l+'/',support='/support/?lang='+l;const tab=new URLSearchParams(location.search).get('tab')==='inquiry'?'inquiry':'notice';const items=[[t[0],home],[t[1],home+'#apps'],[t[2],home+'#news'],[t[3],'/upcoming/?lang='+l,'upcoming'],[names[l][0],support+'&tab=notice','notice'],[names[l][1],support+'&tab=inquiry','inquiry']];nav.replaceChildren(...items.map(([label,href,id])=>{const a=document.createElement('a');a.textContent=label;a.href=href;if(id===(region==='upcoming'?'upcoming':tab))a.setAttribute('aria-current','page');return a;}));}
   host.append(toggle,nav);links();fold();mobile.addEventListener('change',fold);

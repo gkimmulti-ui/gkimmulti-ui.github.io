@@ -23,7 +23,7 @@ body.ka-ui-page>header .wordmark img{width:37px;height:37px;border-radius:10px}
 .ka-ui-page .tabs>a.current{color:var(--ka-text);border-color:var(--ka-accent);background:var(--ka-tint)}
 /* Actual assistant is mounted independently of the page’s forms. */
 #ka.ka-secondary-dock{padding:0;margin:0;--theme:var(--ka-accent);--ink:var(--ka-text);--tone:var(--ka-tint);--pale:var(--ka-pale);--line:var(--ka-border)}
-@media(max-width:1000px){
+@media(max-width:1200px){
  body.ka-ui-page>header>div{min-height:61px;flex-wrap:wrap;padding:8px 0}
  .ka-ui-page .ka-primary-toggle{display:inline-grid;place-items:center;margin-left:auto}
  .ka-ui-page .ka-primary-nav{order:5;flex-basis:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:3px 0 8px}
@@ -41,4 +41,4 @@ body.ka-ui-page>header select,.ka-ui-page .ka-home-back{order:2}
 .ka-ui-page[data-ka-page="support"] .tabs>a{padding:8px 15px;border-radius:12px}
 .ka-ui-page[data-ka-page="support"] .tabs>a.current:after{display:none}
 #ka.ka-secondary-dock{background:transparent}
-@media(max-width:1000px){.ka-ui-page .ka-primary-nav{order:5}.ka-ui-page .ka-primary-toggle{order:3}}
+@media(max-width:1200px){.ka-ui-page .ka-primary-nav{order:5}.ka-ui-page .ka-primary-toggle{order:3}}

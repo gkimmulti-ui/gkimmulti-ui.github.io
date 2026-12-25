@@ -8,7 +8,7 @@ function noMetrics(){
  try{return location.pathname.startsWith('/support/')||document.querySelector('meta[name="site-stats"]')?.content==='off'||navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true||window.doNotTrack==='1'||/(?:^|;\s*)__Host-KennethNoStats=1(?:;|$)/.test(document.cookie)}
  catch{return true}
 }
-const usage=noMetrics()?Promise.resolve(null):import('./site-use.mjs?v=3').catch(()=>null);
+const usage=noMetrics()?Promise.resolve(null):import('./site-use.mjs?v=4').catch(()=>null);
 const measure=fn=>{void usage.then(m=>m&&fn(m)).catch(()=>{})};
 const API='https://kenneth-app-chat.kenneth-app-omk.workers.dev';
 const $=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
@@ -176,7 +176,7 @@ function mount(){
   draft.focus({preventScroll:true});n.scrollIntoView({block:'nearest'});
  }
  document.getElementById('kenneth-idea-entry')?.addEventListener('click',event=>{event.preventDefault();void showIdea();});
- const openLinkedIdea=()=>{if(location.hash==='#kenneth-chat')void showIdea();};
+ const openLinkedIdea=()=>{if(location.hash==='#kenneth-chat')void showIdea();else if(location.hash==='#kenneth-chat-open'){setOpen(true);dockInput.focus({preventScroll:true});}};
  window.addEventListener('hashchange',openLinkedIdea);openLinkedIdea();
  ideaButton.addEventListener('click',showIdea);
  form?.addEventListener('submit',e=>{e.preventDefault();ask(input.value);});

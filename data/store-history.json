@@ -369,6 +369,27 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-26",
+          "kind": "update",
+          "version": "1.1.5",
+          "storeDate": "2026-12-26",
+          "verified": true,
+          "notes": "Google Drive 선택 백업을 이용하기 전에 개인정보 국외이전 안내와 동의 절차를 추가했습니다. 동의를 철회해도 기기 내 신앙 기록 기능을 계속 이용할 수 있으며 고객센터 및 약관을 최신화했습니다. 광고와 인앱결제는 없습니다.",
+          "translations": {
+            "en": "Added international-transfer information and consent before optional Google Drive backup. Local faith records remain available after withdrawal of consent. Updated support and legal information; no ads or in-app purchases.",
+            "ja": "任意の Google Drive バックアップ前に国外移転の案内と同意手続きを追加しました。同意を撤回しても端末内の信仰記録を利用できます。サポートと法的案内を更新しました。広告・アプリ内購入はありません。",
+            "zh": "在可选 Google Drive 备份前新增跨境传输说明和同意流程。撤回同意后仍可使用设备内的信仰记录。更新客服与法律说明，无广告和应用内购买。",
+            "ru": "Добавлено уведомление о международной передаче данных и согласие перед необязательным резервным копированием в Google Drive. После отзыва согласия локальные записи о вере остаются доступны. Обновлены поддержка и правовая информация; рекламы и покупок нет.",
+            "fil": "Idinagdag ang impormasyon sa paglilipat ng data sa ibang bansa at pahintulot bago ang opsyonal na Google Drive backup. Magagamit pa rin ang lokal na tala ng pananampalataya matapos bawiin ang pahintulot. Na-update ang suporta at mga legal na dokumento; walang ads o in-app na pagbili.",
+            "hi": "वैकल्पिक Google Drive बैकअप से पहले अंतरराष्ट्रीय डेटा अंतरण की जानकारी और सहमति जोड़ी गई। सहमति वापस लेने पर भी डिवाइस पर आस्था संबंधी रिकॉर्ड उपलब्ध रहते हैं। सहायता और कानूनी जानकारी अपडेट की गई; कोई विज्ञापन या इन-ऐप खरीदारी नहीं।",
+            "es": "Añadimos información sobre transferencias internacionales y consentimiento antes de la copia de seguridad opcional de Google Drive. Los registros locales de fe siguen disponibles tras retirar el consentimiento. Actualizamos asistencia y documentos legales; sin anuncios ni compras integradas.",
+            "pt": "Adicionámos informações sobre a transferência internacional e consentimento antes do backup opcional do Google Drive. Os registos locais de fé continuam disponíveis após a retirada do consentimento. Atualizámos o suporte e os documentos legais; sem anúncios ou compras na app.",
+            "fr": "Ajout d’informations sur les transferts internationaux et du consentement avant la sauvegarde facultative Google Drive. Les notes de foi locales restent disponibles après retrait du consentement. Assistance et informations légales actualisées ; sans publicité ni achats intégrés.",
+            "de": "Informationen zur internationalen Datenübermittlung und Einwilligung vor der optionalen Google-Drive-Sicherung hinzugefügt. Lokale Glaubensaufzeichnungen bleiben nach Widerruf nutzbar. Support und rechtliche Informationen aktualisiert; keine Werbung oder In-App-Käufe.",
+            "id": "Menambahkan informasi transfer data internasional dan persetujuan sebelum pencadangan Google Drive opsional. Catatan iman lokal tetap dapat digunakan setelah menarik persetujuan. Dukungan dan informasi hukum diperbarui; tanpa iklan atau pembelian dalam aplikasi."
+          }
+        },
+        {
           "date": "2026-12-24",
           "kind": "update",
           "version": "1.1.4",
@@ -532,6 +553,27 @@
       "slug": "lightled",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-26",
+          "kind": "update",
+          "version": "1.0.11",
+          "storeDate": "2026-12-26",
+          "verified": true,
+          "notes": "공식 홈페이지, 고객센터 공지사항·1:1 문의, 이용약관 및 개인정보처리방침 연결을 최신화했습니다. 광고 연동 및 Google Play 구매 복원 기능을 점검하고 화면 표시와 사용성을 개선했습니다.",
+          "translations": {
+            "en": "Updated the official website, support notices and one-to-one inquiries, and terms and privacy links. Checked advertising integration and Google Play purchase restoration and improved display and usability.",
+            "ja": "公式ウェブサイト、サポートのお知らせ・個別問い合わせ、利用規約とプライバシーポリシーへのリンクを更新しました。広告連携と Google Play 購入の復元を確認し、画面表示と使いやすさを改善しました。",
+            "zh": "更新官方网站、客服公告与一对一咨询、服务条款和隐私政策链接。检查广告集成及 Google Play 购买恢复，并改善显示与易用性。",
+            "ru": "Обновлены ссылки на официальный сайт, объявления поддержки и индивидуальные обращения, условия и политику конфиденциальности. Проверены интеграция рекламы и восстановление покупок Google Play; улучшены отображение и удобство.",
+            "fil": "Na-update ang opisyal na website, abiso sa suporta at 1:1 na inquiry, mga tuntunin at patakaran sa privacy. Sinuri ang ad integration at pagpapanumbalik ng pagbili sa Google Play, at pinahusay ang display at paggamit.",
+            "hi": "आधिकारिक वेबसाइट, सहायता सूचनाओं और व्यक्तिगत पूछताछ, सेवा शर्तों तथा गोपनीयता नीति के लिंक अपडेट किए गए। विज्ञापन एकीकरण और Google Play खरीद पुनर्स्थापन की जाँच की गई तथा स्क्रीन और उपयोगिता सुधारी गई।",
+            "es": "Actualizamos el sitio oficial, los avisos de asistencia, las consultas individuales y los enlaces a los términos y la privacidad. Comprobamos la integración publicitaria y la restauración de compras de Google Play y mejoramos la pantalla y la facilidad de uso.",
+            "pt": "Atualizámos o site oficial, avisos e pedidos individuais de suporte, bem como as ligações aos termos e à privacidade. Verificámos a integração de anúncios e o restauro de compras Google Play e melhorámos o ecrã e a utilização.",
+            "fr": "Mise à jour du site officiel, des avis et demandes individuelles d’assistance, des liens vers les conditions et la confidentialité. Vérification des annonces et de la restauration des achats Google Play, amélioration de l’affichage et de l’ergonomie.",
+            "de": "Offizielle Website, Support-Mitteilungen und Einzelanfragen sowie Links zu Nutzungsbedingungen und Datenschutz aktualisiert. Werbeintegration und Wiederherstellung von Google-Play-Käufen geprüft; Anzeige und Bedienbarkeit verbessert.",
+            "id": "Situs resmi, pemberitahuan dukungan dan pertanyaan pribadi, serta tautan ketentuan dan privasi diperbarui. Integrasi iklan dan pemulihan pembelian Google Play diperiksa; tampilan dan kemudahan penggunaan ditingkatkan."
+          }
+        },
         {
           "date": "2026-12-24",
           "kind": "update",

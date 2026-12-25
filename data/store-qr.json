@@ -1,5 +1,11 @@
 [
   {
+    "app": "bdayori",
+    "store": "play",
+    "url": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori",
+    "image": "assets/store-qr/bdayori-play.png"
+  },
+  {
     "app": "meowbini",
     "store": "play",
     "url": "https://play.google.com/store/apps/details?id=com.kennethapp.meowbini",

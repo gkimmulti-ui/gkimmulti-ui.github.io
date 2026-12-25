@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "apps": [
     {
+      "slug": "bdayori",
+      "name": "Bdayori 비데이오리 - 생일 알림",
+      "nameEn": "Bdayori: Birthday Reminders",
+      "androidPackageId": "com.kennethapp.bdayori",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/bdayori/"
+    },
+    {
       "slug": "meowbini",
       "name": "먀오비니",
       "nameEn": "Meowbini",

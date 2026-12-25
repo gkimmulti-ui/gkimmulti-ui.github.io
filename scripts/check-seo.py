@@ -23,7 +23,7 @@ def store_shots():
         localized=app.setdefault('localizedScreenshots',{})
         for lang in LANGS:
             listing=media[lang].get(ids.get((slug,'play')))
-            if listing:localized[lang]=listing['shots']
+            if listing:localized[listing.get('verifiedLocale',lang)]=listing['shots']
         apple=media['ios'].get(ids.get((slug,'ios')))
         if apple:app['iosShots']=apple['shots']
 

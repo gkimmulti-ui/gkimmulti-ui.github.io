@@ -3,7 +3,8 @@
 const appData={
   "bdayori": {
     "icon": "/upcoming/media/bdayori-icon.png",
-    "test": "https://play.google.com/apps/testing/com.kennethapp.bdayori",
+    "test": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori",
+    "releasedAndroid": true,
     "titles": [
       "Bdayori 비데이오리 - 생일 알림",
       "Bdayori: Birthday Reminders",
@@ -268,6 +269,7 @@ const copy=[
     "note": "Humiling ng abiso sa release para sa mga suportadong platform sa preview ng bawat app. Hindi ito opisyal na store reservation."
   }
 ];
+const bdayoriRelease=[["Android 출시 완료 · iPhone 출시 예정","앱 소개 · iPhone 출시 알림","Android · Google Play 출시 완료","Google Play 다운로드"],["Android released · iPhone coming soon","App preview · iPhone release alert","Android · Released on Google Play","Get it on Google Play"],["Android 公開済み · iPhone 公開予定","アプリ紹介・iPhone リリース通知","Android · Google Play で公開済み","Google Play で入手"],["Android 已发布 · iPhone 即将推出","应用介绍 · iPhone 发布提醒","Android · 已在 Google Play 发布","从 Google Play 下载"],["Android выпущен · iPhone ожидается","Обзор · уведомление о выпуске iPhone","Android · Выпущено в Google Play","Скачать в Google Play"],["Android inilabas · paparating ang iPhone","Preview · alert sa release ng iPhone","Android · Inilabas sa Google Play","I-download sa Google Play"]];
 const cards=[...document.querySelectorAll('.coming-card[data-local-interest]')];
 const select=document.getElementById('language'),dialog=document.getElementById('interest-dialog');
 if(!select||!dialog)return;
@@ -286,8 +288,9 @@ function renderCards(){
  elem('local-interest-note').textContent=words.note;
  cards.forEach(card=>{
   const app=appData[card.dataset.app];if(!app)return;
-  const label=words.open;
-  card.querySelector('.coming-badge').textContent=app.previewOnly?draftCopy[n][0]:words.badge;
+  const label=app.releasedAndroid?bdayoriRelease[n][1]:words.open;
+  card.querySelector('.coming-badge').textContent=app.releasedAndroid?bdayoriRelease[n][0]:app.previewOnly?draftCopy[n][0]:words.badge;
+  if(app.releasedAndroid){const link=card.querySelector('a.release-detail');if(link)link.textContent=bdayoriRelease[n][3];}
   card.querySelector('h2').textContent=app.titles[n];
   card.querySelector('p').textContent=app.shorts[n];
   const b=card.querySelector('.interest-open');
@@ -304,7 +307,7 @@ function renderDialog(){
  if(choices){choices.hidden=false;choices.querySelector('[data-alert-platform="ios"]').hidden=previewOnly;}
  elem('interest-icon').src=app.icon;elem('interest-title').textContent=app.titles[n];
  elem('interest-short').textContent=app.shorts[n];
- elem('interest-android').textContent=previewOnly?draftCopy[n][0]:words.android;
+ elem('interest-android').textContent=app.releasedAndroid?bdayoriRelease[n][2]:previewOnly?draftCopy[n][0]:words.android;
  elem('interest-ios').hidden=previewOnly;elem('interest-ios').textContent=previewOnly?'':words.ios;
  elem('interest-preview-title').textContent=words.preview;
  const previewNotes=previewOnly?[draftCopy[n][2]]:[currentApp==='bdayori'?words.rendered:'',app.fallback[n]?words.fallback:''].filter(Boolean);
@@ -318,7 +321,7 @@ function renderDialog(){
  }));
  const test=elem('interest-test');
  test.parentElement.hidden=!app.test;
- test.textContent=app.test?words.test:'';
+ test.textContent=app.test?(app.releasedAndroid?bdayoriRelease[n][3]:words.test):'';
  if(app.test)test.href=app.test;else test.removeAttribute('href');
  elem('interest-close').textContent=words.close;
  window.dispatchEvent(new Event('kenneth-alert-render'));

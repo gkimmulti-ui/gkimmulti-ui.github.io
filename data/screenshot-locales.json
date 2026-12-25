@@ -3530,6 +3530,90 @@
       "language": "id",
       "country": "id",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri&hl=id&gl=ID"
+    },
+    {
+      "slug": "bdayori",
+      "locale": "ko",
+      "language": "ko",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori&hl=ko&gl=KR"
+    },
+    {
+      "slug": "bdayori",
+      "locale": "en",
+      "language": "en",
+      "country": "us",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori&hl=en&gl=US"
+    },
+    {
+      "slug": "bdayori",
+      "locale": "ja",
+      "language": "ja",
+      "country": "jp",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori&hl=ja&gl=JP"
+    },
+    {
+      "slug": "bdayori",
+      "locale": "zh",
+      "language": "zh-CN",
+      "country": "tw",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori&hl=zh-CN&gl=TW"
+    },
+    {
+      "slug": "bdayori",
+      "locale": "ru",
+      "language": "ru",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori&hl=ru&gl=KR"
+    },
+    {
+      "slug": "bdayori",
+      "locale": "fil",
+      "language": "fil",
+      "country": "ph",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori&hl=fil&gl=PH"
+    },
+    {
+      "slug": "bdayori",
+      "locale": "hi",
+      "language": "hi",
+      "country": "in",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori&hl=hi&gl=IN"
+    },
+    {
+      "slug": "bdayori",
+      "locale": "es",
+      "language": "es",
+      "country": "mx",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori&hl=es&gl=MX"
+    },
+    {
+      "slug": "bdayori",
+      "locale": "pt",
+      "language": "pt-BR",
+      "country": "br",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori&hl=pt-BR&gl=BR"
+    },
+    {
+      "slug": "bdayori",
+      "locale": "fr",
+      "language": "fr",
+      "country": "ca",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori&hl=fr&gl=CA"
+    },
+    {
+      "slug": "bdayori",
+      "locale": "de",
+      "language": "de",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori&hl=de&gl=KR"
+    },
+    {
+      "slug": "bdayori",
+      "locale": "id",
+      "language": "id",
+      "country": "id",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori&hl=id&gl=ID"
     }
   ],
   "groups": [
@@ -7468,6 +7552,32 @@
       ],
       "reason": "Google Play submission 7 released; five public assets observed for the selected storefront language. Unverified languages explicitly fall back to the English set.",
       "verifiedAt": "2026-12-12"
+    },
+    {
+      "slug": "bdayori",
+      "requestedLocales": [
+        "ko",
+        "en",
+        "ja",
+        "zh",
+        "ru",
+        "fil",
+        "hi",
+        "es",
+        "pt",
+        "fr",
+        "de",
+        "id"
+      ],
+      "verifiedLocale": "en",
+      "method": "official-storefront+visual-review (five images; all 12 requests same English screenshot URLs)",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZlsRb_9V9RmtgTNFKmqk9RBOGKmYkypaGKOIm2lHIqP0x_cFNnqNs18T-MEkYRtKEejoAAy9hXLnPC8GMo7CNFhuqKtg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZuSdqhoeLgZcnhWvoAIxDPBhtbDuWyp1TfI55RRaapkGCkW8ZYOCu7lzYyaSqSxn4hC7lW3N7r0la_0IuAQdHmvFRnBNh2",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYz3pDMrNmIud_kH4R1Hb7BetKyr0WlHBpKcN3XOyC2wvwGkVIXT2wRj56nQtALx7gS_gjQhVTar7I__eavWCTV7cNvAws",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbtYiJx2fW4_R_SfHNfbU1zqh9YDcq2eZdW_jh2KEwmT6bsT4-3CjMBdWS3eDpyV5lNzO3Lj8f_cX-evZTMSgoKVBAxqPk",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbpVx_N58jh64ZLRbrfAcrqFBeZS95EY8yFEZqez76fCv896d-L3kJXjPjkQ6fTS3Z9ZYU5toYIVucjCBsQr3ceWHXzZgg"
+      ]
     }
   ]
 }

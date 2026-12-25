@@ -29,7 +29,7 @@ const alertCopy={ko:['출시 알림 받기','선택한 플랫폼 정식 출시 �
 const stateKey='kenneth.release.alerts.v1';
 const pending=new Set();
 const serialize=fn=>navigator.locks?.request?navigator.locks.request('kenneth-release-alert-change',fn):fn();
-let config=null,releases=[],availabilityKnown=false,configFailed=false,pushSetup=null;
+let config=null,releases=[{app:"bdayori",platform:"android",store_url:"https://play.google.com/store/apps/details?id=com.kennethapp.bdayori"}],availabilityKnown=false,configFailed=false,pushSetup=null;
 let statusMessage=null;
 const read=()=>{
  try{

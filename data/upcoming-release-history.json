@@ -1,5 +1,18 @@
 [
   {
+    "slug": "bdayori",
+    "platform": "play",
+    "releasedOn": "2026-12-25",
+    "dateLabel": "공개 확인일",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZlsRb_9V9RmtgTNFKmqk9RBOGKmYkypaGKOIm2lHIqP0x_cFNnqNs18T-MEkYRtKEejoAAy9hXLnPC8GMo7CNFhuqKtg=w1000",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphZuSdqhoeLgZcnhWvoAIxDPBhtbDuWyp1TfI55RRaapkGCkW8ZYOCu7lzYyaSqSxn4hC7lW3N7r0la_0IuAQdHmvFRnBNh2=w1000",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphYz3pDMrNmIud_kH4R1Hb7BetKyr0WlHBpKcN3XOyC2wvwGkVIXT2wRj56nQtALx7gS_gjQhVTar7I__eavWCTV7cNvAws=w1000",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbtYiJx2fW4_R_SfHNfbU1zqh9YDcq2eZdW_jh2KEwmT6bsT4-3CjMBdWS3eDpyV5lNzO3Lj8f_cX-evZTMSgoKVBAxqPk=w1000",
+      "https://play-lh.googleusercontent.com/pcsb/AEecphbpVx_N58jh64ZLRbrfAcrqFBeZS95EY8yFEZqez76fCv896d-L3kJXjPjkQ6fTS3Z9ZYU5toYIVucjCBsQr3ceWHXzZgg=w1000"
+    ]
+  },
+  {
     "slug": "lightled",
     "platform": "appstore",
     "releasedOn": "2026-12-10",

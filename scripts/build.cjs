@@ -143,6 +143,7 @@ function installLinks(app,lang){
 
 function legalLinks(app,lang){
  const links={
+  bdayori:['bdayori/privacy.html','bdayori/terms.html'],
   boopiri:['boopiri-legal.html','boopiri-legal.html'],
   meowbini:['meowbini-legal.html','meowbini-legal.html'],
   robipip:['robipip-legal.html','robipip-legal.html'],
@@ -162,6 +163,7 @@ function legalLinks(app,lang){
  return '<p class="store-notice app-legal-links">'+links.map((file,i)=>{
    let language=canonical.includes(lang)?lang:'en';
    if(file==='lightled-terms.html'&&['hi','es','pt','fr','de','id'].includes(lang))language=lang;
+   if(app.slug==='bdayori'){language=['ko','en','ja','es','hi','id','ru','fil'].includes(lang)?lang:lang==='zh'?'zh-Hans':lang==='pt'?'pt-BR':'en';}
    if(file.startsWith('lightled-')&&language==='fil')language='tl';
    if(file==='snapclean.html')language+='-top';
    if(['meowbini','robipip','drakumi','sylvomi','whalopip','halopip'].includes(app.slug)){if(language==='fil')language='tl';language+=i===0?'-privacy':'-terms';}

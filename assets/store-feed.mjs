@@ -95,7 +95,7 @@ export function merge(apps,feed,lang,play,apple){
   const media=(ios?apple:play)?.[o.id];
   if(media?.shots?.length&&media.shots.every(s=>imageURL(s.sourceUrl)&&Number.isInteger(s.width)&&Number.isInteger(s.height))){
    if(ios){a.iosShots=media.shots;a.iosDescription=media.description}
-   else{a.localizedScreenshots[lang]=media.shots;a.playDescription[lang]=media.description}
+   else{const actual=media.verifiedLocale||lang;if(actual===lang||actual==='en')a.localizedScreenshots[actual]=media.shots;a.playDescription[lang]=media.description}
   }
   a.updates=(a.updates||[]).filter(x=>x.store!==o.store).concat(o.history.map(e=>({...e,store:o.store}))).sort((a,b)=>b.date.localeCompare(a.date));
  }

@@ -1456,6 +1456,25 @@
       "summary": "12별자리 점 잇기와 별이야기, 나만의 밤 꾸미기와 화면 속 동행",
       "icon": "https://play-lh.googleusercontent.com/FudvjWm5YcZx6IkULcCqOhqI3I02j25jumzJCUH0vHMSVyXnxQSDcOs8YCZRmV5peGJ08VW9qcgPeq7O9JNFJw",
       "url": "https://play.google.com/store/apps/details?id=com.kennethapp.zodimi"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.bdayori",
+      "slug": "bdayori",
+      "firstSeen": "2026-12-25",
+      "history": [
+        {
+          "kind": "release",
+          "date": "2026-12-25",
+          "verified": false,
+          "version": "1.1.4",
+          "notes": "공식 고객센터 공지사항·1:1 문의 링크와 광고 개인정보 선택·연령 보호 기능을 개선했습니다. 생일 알림과 위젯을 유지했습니다."
+        }
+      ],
+      "name": "Bdayori: Birthday Reminders",
+      "summary": "생일을 기억하고, 사진 카드, 케이크, 음악으로 축하해 주세요.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha8a8Op5WnErpbCK7Uv6fPBnYq5_PavZ7YGllXD4lUVV-9GdWSYpLcxwkXw63WAkw5c2fhyuXAGVpqBHDQzeGCt6jgjcp4",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori"
     }
   ]
 }

@@ -10,7 +10,8 @@ module.exports = apps=>{
    const m=require('../data/store-media/'+l+'.json')[id];
    if(!m)continue;
    a.playDescription[l]=m.description;
-   a.localizedScreenshots[l]=m.shots;
+   const actual=m.verifiedLocale||l;
+   if(languages.includes(actual))a.localizedScreenshots[actual]=m.shots;
   }
   const apple=ios[listings.find(x=>x.store==='ios')?.id];
   if(apple){a.iosDescription=apple.description;a.iosShots=apple.shots}

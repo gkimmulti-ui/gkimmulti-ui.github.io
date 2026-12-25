@@ -196,7 +196,10 @@ if(!process.argv.includes('--primary-only')){
      try{
       const html=await get(urlPlay(id)+'&hl='+hl+'&gl=KR');
       if(!html.includes('href="/store/apps/dev?id='+playOwner+'"'))throw Error('Unknown publisher');
-      target[id]=playMedia(html);
+      const latest=playMedia(html),previous=target[id];
+      // A language-reviewed image set stays in its verified language. New artwork
+      // must be reviewed before it can replace these images; descriptions still refresh.
+      target[id]=previous?.verifiedLocale?{...latest,shots:previous.shots,verifiedLocale:previous.verifiedLocale}:latest;
       const listing=map.get('play:'+id);
       const ver=html.match(/\[\[\["(\d[\w.+-]{0,38})"\]\],\[\[\[\d+\]\],\[\[\[\d+,/)?.[1];
       const note=plain(html.match(/<div itemprop="description">([\s\S]{0,6500}?)<\/div>/)?.[1]);

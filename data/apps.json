@@ -1,5 +1,183 @@
 [
   {
+    "slug": "bdayori",
+    "name": {
+      "ko": "Bdayori 비데이오리 - 생일 알림",
+      "en": "Bdayori: Birthday Reminders",
+      "ja": "Bdayori - 誕生日リマインダー",
+      "zh": "Bdayori - 生日提醒与贺卡",
+      "ru": "Bdayori: Дни рождения",
+      "fil": "Bdayori: Paalala sa Kaarawan",
+      "hi": "Bdayori: जन्मदिन की याद दिलाने वाला ऐप",
+      "es": "Bdayori: Recordatorio de cumpleaños",
+      "pt": "Bdayori: Lembrete de aniversário",
+      "fr": "Bdayori : Rappels d’anniversaire",
+      "de": "Bdayori: Geburtstagserinnerung",
+      "id": "Bdayori: Pengingat Ulang Tahun"
+    },
+    "group": "life",
+    "tone": "rose",
+    "category": {
+      "ko": "생활·기록",
+      "en": "Life & records",
+      "ja": "暮らし・記録",
+      "zh": "生活与记录",
+      "ru": "Жизнь и записи",
+      "fil": "Buhay at tala",
+      "hi": "जीवन और रिकॉर्ड",
+      "es": "Vida y registros",
+      "pt": "Vida e registros",
+      "fr": "Vie et souvenirs",
+      "de": "Alltag und Notizen",
+      "id": "Kehidupan dan catatan"
+    },
+    "headline": {
+      "ko": "Bdayori 비데이오리 - 생일 알림",
+      "en": "Bdayori: Birthday Reminders",
+      "ja": "Bdayori - 誕生日リマインダー",
+      "zh": "Bdayori - 生日提醒与贺卡",
+      "ru": "Bdayori: Дни рождения",
+      "fil": "Bdayori: Paalala sa Kaarawan",
+      "hi": "Bdayori: जन्मदिन की याद दिलाने वाला ऐप",
+      "es": "Bdayori: Recordatorio de cumpleaños",
+      "pt": "Bdayori: Lembrete de aniversário",
+      "fr": "Bdayori : Rappels d’anniversaire",
+      "de": "Bdayori: Geburtstagserinnerung",
+      "id": "Bdayori: Pengingat Ulang Tahun"
+    },
+    "desc": {
+      "ko": "생일을 기억하고, 사진 카드, 케이크, 음악으로 축하해 주세요.",
+      "en": "Remember birthdays and celebrate with personal photo cards, cake and music.",
+      "ja": "誕生日を覚えておいて、写真入りのカード、ケーキ、音楽でお祝いしましょう。",
+      "zh": "记住生日，用个性化照片贺卡、蛋糕和音乐来庆祝。",
+      "ru": "Не забывайте о днях рождения и отмечайте их с помощью персонализированных фотооткрыток, торта и музыки.",
+      "fil": "Alalahanin ang mga kaarawan at magdiwang gamit ang mga personal na photo card, cake, at musika.",
+      "hi": "जन्मदिनों को याद रखें और व्यक्तिगत फोटो कार्ड, केक और संगीत के साथ जश्न मनाएं।",
+      "es": "Recuerda los cumpleaños y celébralos con tarjetas personalizadas con fotos, pastel y música.",
+      "pt": "Lembre-se dos aniversários e comemore com cartões personalizados com fotos, bolo e música.",
+      "fr": "N'oubliez pas les anniversaires et célébrez-les avec des cartes photos personnalisées, un gâteau et de la musique.",
+      "de": "Denke an Geburtstage und feiere mit persönlichen Fotokarten, Kuchen und Musik.",
+      "id": "Ingat hari ulang tahun dan rayakan dengan kartu foto pribadi, kue, dan musik."
+    },
+    "tags": {
+      "ko": [],
+      "en": [],
+      "ja": [],
+      "zh": [],
+      "ru": [],
+      "fil": [],
+      "hi": [],
+      "es": [],
+      "pt": [],
+      "fr": [],
+      "de": [],
+      "id": []
+    },
+    "playUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori",
+    "appStoreUrl": null,
+    "icon": "images/bdayori-icon.png",
+    "screenshots": [
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZlsRb_9V9RmtgTNFKmqk9RBOGKmYkypaGKOIm2lHIqP0x_cFNnqNs18T-MEkYRtKEejoAAy9hXLnPC8GMo7CNFhuqKtg",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/bdayori-play-20261225-01.png",
+        "thumb": "images/screenshots/bdayori-play-20261225-01.png",
+        "platform": "Google Play"
+      },
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZuSdqhoeLgZcnhWvoAIxDPBhtbDuWyp1TfI55RRaapkGCkW8ZYOCu7lzYyaSqSxn4hC7lW3N7r0la_0IuAQdHmvFRnBNh2",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/bdayori-play-20261225-02.png",
+        "thumb": "images/screenshots/bdayori-play-20261225-02.png",
+        "platform": "Google Play"
+      },
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYz3pDMrNmIud_kH4R1Hb7BetKyr0WlHBpKcN3XOyC2wvwGkVIXT2wRj56nQtALx7gS_gjQhVTar7I__eavWCTV7cNvAws",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/bdayori-play-20261225-03.png",
+        "thumb": "images/screenshots/bdayori-play-20261225-03.png",
+        "platform": "Google Play"
+      },
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbtYiJx2fW4_R_SfHNfbU1zqh9YDcq2eZdW_jh2KEwmT6bsT4-3CjMBdWS3eDpyV5lNzO3Lj8f_cX-evZTMSgoKVBAxqPk",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/bdayori-play-20261225-04.png",
+        "thumb": "images/screenshots/bdayori-play-20261225-04.png",
+        "platform": "Google Play"
+      },
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbpVx_N58jh64ZLRbrfAcrqFBeZS95EY8yFEZqez76fCv896d-L3kJXjPjkQ6fTS3Z9ZYU5toYIVucjCBsQr3ceWHXzZgg",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/bdayori-play-20261225-05.png",
+        "thumb": "images/screenshots/bdayori-play-20261225-05.png",
+        "platform": "Google Play"
+      }
+    ],
+    "playDescription": {
+      "ko": "사랑하는 사람들의 생일을 특별하게 만들어 보세요. Bdayori는 중요한 날짜를 기억하고, 개인적인 축하 메시지를 준비하고, 나만의 방식으로 축하할 수 있도록 도와줍니다.\n\n주요 기능\n• 생일을 한곳에 관리하세요: 이름이나 별명, 관계, 날짜를 추가하면 다가오는 생일을 한눈에 확인할 수 있습니다.\n\n• 달력을 선택하세요: 양력 또는 지원되는 한국 음력(윤월 포함)으로 생일을 등록할 수 있습니다.\n\n• 개인별 알림을 설정하세요: 생일 7일 전, 1일 전, 그리고 생일 당일에 알림을 받을 수 있으며, 각 사람별로 알림 시간을 설정할 수 있습니다.\n\n• 사진으로 생일 카드를 만드세요: 관계와 분위기에 맞는 메시지를 선택하거나, 직접 메시지를 작성하고, 세 가지 카드 테마 중에서 고를 수 있습니다.\n\n• 앱 내에서 케이크, 움직이는 촛불, 생일 배경 음악으로 축하해 보세요.\n\n• 카드를 PNG 파일로 저장하고, 다른 앱으로 공유하고, 축하를 마무리하세요.\n\n한국 음력은 2050년까지 지원되며, 선택한 날짜가 없는 해는 건너뜁니다. 앱은 최대 60개의 알림을 예약하며, 사용할 때마다 예약 일정이 갱신됩니다. 전송 방식은 기기 설정에 따라 다릅니다. 음악은 앱 내에서 재생되며 내보낸 이미지에는 포함되지 않습니다.\n\n개발자: Kenneth App",
+      "en": "Make the birthdays of the people you love feel special. Bdayori helps you remember important dates, prepare personal greetings and celebrate in your own way.\n\nWhat you can do\n• Keep birthdays in one place: add names or nicknames, relationships and dates, then see upcoming birthdays at a glance.\n• Choose a calendar: register birthdays using Gregorian dates or the supported Korean lunar calendar, including leap months.\n• Set personal reminders: get reminders 7 days before, 1 day before and on the birthday; adjust the timing for each person.\n• Create photo greeting cards: choose messages for different relationships and tones, write your own message, and choose from three card themes.\n• Celebrate with cake, interactive candles and a birthday instrumental within the app.\n• Save your card as a PNG, share it through another app and mark the celebration complete.\n\nKorean lunar dates are supported through 2050; years without the selected date are skipped. The app schedules up to the nearest 60 reminders and refreshes the schedule when you use it. Delivery depends on your device settings. Music plays in the app and is not included in exported images.\n\nDeveloper: Kenneth App",
+      "ja": "大切な人の誕生日を特別なものにしましょう。Bdayoriは、大切な日付を覚えておき、オリジナルのメッセージを作成し、自分らしい方法でお祝いするお手伝いをします。\n\nできること\n• 誕生日をまとめて管理：名前やニックネーム、関係性、日付を登録すれば、今後の誕生日が一目でわかります。\n\n• カレンダーを選択：グレゴリオ暦または閏月を含む韓国の旧暦で誕生日を登録できます。\n\n• 個別のリマインダーを設定：誕生日の7日前、1日前、そして当日にリマインダーを受け取ることができます。リマインダーのタイミングは人ごとに調整可能です。\n\n• 写真付きグリーティングカードを作成：関係性やトーンに合わせてメッセージを選び、オリジナルのメッセージを書き、3種類のカードテーマから選択できます。\n\n• アプリ内でケーキ、インタラクティブなキャンドル、バースデーインストゥルメンタルでお祝いしましょう。\n\n• カードをPNG形式で保存し、他のアプリで共有して、お祝いを締めくくりましょう。\n\n韓国の旧暦は2050年まで対応しています。選択した日付がない年はスキップされます。このアプリは最大60件のリマインダーを設定でき、使用するとスケジュールが更新されます。配信はデバイスの設定によって異なります。アプリ内で再生される音楽は、エクスポートされた画像には含まれません。\n\n開発者：Kenneth App",
+      "zh": "让您爱的人的生日更显特别。Bdayori 帮您记住重要的日子，准备个性化的祝福，并以您喜欢的方式庆祝。\n\n您可以做什么\n\n• 集中管理生日：添加姓名或昵称、关系和日期，即可一目了然地查看即将到来的生日。\n\n• 选择日历：使用公历日期或支持的韩国农历（包括闰月）记录生日。\n\n• 设置个性化提醒：在生日前 7 天、前 1 天和当天接收提醒；可为每个人设置提醒时间。\n\n• 制作照片贺卡：选择适合不同关系和语气的祝福语，撰写您自己的祝福，并从三种贺卡主题中选择。\n\n• 使用应用内的蛋糕、互动蜡烛和生日音乐来庆祝。\n\n• 将贺卡保存为 PNG 格式，通过其他应用分享，并标记庆祝活动结束。\n\n支持韩国农历日期至 2050 年；未包含所选日期的年份将被跳过。该应用最多可设置 60 个提醒，并在您使用时刷新日程。图片输出取决于您的设备设置。音乐在应用内播放，不会包含在导出的图片中。\n\n开发者：Kenneth App",
+      "ru": "Сделайте дни рождения любимых людей особенными. Bdayori поможет вам запомнить важные даты, подготовить персональные поздравления и отметить праздник по-своему.\n\nЧто вы можете сделать:\n• Храните дни рождения в одном месте: добавляйте имена или прозвища, родственные связи и даты, а затем просматривайте предстоящие дни рождения с первого взгляда.\n\n• Выберите календарь: регистрируйте дни рождения, используя григорианский календарь или поддерживаемый корейский лунный календарь, включая високосные месяцы.\n\n• Установите персональные напоминания: получайте напоминания за 7 дней до, за 1 день до и в день рождения; настройте время для каждого человека.\n\n• Создавайте фотооткрытки: выбирайте сообщения для разных родственных связей и настроений, пишите собственное сообщение и выбирайте из трех тем для открыток.\n\n• Отмечайте праздник тортом, интерактивными свечами и инструментальной музыкой в ​​честь дня рождения прямо в приложении.\n\n• Сохраните открытку в формате PNG, поделитесь ею через другое приложение и отметьте празднование как завершенное.\n\nПоддерживаются корейские лунные даты до 2050 года; годы без выбранной даты пропускаются. Приложение планирует до 60 ближайших напоминаний и обновляет расписание при каждом использовании. Доставка зависит от настроек вашего устройства. Музыка воспроизводится в приложении и не включается в экспортированные изображения.\n\nРазработчик: Kenneth App",
+      "fil": "Gawing espesyal ang mga kaarawan ng mga taong mahal mo. Tinutulungan ka ng Bdayori na matandaan ang mahahalagang petsa, maghanda ng mga personal na pagbati, at magdiwang sa sarili mong paraan.\n\nAng magagawa mo\n• Panatilihin ang mga kaarawan sa isang lugar: magdagdag ng mga pangalan o palayaw, mga relasyon, at mga petsa, pagkatapos ay tingnan ang mga paparating na kaarawan sa isang sulyap.\n• Pumili ng kalendaryo: magrehistro ng mga kaarawan gamit ang mga petsang Gregorian o ang sinusuportahang Korean lunar calendar, kabilang ang mga leap month.\n• Magtakda ng mga personal na paalala: kumuha ng mga paalala 7 araw bago, 1 araw bago, at sa kaarawan; ayusin ang tiyempo para sa bawat tao.\n• Gumawa ng mga photo greeting card: pumili ng mga mensahe para sa iba't ibang relasyon at tono, magsulat ng sarili mong mensahe, at pumili mula sa tatlong tema ng card.\n• Magdiwang gamit ang cake, interactive na kandila, at isang instrumental ng kaarawan sa loob ng app.\n• I-save ang iyong card bilang PNG, ibahagi ito sa pamamagitan ng ibang app, at markahan ang pagdiriwang na kumpleto.\n\nAng mga petsang Korean lunar ay sinusuportahan hanggang 2050; ang mga taon na wala ang napiling petsa ay nilalaktawan. Ang app ay nag-iiskedyul ng hanggang sa pinakamalapit na 60 paalala at nire-refresh ang iskedyul kapag ginamit mo ito. Ang paghahatid ay depende sa mga setting ng iyong device. Tumutugtog ang musika sa app at hindi kasama sa mga na-export na larawan.\n\nDeveloper: Kenneth App",
+      "hi": "अपने प्रियजनों के जन्मदिन को खास बनाएं। Bdayori आपको महत्वपूर्ण तिथियों को याद रखने, व्यक्तिगत शुभकामनाएँ तैयार करने और अपने तरीके से जश्न मनाने में मदद करता है।\n\nआप क्या कर सकते हैं\n• जन्मदिनों को एक ही जगह पर रखें: नाम या उपनाम, रिश्ते और तिथियां जोड़ें, फिर आने वाले जन्मदिनों को एक नज़र में देखें।\n\n• कैलेंडर चुनें: ग्रेगोरियन तिथियों या समर्थित कोरियाई चंद्र कैलेंडर (लीप महीनों सहित) का उपयोग करके जन्मदिन दर्ज करें।\n\n• व्यक्तिगत रिमाइंडर सेट करें: जन्मदिन से 7 दिन पहले, 1 दिन पहले और जन्मदिन पर रिमाइंडर प्राप्त करें; प्रत्येक व्यक्ति के लिए समय समायोजित करें।\n\n• फोटो ग्रीटिंग कार्ड बनाएं: विभिन्न रिश्तों और भावों के लिए संदेश चुनें, अपना संदेश लिखें और तीन कार्ड थीम में से चुनें।\n\n• ऐप के भीतर केक, इंटरैक्टिव मोमबत्तियों और जन्मदिन के संगीत के साथ जश्न मनाएं।\n\nअपने कार्ड को PNG के रूप में सहेजें, इसे किसी अन्य ऐप के माध्यम से साझा करें और जश्न को पूरा हुआ चिह्नित करें।\n\nकोरियाई चंद्र तिथियां 2050 तक समर्थित हैं; चयनित तिथि वाले वर्ष छोड़ दिए जाते हैं। यह ऐप नज़दीकी 60 रिमाइंडर तक शेड्यूल करता है और इस्तेमाल करने पर शेड्यूल को रीफ़्रेश करता है। डिलीवरी आपके डिवाइस की सेटिंग पर निर्भर करती है। ऐप में संगीत चलता है और निर्यात की गई छवियों में शामिल नहीं होता है।\n\nडेवलपर: केनेथ ऐप",
+      "es": "Haz que los cumpleaños de tus seres queridos sean especiales. Bdayori te ayuda a recordar fechas importantes, preparar felicitaciones personalizadas y celebrar a tu manera.\n\n¿Qué puedes hacer?\n• Guarda todos los cumpleaños en un solo lugar: añade nombres o apodos, parentesco y fechas, y consulta los próximos cumpleaños de un vistazo.\n\n• Elige un calendario: registra los cumpleaños usando el calendario gregoriano o el calendario lunar coreano compatible, incluyendo los meses bisiestos.\n\n• Configura recordatorios personalizados: recibe recordatorios 7 días antes, 1 día antes y el mismo día del cumpleaños; ajusta la frecuencia para cada persona.\n\n• Crea tarjetas de felicitación con fotos: elige mensajes para diferentes parentescos y tonos, escribe tu propio mensaje y elige entre tres temas de tarjetas.\n\n• Celebra con pastel, velas interactivas y música instrumental de cumpleaños dentro de la app.\n\n• Guarda tu tarjeta como PNG, compártela a través de otra app y marca la celebración como completada.\n\nSe admiten las fechas del calendario lunar coreano hasta 2050; los años sin la fecha seleccionada se omiten. La app programa hasta 60 recordatorios y actualiza la programación cada vez que la usas. La entrega depende de la configuración de tu dispositivo. La música se reproduce en la aplicación y no se incluye en las imágenes exportadas.\n\nDesarrollador: Kenneth App",
+      "pt": "Torne os aniversários das pessoas que você ama ainda mais especiais. O Bdayori ajuda você a lembrar datas importantes, preparar mensagens personalizadas e comemorar do seu jeito.\n\nO que você pode fazer:\n• Mantenha os aniversários em um só lugar: adicione nomes ou apelidos, relações e datas, e veja os próximos aniversários rapidamente.\n\n• Escolha um calendário: registre aniversários usando o calendário gregoriano ou o calendário lunar coreano, incluindo meses bissextos.\n\n• Defina lembretes personalizados: receba lembretes 7 dias antes, 1 dia antes e no dia do aniversário; ajuste o horário para cada pessoa.\n\n• Crie cartões de aniversário com fotos: escolha mensagens para diferentes relações e tons, escreva sua própria mensagem e escolha entre três temas de cartão.\n\n• Comemore com bolo, velas interativas e uma música instrumental de aniversário dentro do aplicativo.\n\n• Salve seu cartão como PNG, compartilhe-o por meio de outro aplicativo e marque a comemoração como concluída.\n\nO calendário lunar coreano é compatível até 2050; anos sem a data selecionada são ignorados. O aplicativo agenda até 60 lembretes e atualiza a programação quando você o utiliza. A entrega depende das configurações do seu dispositivo. A música é reproduzida no aplicativo e não está incluída nas imagens exportadas.\n\nDesenvolvedor: Kenneth App",
+      "fr": "Rendez les anniversaires de vos proches inoubliables. Bdayori vous aide à vous souvenir des dates importantes, à préparer des messages personnalisés et à célébrer à votre façon.\n\nFonctionnalités :\n\n• Centralisez les anniversaires : ajoutez les noms ou surnoms, les liens de parenté et les dates, puis consultez les anniversaires à venir en un clin d’œil.\n\n• Choisissez un calendrier : enregistrez les anniversaires au format grégorien ou selon le calendrier lunaire coréen (y compris les mois intercalaires).\n\n• Programmez des rappels personnalisés : recevez des rappels 7 jours avant, 1 jour avant et le jour de l’anniversaire ; ajustez l’heure pour chaque personne.\n\n• Créez des cartes de vœux photo : choisissez des messages adaptés à différents liens et à différentes personnalités, rédigez votre propre message et choisissez parmi trois thèmes de cartes.\n\n• Célébrez avec un gâteau, des bougies interactives et une musique d’anniversaire directement dans l’application.\n\n• Enregistrez votre carte au format PNG, partagez-la via une autre application et marquez la célébration comme terminée.\n\nLes dates lunaires coréennes sont prises en charge jusqu’en 2050 ; les années sans la date sélectionnée sont ignorées. L’application programme jusqu’à 60 rappels et actualise le calendrier à chaque utilisation. La livraison dépend des paramètres de votre appareil. La musique est lue dans l'application et n'est pas incluse dans les images exportées.\n\nDéveloppeur : Kenneth App",
+      "de": "Mach die Geburtstage deiner Liebsten zu etwas Besonderem. Bdayori hilft dir, wichtige Daten im Blick zu behalten, persönliche Grüße zu erstellen und ganz individuell zu feiern.\n\nWas du tun kannst:\n\n• Geburtstage an einem Ort: Füge Namen oder Spitznamen, Verwandtschaftsverhältnisse und Daten hinzu und sieh dir alle anstehenden Geburtstage auf einen Blick an.\n\n• Wähle einen Kalender: Trage Geburtstage im gregorianischen Kalender oder im koreanischen Mondkalender ein, inklusive Schaltmonaten.\n\n• Stelle persönliche Erinnerungen ein: Erhalte Erinnerungen 7 Tage, 1 Tag und am Geburtstag selbst; passe die Uhrzeit für jede Person individuell an.\n\n• Erstelle Fotogrußkarten: Wähle passende Nachrichten für verschiedene Beziehungen und Stimmungen, schreibe deine eigene Nachricht und nutze drei Kartendesigns.\n\n• Feiere mit Kuchen, interaktiven Kerzen und einer Geburtstagsmusik direkt in der App.\n\n• Speichere deine Karte als PNG, teile sie über eine andere App und schließe die Feier ab.\n\nKoreanische Monddaten werden bis 2050 unterstützt; Jahre ohne das ausgewählte Datum werden übersprungen. Die App plant bis zu 60 Erinnerungen für die nächsten Tage und aktualisiert den Kalender bei jeder Nutzung. Die Lieferung hängt von Ihren Geräteeinstellungen ab. Die Musik wird in der App abgespielt und ist nicht in den exportierten Bildern enthalten.\n\nEntwickler: Kenneth App",
+      "id": "Jadikan ulang tahun orang-orang terkasih terasa istimewa. Bdayori membantu Anda mengingat tanggal-tanggal penting, menyiapkan ucapan pribadi, dan merayakannya dengan cara Anda sendiri.\n\nYang dapat Anda lakukan:\n• Simpan ulang tahun di satu tempat: tambahkan nama atau nama panggilan, hubungan, dan tanggal, lalu lihat ulang tahun yang akan datang sekilas.\n\n• Pilih kalender: daftarkan ulang tahun menggunakan tanggal Gregorian atau kalender lunar Korea yang didukung, termasuk bulan kabisat.\n\n• Atur pengingat pribadi: dapatkan pengingat 7 hari sebelum, 1 hari sebelum, dan pada hari ulang tahun; sesuaikan waktu untuk setiap orang.\n\n• Buat kartu ucapan foto: pilih pesan untuk berbagai hubungan dan nada, tulis pesan Anda sendiri, dan pilih dari tiga tema kartu.\n\n• Rayakan dengan kue, lilin interaktif, dan musik instrumental ulang tahun di dalam aplikasi.\n\n• Simpan kartu Anda sebagai PNG, bagikan melalui aplikasi lain, dan tandai perayaan selesai.\n\nTanggal lunar Korea didukung hingga tahun 2050; tahun-tahun tanpa tanggal yang dipilih akan dilewati. Aplikasi ini menjadwalkan hingga 60 pengingat terdekat dan memperbarui jadwal saat Anda menggunakannya. Pengiriman bergantung pada pengaturan perangkat Anda. Musik diputar di dalam aplikasi dan tidak termasuk dalam gambar yang diekspor.\n\nPengembang: Kenneth App"
+    },
+    "localizedScreenshots": {
+      "en": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZlsRb_9V9RmtgTNFKmqk9RBOGKmYkypaGKOIm2lHIqP0x_cFNnqNs18T-MEkYRtKEejoAAy9hXLnPC8GMo7CNFhuqKtg=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/bdayori-play-20261225-01.png",
+          "thumb": "images/screenshots/bdayori-play-20261225-01.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZuSdqhoeLgZcnhWvoAIxDPBhtbDuWyp1TfI55RRaapkGCkW8ZYOCu7lzYyaSqSxn4hC7lW3N7r0la_0IuAQdHmvFRnBNh2=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/bdayori-play-20261225-02.png",
+          "thumb": "images/screenshots/bdayori-play-20261225-02.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYz3pDMrNmIud_kH4R1Hb7BetKyr0WlHBpKcN3XOyC2wvwGkVIXT2wRj56nQtALx7gS_gjQhVTar7I__eavWCTV7cNvAws=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/bdayori-play-20261225-03.png",
+          "thumb": "images/screenshots/bdayori-play-20261225-03.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbtYiJx2fW4_R_SfHNfbU1zqh9YDcq2eZdW_jh2KEwmT6bsT4-3CjMBdWS3eDpyV5lNzO3Lj8f_cX-evZTMSgoKVBAxqPk=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/bdayori-play-20261225-04.png",
+          "thumb": "images/screenshots/bdayori-play-20261225-04.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbpVx_N58jh64ZLRbrfAcrqFBeZS95EY8yFEZqez76fCv896d-L3kJXjPjkQ6fTS3Z9ZYU5toYIVucjCBsQr3ceWHXzZgg=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/bdayori-play-20261225-05.png",
+          "thumb": "images/screenshots/bdayori-play-20261225-05.png",
+          "platform": "Google Play"
+        }
+      ]
+    }
+  },
+  {
     "slug": "meowbini",
     "name": {
       "ko": "먀오비니",

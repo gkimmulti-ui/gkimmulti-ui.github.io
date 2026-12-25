@@ -25,8 +25,8 @@ test('explicit new app overrides context; broad questions keep original path',()
  assert.equal(routeQuestion('Light LED vs Boopiri',catalog,'lightled'),null);
  assert.equal(routeQuestion('\uc544\uc774\ud3f0\uc5d0\uc11c\ub3c4 \ub3fc?',catalog,''),null);
 });
-test('recognizes all five closed tests and never invents public download links',()=>{
- for(const slug of ['wearsays','pausepip','questmio','bdayori','christ-miles']){
+test('recognizes four remaining closed tests and never invents public download links',()=>{
+ for(const slug of ['wearsays','pausepip','questmio','christ-miles']){
   const reply=answer(slug+' download','','en');
   assert.equal(reply.category,'availability');
   assert.match(reply.message,/closed testing/);
@@ -35,6 +35,10 @@ test('recognizes all five closed tests and never invents public download links',
  }
 });
 test('uses the exact public store when published; never generalizes across stores',()=>{
+ const bday=answer('bdayori download','','en');
+ assert.match(bday.message,/Available on Google Play/);
+ assert.ok(bday.cards[0].links.some(x=>x.url.endsWith('com.kennethapp.bdayori')));
+ assert.ok(!bday.cards[0].links.some(x=>x.url.includes('apps.apple.com')));
  const boopiri=answer('\ubd80\ud53c\ub9ac \ub098\uc654\uc5b4?');
  assert.match(boopiri.message,/Google Play/);
  assert.ok(boopiri.cards[0].links.some(x=>x.url.endsWith('com.kennethapp.boopiri')));

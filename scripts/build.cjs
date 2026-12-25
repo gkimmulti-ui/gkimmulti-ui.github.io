@@ -155,21 +155,42 @@ function legalLinks(app,lang){
   bracketbud:['bracketbud-legal.html','bracketbud-legal.html'],
   lightled:['lightled-privacy.html','lightled-terms.html'],
   snapclean:['snapclean.html','snapclean-terms.html'],
-  snaplog:['snaplog.html','snaplog-terms.html']
+  snaplog:['snaplog.html','snaplog-terms.html'],
+  deepdig:['deepdig.html','deepdig-terms.html'],
+  littleheroes:['littleheroes.html','littleheroes-terms.html'],
+  lumascape:['lumascape.html','lumascape-terms.html'],
+  nightmarket:['nightmarket.html','nightmarket-terms.html'],
+  pocketdino:['pocketdino.html','pocketdino-terms.html'],
+  pocketjesus:['pocketjesus.html','pocketjesus-terms.html'],
+  pocketsanta:['pocketsanta-privacy.html','pocketsanta-terms.html'],
+  ttirang:['ttirang.html','ttirang-terms.html']
  }[app.slug];
  if(!links)return '';
  const labels={ko:['개인정보처리방침','서비스 이용약관'],en:['Privacy policy','Terms of service'],ja:['プライバシーポリシー','利用規約'],zh:['隐私政策','服务条款'],ru:['Политика конфиденциальности','Условия использования'],fil:['Patakaran sa privacy','Mga tuntunin ng serbisyo'],hi:['गोपनीयता नीति','सेवा की शर्तें'],es:['Política de privacidad','Condiciones del servicio'],pt:['Política de privacidade','Termos de serviço'],fr:['Politique de confidentialité','Conditions d’utilisation'],de:['Datenschutzerklärung','Nutzungsbedingungen'],id:['Kebijakan privasi','Ketentuan layanan']}[lang]||['Privacy policy','Terms of service'];
  const canonical=app.slug==='snaplog'?['ko','en','ja','zh']:['ko','en','ja','zh','ru','fil'];
  return '<p class="store-notice app-legal-links">'+links.map((file,i)=>{
    let language=canonical.includes(lang)?lang:'en';
-   if(file==='lightled-terms.html'&&['hi','es','pt','fr','de','id'].includes(lang))language=lang;
+   if(file.startsWith('lightled-')&&['hi','es','pt','fr','de','id'].includes(lang))language=lang;
+   if(app.slug==='deepdig'){
+     language=['ko','en','ja','ru','zh','fil'].includes(lang)?lang:'en';
+     if(lang==='zh'&&i===0)language='zh-Hans';
+     if(lang==='fil'&&i===1)language='tl';
+   }
+   if(app.slug==='lumascape')language=['ko','en','ja','zh','ru','hi'].includes(lang)?lang:'en';
+   if(app.slug==='littleheroes'){
+     language=['ko','en','ja','ru','es','fr','de'].includes(lang)?lang:lang==='zh'?'zh-Hans':lang==='pt'?'pt-BR':'en';
+   }
+   if(['nightmarket','pocketdino','pocketjesus','pocketsanta','ttirang'].includes(app.slug)){
+     language=['ko','en','ja','es','fr','de','id'].includes(lang)?lang:lang==='zh'?'zh-Hans':lang==='pt'?'pt-BR':'en';
+   }
    if(app.slug==='bdayori'){language=['ko','en','ja','es','hi','id','ru','fil'].includes(lang)?lang:lang==='zh'?'zh-Hans':lang==='pt'?'pt-BR':'en';}
    if(file.startsWith('lightled-')&&language==='fil')language='tl';
    if(file==='snapclean.html')language+='-top';
    if(['meowbini','robipip','drakumi','sylvomi','whalopip','halopip'].includes(app.slug)){if(language==='fil')language='tl';language+=i===0?'-privacy':'-terms';}
-   const anchor=app.slug==='zodimi'?'':'#'+language;
-   return '<a href="/'+file+anchor+'">'+escape(labels[i])+'</a>';
- }).join(' · ')+'</p>';
+   const anchor=app.slug==='zodimi'?'':app.slug==='littleheroes'&&i===1?'#lang='+language+'&amp;region=all':'#'+language;
+   const label=labels[i]+(['deepdig','lightled','littleheroes','lumascape','nightmarket','pocketdino','pocketjesus','pocketsanta','snapclean','snaplog','ttirang'].includes(app.slug)&&language==='en'&&lang!=='en'?' (English)':'');
+   return '<a href="/'+file+anchor+'">'+escape(label)+'</a>';
+ }).join(' · ')+(['deepdig','lightled','littleheroes','lumascape','nightmarket','pocketdino','pocketjesus','pocketsanta','snapclean','snaplog','ttirang'].includes(app.slug)?' · <a href="mailto:support@kennethapps.com">support@kennethapps.com</a>':'')+'</p>';
 }
 function detailContent(app,lang){
  const name=escape(local(app.name,lang));
@@ -192,7 +213,7 @@ function render(lang,app){
  let html=template.replaceAll('{{CATALOG_VERSION}}',catalogVersion).replace('{{PORTFOLIO_NAV}}',web.nav).replace('{{PORTFOLIO_SECTION}}',web.section).replace('{{PORTFOLIO_HERO}}',web.shortcut).replace('{{PORTFOLIO_FOOTER}}',web.nav?'<p class="footer-note portfolio-footer">'+web.nav+'</p>':'').replace('{{OWNER_TOOLS_FOOTER}}',app?'':'<p class="footer-note portfolio-footer"><a href="https://kenneth-admin-tools.geonwookim715.chatgpt.site/" rel="nofollow noreferrer" data-i18n="footer.admin"></a></p>');
  if(app){
   html=html.replace(/<main id="main">[\s\S]*?<\/main>/,detailContent(app,lang));
-  html=html.replace(/  <script src="assets\/catalog\.js[^\n]*\n/,'').replace('assets/home.js?v=20261125-admin','assets/detail.js?v='+crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/detail.js'))).digest('hex').slice(0,16));
+  html=html.replace(/  <script src="assets\/catalog\.js[^\n]*\n/,'').replace('assets/home.js?v=20261125-admin','assets/detail.js?v='+crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/detail.js'),'utf8').replace(/\r\n/g,'\n')).digest('hex').slice(0,16));
   html=html.replace(/  <link rel="preload" as="image"[^\n]*\n/,'');
   html=html.replace('<body data-homepage-version="2026-10-redesign">',`<body data-app="${app.slug}">`);
   html=html.replace(/href="#(apps|about|contact)"/g,`href="${homePath(lang)}#$1"`);
@@ -204,7 +225,7 @@ function render(lang,app){
   const preloads=['home-season.mjs?v=news-20261225','hero-calendar.mjs?v=region1','season-copy.mjs','seasonal.mjs?v=24d','store-feed.mjs?v=news-20261225','kenneth-chat.mjs?v=nav-chat-20261225'].map(f=>'<link rel="modulepreload" href="/assets/'+f+'">').join('\n');
   html=html.replace('</head>',preloads+'\n<link rel="stylesheet" href="/assets/seasonal.css?v=nav-chat-20261225">\n<link rel="stylesheet" href="/assets/templates.css?v=region1">\n</head>');
   html=html.replace('<main id="main">',()=>'<main id="main"><div id="ka" data-themes="1111" data-rotation="1111" data-holidays="0000" data-regional="[]" hidden>'+frame(lang,escape(languageNames[lang]))+'</div><script>'+boot+'</script>');
-  html=html.replace('assets/home.js?v=20261125-admin','assets/home.js?v='+crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/home.js'))).digest('hex').slice(0,16));
+  html=html.replace('assets/home.js?v=20261125-admin','assets/home.js?v='+crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/home.js'),'utf8').replace(/\r\n/g,'\n')).digest('hex').slice(0,16));
   html=html.replace('{{CARDS}}',apps.map(a=>card(a,lang)).join('\n')).replace('{{FILTERS}}',filters(lang));
   html=html.replace('{{NEW_RELEASE_ANNOUNCEMENT}}',releaseAnnouncement(lang));
   const intentHtml=intentNavigation(lang);

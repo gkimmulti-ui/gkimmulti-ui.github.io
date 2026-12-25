@@ -3,6 +3,34 @@
  'use strict';
  const lang=document.documentElement.dataset.locale||'ko';
  const home=code=>code==='ko'?'/':'/'+code+'/';
+ // Official app-scoped support links (only verified Android routes).
+ const supportApps=new Set(['deepdig','lightled','littleheroes','lumascape','nightmarket','pocketdino','pocketjesus','pocketsanta','ttirang']);
+ const supportLabels={
+  ko:['공지사항','1:1 문의'],en:['Notices','1-to-1 support'],ja:['お知らせ','個別のお問い合わせ'],zh:['公告','一对一咨询'],ru:['Объявления','Индивидуальное обращение'],fil:['Mga anunsyo','Direktang suporta'],hi:['सूचनाएँ','व्यक्तिगत सहायता'],es:['Avisos','Atención individual'],pt:['Avisos','Atendimento individual'],fr:['Annonces','Assistance individuelle'],de:['Mitteilungen','Individuelle Anfrage'],id:['Pengumuman','Dukungan pribadi']
+ };
+ function addAppSupportLinks(doc,locale){
+  const slug=doc.body.dataset.app;
+  if(!supportApps.has(slug))return;
+  const footer=doc.querySelector('.app-legal-links');
+  if(!footer)return;
+  const code=Object.prototype.hasOwnProperty.call(supportLabels,locale)?locale:'en';
+  const tabs=['notice','inquiry'];
+  tabs.forEach((tab,i)=>{
+   const url=new URL('https://kennethapps.com/support/'+slug+'/');
+   url.searchParams.set('lang',code);
+   url.searchParams.set('platform','android');
+   url.searchParams.set('tab',tab);
+   const exists=[...footer.querySelectorAll('a[href]')].some(link=>{
+    try{const target=new URL(link.getAttribute('href'),'https://kennethapps.com');return target.origin===url.origin&&target.pathname===url.pathname&&target.searchParams.get('tab')===tab;}catch{return false;}
+   });
+   if(exists)return;
+   const link=doc.createElement('a');
+   link.href=url.href;
+   link.textContent=supportLabels[code][i];
+   footer.append(doc.createTextNode(' · '),link);
+  });
+ }
+ addAppSupportLinks(document,lang);
  document.getElementById('lang-picker').addEventListener('change',event=>{
   const code=event.target.value;
   window.kennethLanguage.navigate(code);

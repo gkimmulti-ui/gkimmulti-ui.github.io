@@ -969,6 +969,27 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-26",
+          "kind": "update",
+          "version": "1.7.4",
+          "storeDate": "2026-12-26",
+          "verified": true,
+          "notes": "공식 홈페이지와 고객센터·공지사항·1:1 문의, 개인정보처리방침 및 이용약관 연결을 최신화하고 Android 출시 구성을 정비했습니다.",
+          "translations": {
+            "en": "Updated links to the official website, support, notices, one-to-one inquiries, the privacy policy and terms of service, and refined the Android release configuration.",
+            "ja": "公式サイト、サポートのお知らせ・個別問い合わせ、プライバシーポリシーと利用規約へのリンクを更新し、Android のリリース構成を整備しました。",
+            "zh": "更新官方网站、客服、公告、一对一咨询、隐私政策及服务条款链接，并完善 Android 发布配置。",
+            "ru": "Обновлены ссылки на официальный сайт, поддержку, объявления, индивидуальные обращения, политику конфиденциальности и условия использования. Уточнена конфигурация выпуска Android.",
+            "fil": "Na-update ang mga link sa opisyal na website, suporta, abiso, 1:1 na inquiry, patakaran sa privacy at mga tuntunin, at inayos ang Android release configuration.",
+            "hi": "आधिकारिक वेबसाइट, सहायता, सूचनाओं, व्यक्तिगत पूछताछ, गोपनीयता नीति और सेवा शर्तों के लिंक अपडेट किए गए तथा Android रिलीज़ कॉन्फ़िगरेशन व्यवस्थित किया गया।",
+            "es": "Actualizamos los enlaces al sitio oficial, asistencia, avisos, consultas individuales, privacidad y condiciones de servicio, y ajustamos la configuración de la versión Android.",
+            "pt": "Atualizámos os links para o site oficial, suporte, avisos, pedidos individuais, privacidade e termos de serviço, e ajustámos a configuração da versão Android.",
+            "fr": "Mise à jour des liens vers le site officiel, l’assistance, les annonces, les demandes individuelles, la confidentialité et les conditions d’utilisation, et ajustement de la configuration de publication Android.",
+            "de": "Links zur offiziellen Website, zum Support, zu Mitteilungen, Einzelanfragen, Datenschutz und Nutzungsbedingungen aktualisiert und die Android-Veröffentlichungskonfiguration angepasst.",
+            "id": "Tautan situs resmi, dukungan, pemberitahuan, pertanyaan pribadi, kebijakan privasi dan ketentuan layanan diperbarui; konfigurasi rilis Android disesuaikan."
+          }
+        },
+        {
           "date": "2026-12-20",
           "kind": "update",
           "version": "1.7.3",
@@ -1029,6 +1050,27 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-26",
+          "kind": "update",
+          "version": "1.1.10",
+          "storeDate": "2026-12-26",
+          "verified": true,
+          "notes": "공식 고객센터·공지사항·1:1 문의 및 정책 링크를 최신화했습니다. 선택형 날씨에 대략적 위치 권한만 사용하도록 개선하고, 도시·기기 위치 좌표를 0.1° 단위 또는 더 거친 정밀도로 반올림합니다.",
+          "translations": {
+            "en": "Updated the official support, notice, one-to-one inquiry and policy links. Optional weather now uses approximate location permission only and rounds city and device coordinates to 0.1° or coarser precision.",
+            "ja": "公式サポート、お知らせ、個別問い合わせ、ポリシーへのリンクを更新しました。任意の天気機能はおおよその位置情報権限のみを使用し、都市や端末の座標を0.1°またはそれより粗い精度に丸めます。",
+            "zh": "更新官方客服、公告、一对一咨询和政策链接。可选天气功能仅使用大致位置权限，并将城市及设备坐标舍入至0.1°或更粗精度。",
+            "ru": "Обновлены ссылки на официальную поддержку, объявления, индивидуальные обращения и правила. Необязательная погода использует только разрешение на приблизительное местоположение и округляет координаты города и устройства до 0,1° или более грубой точности.",
+            "fil": "Na-update ang opisyal na suporta, abiso, 1:1 na inquiry at mga link sa patakaran. Gumagamit na lamang ang opsyonal na panahon ng approximate location permission at niroround ang mga coordinate ng lungsod at device sa 0.1° o mas magaspang na precision.",
+            "hi": "आधिकारिक सहायता, सूचनाएँ, व्यक्तिगत पूछताछ और नीति लिंक अपडेट किए गए। वैकल्पिक मौसम सुविधा केवल अनुमानित स्थान की अनुमति लेती है और शहर व डिवाइस के निर्देशांक को 0.1° या उससे कम सटीकता तक गोल करती है।",
+            "es": "Actualizamos los enlaces oficiales de asistencia, avisos, consultas individuales y políticas. El tiempo opcional solo usa permiso de ubicación aproximada y redondea las coordenadas de ciudad y dispositivo a 0,1° o una precisión menor.",
+            "pt": "Atualizámos os links oficiais de suporte, avisos, pedidos individuais e políticas. A meteorologia opcional utiliza apenas a permissão de localização aproximada e arredonda as coordenadas da cidade e do dispositivo a 0,1° ou precisão inferior.",
+            "fr": "Actualisation des liens officiels d’assistance, d’annonces, de demandes individuelles et de politiques. La météo facultative utilise uniquement la localisation approximative et arrondit les coordonnées de la ville et de l’appareil à 0,1° ou une précision moindre.",
+            "de": "Offizielle Links zu Support, Mitteilungen, Einzelanfragen und Richtlinien aktualisiert. Die optionale Wetterfunktion verwendet nur die ungefähre Standortberechtigung und rundet Stadt- und Gerätekoordinaten auf 0,1° oder gröber.",
+            "id": "Tautan dukungan resmi, pemberitahuan, pertanyaan pribadi dan kebijakan diperbarui. Cuaca opsional hanya menggunakan izin lokasi perkiraan dan membulatkan koordinat kota serta perangkat hingga 0,1° atau presisi yang lebih kasar."
+          }
+        },
+        {
           "date": "2026-12-02",
           "kind": "update",
           "version": "1.1.8",
@@ -1051,6 +1093,27 @@
       "slug": "pocketjesus",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-26",
+          "kind": "update",
+          "version": "1.0.13",
+          "storeDate": "2026-12-26",
+          "verified": true,
+          "notes": "캐릭터 이미지 표시를 개선하고 공식 고객센터 및 정책 링크를 최신화했습니다. 선택형 날씨 기능은 대략적 위치 권한만 사용하며 좌표를 0.1° 단위 또는 더 거친 정밀도로 반올림합니다.",
+          "translations": {
+            "en": "Improved character image display and updated official support and policy links. Optional weather uses approximate location permission only and rounds coordinates to 0.1° or coarser precision.",
+            "ja": "キャラクター画像の表示を改善し、公式サポートとポリシーへのリンクを更新しました。任意の天気機能はおおよその位置情報権限のみを使用し、座標を0.1°またはそれより粗い精度に丸めます。",
+            "zh": "改善角色图片显示并更新官方客服和政策链接。可选天气功能仅使用大致位置权限，并将坐标舍入至0.1°或更粗精度。",
+            "ru": "Улучшено отображение изображения персонажа, обновлены ссылки на официальную поддержку и правила. Необязательная функция погоды использует только разрешение на приблизительное местоположение и округляет координаты до 0,1° или более грубой точности.",
+            "fil": "Pinahusay ang pagpapakita ng larawan ng character at na-update ang opisyal na suporta at mga link sa patakaran. Gumagamit lamang ang opsyonal na panahon ng approximate location permission at niroround ang mga coordinate sa 0.1° o mas magaspang na precision.",
+            "hi": "चरित्र की छवि का प्रदर्शन सुधारा गया और आधिकारिक सहायता व नीति लिंक अपडेट किए गए। वैकल्पिक मौसम सुविधा केवल अनुमानित स्थान की अनुमति लेती है और निर्देशांक को 0.1° या उससे कम सटीकता तक गोल करती है।",
+            "es": "Mejoramos la visualización de la imagen del personaje y actualizamos los enlaces oficiales de asistencia y políticas. El tiempo opcional solo usa permiso de ubicación aproximada y redondea las coordenadas a 0,1° o una precisión menor.",
+            "pt": "Melhorámos a apresentação da imagem da personagem e atualizámos os links oficiais de suporte e políticas. A meteorologia opcional utiliza apenas a permissão de localização aproximada e arredonda as coordenadas a 0,1° ou precisão inferior.",
+            "fr": "Amélioration de l’affichage de l’image du personnage et actualisation des liens officiels d’assistance et de politiques. La météo facultative utilise uniquement l’autorisation de localisation approximative et arrondit les coordonnées à 0,1° ou à une précision moindre.",
+            "de": "Darstellung des Charakterbilds verbessert und offizielle Support- und Richtlinienlinks aktualisiert. Die optionale Wetterfunktion verwendet nur die ungefähre Standortberechtigung und rundet Koordinaten auf 0,1° oder gröber.",
+            "id": "Tampilan gambar karakter ditingkatkan dan tautan dukungan serta kebijakan resmi diperbarui. Cuaca opsional hanya memakai izin lokasi perkiraan dan membulatkan koordinat hingga 0,1° atau presisi yang lebih kasar."
+          }
+        },
         {
           "date": "2026-12-02",
           "kind": "update",

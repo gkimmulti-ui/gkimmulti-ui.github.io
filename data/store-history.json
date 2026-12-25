@@ -680,6 +680,27 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-26",
+          "kind": "update",
+          "version": "1.6.2",
+          "storeDate": "2026-12-26",
+          "verified": true,
+          "notes": "공식 홈페이지, 고객센터·공지사항·1:1 문의 및 개인정보처리방침·이용약관 연결을 최신화했습니다. 기존 Google Play 구매 복원과 게임의 기본 동작을 점검했습니다.",
+          "translations": {
+            "en": "Updated links to the official website, support, notices and one-to-one inquiries, privacy policy and terms of service. Checked existing Google Play purchase restoration and core gameplay.",
+            "ja": "公式サイト、サポート・お知らせ・個別問い合わせ、プライバシーポリシーと利用規約へのリンクを更新しました。既存の Google Play 購入復元とゲームの基本動作を確認しました。",
+            "zh": "更新官方网站、客服、公告、一对一咨询、隐私政策与服务条款链接，并检查现有 Google Play 购买恢复和游戏核心功能。",
+            "ru": "Обновлены ссылки на официальный сайт, поддержку, объявления, индивидуальные обращения, политику конфиденциальности и условия использования. Проверены существующее восстановление покупок Google Play и основные игровые функции.",
+            "fil": "Na-update ang mga link sa opisyal na website, suporta, mga abiso at 1:1 na inquiry, patakaran sa privacy at mga tuntunin. Sinuri ang kasalukuyang pagpapanumbalik ng binili sa Google Play at pangunahing gameplay.",
+            "hi": "आधिकारिक वेबसाइट, सहायता, सूचनाओं और व्यक्तिगत पूछताछ, गोपनीयता नीति व सेवा शर्तों के लिंक अपडेट किए गए। मौजूदा Google Play खरीद पुनर्स्थापन और गेम की मुख्य सुविधाओं की जाँच की गई।",
+            "es": "Actualizamos los enlaces al sitio oficial, asistencia, avisos, consultas individuales, privacidad y condiciones. Comprobamos la restauración existente de compras Google Play y las funciones básicas del juego.",
+            "pt": "Atualizámos os links para o site oficial, suporte, avisos e pedidos individuais, privacidade e termos. Verificámos a restauração de compras Google Play existente e as principais funções do jogo.",
+            "fr": "Actualisation des liens vers le site officiel, l’assistance, les annonces, les demandes individuelles, la confidentialité et les conditions. Vérification de la restauration des achats Google Play existante et des fonctions principales du jeu.",
+            "de": "Offizielle Website, Support, Mitteilungen und Einzelanfragen sowie Datenschutz- und Nutzungsbedingungen-Links aktualisiert. Bestehende Wiederherstellung von Google-Play-Käufen und grundlegende Spielabläufe geprüft.",
+            "id": "Tautan situs resmi, dukungan, pemberitahuan, pertanyaan pribadi, kebijakan privasi dan ketentuan diperbarui. Pemulihan pembelian Google Play yang sudah ada dan fungsi inti permainan diperiksa."
+          }
+        },
+        {
           "date": "2026-12-21",
           "kind": "update",
           "version": "1.6.1",

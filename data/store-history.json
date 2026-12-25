@@ -1466,9 +1466,10 @@
         {
           "kind": "release",
           "date": "2026-12-25",
-          "verified": false,
+          "verified": true,
           "version": "1.1.4",
-          "notes": "공식 고객센터 공지사항·1:1 문의 링크와 광고 개인정보 선택·연령 보호 기능을 개선했습니다. 생일 알림과 위젯을 유지했습니다."
+          "notes": "공식 고객센터 공지사항·1:1 문의 링크와 광고 개인정보 선택·연령 보호 기능을 개선했습니다. 생일 알림과 위젯을 유지했습니다.",
+          "storeDate": "2026-12-25"
         }
       ],
       "name": "Bdayori: Birthday Reminders",

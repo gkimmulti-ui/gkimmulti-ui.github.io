@@ -183,7 +183,20 @@
           "date": "2026-12-24",
           "kind": "update",
           "version": "1.0.16",
-          "notes": "고객센터, 이용약관 및 개인정보처리방침 링크를 최신화했습니다. 하단 배너 표시와 재시도 처리, 초기 실행 안정성을 개선했습니다."
+          "notes": "고객센터, 이용약관 및 개인정보처리방침 링크를 최신화했습니다. 하단 배너 표시와 재시도 처리, 초기 실행 안정성을 개선했습니다.",
+          "translations": {
+            "en": "Updated customer support, Terms of Service and Privacy Policy links. Improved bottom banner display and retry handling, and startup stability.",
+            "ja": "サポート、利用規約、プライバシーポリシーへのリンクを更新しました。下部バナーの表示と再試行処理、起動時の安定性を改善しました。",
+            "zh": "更新了客服中心、服务条款和隐私政策链接，改进了底部横幅显示与重试处理，以及首次启动的稳定性。",
+            "ru": "Обновлены ссылки на службу поддержки, условия использования и политику конфиденциальности. Улучшены отображение нижнего баннера, обработка повторных попыток и стабильность запуска.",
+            "fil": "Na-update ang mga link ng customer support, mga tuntunin ng serbisyo at patakaran sa privacy. Pinahusay ang pagpapakita ng banner sa ibaba, paghawak ng muling pagsubok, at katatagan sa pagbukas ng app.",
+            "hi": "ग्राहक सहायता, सेवा की शर्तों और गोपनीयता नीति के लिंक अपडेट किए गए। नीचे के बैनर का प्रदर्शन, पुनः प्रयास प्रबंधन और ऐप शुरू होने की स्थिरता बेहतर की गई।",
+            "es": "Actualizamos los enlaces de atención al cliente, términos de servicio y política de privacidad. Mejoramos la visualización del banner inferior, los reintentos y la estabilidad al iniciar.",
+            "pt": "Atualizamos os links de suporte ao cliente, termos de serviço e política de privacidade. Melhoramos a exibição do banner inferior, as novas tentativas e a estabilidade na inicialização.",
+            "fr": "Les liens vers l’assistance, les conditions d’utilisation et la politique de confidentialité ont été mis à jour. L’affichage de la bannière inférieure, la gestion des nouvelles tentatives et la stabilité au démarrage ont été améliorés.",
+            "de": "Die Links zum Kundendienst, zu den Nutzungsbedingungen und zur Datenschutzerklärung wurden aktualisiert. Die Anzeige des unteren Banners, die Wiederholungsversuche und die Startstabilität wurden verbessert.",
+            "id": "Tautan dukungan pelanggan, ketentuan layanan, dan kebijakan privasi diperbarui. Tampilan banner bawah, penanganan percobaan ulang, dan stabilitas saat memulai aplikasi ditingkatkan."
+          }
         },
         {
           "date": "2026-12-21",
@@ -270,6 +283,12 @@
           "version": "1.1.6",
           "notes": "캐릭터 디자인과 홈 화면 동행 조작을 새롭게 바꿨어요. 설정 항목 바로 아래에서 공지사항, 1:1 문의, 이용약관과 개인정보처리방침을 열 수 있어요. 선택형 앱 내 광고를 추가했어요.",
           "translations": {
+            "hi": "कैरेक्टर डिज़ाइन और होम स्क्रीन पर साथी को नियंत्रित करने के तरीके नए बनाए गए हैं। सेटिंग्स में सीधे सूचनाएँ, व्यक्तिगत सहायता, सेवा की शर्तें और गोपनीयता नीति खोल सकते हैं। वैकल्पिक इन-ऐप विज्ञापन जोड़े गए हैं।",
+            "es": "Renovamos el diseño de los personajes y los controles de compañía en la pantalla de inicio. Desde Ajustes se pueden abrir los avisos, la atención individual, los términos de servicio y la política de privacidad. Añadimos anuncios opcionales dentro de la aplicación.",
+            "pt": "Renovamos o design dos personagens e os controles de companhia na tela inicial. Nas configurações, é possível abrir avisos, atendimento individual, termos de serviço e política de privacidade. Adicionamos anúncios opcionais no app.",
+            "fr": "Le design des personnages et les commandes de compagnon sur l’écran d’accueil ont été renouvelés. Les annonces, l’assistance individuelle, les conditions d’utilisation et la politique de confidentialité sont accessibles directement depuis les paramètres. Des publicités facultatives ont été ajoutées.",
+            "de": "Das Charakterdesign und die Steuerung der Begleiter auf dem Startbildschirm wurden erneuert. Hinweise, Einzelanfragen, Nutzungsbedingungen und Datenschutzrichtlinien sind direkt in den Einstellungen verfügbar. Optionale In-App-Werbung wurde hinzugefügt.",
+            "id": "Desain karakter dan kontrol pendamping di layar utama diperbarui. Pengumuman, bantuan pribadi, ketentuan layanan, dan kebijakan privasi dapat dibuka langsung dari pengaturan. Iklan dalam aplikasi opsional ditambahkan.",
             "en": "New character artwork and home screen companion controls. Open notices, support, terms and privacy right below each setting. Added optional in-app ads.",
             "ja": "キャラクターのデザインとホーム画面での操作を一新。設定の各項目からお知らせ、お問い合わせ、利用規約、プライバシーポリシーを開けます。任意のアプリ内広告を追加しました。",
             "zh": "更新角色设计和主屏幕陪伴操作。现在可以在设置项下方展开公告、一对一客服、服务条款和隐私政策。新增可选的应用内广告。",
@@ -309,6 +328,12 @@
           "version": "1.1.6",
           "notes": "캐릭터 디자인과 홈 화면 동행 조작을 새롭게 바꿨어요. 설정 항목 바로 아래에서 공지사항, 1:1 문의, 이용약관과 개인정보처리방침을 열 수 있어요. 선택형 앱 내 광고를 추가했어요.",
           "translations": {
+            "hi": "कैरेक्टर डिज़ाइन और होम स्क्रीन पर साथी को नियंत्रित करने के तरीके नए बनाए गए हैं। सेटिंग्स में सीधे सूचनाएँ, व्यक्तिगत सहायता, सेवा की शर्तें और गोपनीयता नीति खोल सकते हैं। वैकल्पिक इन-ऐप विज्ञापन जोड़े गए हैं।",
+            "es": "Renovamos el diseño de los personajes y los controles de compañía en la pantalla de inicio. Desde Ajustes se pueden abrir los avisos, la atención individual, los términos de servicio y la política de privacidad. Añadimos anuncios opcionales dentro de la aplicación.",
+            "pt": "Renovamos o design dos personagens e os controles de companhia na tela inicial. Nas configurações, é possível abrir avisos, atendimento individual, termos de serviço e política de privacidade. Adicionamos anúncios opcionais no app.",
+            "fr": "Le design des personnages et les commandes de compagnon sur l’écran d’accueil ont été renouvelés. Les annonces, l’assistance individuelle, les conditions d’utilisation et la politique de confidentialité sont accessibles directement depuis les paramètres. Des publicités facultatives ont été ajoutées.",
+            "de": "Das Charakterdesign und die Steuerung der Begleiter auf dem Startbildschirm wurden erneuert. Hinweise, Einzelanfragen, Nutzungsbedingungen und Datenschutzrichtlinien sind direkt in den Einstellungen verfügbar. Optionale In-App-Werbung wurde hinzugefügt.",
+            "id": "Desain karakter dan kontrol pendamping di layar utama diperbarui. Pengumuman, bantuan pribadi, ketentuan layanan, dan kebijakan privasi dapat dibuka langsung dari pengaturan. Iklan dalam aplikasi opsional ditambahkan.",
             "en": "New character artwork and home screen companion controls. Open notices, support, terms and privacy right below each setting. Added optional in-app ads.",
             "ja": "キャラクターのデザインとホーム画面での操作を一新。設定の各項目からお知らせ、お問い合わせ、利用規約、プライバシーポリシーを開けます。任意のアプリ内広告を追加しました。",
             "zh": "更新角色设计和主屏幕陪伴操作。现在可以在设置项下方展开公告、一对一客服、服务条款和隐私政策。新增可选的应用内广告。",
@@ -348,6 +373,13 @@
           "version": "1.1.4",
           "notes": "앱 내 고객센터·공지사항을 추가하고 개인정보처리방침 및 이용약관 링크를 최신화했습니다. 화면 표시와 이미지 메모리 사용을 개선했습니다.",
           "translations": {
+            "fil": "Nagdagdag ng customer support at mga abiso sa app, at na-update ang mga link ng patakaran sa privacy at mga tuntunin ng serbisyo. Pinahusay ang display at paggamit ng memorya ng mga larawan.",
+            "hi": "ऐप में ग्राहक सहायता और सूचनाएँ जोड़ी गईं तथा गोपनीयता नीति और सेवा की शर्तों के लिंक अपडेट किए गए। स्क्रीन प्रदर्शन और छवि मेमोरी के उपयोग में सुधार किया गया।",
+            "es": "Añadimos atención al cliente y avisos dentro de la aplicación, y actualizamos los enlaces de política de privacidad y términos de servicio. Mejoramos la visualización y el uso de memoria de las imágenes.",
+            "pt": "Adicionamos suporte ao cliente e avisos no app e atualizamos os links da política de privacidade e dos termos de serviço. Melhoramos a exibição e o uso de memória das imagens.",
+            "fr": "L’assistance et les annonces intégrées ont été ajoutées, et les liens vers la politique de confidentialité et les conditions d’utilisation mis à jour. L’affichage et l’utilisation de la mémoire des images ont été améliorés.",
+            "de": "Kundendienst und Hinweise wurden in der App hinzugefügt, die Links zur Datenschutzerklärung und zu den Nutzungsbedingungen aktualisiert. Anzeige und Bildspeichernutzung wurden verbessert.",
+            "id": "Dukungan pelanggan dan pengumuman dalam aplikasi ditambahkan, serta tautan kebijakan privasi dan ketentuan layanan diperbarui. Tampilan layar dan penggunaan memori gambar ditingkatkan.",
             "en": "Added in-app customer support and notices; updated links to privacy policy and terms of service. Improved display compatibility and image memory use.",
             "ja": "アプリ内のサポート・お知らせを追加し、プライバシーポリシーと利用規約へのリンクを更新しました。画面表示と画像のメモリ使用を改善しました。",
             "zh": "新增应用内客服和公告，更新隐私政策及服务条款链接，改善屏幕显示和图片内存使用。",
@@ -512,6 +544,12 @@
           "version": "1.0.10",
           "notes": "고객센터, 이용약관 및 개인정보처리방침 링크를 최신화하고 화면 레이아웃과 성능을 개선했습니다.",
           "translations": {
+            "hi": "ग्राहक सहायता, सेवा की शर्तों और गोपनीयता नीति के लिंक अपडेट किए गए। स्क्रीन लेआउट और प्रदर्शन में सुधार किया गया।",
+            "es": "Actualizamos los enlaces de atención al cliente, términos de servicio y política de privacidad, y mejoramos el diseño de pantalla y el rendimiento.",
+            "pt": "Atualizamos os links de suporte ao cliente, termos de serviço e política de privacidade, e melhoramos o layout da tela e o desempenho.",
+            "fr": "Les liens d’assistance, de conditions d’utilisation et de politique de confidentialité ont été mis à jour. La disposition de l’écran et les performances ont été améliorées.",
+            "de": "Die Links zum Kundendienst, zu den Nutzungsbedingungen und zur Datenschutzerklärung wurden aktualisiert. Bildschirm-Layout und Leistung wurden verbessert.",
+            "id": "Tautan dukungan pelanggan, ketentuan layanan, dan kebijakan privasi diperbarui. Tata letak layar dan performa ditingkatkan.",
             "en": "Updated customer support, terms and privacy links, improved display layout and optimized performance.",
             "ja": "サポート、利用規約、プライバシーポリシーのリンクを更新し、画面レイアウトとパフォーマンスを改善しました。",
             "zh": "更新了客服、服务条款和隐私政策链接，改善了显示布局和性能。",
@@ -835,6 +873,12 @@
           "version": "1.1.6",
           "notes": "캐릭터 디자인과 홈 화면 동행 조작을 새롭게 바꿨어요. 설정 항목 바로 아래에서 공지사항, 1:1 문의, 이용약관과 개인정보처리방침을 열 수 있어요. 선택형 앱 내 광고를 추가했어요.",
           "translations": {
+            "hi": "कैरेक्टर डिज़ाइन और होम स्क्रीन पर साथी को नियंत्रित करने के तरीके नए बनाए गए हैं। सेटिंग्स में सीधे सूचनाएँ, व्यक्तिगत सहायता, सेवा की शर्तें और गोपनीयता नीति खोल सकते हैं। वैकल्पिक इन-ऐप विज्ञापन जोड़े गए हैं।",
+            "es": "Renovamos el diseño de los personajes y los controles de compañía en la pantalla de inicio. Desde Ajustes se pueden abrir los avisos, la atención individual, los términos de servicio y la política de privacidad. Añadimos anuncios opcionales dentro de la aplicación.",
+            "pt": "Renovamos o design dos personagens e os controles de companhia na tela inicial. Nas configurações, é possível abrir avisos, atendimento individual, termos de serviço e política de privacidade. Adicionamos anúncios opcionais no app.",
+            "fr": "Le design des personnages et les commandes de compagnon sur l’écran d’accueil ont été renouvelés. Les annonces, l’assistance individuelle, les conditions d’utilisation et la politique de confidentialité sont accessibles directement depuis les paramètres. Des publicités facultatives ont été ajoutées.",
+            "de": "Das Charakterdesign und die Steuerung der Begleiter auf dem Startbildschirm wurden erneuert. Hinweise, Einzelanfragen, Nutzungsbedingungen und Datenschutzrichtlinien sind direkt in den Einstellungen verfügbar. Optionale In-App-Werbung wurde hinzugefügt.",
+            "id": "Desain karakter dan kontrol pendamping di layar utama diperbarui. Pengumuman, bantuan pribadi, ketentuan layanan, dan kebijakan privasi dapat dibuka langsung dari pengaturan. Iklan dalam aplikasi opsional ditambahkan.",
             "en": "New character artwork and home screen companion controls. Open notices, support, terms and privacy right below each setting. Added optional in-app ads.",
             "ja": "キャラクターのデザインとホーム画面での操作を一新。設定の各項目からお知らせ、お問い合わせ、利用規約、プライバシーポリシーを開けます。任意のアプリ内広告を追加しました。",
             "zh": "更新角色设计和主屏幕陪伴操作。现在可以在设置项下方展开公告、一对一客服、服务条款和隐私政策。新增可选的应用内广告。",
@@ -1089,6 +1133,12 @@
           "version": "1.1.6",
           "notes": "캐릭터 디자인과 홈 화면 동행 조작을 새롭게 바꿨어요. 설정 항목 바로 아래에서 공지사항, 1:1 문의, 이용약관과 개인정보처리방침을 열 수 있어요. 선택형 앱 내 광고를 추가했어요.",
           "translations": {
+            "hi": "कैरेक्टर डिज़ाइन और होम स्क्रीन पर साथी को नियंत्रित करने के तरीके नए बनाए गए हैं। सेटिंग्स में सीधे सूचनाएँ, व्यक्तिगत सहायता, सेवा की शर्तें और गोपनीयता नीति खोल सकते हैं। वैकल्पिक इन-ऐप विज्ञापन जोड़े गए हैं।",
+            "es": "Renovamos el diseño de los personajes y los controles de compañía en la pantalla de inicio. Desde Ajustes se pueden abrir los avisos, la atención individual, los términos de servicio y la política de privacidad. Añadimos anuncios opcionales dentro de la aplicación.",
+            "pt": "Renovamos o design dos personagens e os controles de companhia na tela inicial. Nas configurações, é possível abrir avisos, atendimento individual, termos de serviço e política de privacidade. Adicionamos anúncios opcionais no app.",
+            "fr": "Le design des personnages et les commandes de compagnon sur l’écran d’accueil ont été renouvelés. Les annonces, l’assistance individuelle, les conditions d’utilisation et la politique de confidentialité sont accessibles directement depuis les paramètres. Des publicités facultatives ont été ajoutées.",
+            "de": "Das Charakterdesign und die Steuerung der Begleiter auf dem Startbildschirm wurden erneuert. Hinweise, Einzelanfragen, Nutzungsbedingungen und Datenschutzrichtlinien sind direkt in den Einstellungen verfügbar. Optionale In-App-Werbung wurde hinzugefügt.",
+            "id": "Desain karakter dan kontrol pendamping di layar utama diperbarui. Pengumuman, bantuan pribadi, ketentuan layanan, dan kebijakan privasi dapat dibuka langsung dari pengaturan. Iklan dalam aplikasi opsional ditambahkan.",
             "en": "New character artwork and home screen companion controls. Open notices, support, terms and privacy right below each setting. Added optional in-app ads.",
             "ja": "キャラクターのデザインとホーム画面での操作を一新。設定の各項目からお知らせ、お問い合わせ、利用規約、プライバシーポリシーを開けます。任意のアプリ内広告を追加しました。",
             "zh": "更新角色设计和主屏幕陪伴操作。现在可以在设置项下方展开公告、一对一客服、服务条款和隐私政策。新增可选的应用内广告。",
@@ -1211,6 +1261,26 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-25",
+          "kind": "update",
+          "version": "1.0.14",
+          "storeDate": "2026-12-24",
+          "notes": "고객센터, 서비스 이용약관 및 개인정보처리방침 연결을 최신화하고 앱의 안정성과 성능을 개선했습니다.",
+          "translations": {
+            "en": "Updated the help center, terms of service and privacy policy links, and improved app performance and stability.",
+            "ja": "ヘルプセンター、利用規約、プライバシーポリシーへのリンクを更新し、動作の安定性とパフォーマンスを改善しました。",
+            "zh": "更新了客服中心、服务条款和隐私政策链接，并改善了应用的稳定性和性能。",
+            "ru": "Обновлены ссылки на центр поддержки, условия использования и политику конфиденциальности. Улучшены стабильность и производительность.",
+            "fil": "Na-update ang mga link ng help center, mga tuntunin ng serbisyo at patakaran sa privacy, at pinahusay ang performance at pagiging matatag ng app.",
+            "hi": "सहायता केंद्र, सेवा की शर्तों और गोपनीयता नीति के लिंक अपडेट किए गए तथा ऐप की स्थिरता और प्रदर्शन में सुधार किया गया।",
+            "es": "Actualizamos los enlaces al centro de ayuda, los términos de servicio y la política de privacidad, y mejoramos el rendimiento y la estabilidad de la aplicación.",
+            "pt": "Atualizamos os links da central de ajuda, dos termos de serviço e da política de privacidade, e melhoramos o desempenho e a estabilidade do app.",
+            "fr": "Les liens vers le centre d’aide, les conditions d’utilisation et la politique de confidentialité ont été mis à jour, et les performances et la stabilité de l’application ont été améliorées.",
+            "de": "Die Links zum Hilfezentrum, zu den Nutzungsbedingungen und zur Datenschutzerklärung wurden aktualisiert. Leistung und Stabilität der App wurden verbessert.",
+            "id": "Tautan pusat bantuan, ketentuan layanan, dan kebijakan privasi telah diperbarui, serta performa dan stabilitas aplikasi ditingkatkan."
+          }
+        },
+        {
           "date": "2026-12-20",
           "kind": "update",
           "version": "1.0.13",
@@ -1240,6 +1310,12 @@
           "version": "1.0.13",
           "notes": "앱 내 고객센터·공지사항을 추가하고 개인정보처리방침 및 이용약관 링크를 최신화했습니다. 최초 동의 후 진행되지 않던 문제를 수정하고 화면 표시를 개선했습니다.",
           "translations": {
+            "hi": "ऐप में ग्राहक सहायता और सूचनाएँ जोड़ी गईं, तथा गोपनीयता नीति और सेवा की शर्तों के लिंक अपडेट किए गए। पहली सहमति के बाद आगे न बढ़ पाने की समस्या ठीक की गई और स्क्रीन प्रदर्शन बेहतर किया गया।",
+            "es": "Añadimos atención al cliente y avisos dentro de la app y actualizamos los enlaces de política de privacidad y términos de servicio. Corregimos un problema que impedía continuar después del consentimiento inicial y mejoramos la visualización.",
+            "pt": "Adicionamos suporte ao cliente e avisos no app, e atualizamos os links da política de privacidade e dos termos de serviço. Corrigimos um problema que impedia continuar após o consentimento inicial e melhoramos a exibição.",
+            "fr": "L’assistance et les annonces intégrées ont été ajoutées, et les liens de politique de confidentialité et de conditions d’utilisation mis à jour. Le problème empêchant de poursuivre après le premier consentement a été corrigé et l’affichage amélioré.",
+            "de": "Kundendienst und Hinweise wurden in der App hinzugefügt, die Links zur Datenschutzerklärung und zu den Nutzungsbedingungen aktualisiert. Ein Problem beim Fortfahren nach der ersten Einwilligung wurde behoben und die Anzeige verbessert.",
+            "id": "Dukungan pelanggan dan pengumuman dalam aplikasi ditambahkan, serta tautan kebijakan privasi dan ketentuan layanan diperbarui. Masalah yang menghambat kelanjutan setelah persetujuan awal diperbaiki dan tampilan ditingkatkan.",
             "en": "Added in-app customer support and notices, updated privacy policy and terms links, and fixed an issue with continuing after first-run consent. Improved display compatibility.",
             "ja": "アプリ内サポートとお知らせを追加し、プライバシーポリシーと利用規約のリンクを更新しました。初回同意後に進めない問題を修正し、画面表示を改善しました。",
             "zh": "新增应用内客服和公告，更新隐私政策及服务条款链接，修复首次同意后无法继续的问题，并改善屏幕显示。",
@@ -1273,11 +1349,39 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-25",
+          "kind": "update",
+          "version": "1.6.14",
+          "storeDate": "2026-12-25",
+          "notes": "인앱결제 및 구매 복원을 정상화하고 광고 연동과 사진 처리 기능을 개선했습니다.",
+          "translations": {
+            "en": "Restored in-app purchase and purchase restoration, corrected the advertising integration, and restored native photo processing.",
+            "ja": "アプリ内購入と購入の復元、広告連携、写真のネイティブ処理を修正しました。",
+            "zh": "修复了应用内购买、购买恢复、广告集成和原生照片处理。",
+            "ru": "Восстановлены покупки внутри приложения и функция восстановления покупок, исправлена интеграция рекламы и восстановлена нативная обработка фотографий.",
+            "fil": "Ibinalik ang mga in-app na pagbili at pagpapanumbalik ng mga binili, inayos ang pagsasama ng mga ad, at ibinalik ang native na pagproseso ng mga larawan.",
+            "hi": "इन-ऐप खरीदारी और खरीदी गई सामग्री को पुनर्स्थापित करने की सुविधा बहाल की गई, विज्ञापन एकीकरण ठीक किया गया और नेटिव फ़ोटो प्रोसेसिंग फिर से चालू की गई।",
+            "es": "Restauramos las compras dentro de la aplicación y su función de restauración, corregimos la integración publicitaria y recuperamos el procesamiento nativo de fotos.",
+            "pt": "Restauramos as compras no app e a recuperação das compras, corrigimos a integração de anúncios e restauramos o processamento nativo de fotos.",
+            "fr": "Les achats intégrés et leur restauration ont été rétablis, l’intégration publicitaire a été corrigée et le traitement natif des photos a été restauré.",
+            "de": "In-App-Käufe und die Wiederherstellung von Käufen wurden wiederhergestellt, die Werbeintegration wurde korrigiert und die native Fotoverarbeitung wiederhergestellt.",
+            "id": "Pembelian dalam aplikasi dan pemulihan pembelian telah dipulihkan, integrasi iklan diperbaiki, dan pemrosesan foto native diaktifkan kembali."
+          }
+        },
+        {
           "date": "2026-12-24",
           "kind": "update",
           "version": "1.6.13",
           "notes": "갤러리 썸네일 메모리 관리 및 슬라이드쇼 안정성을 개선했습니다. 고객센터, 서비스 이용약관 및 개인정보처리방침 링크를 최신화했습니다.",
           "translations": {
+            "ru": "Улучшены управление памятью миниатюр галереи и стабильность слайд-шоу. Обновлены ссылки на службу поддержки, условия использования и политику конфиденциальности.",
+            "fil": "Pinahusay ang pamamahala ng memorya para sa mga thumbnail ng gallery at ang katatagan ng slideshow. Na-update ang mga link ng customer support, mga tuntunin ng serbisyo at patakaran sa privacy.",
+            "hi": "गैलरी थंबनेल के मेमोरी प्रबंधन और स्लाइडशो की स्थिरता में सुधार किया गया। ग्राहक सहायता, सेवा की शर्तों और गोपनीयता नीति के लिंक अपडेट किए गए।",
+            "es": "Mejoramos la gestión de memoria de las miniaturas de galería y la estabilidad de las presentaciones. Actualizamos los enlaces de atención al cliente, términos de servicio y política de privacidad.",
+            "pt": "Melhoramos o gerenciamento de memória das miniaturas da galeria e a estabilidade da apresentação de slides. Atualizamos os links de suporte ao cliente, termos de serviço e política de privacidade.",
+            "fr": "La gestion de la mémoire des miniatures de la galerie et la stabilité du diaporama ont été améliorées. Les liens d’assistance, de conditions d’utilisation et de politique de confidentialité ont été mis à jour.",
+            "de": "Die Speicherverwaltung der Galerie-Miniaturansichten und die Stabilität der Diashow wurden verbessert. Die Links zum Kundendienst, zu den Nutzungsbedingungen und zur Datenschutzerklärung wurden aktualisiert.",
+            "id": "Pengelolaan memori thumbnail galeri dan stabilitas slideshow ditingkatkan. Tautan dukungan pelanggan, ketentuan layanan, dan kebijakan privasi diperbarui.",
             "en": "Improved gallery thumbnail memory handling and slideshow stability. Updated customer support, Terms of Service and Privacy Policy links.",
             "ja": "ギャラリーのサムネイルのメモリ管理とスライドショーの安定性を改善しました。サポート、利用規約、プライバシーポリシーのリンクを更新しました。",
             "zh": "优化了图库缩略图内存管理和幻灯片播放的稳定性。更新了客户支持、服务条款和隐私政策链接。"
@@ -1337,6 +1441,12 @@
           "version": "1.1.6",
           "notes": "캐릭터 디자인과 홈 화면 동행 조작을 새롭게 바꿨어요. 설정 항목 바로 아래에서 공지사항, 1:1 문의, 이용약관과 개인정보처리방침을 열 수 있어요. 선택형 앱 내 광고를 추가했어요.",
           "translations": {
+            "hi": "कैरेक्टर डिज़ाइन और होम स्क्रीन पर साथी को नियंत्रित करने के तरीके नए बनाए गए हैं। सेटिंग्स में सीधे सूचनाएँ, व्यक्तिगत सहायता, सेवा की शर्तें और गोपनीयता नीति खोल सकते हैं। वैकल्पिक इन-ऐप विज्ञापन जोड़े गए हैं।",
+            "es": "Renovamos el diseño de los personajes y los controles de compañía en la pantalla de inicio. Desde Ajustes se pueden abrir los avisos, la atención individual, los términos de servicio y la política de privacidad. Añadimos anuncios opcionales dentro de la aplicación.",
+            "pt": "Renovamos o design dos personagens e os controles de companhia na tela inicial. Nas configurações, é possível abrir avisos, atendimento individual, termos de serviço e política de privacidade. Adicionamos anúncios opcionais no app.",
+            "fr": "Le design des personnages et les commandes de compagnon sur l’écran d’accueil ont été renouvelés. Les annonces, l’assistance individuelle, les conditions d’utilisation et la politique de confidentialité sont accessibles directement depuis les paramètres. Des publicités facultatives ont été ajoutées.",
+            "de": "Das Charakterdesign und die Steuerung der Begleiter auf dem Startbildschirm wurden erneuert. Hinweise, Einzelanfragen, Nutzungsbedingungen und Datenschutzrichtlinien sind direkt in den Einstellungen verfügbar. Optionale In-App-Werbung wurde hinzugefügt.",
+            "id": "Desain karakter dan kontrol pendamping di layar utama diperbarui. Pengumuman, bantuan pribadi, ketentuan layanan, dan kebijakan privasi dapat dibuka langsung dari pengaturan. Iklan dalam aplikasi opsional ditambahkan.",
             "en": "New character artwork and home screen companion controls. Open notices, support, terms and privacy right below each setting. Added optional in-app ads.",
             "ja": "キャラクターのデザインとホーム画面での操作を一新。設定の各項目からお知らせ、お問い合わせ、利用規約、プライバシーポリシーを開けます。任意のアプリ内広告を追加しました。",
             "zh": "更新角色设计和主屏幕陪伴操作。现在可以在设置项下方展开公告、一对一客服、服务条款和隐私政策。新增可选的应用内广告。",
@@ -1430,6 +1540,12 @@
           "version": "1.1.6",
           "notes": "캐릭터 디자인과 홈 화면 동행 조작을 새롭게 바꿨어요. 설정 항목 바로 아래에서 공지사항, 1:1 문의, 이용약관과 개인정보처리방침을 열 수 있어요. 선택형 앱 내 광고를 추가했어요.",
           "translations": {
+            "hi": "कैरेक्टर डिज़ाइन और होम स्क्रीन पर साथी को नियंत्रित करने के तरीके नए बनाए गए हैं। सेटिंग्स में सीधे सूचनाएँ, व्यक्तिगत सहायता, सेवा की शर्तें और गोपनीयता नीति खोल सकते हैं। वैकल्पिक इन-ऐप विज्ञापन जोड़े गए हैं।",
+            "es": "Renovamos el diseño de los personajes y los controles de compañía en la pantalla de inicio. Desde Ajustes se pueden abrir los avisos, la atención individual, los términos de servicio y la política de privacidad. Añadimos anuncios opcionales dentro de la aplicación.",
+            "pt": "Renovamos o design dos personagens e os controles de companhia na tela inicial. Nas configurações, é possível abrir avisos, atendimento individual, termos de serviço e política de privacidade. Adicionamos anúncios opcionais no app.",
+            "fr": "Le design des personnages et les commandes de compagnon sur l’écran d’accueil ont été renouvelés. Les annonces, l’assistance individuelle, les conditions d’utilisation et la politique de confidentialité sont accessibles directement depuis les paramètres. Des publicités facultatives ont été ajoutées.",
+            "de": "Das Charakterdesign und die Steuerung der Begleiter auf dem Startbildschirm wurden erneuert. Hinweise, Einzelanfragen, Nutzungsbedingungen und Datenschutzrichtlinien sind direkt in den Einstellungen verfügbar. Optionale In-App-Werbung wurde hinzugefügt.",
+            "id": "Desain karakter dan kontrol pendamping di layar utama diperbarui. Pengumuman, bantuan pribadi, ketentuan layanan, dan kebijakan privasi dapat dibuka langsung dari pengaturan. Iklan dalam aplikasi opsional ditambahkan.",
             "en": "New character artwork and home screen companion controls. Open notices, support, terms and privacy right below each setting. Added optional in-app ads.",
             "ja": "キャラクターのデザインとホーム画面での操作を一新。設定の各項目からお知らせ、お問い合わせ、利用規約、プライバシーポリシーを開けます。任意のアプリ内広告を追加しました。",
             "zh": "更新角色设计和主屏幕陪伴操作。现在可以在设置项下方展开公告、一对一客服、服务条款和隐私政策。新增可选的应用内广告。",
@@ -1469,7 +1585,20 @@
           "verified": true,
           "version": "1.1.4",
           "notes": "공식 고객센터 공지사항·1:1 문의 링크와 광고 개인정보 선택·연령 보호 기능을 개선했습니다. 생일 알림과 위젯을 유지했습니다.",
-          "storeDate": "2026-12-25"
+          "storeDate": "2026-12-25",
+          "translations": {
+            "en": "Added official support notices and contact links, improved ad privacy choices and age-based safeguards, and maintained birthday reminders and widgets.",
+            "ja": "公式サポートのお知らせとお問い合わせリンクを追加し、広告のプライバシー設定と年齢に応じた保護機能を改善しました。誕生日リマインダーとウィジェットは維持しています。",
+            "zh": "新增官方客服公告和联系链接，改进广告隐私选项及基于年龄的保护措施，并保留生日提醒和小组件。",
+            "ru": "Добавлены официальные объявления службы поддержки и ссылки для связи, улучшены настройки конфиденциальности рекламы и возрастные меры защиты. Напоминания о днях рождения и виджеты сохранены.",
+            "fil": "Nagdagdag ng mga opisyal na abiso at link para sa suporta, pinahusay ang mga pagpipilian sa privacy ng ad at proteksyong batay sa edad, at pinanatili ang mga paalala sa kaarawan at widget.",
+            "hi": "आधिकारिक सहायता सूचनाएँ और संपर्क लिंक जोड़े गए, विज्ञापन गोपनीयता विकल्पों और आयु-आधारित सुरक्षा में सुधार किया गया, तथा जन्मदिन रिमाइंडर और विजेट बरकरार रखे गए।",
+            "es": "Añadimos avisos oficiales y enlaces de contacto de soporte, mejoramos las opciones de privacidad publicitaria y las protecciones según la edad, y mantuvimos los recordatorios de cumpleaños y los widgets.",
+            "pt": "Adicionamos avisos oficiais e links de contato do suporte, aprimoramos as opções de privacidade dos anúncios e as proteções por idade, e mantivemos os lembretes de aniversário e widgets.",
+            "fr": "Des annonces officielles et liens de contact du support ont été ajoutés, les choix de confidentialité publicitaire et les protections liées à l’âge ont été améliorés, et les rappels d’anniversaire et widgets ont été conservés.",
+            "de": "Offizielle Support-Hinweise und Kontaktlinks wurden hinzugefügt, Datenschutzoptionen für Werbung und altersbezogene Schutzmaßnahmen verbessert sowie Geburtstagserinnerungen und Widgets beibehalten.",
+            "id": "Pengumuman resmi dan tautan kontak dukungan ditambahkan, pilihan privasi iklan serta perlindungan berdasarkan usia ditingkatkan, dan pengingat ulang tahun serta widget tetap dipertahankan."
+          }
         }
       ],
       "name": "Bdayori: Birthday Reminders",

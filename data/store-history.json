@@ -811,6 +811,27 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-26",
+          "kind": "update",
+          "version": "1.2.2",
+          "storeDate": "2026-12-26",
+          "verified": true,
+          "notes": "광고용 중립적 연령 선택을 추가했습니다. 만 18세 미만·미선택·건너뛰기에서는 새 광고 요청을 중지하며, 만 18세 이상은 광고 동의 상태에 따라 비개인 맞춤 광고만 요청합니다. 기본 잠금화면 기능과 기존 구매 복원을 유지했습니다.",
+          "translations": {
+            "en": "Added a neutral age choice for advertising. Under-18, unset and skipped choices do not initiate new ad requests; users selecting 18 or older receive only non-personalized ad requests when consent permits. Core lock-screen features and existing purchase restoration remain available.",
+            "ja": "広告用の中立的な年齢選択を追加しました。18歳未満・未選択・スキップでは新たな広告リクエストを行わず、18歳以上を選択した場合は同意が許可するときに非パーソナライズ広告のみをリクエストします。ロック画面の基本機能と既存の購入復元は維持しました。",
+            "zh": "新增中立的广告年龄选择。未满18岁、未选择或跳过时不发起新广告请求；选择年满18岁后，仅在同意条件允许时请求非个性化广告。保留基本锁屏功能及现有购买恢复。",
+            "ru": "Добавлен нейтральный выбор возраста для рекламы. При возрасте до 18, неизвестном возрасте или пропуске новые рекламные запросы не инициируются; для выбравших 18+ только неперсонализированная реклама при разрешающем согласии. Основные функции экрана блокировки и восстановление покупок сохранены.",
+            "fil": "Idinagdag ang neutral na pagpili ng edad para sa ads. Walang bagong ad request kapag wala pang 18, walang pagpili o nilaktawan; para sa 18 pataas, non-personalized ads lamang kung pinapayagan ng pahintulot. Nananatili ang pangunahing lock-screen features at pagpapanumbalik ng dating pagbili.",
+            "hi": "विज्ञापन के लिए तटस्थ आयु विकल्प जोड़ा गया। 18 से कम, विकल्प अज्ञात या छोड़ने पर नए विज्ञापन अनुरोध नहीं होते; 18+ चुनने पर सहमति की अनुमति से केवल गैर-व्यक्तिगत विज्ञापन माँगे जाते हैं। मुख्य लॉक-स्क्रीन सुविधाएँ और मौजूदा खरीद पुनर्स्थापन बने रहे।",
+            "es": "Añadimos una elección neutral de edad para anuncios. Menores de 18, edad sin indicar o salto de selección no inician nuevas solicitudes; al elegir 18 años o más solo se solicitan anuncios no personalizados si el consentimiento lo permite. Se mantienen las funciones básicas de bloqueo de pantalla y la restauración de compras.",
+            "pt": "Adicionámos uma escolha neutra de idade para publicidade. Abaixo de 18 anos, sem seleção ou ignorada, não são efetuados novos pedidos de anúncios; com 18 anos ou mais são pedidos apenas anúncios não personalizados quando o consentimento permite. Mantêm-se as funções básicas do ecrã de bloqueio e o restauro de compras.",
+            "fr": "Ajout d’un choix d’âge neutre pour la publicité. Moins de 18 ans, âge non renseigné ou choix ignoré : aucune nouvelle requête publicitaire. Après sélection de 18 ans ou plus, seules des annonces non personnalisées sont demandées si le consentement l’autorise. Les fonctions de verrouillage essentielles et la restauration des achats restent disponibles.",
+            "de": "Neutrale Altersauswahl für Werbung hinzugefügt. Unter 18, unbekanntes Alter oder Überspringen: keine neuen Anzeigenanfragen. Ab 18 werden nur nicht personalisierte Anzeigen bei erlaubender Einwilligung angefragt. Sperrbildschirm-Grundfunktionen und Kaufwiederherstellung bleiben verfügbar.",
+            "id": "Menambahkan pilihan usia netral untuk iklan. Usia di bawah 18, tidak diketahui atau dilewati tidak memulai permintaan iklan baru; setelah memilih 18 tahun ke atas, hanya iklan nonpersonalisasi yang diminta jika persetujuan mengizinkan. Fitur inti layar kunci dan pemulihan pembelian tetap tersedia."
+          }
+        },
+        {
           "date": "2026-12-02",
           "kind": "update",
           "version": "1.2.1",

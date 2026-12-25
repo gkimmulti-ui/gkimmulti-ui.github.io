@@ -1138,6 +1138,27 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-26",
+          "kind": "update",
+          "version": "1.8.4",
+          "storeDate": "2026-12-26",
+          "verified": true,
+          "notes": "겨울 동행 캐릭터의 애니메이션 표시를 개선했습니다. 공식 고객센터와 개인정보처리방침·이용약관 링크, 기존 Google Play 구매 복원 기능을 유지하고 점검했습니다.",
+          "translations": {
+            "en": "Improved the animation display of the winter companion characters. Maintained and checked official support, privacy and terms links and existing Google Play purchase restoration.",
+            "ja": "冬の仲間キャラクターのアニメーション表示を改善しました。公式サポート、プライバシーポリシー・利用規約へのリンク、既存の Google Play 購入復元機能を維持し、確認しました。",
+            "zh": "改善冬季陪伴角色的动画显示。保留并检查官方客服、隐私政策及服务条款链接与现有 Google Play 购买恢复功能。",
+            "ru": "Улучшено отображение анимации зимних персонажей-спутников. Сохранены и проверены ссылки на официальную поддержку, политику конфиденциальности, условия использования и восстановление покупок Google Play.",
+            "fil": "Pinahusay ang pagpapakita ng animation ng mga kasama sa taglamig. Pinanatili at sinuri ang opisyal na suporta, mga link sa privacy at tuntunin, at kasalukuyang pagpapanumbalik ng pagbili sa Google Play.",
+            "hi": "सर्दियों के साथी पात्रों के एनीमेशन का प्रदर्शन सुधारा गया। आधिकारिक सहायता, गोपनीयता और सेवा शर्तों के लिंक तथा मौजूदा Google Play खरीद पुनर्स्थापन बनाए रखे और जाँचे गए।",
+            "es": "Mejoramos la visualización de la animación de los personajes compañeros de invierno. Mantuvimos y comprobamos los enlaces oficiales de asistencia, privacidad y condiciones, así como la restauración de compras de Google Play.",
+            "pt": "Melhorámos a apresentação das animações das personagens companheiras de inverno. Mantivemos e verificámos os links oficiais de suporte, privacidade e termos, e o restauro de compras Google Play.",
+            "fr": "Amélioration de l’affichage des animations des personnages compagnons d’hiver. Maintien et vérification des liens officiels d’assistance, de confidentialité et de conditions, ainsi que de la restauration des achats Google Play.",
+            "de": "Animationsdarstellung der Winterbegleiter verbessert. Offizielle Links zu Support, Datenschutz und Nutzungsbedingungen sowie die bestehende Wiederherstellung von Google-Play-Käufen beibehalten und geprüft.",
+            "id": "Tampilan animasi karakter pendamping musim dingin ditingkatkan. Tautan dukungan, privasi dan ketentuan resmi serta fitur pemulihan pembelian Google Play dipertahankan dan diperiksa."
+          }
+        },
+        {
           "date": "2026-12-21",
           "kind": "update",
           "version": "1.8.2",

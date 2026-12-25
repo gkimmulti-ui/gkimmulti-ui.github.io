@@ -201,7 +201,7 @@ function render(lang,app){
   const {frame}=require('../assets/home-season.mjs');
   const {renderLandscape}=require('../assets/hero-calendar.mjs');
   const boot=fs.readFileSync(path.join(root,'assets/season-boot.js'),'utf8').replace('/* renderLandscape */',()=>renderLandscape.toString());
-  const preloads=['home-season.mjs?v=nav-chat-20261225','hero-calendar.mjs?v=region1','season-copy.mjs','seasonal.mjs?v=24d','store-feed.mjs?v=quarter1','kenneth-chat.mjs?v=nav-chat-20261225'].map(f=>'<link rel="modulepreload" href="/assets/'+f+'">').join('\n');
+  const preloads=['home-season.mjs?v=news-20261225','hero-calendar.mjs?v=region1','season-copy.mjs','seasonal.mjs?v=24d','store-feed.mjs?v=news-20261225','kenneth-chat.mjs?v=nav-chat-20261225'].map(f=>'<link rel="modulepreload" href="/assets/'+f+'">').join('\n');
   html=html.replace('</head>',preloads+'\n<link rel="stylesheet" href="/assets/seasonal.css?v=nav-chat-20261225">\n<link rel="stylesheet" href="/assets/templates.css?v=region1">\n</head>');
   html=html.replace('<main id="main">',()=>'<main id="main"><div id="ka" data-themes="1111" data-rotation="1111" data-holidays="0000" data-regional="[]" hidden>'+frame(lang,escape(languageNames[lang]))+'</div><script>'+boot+'</script>');
   html=html.replace('assets/home.js?v=20261125-admin','assets/home.js?v='+crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/home.js'))).digest('hex').slice(0,16));

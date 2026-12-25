@@ -1,7 +1,7 @@
 import {renderLandscape,watchClock} from './hero-calendar.mjs?v=region1';
 import {ic} from './seasonal.mjs?v=24d';
 import {copy} from './season-copy.mjs';
-import {storeName,events,merge,load,validate,storeAnswer,recent,withStores,releaseNote,localMidnight} from './store-feed.mjs?v=quarter1';
+import {storeName,events,merge,load,validate,storeAnswer,recent,withStores,releaseNote,localMidnight,preserveHistory,latestTwoDays} from './store-feed.mjs?v=news-20261225';
 export function start(){
  const {apps}=KENNETH_DATA,lang=document.documentElement.dataset.locale||'ko',ko=lang==='ko';
  const t=(copy[lang]||copy.en).split('|');
@@ -62,12 +62,15 @@ export function start(){
  }
  function news(){
   if(!feed)return;
-  const entries=events(feed);
-  el('#all-news').innerHTML=t[expanded?21:20]+ic(expanded?'up':'right',16);el('#all-news').setAttribute('aria-expanded',expanded);
+  const entries=events(feed).filter(e=>app(e.listing.slug));
+  const recent=latestTwoDays(entries);
+  const twoDays={ko:'최근 이틀',en:'Latest 2 days',ja:'直近2日',zh:'最近两天',ru:'Последние 2 дня',fil:'Huling 2 araw',hi:'पिछले 2 दिन',es:'Últimos 2 días',pt:'Últimos 2 dias',fr:'2 derniers jours',de:'Letzte 2 Tage',id:'2 hari terakhir'}[lang]||'Latest 2 days';
+  el('#news .head h2').innerHTML=escape(t[19])+` <span class="badge update" title="${escape(recent.at(-1)?.date||'')} – ${escape(recent[0]?.date||'')}">${escape(twoDays)} · ${recent.length}</span>`;
+  el('#all-news').innerHTML=escape(t[expanded?21:20])+` (${entries.length})`+ic(expanded?'up':'right',16);el('#all-news').setAttribute('aria-expanded',expanded);
   el('#entries').innerHTML=entries.slice(0,expanded?entries.length:3).map(e=>{
    const o=e.listing,a=app(o.slug);if(!a)return '';
    const note=escape(releaseNote(e,lang,a));
-   return `<details><summary class="news">${pic(a)}<span class="name">${name(a)} ${flag(e.kind)}</span><span class="summary">${note}</span><span class="date">${e.verified?(ko?'공개 확인 ':'First seen '):''}${e.date.replaceAll('-','.')}</span><span class="more">${ic('right')}</span></summary><div class="log-entry"><b>${storeName(o)} ${escape(e.version)}</b><p>${note}</p><a href="#app-${a.slug}">${name(a)} ↗</a>　<a href="${escape(o.url)}">${storeName(o)} ↗</a></div></details>`
+   return `<details data-event-app="${escape(o.slug)}" data-event-version="${escape(e.version)}" data-event-date="${escape(e.date)}"><summary class="news">${pic(a)}<span class="name">${name(a)} ${flag(e.kind)}</span><span class="summary">${note}</span><span class="date">${e.verified?(ko?'공개 확인 ':'First seen '):''}${e.date.replaceAll('-','.')}</span><span class="more">${ic('right')}</span></summary><div class="log-entry"><b>${storeName(o)} ${escape(e.version)}</b><p>${note}</p><a href="#app-${a.slug}">${name(a)} ↗</a>　<a href="${escape(o.url)}">${storeName(o)} ↗</a></div></details>`
   }).join('')
  }
  let manualSeason=chosenSeason!=='auto';
@@ -80,7 +83,7 @@ export function start(){
   if(b.matches('.pill'))fold(b,el('#ka .season-options'));
   if(b.dataset.season){try{sessionStorage.setItem('kenneth:ui-season',b.dataset.season)}catch{}manualSeason=b.dataset.season!=='auto';season=manualSeason?Number(b.dataset.season):seasonNow();if(!manualSeason){pinned=false;time=activeTime()}fold(el('#ka .pill'),el('#ka .season-options'));update()}
   if(b.dataset.slot){time=Number(b.dataset.slot);pinned=true;update()}
-  if(b.id==='all-news'){expanded=!expanded;news()}
+  if(b.id==='all-news'){expanded=!expanded;news();refreshStores()}
  });
  const navLinks=()=>root.querySelectorAll('header .navlist a,header .navmore a');
  const syncNavigation=()=>{
@@ -130,10 +133,13 @@ export function start(){
    const q=el('#ask-kenneth .hint');
    if(document.activeElement===q)q.dispatchEvent(new Event('focus'));
  });
- const refreshStores=()=>Promise.all([load('store-history').then(validate),load('store-media/'+lang).catch(()=>null),load('store-media/ios').catch(()=>null)]).then(([data,p,a])=>{
-  feed=data;merge(apps,feed,lang,p,a);update();news();window.dispatchEvent(new Event('kenneth:data'));
- }).catch(()=>{});
+ let storeJob;
+ const refreshStores=()=>storeJob||(storeJob=Promise.all([load('store-history').then(validate),load('store-media/'+lang).catch(()=>null),load('store-media/ios').catch(()=>null)]).then(([data,p,a])=>{
+  feed=preserveHistory(feed,data);merge(apps,feed,lang,p,a);update();news();window.dispatchEvent(new Event('kenneth:data'));
+ }).catch(()=>{}).finally(()=>{storeJob=null}));
  refreshStores();
+ window.addEventListener('pageshow',refreshStores);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshStores()});
  localMidnight(()=>{
   manualSeason=false;try{sessionStorage.removeItem('kenneth:ui-season')}catch{}pinned=false;lastArt=null;checkTime();refreshStores();refreshDesign();
  });

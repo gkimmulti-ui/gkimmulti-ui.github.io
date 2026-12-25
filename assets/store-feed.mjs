@@ -38,22 +38,46 @@ export async function load(name){
  const day=dayAt(new Date()),key=location.origin+'/data/'+name+'.json';
  let cache,old;
  try{
-  cache=await caches.open('kenneth-public-catalog-v2');old=await cache.match(key);
-  if(old?.headers.get('X-Local-Day')===day)return await old.clone().json();
+  cache=await caches.open('kenneth-public-catalog-v3');old=await cache.match(key);
+  const storedAt=Number(old?.headers.get('X-Fetched-At'));
+  const fresh=name!=='store-history'||(storedAt>0&&Date.now()-storedAt<300000);
+  if(old?.headers.get('X-Local-Day')===day&&fresh)return await old.clone().json();
  }catch{}
- for(const base of (location.hostname==='kennethapps.com'||location.hostname==='gkimmulti-ui.github.io'?[raw,'/data/']:['/data/'])){
+ for(const base of (location.hostname==='kennethapps.com'||location.hostname==='gkimmulti-ui.github.io'?['/data/',raw]:['/data/'])){
   try{
    const r=await fetch(base+name+'.json',{credentials:'omit',cache:'no-cache',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(7000)});
    if(!r.ok)continue;
    const value=await r.json();
    if(name==='store-history')validate(value);
    else if(!Object.keys(value).length)continue;
-   if(cache&&day===dayAt(new Date()))await cache.put(key,new Response(JSON.stringify(value),{headers:{'Content-Type':'application/json','X-Local-Day':day}})).catch(()=>{});
+   if(cache&&day===dayAt(new Date()))await cache.put(key,new Response(JSON.stringify(value),{headers:{'Content-Type':'application/json','X-Local-Day':day,'X-Fetched-At':String(Date.now())}})).catch(()=>{});
    return value;
   }catch{}
  }
  if(old)return old.json();
  throw Error('Missing '+name)
+}
+// A same-day browser cache or CDN lag must never remove a release already
+// contained in the homepage's verified build. Match by platform/version first.
+export function preserveHistory(known,incoming){
+ const rows=new Map(incoming.listings.map(o=>[o.slug+'/'+o.store,{...o,history:o.history.map(e=>({...e}))}]));
+ for(const old of known.listings){
+  const key=old.slug+'/'+old.store, current=rows.get(key);
+  if(!current){rows.set(key,{...old,history:old.history.map(e=>({...e}))});continue}
+  for(const e of old.history){
+   const at=current.history.findIndex(x=>x.kind===e.kind&&((x.version&&e.version&&x.version===e.version)||((!x.version||!e.version)&&x.date===e.date)));
+   if(at<0){current.history.push({...e});continue}
+   const x=current.history[at];
+   current.history[at]={...x,...e,version:e.version||x.version,notes:e.notes||x.notes,translations:{...x.translations,...e.translations}};
+  }
+  current.history.sort((a,b)=>b.date.localeCompare(a.date)||String(b.version||'').localeCompare(String(a.version||''),'en',{numeric:true}));
+ }
+ return {schema:1,listings:[...rows.values()]};
+}
+export function latestTwoDays(entries){
+ const newest=entries[0]?.date;if(!/^\d{4}-\d{2}-\d{2}$/.test(newest||''))return [];
+ const previous=new Date(Date.parse(newest+'T00:00:00Z')-86400000).toISOString().slice(0,10);
+ return entries.filter(e=>e.date===newest||e.date===previous);
 }
 export function events(feed){
  return feed.listings.flatMap(o=>o.history.map(e=>({...e,listing:o}))).sort((a,b)=>b.date.localeCompare(a.date)||b.version.localeCompare(a.version,'en',{numeric:true}));

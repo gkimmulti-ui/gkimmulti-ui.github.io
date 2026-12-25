@@ -175,6 +175,20 @@
           "platform": "Google Play"
         }
       ]
+    },
+    "storeNotice": {
+      "ko": "Google Play 정식 출시(유럽연합 제외). 설치 가능 여부는 Google Play 계정의 국가·지역에 따라 다릅니다. iPhone은 출시 예정입니다.",
+      "en": "Released on Google Play (excluding the European Union). Availability depends on your Google Play account country or region. iPhone is coming soon.",
+      "ja": "Google Playで正式公開済み（欧州連合を除く）。インストール可否はGoogle Playアカウントの国・地域によって異なります。iPhoneは公開予定です。",
+      "zh": "已在 Google Play 正式发布（欧盟除外）。能否安装取决于 Google Play 账号所在国家或地区。iPhone 版本即将推出。",
+      "ru": "Выпущено в Google Play (кроме Европейского союза). Доступность зависит от страны или региона аккаунта Google Play. Версия для iPhone ожидается.",
+      "fil": "Inilabas sa Google Play (maliban sa European Union). Ang availability ay depende sa bansa o rehiyon ng Google Play account. Paparating ang iPhone.",
+      "hi": "Google Play पर जारी (यूरोपीय संघ को छोड़कर)। उपलब्धता आपके Google Play खाते के देश या क्षेत्र पर निर्भर करती है। iPhone संस्करण जल्द आ रहा है।",
+      "es": "Publicado en Google Play (excepto en la Unión Europea). La disponibilidad depende del país o región de tu cuenta de Google Play. Próximamente en iPhone.",
+      "pt": "Publicado no Google Play (exceto na União Europeia). A disponibilidade depende do país ou região da sua conta do Google Play. Em breve no iPhone.",
+      "fr": "Disponible sur Google Play (hors Union européenne). La disponibilité dépend du pays ou de la région de votre compte Google Play. Version iPhone à venir.",
+      "de": "Bei Google Play veröffentlicht (außerhalb der Europäischen Union). Die Verfügbarkeit hängt vom Land oder der Region Ihres Google-Play-Kontos ab. Die iPhone-Version ist angekündigt.",
+      "id": "Dirilis di Google Play (kecuali Uni Eropa). Ketersediaan bergantung pada negara atau wilayah akun Google Play Anda. Versi iPhone akan segera hadir."
     }
   },
   {

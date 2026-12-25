@@ -1,4 +1,4 @@
-import {load,validate,events,imageURL,storeName,releaseNote,localMidnight} from './store-feed.mjs?v=quarter1';
+import {load,validate,events,imageURL,storeName,releaseNote,localMidnight} from './store-feed.mjs?v=news-20261225';
 async function refresh(){
  const lang=document.documentElement.dataset.locale||'ko',slug=document.body.dataset.app;
  const [feed,p,i]=await Promise.all([load('store-history').then(validate),load('store-media/'+lang),load('store-media/ios')]);
@@ -39,7 +39,9 @@ async function refresh(){
   version.textContent=e.date+' · '+storeName(e.listing)+' '+e.version;
   row.append(version,document.createElement('br'),releaseNote(e,lang));rows.push(row)
  }
- log.replaceChildren(summary,...rows);
+ const before=[...log.querySelectorAll('p strong')].map(x=>x.textContent.trim());
+ const after=new Set(rows.map(x=>x.querySelector('strong').textContent.trim()));
+ if(before.every(x=>after.has(x)))log.replaceChildren(summary,...rows);else summary.textContent=summary.textContent.replace(/\(\d+\)/,'('+before.length+')');
  const dialog=document.getElementById('screenshot-dialog');
  const swap=()=>{grid.replaceChildren(...photos);window.dispatchEvent(new Event('kenneth:photos'))};
  if(dialog.open)dialog.addEventListener('close',swap,{once:true});else swap();

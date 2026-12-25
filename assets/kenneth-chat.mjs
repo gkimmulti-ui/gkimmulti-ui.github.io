@@ -5,15 +5,15 @@ import {socialReply,welcomeCopy} from './kenneth-chat-greeting.mjs';
 import {chatLabels,routeQuestion,contextualAnswer} from './kenneth-chat-navigation.mjs';
 // This preference never grants access and no site cookie goes to the chatbot.
 function noMetrics(){
- try{return document.querySelector('meta[name="site-stats"]')?.content==='off'||navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true||window.doNotTrack==='1'||/(?:^|;\s*)__Host-KennethNoStats=1(?:;|$)/.test(document.cookie)}
+ try{return location.pathname.startsWith('/support/')||document.querySelector('meta[name="site-stats"]')?.content==='off'||navigator.doNotTrack==='1'||navigator.globalPrivacyControl===true||window.doNotTrack==='1'||/(?:^|;\s*)__Host-KennethNoStats=1(?:;|$)/.test(document.cookie)}
  catch{return true}
 }
 const usage=noMetrics()?Promise.resolve(null):import('./site-use.mjs?v=3').catch(()=>null);
 const measure=fn=>{void usage.then(m=>m&&fn(m)).catch(()=>{})};
 const API='https://kenneth-app-chat.kenneth-app-omk.workers.dev';
 const $=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
-const hint=(document.documentElement.dataset.locale||document.documentElement.lang||'en').split('-')[0],tr=words(hint),x=extra(hint);
-if(document.querySelector('#app-grid')&&!document.getElementById('kenneth-chat'))mount();
+const rawHint=(document.documentElement.dataset.locale||document.documentElement.lang||'en').split('-')[0],hint=rawHint==='tl'?'fil':rawHint,tr=words(hint),x=extra(hint);
+if(document.getElementById('chat-host')&&!document.getElementById('kenneth-chat'))mount();
 function mount(){
  const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/kenneth-chat.css?v=24d';document.head.append(css);
  const panel=$('aside');panel.id='kenneth-chat';panel.setAttribute('aria-label',tr.title);
@@ -21,15 +21,17 @@ function mount(){
  const toggle=$('button','kc-toggle');toggle.type='button';toggle.setAttribute('aria-controls','kc-body');head.append(brand,heading,toggle);
  const body=$('div','kc-body');body.id='kc-body';const tools=$('div','kc-tools'),clear=$('button','kc-clear',tr.clear),ideaButton=$('button','kc-clear kc-idea-open',x.ideas);clear.type=ideaButton.type='button';tools.append(ideaButton,clear);
  const log=$('div','kc-log');log.setAttribute('role','log');log.setAttribute('aria-live','polite');log.setAttribute('aria-relevant','additions');
- const bottom=$('div','kc-bottom'),form=document.getElementById('ask-kenneth'),input=form.querySelector('input'),send=form.querySelector('button');
-  const privacy=$('p','kc-privacy',tr.privacy+' '+x.analytics+' '),privacyLink=$('a','', 'Privacy / 개인정보');privacyLink.href='/chat-privacy.html';privacyLink.rel='noopener noreferrer';privacyLink.target='_blank';privacy.append(privacyLink);bottom.append(privacy);body.append(tools,log,bottom);panel.append(head,body);document.getElementById('chat-host').append(panel);
+ const bottom=$('div','kc-bottom'),form=document.getElementById('ask-kenneth');
+ const localized={ko:['챗봇 · 건의사항','케네스에게 질문하기','보내기','대화 닫기'],en:['Chat & feedback','Ask Kenneth','Send','Close chat'],ja:['チャット・ご意見','Kenneth に質問','送信','閉じる'],zh:['聊天与建议','向 Kenneth 提问','发送','关闭对话'],ru:['Чат и отзывы','Спросить Kenneth','Отправить','Закрыть чат'],fil:['Chat at suhestiyon','Magtanong kay Kenneth','Ipadala','Isara'],hi:['चैट और सुझाव','Kenneth से पूछें','भेजें','बंद करें'],es:['Chat y sugerencias','Pregunta a Kenneth','Enviar','Cerrar chat'],pt:['Chat e sugestões','Pergunte a Kenneth','Enviar','Fechar chat'],fr:['Chat et suggestions','Demander à Kenneth','Envoyer','Fermer le chat'],de:['Chat und Feedback','Kenneth fragen','Senden','Chat schließen'],id:['Chat dan saran','Tanya Kenneth','Kirim','Tutup chat']};
+ const ui=localized[hint]||localized.en, launcher=$('button','kc-launcher'), launchText=$('span','kc-launch-label',ui[0]);
+ launcher.type='button';launcher.setAttribute('aria-controls','kenneth-chat');launcher.setAttribute('aria-label',ui[0]);launcher.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-8.5 8H8l-4 2v-5a8 8 0 1 1 16-5Z" stroke-linejoin="round"/><path d="M8 11h8M8 14h5" stroke-linecap="round"/></svg>';launcher.append(launchText);
+ const dockForm=$('form','kc-form'),dockInput=$('textarea','kc-input'),dockSend=$('button','kc-send',ui[2]);dockInput.rows=1;dockInput.maxLength=240;dockInput.placeholder=ui[1];dockInput.setAttribute('aria-label',ui[1]);dockSend.type='submit';dockForm.append(dockInput,dockSend);bottom.append(dockForm);const input=form?.querySelector('input')||dockInput,send=form?.querySelector('button')||dockSend;
+  const privacy=$('p','kc-privacy',tr.privacy+' '+x.analytics+' '),privacyLink=$('a','', 'Privacy / 개인정보');privacyLink.href='/chat-privacy.html';privacyLink.rel='noopener noreferrer';privacyLink.target='_blank';privacy.append(privacyLink);bottom.append(privacy);body.append(tools,log,bottom);panel.append(head,body);document.getElementById('chat-host').append(panel,launcher);
  const desktop=matchMedia('(min-width:1050px)');let manual=false,open=false,busy=false,localData=null,localGuides=null,lastApp='',ideaBox=null,ideaSending=false;
- function setOpen(v){if(v&&!open)measure(m=>m.send('menu','chat'));open=v;panel.dataset.open=String(v);toggle.textContent=hint==='ko'?'대화 접기 ⌃':tr.close;toggle.setAttribute('aria-expanded',String(v));toggle.setAttribute('aria-label',v?tr.close:tr.open);panel.hidden=!v;input.setAttribute('aria-expanded',String(v));}
- setOpen(open);toggle.addEventListener('click',()=>{manual=true;setOpen(!open);if(open)input.focus({preventScroll:true});});
- input.addEventListener('focus',()=>setOpen(true));
- input.addEventListener('click',()=>setOpen(true));
+ function setOpen(v){if(v&&!open)measure(m=>m.send('menu','chat'));open=v;panel.dataset.open=String(v);toggle.textContent='×';toggle.setAttribute('aria-expanded',String(v));toggle.setAttribute('aria-label',ui[3]);panel.hidden=!v;launcher.hidden=v;launcher.setAttribute('aria-expanded',String(v));input.setAttribute('aria-expanded',String(v));}
+ setOpen(open);launcher.addEventListener('click',()=>{manual=true;setOpen(true);dockInput.focus({preventScroll:true});});toggle.addEventListener('click',()=>{manual=true;setOpen(false);launcher.focus({preventScroll:true});});
  document.querySelectorAll('#ka [data-q]').forEach(b=>b.addEventListener('click',()=>ask(b.textContent.trim())));
- panel.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false)});
+ panel.addEventListener('keydown',e=>{if(e.key==='Escape'){setOpen(false);launcher.focus({preventScroll:true});}});
   function scroll(){log.scrollTop=log.scrollHeight;}
  function bubble(text,isUser=false){const n=$('div','kc-msg'+(isUser?' kc-user':''));n.textContent=text;log.append(n);scroll();return n;}
  function eventClick(slug,kind){if(noMetrics())return;fetch(API+'/event',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,body:JSON.stringify({slug,kind})}).catch(()=>{});}
@@ -86,9 +88,9 @@ function mount(){
   const links=$('div','kc-links');for(const z of (r.links||[]).slice(0,3))link(links,z,'site',r.category);if(links.childElementCount)node.append(links);
   if(r.purpose)node.append(purposeChips(r.lang));if(cards.length===1)lastApp=cards[0].slug;else if(cards.length>1)lastApp='';answerFeedback(node,r);scroll();
   if(cards.length){log.scrollTop+=node.getBoundingClientRect().top-log.getBoundingClientRect().top-10;}
-  if(node.getBoundingClientRect().top>innerHeight-100)head.scrollIntoView({block:"start"});
+  /* The dock remains in the viewport; never move the underlying page. */
  }
- function prompt(prefix){input.value=prefix;input.focus({preventScroll:true});}
+ function prompt(prefix){setOpen(true);dockInput.value=prefix;dockInput.focus({preventScroll:true});}
  function welcome(){
   log.replaceChildren();ideaBox=null;bubble(welcomeCopy(hint));log.append(purposeChips(hint));const tools=$('div','kc-chips');
   const actions=[[x.compare,()=>prompt(x.comparePrompt)],[x.guide,()=>prompt(x.guidePrompt)],[x.trouble,()=>prompt(x.troublePrompt)],[x.releases,()=>ask(x.releasePrompt)],[tr.chips[1],()=>ask(tr.chips[1])],[tr.chips[2],()=>ask(tr.chips[2])],[x.ideas,()=>showIdea()]];
@@ -104,9 +106,9 @@ function mount(){
  async function ask(value){
   setOpen(true);
   const raw=String(value).trim(),l=language(raw,hint);if(busy||!raw)return;if([...raw].length>240){bubble(words(l).input);return;}
-  input.value='';if(privateText(raw)){bubble(words(l).private);return;}
+  input.value='';dockInput.value='';if(privateText(raw)){bubble(words(l).private);return;}
   bubble(raw,true);const social=socialReply(raw,l);if(social){bubble(social);measure(m=>m.recordQuestion(raw,{category:'social'}));return;}const q=raw;
-  busy=true;send.disabled=true;clear.disabled=true;
+  busy=true;send.disabled=dockSend.disabled=true;clear.disabled=true;
   const waiting=bubble(words(l).thinking),controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),9000);
   const show=(r,route)=>{render(r,waiting);measure(m=>m.recordQuestion(q,r,waiting,route))};
   try{
@@ -120,10 +122,10 @@ function mount(){
    const r=await fetch(API+'/ask',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',referrerPolicy:'no-referrer',body:JSON.stringify({question:q,lang:l,...(noMetrics()?{metrics:false}:{})}),signal:controller.signal});
    if(!r.ok)throw Error('unavailable');const data=await r.json();if(!['ai','faq'].includes(data.mode)||typeof data.message!=='string')throw Error('invalid response');show(data);
   }catch{show(await fallback(q,l));}
-  finally{clearTimeout(timeout);busy=false;send.disabled=false;clear.disabled=ideaSending;}
+  finally{clearTimeout(timeout);busy=false;send.disabled=dockSend.disabled=false;clear.disabled=ideaSending;}
  }
  async function showIdea(){
-  manual=true;setOpen(true);panel.scrollIntoView({block:'center'});
+  manual=true;setOpen(true);
   if(ideaBox){ideaBox.querySelector('textarea')?.focus({preventScroll:true});ideaBox.scrollIntoView({block:'nearest'});return;}
   const T=x,n=$('div','kc-msg kc-idea');ideaBox=n;n.append($('h3','',T.ideaTitle));const f=$('form','kc-idea-form');
   f.noValidate=true;
@@ -177,7 +179,9 @@ function mount(){
  const openLinkedIdea=()=>{if(location.hash==='#kenneth-chat')void showIdea();};
  window.addEventListener('hashchange',openLinkedIdea);openLinkedIdea();
  ideaButton.addEventListener('click',showIdea);
- form.addEventListener('submit',e=>{e.preventDefault();ask(input.value);});
- input.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();ask(input.value);}});
- clear.addEventListener('click',()=>{if(!busy&&!ideaSending){lastApp='';input.value='';welcome();}});
+ form?.addEventListener('submit',e=>{e.preventDefault();ask(input.value);});
+ dockForm.addEventListener('submit',e=>{e.preventDefault();ask(dockInput.value);});
+ dockInput.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();ask(dockInput.value);}});
+ if(form)input.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();ask(input.value);}});
+ clear.addEventListener('click',()=>{if(!busy&&!ideaSending){lastApp='';input.value=dockInput.value='';welcome();}});
 }

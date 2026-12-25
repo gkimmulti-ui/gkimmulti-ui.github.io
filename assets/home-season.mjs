@@ -12,6 +12,8 @@ export function start(){
  const activeTime=()=>{const n=new Date().getHours();return n>=5&&n<11?0:n>=11&&n<17?1:2};
  const seasonNow=()=>Math.floor(new Date().getMonth()/3);
  let season=seasonNow(),time=activeTime(),pinned=false,feed,expanded=false;
+ let chosenSeason='auto';try{const v=sessionStorage.getItem('kenneth:ui-season');if(/^[0-3]$/.test(v||''))chosenSeason=v;}catch{}
+ if(chosenSeason!=='auto')season=Number(chosenSeason);
  const seasons=['spring','summer','autumn','winter'],symbols=['flower','sun','leaf','snow'],clock=['dawn','sun','moon'];
  const root=el('#ka')||document.createElement('div');root.id='ka';root.className=seasons[season];
  const theme=t.slice(14,18), slots=t.slice(11,14);
@@ -50,6 +52,7 @@ export function start(){
   const now=new Date();
   lastArt=artSlot(now);
   const holiday=renderLandscape(root,now,season,manualSeason,lang);
+  document.documentElement.dataset.kaSeason=seasons[season];
   root.querySelectorAll('[data-season]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.season===(manualSeason?String(season):'auto'))));
   el('#ka .pill').innerHTML=ic(holiday?'star':symbols[season],16)+escape(holiday||theme[season])+' <span>·</span> '+slots[time]+ic('down',14);
   el('#ka .head h2').innerHTML=ic(clock[time],30,['#e68e29','#f29a17','#6366bb'][time])+(ko?['아침을 시작하는 앱','점심시간에 어울리는 앱','하루를 마무리하는 앱'][time]:slots[time]+' · '+t[18]);
@@ -67,18 +70,29 @@ export function start(){
    return `<details><summary class="news">${pic(a)}<span class="name">${name(a)} ${flag(e.kind)}</span><span class="summary">${note}</span><span class="date">${e.verified?(ko?'공개 확인 ':'First seen '):''}${e.date.replaceAll('-','.')}</span><span class="more">${ic('right')}</span></summary><div class="log-entry"><b>${storeName(o)} ${escape(e.version)}</b><p>${note}</p><a href="#app-${a.slug}">${name(a)} ↗</a>　<a href="${escape(o.url)}">${storeName(o)} ↗</a></div></details>`
   }).join('')
  }
- let manualSeason=false;
+ let manualSeason=chosenSeason!=='auto';
  function fold(button,box){box.hidden=!box.hidden;button.setAttribute('aria-expanded',!box.hidden)}
  document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   if(b.dataset.save){const id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('kenneth:saved',JSON.stringify([...saved]))}catch{}bookmarks()}
-  if(b.id==='saved')fold(b,el('#bookmarks'));
-  if(b.id==='menu')fold(b,el('#ka .navmore'));
+  if(b.id==='saved'){const other=el('#ka .navmore');if(!other.hidden)fold(el('#menu'),other);fold(b,el('#bookmarks'));}
+  if(b.id==='menu'){const other=el('#bookmarks');if(!other.hidden)fold(el('#saved'),other);fold(b,el('#ka .navmore'));}
   if(b.matches('.pill'))fold(b,el('#ka .season-options'));
-  if(b.dataset.season){manualSeason=b.dataset.season!=='auto';season=manualSeason?Number(b.dataset.season):seasonNow();if(!manualSeason){pinned=false;time=activeTime()}fold(el('#ka .pill'),el('#ka .season-options'));update()}
+  if(b.dataset.season){try{sessionStorage.setItem('kenneth:ui-season',b.dataset.season)}catch{}manualSeason=b.dataset.season!=='auto';season=manualSeason?Number(b.dataset.season):seasonNow();if(!manualSeason){pinned=false;time=activeTime()}fold(el('#ka .pill'),el('#ka .season-options'));update()}
   if(b.dataset.slot){time=Number(b.dataset.slot);pinned=true;update()}
   if(b.id==='all-news'){expanded=!expanded;news()}
  });
+ const navLinks=()=>root.querySelectorAll('header .navlist a,header .navmore a');
+ const syncNavigation=()=>{
+   let active='#ka';const top=root.querySelector('header .nav').getBoundingClientRect().height+40;
+   for(const id of ['#news','#apps','#about','#portfolio','#contact']){const section=el(id);if(section&&section.getBoundingClientRect().top<=top)active=id;}
+   if(!Array.from(navLinks()).some(a=>a.getAttribute('href')===active)&&active!=='#ka')active='#apps';
+   navLinks().forEach(a=>{const on=a.getAttribute('href')===active;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});
+ };
+ let navFrame=0;window.addEventListener('scroll',()=>{if(!navFrame)navFrame=requestAnimationFrame(()=>{navFrame=0;syncNavigation()});},{passive:true});
+ root.querySelector('header').addEventListener('click',e=>{const a=e.target.closest('.navmore a,#bookmarks a');if(!a)return;for(const [button,box] of [[el('#menu'),el('#ka .navmore')],[el('#saved'),el('#bookmarks')]])if(!box.hidden)fold(button,box);});
+ root.querySelector('header').addEventListener('keydown',e=>{if(e.key==='Escape')for(const [button,box] of [[el('#menu'),el('#ka .navmore')],[el('#saved'),el('#bookmarks')]])if(!box.hidden){fold(button,box);button.focus({preventScroll:true});}});
+ syncNavigation();
  async function refreshDesign(){
   if(location.hostname!=='kennethapps.com')return;
   try{
@@ -112,7 +126,7 @@ export function start(){
   }
   return storeAnswer(q,lang,apps,feed,last,['','release','update'][i]||'');
  };
- import('/assets/kenneth-chat.mjs?v=quarter1').then(()=>{
+ import('/assets/kenneth-chat.mjs?v=nav-chat-20261225').then(()=>{
    const q=el('#ask-kenneth .hint');
    if(document.activeElement===q)q.dispatchEvent(new Event('focus'));
  });
@@ -121,7 +135,7 @@ export function start(){
  }).catch(()=>{});
  refreshStores();
  localMidnight(()=>{
-  manualSeason=false;pinned=false;lastArt=null;checkTime();refreshStores();refreshDesign();
+  manualSeason=false;try{sessionStorage.removeItem('kenneth:ui-season')}catch{}pinned=false;lastArt=null;checkTime();refreshStores();refreshDesign();
  });
 }
 

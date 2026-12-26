@@ -1,61 +1,6 @@
 /* Upcoming app previews; consented release alerts are managed by release-alert-client.js. */
 (()=>{'use strict';
 const appData={
-  "bdayori": {
-    "icon": "/upcoming/media/bdayori-icon.png",
-    "test": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori",
-    "releasedAndroid": true,
-    "titles": [
-      "Bdayori 비데이오리 - 생일 알림",
-      "Bdayori: Birthday Reminders",
-      "Bdayori - 誕生日リマインダー",
-      "Bdayori - 生日提醒与贺卡",
-      "Bdayori: Дни рождения",
-      "Bdayori: Birthday Reminder"
-    ],
-    "shorts": [
-      "소중한 생일을 기억하고, 사진 카드·케이크·음악으로 마음을 전해요.",
-      "Remember birthdays and celebrate with personal photo cards, cake and music.",
-      "大切な人の誕生日を覚えて、写真カードやケーキ、音楽でお祝いしよう。",
-      "记住重要的生日，用照片贺卡、蛋糕和音乐传递真挚祝福。",
-      "Помните о днях рождения: фотокарточки, торт и праздничная музыка.",
-      "Alalahanin ang kaarawan at bumati gamit ang photo card, cake at musika."
-    ],
-    "screens": [
-      [
-        "/upcoming/media/bdayori/ko/01-home.png",
-        "/upcoming/media/bdayori/ko/04-card.png"
-      ],
-      [
-        "/upcoming/media/bdayori/en/01-home.png",
-        "/upcoming/media/bdayori/en/04-card.png"
-      ],
-      [
-        "/upcoming/media/bdayori/ja/01-home.png",
-        "/upcoming/media/bdayori/ja/04-card.png"
-      ],
-      [
-        "/upcoming/media/bdayori/zh/01-home.png",
-        "/upcoming/media/bdayori/zh/04-card.png"
-      ],
-      [
-        "/upcoming/media/bdayori/en/01-home.png",
-        "/upcoming/media/bdayori/en/04-card.png"
-      ],
-      [
-        "/upcoming/media/bdayori/en/01-home.png",
-        "/upcoming/media/bdayori/en/04-card.png"
-      ]
-    ],
-    "fallback": [
-      false,
-      false,
-      false,
-      false,
-      true,
-      true
-    ]
-  },
   "christ-miles": {
     "icon": "/upcoming/media/christ-miles-icon.png",
     "test": "https://play.google.com/apps/testing/com.kennethapp.christmiles",

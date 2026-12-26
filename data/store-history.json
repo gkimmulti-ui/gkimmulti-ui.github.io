@@ -117,6 +117,26 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-26",
+          "version": "1.1.3",
+          "kind": "update",
+          "verified": true,
+          "notes": "다섯 유령과 방, 숨바꼭질과 기록 화면을 새롭게 꾸몄어요. 시작 직후 앱이 종료되던 문제를 고치고 동행 종료와 선택적 광고 설정을 개선했어요.",
+          "translations": {
+            "en": "Meet the five ghosts in their redesigned rooms and explore the new hide-and-seek and journal screens. We fixed a crash at launch and made it easier to stop Companion and manage optional ads.",
+            "ja": "5人のおばけとお部屋、かくれんぼ、記録画面をリニューアルしました。起動直後にアプリが終了する不具合を修正し、おでかけの終了操作と任意の広告設定を改善しました。",
+            "zh": "五只小幽灵和房间换了新装，捉迷藏和记录页面也焕然一新。我们修复了启动时闪退的问题，并优化了结束陪伴和选择是否接收广告的操作。",
+            "ru": "Мы обновили облик пяти привидений, их комнаты и экраны пряток и записей. Исправили сбой при запуске. Теперь проще завершить прогулку с привидением и настроить показ необязательной рекламы.",
+            "fil": "May bagong hitsura ang limang multo, mga kuwarto, taguan at talaan. Inayos namin ang biglang pagsara ng app sa pagbukas. Mas madali na ring ihinto ang pagsama ng multo at piliin kung papayagan ang mga ad.",
+            "hi": "पाँचों भूतों, उनके कमरों, लुका-छिपी और डायरी को नया रूप मिला है। ऐप खुलते ही बंद हो जाने की समस्या ठीक की गई है। अब साथी को विदा करना और विज्ञापन देखने का विकल्प बदलना आसान है।",
+            "es": "Renovamos los cinco fantasmas, sus habitaciones y las pantallas del escondite y del diario. Corregimos un fallo que cerraba la aplicación al abrirla. Ahora es más fácil despedir al acompañante y elegir si quieres ver anuncios.",
+            "pt": "Os cinco fantasmas, os quartos e as telas de esconde-esconde e do diário ganharam um novo visual. Corrigimos o fechamento inesperado ao abrir o app. Agora é mais fácil encerrar a companhia do fantasma e escolher se quer ver anúncios.",
+            "fr": "Les cinq fantômes, leurs chambres, le jeu de cache-cache et le journal font peau neuve. Nous avons corrigé un plantage au démarrage et simplifié l’arrêt du mode compagnon et le choix d’afficher ou non des publicités.",
+            "de": "Die fünf Geister, ihre Zimmer, das Versteckspiel und das Tagebuch haben ein neues Design. Wir haben einen Absturz beim Start behoben. Jetzt lässt sich die Begleitung leichter beenden und die optionale Werbung einfacher einstellen.",
+            "id": "Lima hantu, kamar mereka, permainan petak umpet, dan layar catatan kini tampil baru. Kami memperbaiki masalah aplikasi yang langsung tertutup saat dibuka. Kini lebih mudah mengakhiri mode pendamping dan memilih apakah ingin melihat iklan."
+          }
+        },
+        {
           "kind": "release",
           "date": "2026-12-10",
           "verified": false,
@@ -132,7 +152,7 @@
         }
       ],
       "name": "부피리",
-      "summary": "다섯 유령과 숨바꼭질하고 소품을 꾸며 발견 도감을 채워 보세요.",
+      "summary": "다섯 유령과 숨바꼭질하고 발견한 순간을 스티커 일기에 남겨요",
       "icon": "https://play-lh.googleusercontent.com/ZPXwKTj7aQCn6M484w8IAcPsvIafqsNQuxhePT7DpzYlUbB_FMcuxI4HxyS869cTouqY34mSL6DBb8prjMiFag",
       "url": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri"
     },
@@ -553,6 +573,26 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-26",
+          "version": "1.2.5",
+          "kind": "update",
+          "verified": true,
+          "notes": "여우와 5분 집중. 5분을 채우고 여우를 눌러 회고를 남겨 보세요. 하루 한 번 왕국에 1점이 쌓여요.",
+          "translations": {
+            "en": "Focus with the fox for five minutes. When the timer ends, tap the fox to write a reflection. Your kingdom earns one point for this once a day.",
+            "ja": "キツネと一緒に5分間集中。タイマーが終わったらキツネをタップして、振り返りを書きましょう。1日1回、王国に1ポイントが加わります。",
+            "zh": "与小狐狸一起专注5分钟。计时结束后，轻点小狐狸写下回顾。每天可借此为王国获得1点积分。",
+            "ru": "Сосредоточьтесь на пять минут вместе с лисёнком. Когда время истечёт, нажмите на него и запишите свои впечатления. Так королевство получает одно очко раз в день.",
+            "fil": "Magpokus kasama ang soro sa loob ng limang minuto. Pagkatapos, i-tap ang soro at isulat ang iyong pagninilay. Makakakuha ang kaharian mo ng isang puntos sa ganitong paraan isang beses bawat araw.",
+            "hi": "लोमड़ी के साथ पाँच मिनट ध्यान लगाएँ। समय पूरा होने पर लोमड़ी पर टैप करें और अपना अनुभव लिखें। इससे आपके राज्य को दिन में एक बार एक अंक मिलता है।",
+            "es": "Concéntrate cinco minutos con el zorro. Cuando termine el tiempo, toca al zorro y escribe una reflexión. Así tu reino puede ganar un punto una vez al día.",
+            "pt": "Concentre-se por cinco minutos com a raposa. Quando o tempo acabar, toque nela e registre uma reflexão. Assim, seu reino pode ganhar um ponto uma vez por dia.",
+            "fr": "Concentrez-vous cinq minutes avec le renard. Une fois le temps écoulé, touchez le renard et notez vos impressions. Votre royaume peut ainsi gagner un point une fois par jour.",
+            "de": "Konzentriere dich fünf Minuten lang mit dem Fuchs. Tippe danach auf ihn und halte fest, wie es gelaufen ist. Dafür bekommt dein Königreich einmal täglich einen Punkt.",
+            "id": "Fokus bersama rubah selama lima menit. Setelah waktunya habis, ketuk rubah untuk menulis refleksi. Kerajaanmu bisa memperoleh satu poin dari kegiatan ini sekali sehari."
+          }
+        },
+        {
           "date": "2026-12-20",
           "kind": "update",
           "version": "1.2.3",
@@ -567,7 +607,7 @@
         }
       ],
       "name": "LEVEL DAY: 데일리 플래너 & 일기",
-      "summary": "할 일 계획부터 기분·습관 기록, 일기까지. 매일 레벨업하는 데일리 플래너",
+      "summary": "일기와 습관을 이어 가며 여우 버디와 원정을 떠나고 나만의 왕국을 키워요",
       "icon": "https://play-lh.googleusercontent.com/oRwodTT1gmX0IrUkkaNaQPvTtTqM8iHg_9lns6XrlPAEWwnO7u1oR5a0mfVwhbV3rGUBdo4FbweGY1XitZlZ",
       "url": "https://play.google.com/store/apps/details?id=com.kennethapp.levelday"
     },
@@ -899,6 +939,26 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-26",
+          "version": "1.0.9",
+          "kind": "update",
+          "verified": true,
+          "notes": "루미와 동행. 캐릭터를 누르면 앱에서 기분과 한 줄 일기를 남기거나 미래 편지를 볼 수 있어요. 동행은 최대 30분간 유지돼요.",
+          "translations": {
+            "en": "Keep Lumi by your side for up to 30 minutes. Tap Lumi to open the app and log your mood, write a one-line journal entry or read a letter to your future self.",
+            "ja": "ルミと最長30分間、一緒に過ごせます。ルミをタップするとアプリが開き、気分やひとこと日記を記録したり、未来の自分への手紙を読んだりできます。",
+            "zh": "让露米陪伴你最多30分钟。轻点露米即可打开应用，记录心情、写一句日记，或查看写给未来自己的信。",
+            "ru": "Люми может сопровождать вас до 30 минут. Нажмите на Люми, чтобы открыть приложение, отметить настроение, написать строчку в дневнике или прочитать письмо себе в будущее.",
+            "fil": "Makakasama mo si Lumi nang hanggang 30 minuto. I-tap si Lumi para buksan ang app, itala ang iyong damdamin, sumulat ng isang linya sa talaarawan o basahin ang sulat para sa sarili mo sa hinaharap.",
+            "hi": "लूमी अब 30 मिनट तक आपके साथ रह सकती है। लूमी पर टैप करके ऐप में अपना मूड दर्ज करें, डायरी में एक पंक्ति लिखें या भविष्य के अपने नाम लिखा पत्र पढ़ें।",
+            "es": "Lumi puede acompañarte hasta 30 minutos. Toca a Lumi para abrir la app y registrar tu estado de ánimo, escribir una línea en tu diario o leer una carta para tu yo del futuro.",
+            "pt": "Lumi pode acompanhar você por até 30 minutos. Toque na personagem para abrir o app, registrar seu humor, escrever uma linha no diário ou ler uma carta para seu eu do futuro.",
+            "fr": "Lumi peut vous accompagner pendant 30 minutes maximum. Touchez Lumi pour ouvrir l’application, noter votre humeur, écrire une ligne dans votre journal ou relire une lettre destinée à votre futur vous.",
+            "de": "Lumi begleitet dich bis zu 30 Minuten. Tippe auf Lumi, um in der App deine Stimmung festzuhalten, eine Zeile ins Tagebuch zu schreiben oder einen Brief an dein zukünftiges Ich zu lesen.",
+            "id": "Lumi bisa menemanimu hingga 30 menit. Ketuk Lumi untuk membuka aplikasi, mencatat suasana hati, menulis satu baris di buku harian, atau membaca surat untuk dirimu di masa depan."
+          }
+        },
+        {
           "date": "2026-12-20",
           "kind": "update",
           "version": "1.0.7",
@@ -912,7 +972,7 @@
         }
       ],
       "name": "LUMI DAY - 감성 일기",
-      "summary": "하루 한 가지 질문으로 채우는 감성 일기. 기분·사진·태그는 내 폰에만.",
+      "summary": "하루의 기분을 기록하고 미래의 나에게 편지를 써요. 한 달의 사진을 한 장으로 간직해요",
       "icon": "https://play-lh.googleusercontent.com/v4f8N2Yg7RMyJ5zz0RLlJqM_CXWsZOBHkSspeVJogkrCO94aUMzsF-wsbaoCKW4xgmxqDXGT-EbEytN7yPPZuQ",
       "url": "https://play.google.com/store/apps/details?id=com.kennethapp.lumiday"
     },

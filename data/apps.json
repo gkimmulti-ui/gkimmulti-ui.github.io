@@ -4709,32 +4709,32 @@
       "id": "Kehidupan dan catatan"
     },
     "headline": {
-      "ko": "LEVEL DAY: 데일리 플래너 & 일기",
-      "en": "LEVEL DAY: Planner & Diary",
-      "ja": "LEVEL DAY: プランナー&日記",
-      "zh": "LEVEL DAY：每日计划与日记",
-      "ru": "LEVEL DAY: ежедневник",
-      "fil": "LEVEL DAY: Planner at Diary",
-      "hi": "LEVEL DAY: Planner & Diary",
-      "es": "LEVEL DAY: Planner & Diary",
-      "pt": "LEVEL DAY: Planner & Diary",
-      "fr": "LEVEL DAY: Planner & Diary",
-      "de": "LEVEL DAY: Planner & Diary",
-      "id": "LEVEL DAY: Planner & Diary"
+      "ko": "일기와 습관을 이어 가며 여우 버디와 원정을 떠나고 나만의 왕국을 키워요",
+      "en": "Build habits, explore with a fox and grow your own island kingdom",
+      "ja": "日記や習慣を続けてキツネと冒険。自分の島を王国に育てよう",
+      "zh": "记录日常，和狐狸伙伴每周探险，用习惯养成自己的王国",
+      "ru": "Ведите дневник, развивайте привычки и стройте королевство с лисёнком",
+      "fil": "Bumuo ng gawi, maglakbay kasama ang soro at palaguin ang kaharian mo",
+      "hi": "अपनी ऊर्जा के अनुसार 5, 15 या 30 मिनट का सत्र चुनें",
+      "es": "Elige una sesión de 5, 15 o 30 minutos que se ajuste a tu energía",
+      "pt": "Escolha uma sessão de 5, 15 ou 30 minutos, de acordo com sua energia",
+      "fr": "Choisissez une session de 5, 15 ou 30 minutes selon votre énergie",
+      "de": "Wähle eine 5-, 15- oder 30-minütige Session, die zu deinem Energielevel passt",
+      "id": "Pilih sesi 5, 15, atau 30 menit yang sesuai dengan energi Anda"
     },
     "desc": {
-      "ko": "하루 계획, 습관, 기분과 일기를 기록하고 매일 조금씩 성장하세요.",
-      "en": "Plan your day, track habits and moods, keep a diary and grow one day at a time.",
-      "ja": "一日の予定、習慣、気分、日記を記録して、毎日少しずつ成長しましょう。",
-      "zh": "记录每日计划、习惯、心情与日记，一天一天见证自己的成长。",
-      "ru": "Планируйте день, отмечайте привычки и настроение, ведите дневник и развивайтесь каждый день.",
-      "fil": "Planuhin ang araw, itala ang mga gawi at damdamin, magsulat ng talaarawan at umunlad araw-araw.",
-      "hi": "दिन की योजना बनाएँ, आदतें और मनोदशा दर्ज करें, डायरी लिखें और रोज़ थोड़ा आगे बढ़ें।",
-      "es": "Planifica tu día, registra hábitos y estados de ánimo, escribe un diario y avanza paso a paso.",
-      "pt": "Planeje seu dia, registre hábitos e emoções, escreva um diário e avance um pouco a cada dia.",
-      "fr": "Planifiez vos journées, suivez vos habitudes et votre humeur, tenez un journal et progressez chaque jour.",
-      "de": "Plane deinen Tag, halte Gewohnheiten und Stimmungen fest, schreibe Tagebuch und entwickle dich weiter.",
-      "id": "Rencanakan hari, catat kebiasaan dan suasana hati, tulis jurnal, dan berkembang sedikit setiap hari."
+      "ko": "오늘의 여유에 맞춰 5분, 15분, 30분 중 하나를 고르세요. 바쁜 날에는 2분 다시 시작으로 작은 실천부터 남길 수 있어요.",
+      "en": "Choose a 5, 15 or 30 minute session to match your energy. Try a two-minute restart on busy days.",
+      "ja": "今日の調子に合わせて5分、15分、30分を選択。忙しい日は2分の再スタートから。",
+      "zh": "根据今天的状态选择5、15或30分钟。忙碌时可以从两分钟重新开始。",
+      "ru": "Выберите 5, 15 или 30 минут по силам. В загруженный день начните с двух минут.",
+      "fil": "Pumili ng 5, 15 o 30 minuto ayon sa lakas mo. Kung abala, magsimulang muli sa loob ng dalawang minuto.",
+      "hi": "अपनी ऊर्जा के अनुसार 5, 15 या 30 मिनट का सत्र चुनें। व्यस्त दिनों में दो मिनट का रीस्टार्ट लें।",
+      "es": "Elige una sesión de 5, 15 o 30 minutos que se ajuste a tu energía. Prueba un reinicio de dos minutos en días ajetreados.",
+      "pt": "Escolha uma sessão de 5, 15 ou 30 minutos, de acordo com sua energia. Experimente uma pausa de dois minutos em dias corridos.",
+      "fr": "Choisissez une session de 5, 15 ou 30 minutes selon votre énergie. Essayez une pause de deux minutes les jours chargés.",
+      "de": "Wähle eine 5-, 15- oder 30-minütige Session, die zu deinem Energielevel passt. An stressigen Tagen hilft ein zweiminütiger Neustart.",
+      "id": "Pilih sesi 5, 15, atau 30 menit yang sesuai dengan energi Anda. Cobalah sesi istirahat dua menit di hari-hari sibuk."
     },
     "tags": {
       "ko": [],
@@ -4755,225 +4755,221 @@
     "icon": "images/levelday-icon.webp",
     "screenshots": [
       {
-        "src": "images/screenshots/levelday-play-20261030-01.webp",
-        "thumb": "images/screenshots/levelday-play-20261030-01-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/oOQMUTlV72dzFacy8su5GUs10AExF-hF-qDQXO5269n4F910TZ_qQHgV9pigHzLCaFugnhL3L76gXTPcQ4SwT-4=w1000",
-        "platform": "Google Play",
-        "width": 1000,
-        "height": 1778
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYPs6vKPrmsdmwcS2E2OrdXZ0oxwODrY2WMGa8intiiMANmFWVtZ6rlTv0UTphfBOreUz0u_dptk3N0gtCQnDlI3ID4utU=w1000",
+        "width": 1080,
+        "height": 1920,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphYPs6vKPrmsdmwcS2E2OrdXZ0oxwODrY2WMGa8intiiMANmFWVtZ6rlTv0UTphfBOreUz0u_dptk3N0gtCQnDlI3ID4utU=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphYPs6vKPrmsdmwcS2E2OrdXZ0oxwODrY2WMGa8intiiMANmFWVtZ6rlTv0UTphfBOreUz0u_dptk3N0gtCQnDlI3ID4utU=w1000",
+        "platform": "Google Play"
       },
       {
-        "src": "images/screenshots/levelday-play-20261030-02.webp",
-        "thumb": "images/screenshots/levelday-play-20261030-02-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/iHXR7haPgRrynlgW_Sng5QJE7lCLcRC6GgNcI0-NedWIpu5_lQbad-41RG8OxiMvDAkmtbXg5Bjfprdr_6-NWa8=w1000",
-        "platform": "Google Play",
-        "width": 1000,
-        "height": 1778
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ0kdPXuByCy3xcPqyUoK2axabyml_i4zMEEqWzj7UxcBmPYtXegGXJ-KYuIXa1Qlmpp3Up70YgWkSDosY8s7buc95Q7g=w1000",
+        "width": 1080,
+        "height": 1920,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphZ0kdPXuByCy3xcPqyUoK2axabyml_i4zMEEqWzj7UxcBmPYtXegGXJ-KYuIXa1Qlmpp3Up70YgWkSDosY8s7buc95Q7g=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphZ0kdPXuByCy3xcPqyUoK2axabyml_i4zMEEqWzj7UxcBmPYtXegGXJ-KYuIXa1Qlmpp3Up70YgWkSDosY8s7buc95Q7g=w1000",
+        "platform": "Google Play"
       },
       {
-        "src": "images/screenshots/levelday-play-20261030-03.webp",
-        "thumb": "images/screenshots/levelday-play-20261030-03-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/UF4ogeU2yL1JFm460smYjAG3aQVZKiVpXsTULmnGglkfmvh1ifNpmOqcM-v9rpnW-_5_ccvYWv6uEpiLVWxdVw=w1000",
-        "platform": "Google Play",
-        "width": 1000,
-        "height": 1778
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYfVV7fEMV-fjkiRnH_oUtNhVN9EnKeL56quAsBlgG9ywbV140lmxs-pGVsV4ZhIDOKTO7mrtIAhXbzqKLVUsV_kwAUZ26c=w1000",
+        "width": 1080,
+        "height": 1920,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphYfVV7fEMV-fjkiRnH_oUtNhVN9EnKeL56quAsBlgG9ywbV140lmxs-pGVsV4ZhIDOKTO7mrtIAhXbzqKLVUsV_kwAUZ26c=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphYfVV7fEMV-fjkiRnH_oUtNhVN9EnKeL56quAsBlgG9ywbV140lmxs-pGVsV4ZhIDOKTO7mrtIAhXbzqKLVUsV_kwAUZ26c=w1000",
+        "platform": "Google Play"
       },
       {
-        "src": "images/screenshots/levelday-play-20261030-04.webp",
-        "thumb": "images/screenshots/levelday-play-20261030-04-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/u73PXT1uvJ8ypnrYzKMEwTI8yzB1td_XBykXlIuUB3KawseKQLHn9u5VkghUIrdUNQNqPnJ_-q_SHe0MbuLKE-8=w1000",
-        "platform": "Google Play",
-        "width": 1000,
-        "height": 1778
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYi23dhuOPS0vFvja9BjR_toeWMJGBU0i9xyYH8hPMGfvNqGvriorNq9na_8hWaaz4JJ6xylE2oenFzordc9N1qY9HX9w=w1000",
+        "width": 1080,
+        "height": 1920,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphYi23dhuOPS0vFvja9BjR_toeWMJGBU0i9xyYH8hPMGfvNqGvriorNq9na_8hWaaz4JJ6xylE2oenFzordc9N1qY9HX9w=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphYi23dhuOPS0vFvja9BjR_toeWMJGBU0i9xyYH8hPMGfvNqGvriorNq9na_8hWaaz4JJ6xylE2oenFzordc9N1qY9HX9w=w1000",
+        "platform": "Google Play"
       },
       {
-        "src": "images/screenshots/levelday-play-20261030-05.webp",
-        "thumb": "images/screenshots/levelday-play-20261030-05-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/PDAgj11EoMOakdpbp_lZkoxaQAlyS51Aug9m7Yas3Ylef3jGBKULdfMMG9rMhfxiKgeZBFnWrMwUU__Sn4ioWw=w1000",
-        "platform": "Google Play",
-        "width": 1000,
-        "height": 1778
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZlhHl9nUP0mQeX6gf0ryZ0a9NkVKRzkAVeoTWvlKFkl5iQomF1rK0b0a-JDhWIB04wXvXDO4PWEiQjio5VY6aH-j4Xa8uS=w1000",
+        "width": 1080,
+        "height": 1920,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphZlhHl9nUP0mQeX6gf0ryZ0a9NkVKRzkAVeoTWvlKFkl5iQomF1rK0b0a-JDhWIB04wXvXDO4PWEiQjio5VY6aH-j4Xa8uS=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphZlhHl9nUP0mQeX6gf0ryZ0a9NkVKRzkAVeoTWvlKFkl5iQomF1rK0b0a-JDhWIB04wXvXDO4PWEiQjio5VY6aH-j4Xa8uS=w1000",
+        "platform": "Google Play"
       }
     ],
     "playDescription": {
-      "ko": "LEVEL DAY는 평범한 하루를 하고 싶어지는 게임으로 바꿔 줍니다. 하루를 계획하고, 기분을 체크하고, 습관을 지키고, 짧게 기록하면서 하루하루 레벨업하는 나를 만나 보세요.\n\n데일리 플래너\n• 주간 스트립: 날짜를 넘기고, 원하는 날로 바로 이동하고, 기분과 진행 상황을 한눈에\n• 시간·중요 표시가 있는 할 일을 하루 일정처럼 정리\n• 반복 할 일: 매일, 평일, 원하는 요일\n• 설정한 시간에 할 일 알림\n• 지난 날 못 끝낸 할 일을 한 번에 오늘로 가져오기\n\n기분 & 일기\n• 8가지 기분으로 오늘의 마음 체크\n• 기분에 맞춘 명언과 조언 2,000개, 힘든 날엔 더 다정한 말로\n• 오늘의 하이라이트·감사·도전·메모를 담는 일기, 태그와 검색\n• 하루 회고: 플래너에서 그날의 일기를 바로 열기\n\n습관 & 목표\n• 실제 연속 기록이 쌓이는 습관 체크리스트\n• 진행률을 확인하는 목표 관리\n\n레벨업\n• 하는 모든 일로 XP를 얻고 레벨업\n• 일일 퀘스트와 하루 성공 점수\n• 9가지 업적 배지\n• 스트릭 방패: 7일 연속마다 1개 획득, 하루를 놓쳐도 방패가 연속 기록을 지켜 줘요\n\n나의 여정\n• 기분 색으로 채워지는 월간 캘린더, 기분 분포와 월간 요약\n\n개인정보 걱정 없이\n• 회원가입·광고·추적 없음, 완전한 오프라인 사용\n• 모든 기록은 내 기기에만 저장\n• PIN 또는 비밀번호 앱 잠금\n\n나만의 스타일\n• 6가지 버디 캐릭터와 5가지 컬러 테마\n• English, 한국어, 日本語, 中文, Filipino, Русский 지원\n\n오늘의 작은 한 걸음이 내일의 큰 성장이 됩니다. 지금 LEVEL DAY를 시작하세요.",
-      "en": "LEVEL DAY turns your everyday into a game you actually want to play. Plan your day, check in with your mood, keep your habits, write a little, and watch yourself level up — one day at a time.\n\nDAILY PLANNER\n• Week strip: swipe between days, jump to any date, see your mood and progress at a glance\n• To-dos with time and priority, sorted into a simple daily schedule\n• Repeating to-dos: every day, weekdays, or the days you choose\n• To-do reminders at the time you set\n• Bring unfinished tasks from earlier days to today in one tap\n\nMOODS & DIARY\n• 8 moods to check in with how you really feel\n• 2,000 quotes and pieces of advice matched to your mood, with gentler words on hard days\n• Diary with highlight, gratitude, challenge and notes, plus tags and search\n• Daily reflection: open any day's diary straight from the planner\n\nHABITS & GOALS\n• Habit checklist with real streaks\n• Goals with progress tracking\n\nLEVEL UP\n• Earn XP and level up from everything you do\n• Daily quests and a Success Score for each day\n• 9 achievement badges to unlock\n• Streak Shields: earn one every 7 days in a row; miss a day and a shield keeps your streak alive\n\nYOUR JOURNEY\n• Monthly mood calendar, mood distribution and month summary\n\nPRIVATE BY DESIGN\n• No account, no ads, no tracking — works fully offline\n• Everything stays on your device\n• App Lock with PIN or password\n\nMAKE IT YOURS\n• 6 buddy characters and 5 color themes\n• Available in English, 한국어, 日本語, 中文, Filipino and Русский\n\nSmall steps today, big wins tomorrow. Start your LEVEL DAY.",
-      "ja": "LEVEL DAY は、いつもの毎日を「続けたくなるゲーム」に変えます。一日を計画し、気分をチェックし、習慣を続け、少しだけ書き留める。一日ずつレベルアップする自分に出会えます。\n\nデイリープランナー\n• 週間ストリップ：日付をスワイプ、好きな日へジャンプ、気分と進み具合がひと目でわかる\n• 時間と優先度つきのタスクを一日のスケジュールとして整理\n• 繰り返しタスク：毎日・平日・好きな曜日\n• 設定した時間にタスクのリマインダー\n• 前の日の未完了タスクをワンタップで今日へ\n\n気分と日記\n• 8つの気分で今の気持ちをチェック\n• 気分に合わせた名言とアドバイス 2,000件。つらい日にはやさしい言葉を\n• ハイライト・感謝・チャレンジ・メモを書ける日記、タグと検索つき\n• 1日のふりかえり：プランナーからその日の日記をすぐに開ける\n\n習慣と目標\n• 本当の連続記録が積み上がる習慣チェックリスト\n• 進捗がわかる目標管理\n\nレベルアップ\n• すべての行動で XP を獲得してレベルアップ\n• デイリークエストと1日のサクセススコア\n• 9種類の実績バッジ\n• ストリークシールド：7日連続ごとに1つ獲得。1日休んでもシールドが連続記録を守ります\n\nあなたの歩み\n• 気分の色で埋まる月間カレンダー、気分の分布と月のまとめ\n\nプライバシー第一\n• アカウント・広告・トラッキングなし、完全オフラインで使えます\n• すべてのデータは端末の中だけに保存\n• PIN またはパスワードによるアプリロック\n\n自分らしく\n• 6種類のバディキャラクターと5つのカラーテーマ\n• English、한국어、日本語、中文、Filipino、Русский に対応\n\n今日の小さな一歩が、明日の大きな成長に。LEVEL DAY をはじめましょう。",
-      "zh": "LEVEL DAY 把平凡的每一天变成你真正想玩的游戏。规划一天、记录心情、坚持习惯、写下几句话，看着自己一天天升级。\n\n每日计划\n• 周视图：滑动切换日期、跳转到任意一天，一眼看到心情和进度\n• 带时间和优先级的待办，整理成简单的每日日程\n• 重复待办：每天、工作日或自选星期\n• 在设定时间提醒待办\n• 一键把之前未完成的任务移到今天\n\n心情与日记\n• 8 种心情，记录真实的感受\n• 2,000 条与心情匹配的名言和建议，难过的日子给你更温柔的话\n• 日记可记录亮点、感恩、挑战和备注，支持标签和搜索\n• 每日回顾：从计划中直接打开当天的日记\n\n习惯与目标\n• 真正累计连续天数的习惯清单\n• 可追踪进度的目标管理\n\n升级成长\n• 每一次行动都能获得经验值并升级\n• 每日任务挑战和每日成功分数\n• 9 枚成就徽章\n• 连续保护盾：每连续 7 天获得 1 个，错过一天时自动保住你的连续记录\n\n你的旅程\n• 用心情颜色填满的月历、心情分布和月度总结\n\n隐私优先\n• 无需账号、无广告、无追踪，完全离线可用\n• 所有数据只保存在你的设备上\n• 支持 PIN 或密码应用锁\n\n打造你的风格\n• 6 个伙伴角色和 5 种配色主题\n• 支持 English、한국어、日本語、中文、Filipino、Русский\n\n今天的一小步，明天的一大步。现在就开始你的 LEVEL DAY。",
-      "ru": "LEVEL DAY превращает обычные будни в игру, в которую действительно хочется играть. Планируйте день, отмечайте настроение, держите привычки, пишите пару строк — и смотрите, как вы растёте день за днём.\n\nЕЖЕДНЕВНИК\n• Лента недели: листайте дни, переходите к любой дате, видьте настроение и прогресс сразу\n• Задачи со временем и приоритетом в виде простого расписания дня\n• Повторяющиеся задачи: каждый день, по будням или в выбранные дни\n• Напоминания о задачах в указанное время\n• Перенос невыполненных задач на сегодня одним касанием\n\nНАСТРОЕНИЕ И ДНЕВНИК\n• 8 настроений, чтобы отметить, как вы на самом деле себя чувствуете\n• 2000 цитат и советов под ваше настроение — в трудные дни слова мягче\n• Дневник: главное за день, благодарность, вызов и заметки, а также теги и поиск\n• Итоги дня: открывайте запись дневника прямо из ежедневника\n\nПРИВЫЧКИ И ЦЕЛИ\n• Чек-лист привычек с настоящими сериями\n• Цели с отслеживанием прогресса\n\nНОВЫЕ УРОВНИ\n• Получайте опыт (XP) и повышайте уровень за всё, что делаете\n• Ежедневные квесты и оценка успеха дня\n• 9 значков достижений\n• Щиты серии: один за каждые 7 дней подряд; пропустили день — щит сохранит серию\n\nВАШ ПУТЬ\n• Календарь настроений за месяц, распределение настроений и итоги месяца\n\nКОНФИДЕНЦИАЛЬНОСТЬ ПРЕЖДЕ ВСЕГО\n• Без аккаунта, рекламы и отслеживания — полностью офлайн\n• Все данные хранятся только на вашем устройстве\n• Блокировка приложения PIN-кодом или паролем\n\nПОД СЕБЯ\n• 6 персонажей-компаньонов и 5 цветовых тем\n• Доступно на English, 한국어, 日本語, 中文, Filipino и Русский\n\nМаленькие шаги сегодня — большие победы завтра. Начните свой LEVEL DAY.",
-      "fil": "Ginagawang laro ng LEVEL DAY ang bawat araw mo — larong gugustuhin mong laruin. Planuhin ang araw, i-check ang iyong mood, panatilihin ang mga gawi, magsulat nang kaunti, at panoorin ang sarili mong mag-level up, isang araw sa bawat pagkakataon.\n\nDAILY PLANNER\n• Week strip: mag-swipe sa mga araw, tumalon sa anumang petsa, makita agad ang mood at progreso\n• Mga gawain na may oras at priyoridad, nakaayos bilang simpleng iskedyul\n• Umuulit na gawain: araw-araw, tuwing weekday, o mga araw na pipiliin mo\n• Paalala sa gawain sa oras na itinakda mo\n• Dalhin sa ngayon ang mga hindi natapos na gawain sa isang tap\n\nMOOD AT DIARY\n• 8 mood para i-check kung ano talaga ang nararamdaman mo\n• 2,000 quote at payo na tugma sa iyong mood, may mas malumanay na salita sa mabibigat na araw\n• Diary na may highlight, pasasalamat, hamon at tala, kasama ang tag at search\n• Pagninilay sa araw: buksan ang diary ng araw mula mismo sa planner\n\nMGA GAWI AT LAYUNIN\n• Checklist ng gawi na may totoong streak\n• Mga layunin na may pagsubaybay sa progreso\n\nMAG-LEVEL UP\n• Kumita ng XP at mag-level up sa lahat ng ginagawa mo\n• Pang-araw-araw na quest at Success Score bawat araw\n• 9 na achievement badge\n• Streak Shield: makakuha ng isa bawat 7 sunod-sunod na araw; kapag may lumaktaw na araw, pinapanatili nito ang iyong streak\n\nANG IYONG PAGLALAKBAY\n• Buwanang kalendaryo ng mood, distribusyon ng mood at buod ng buwan\n\nPRIBADO MULA SA SIMULA\n• Walang account, walang ads, walang tracking — gumagana kahit offline\n• Lahat ay nananatili sa iyong device\n• App Lock gamit ang PIN o password\n\nGAWING IYO\n• 6 na buddy character at 5 kulay na tema\n• Available sa English, 한국어, 日本語, 中文, Filipino at Русский\n\nMaliliit na hakbang ngayon, malalaking panalo bukas. Simulan ang iyong LEVEL DAY."
+      "ko": "오늘의 여유에 맞춰 5분, 15분, 30분 중 하나를 고르세요. 바쁜 날에는 2분 다시 시작으로 작은 실천부터 남길 수 있어요.\n\n이번 주에 집중할 습관을 정하고 버디와 전망대까지 걸어가 보세요. 습관을 실천할 때마다 1점, 목표를 달성하면 4점씩 쌓여 별빛 야영지가 하늘 왕국으로 자라요.\n\n활동한 날이 쌓일수록 여우 버디가 자라고 장비 여섯 가지가 열려요. 원하는 장비를 착용하고 지난 2주를 비교해 다음 주 목표를 정해요.\n\n기존 일기, 할 일, 습관과 목표를 함께 관리해요. 화면은 시스템 설정, 라이트, 다크 중에서 고를 수 있어요.\n\n여우와 5분 집중 · 5분을 채우고 여우를 눌러 회고를 남겨 보세요. 하루 한 번 왕국에 1점이 쌓여요. 선택 기능이에요. 다른 앱 위에 캐릭터를 표시하며 화면 내용을 읽지 않아요. 드래그로 옮기고 × 또는 알림으로 종료하세요. 화면을 끄면 종료돼요.",
+      "en": "Choose a 5, 15 or 30 minute session to match your energy. Try a two-minute restart on busy days.\n\nPick one habit for a weekly expedition. Each habit check adds one point and each completed goal adds four. Watch a starlit camp grow into a sky kingdom.\n\nActive days grow your fox and unlock six pieces of equipment. Equip a favorite, compare the past two weeks and set a goal for next week.\n\nKeep your diary, tasks, habits and goals together. Follow your phone’s appearance or choose light or dark mode.\n\nFocus with Fox · 5 min · Finish five minutes and tap Fox to reflect. Add one kingdom point per day. Optional display over other apps. The character cannot read your screen. Drag to move. Stop with × or the notification. Screen off ends the session.",
+      "ja": "今日の調子に合わせて5分、15分、30分を選択。忙しい日は2分の再スタートから。\n\n今週の習慣を一つ選び、バディと展望台へ。習慣の実践で1点、目標達成で4点。星空のキャンプが空の王国に育ちます。\n\n活動した日数でキツネが成長し、6種類の装備が解放されます。好きな装備を選び、直近の2週間を比べて来週の目標を決めましょう。\n\n日記、タスク、習慣と目標をまとめて管理。端末に合わせる表示、ライト、ダークから選べます。\n\nキツネと5分集中 · 5分集中してキツネをタップ。振り返りで1日1回王国に1点。 任意で他のアプリの上に表示。画面は読みません。ドラッグで移動、×または通知で終了。画面オフでも終了します。",
+      "zh": "根据今天的状态选择5、15或30分钟。忙碌时可以从两分钟重新开始。\n\n选一个本周习惯，与伙伴走向观景台。每次践行习惯得1分，达成目标得4分。星光营地逐渐成长为天空王国。\n\n积累活跃天数，让狐狸成长并解锁六件装备。穿戴喜欢的装备，对比最近两周，制定下周目标。\n\n一起管理日记、待办、习惯和目标。可跟随系统或选择浅色与深色模式。\n\n跟狐狸专注5分钟 · 完成5分钟后轻触狐狸写下感想，每天为王国加1分。 可选悬浮显示，不读取屏幕。拖动可移动，点×或通知可结束，息屏自动停止。",
+      "ru": "Выберите 5, 15 или 30 минут по силам. В загруженный день начните с двух минут.\n\nВыберите привычку для похода на неделю. Отметка привычки даёт один балл, выполненная цель — четыре. Лагерь под звёздами растёт до небесного королевства.\n\nЗа активные дни лисёнок растёт и открывается шесть предметов. Выберите снаряжение, сравните две недели и поставьте новую цель.\n\nДневник, задачи, привычки и цели в одном месте. Выберите светлую, тёмную или системную тему.\n\n5 минут с лисёнком · Через 5 минут нажмите на лисёнка и запишите итог. Это даёт один балл в день. Показ поверх других приложений по желанию. Содержимое экрана недоступно. Перетащите для перемещения. Закройте через × или уведомление. Выключение экрана завершает сеанс.",
+      "fil": "Pumili ng 5, 15 o 30 minuto ayon sa lakas mo. Kung abala, magsimulang muli sa loob ng dalawang minuto.\n\nPumili ng gawi para sa lingguhang paglalakbay. Isang puntos sa bawat pagtupad sa gawi at apat sa natapos na layunin. Mula sa kampo, palaguin ang kaharian sa langit.\n\nSa mga aktibong araw, lumalaki ang soro at nabubuksan ang anim na kagamitan. Isuot ang paborito, ihambing ang dalawang linggo at itakda ang susunod na layunin.\n\nPagsamahin ang talaarawan, gawain, gawi at layunin. Sundin ang system o pumili ng maliwanag o madilim na tema.\n\n5 minuto kasama si Fox · Tapusin ang 5 minuto at i-tap si Fox para magsulat. Isang puntos bawat araw para sa kaharian. Opsiyonal na patong sa ibang app. Hindi binabasa ang screen. I-drag para ilipat. Isara sa × o abiso. Hihinto kung patay ang screen.",
+      "hi": "अपनी ऊर्जा के अनुसार 5, 15 या 30 मिनट का सत्र चुनें। व्यस्त दिनों में दो मिनट का रीस्टार्ट लें।\n\nसाप्ताहिक अभियान के लिए एक आदत चुनें। हर आदत पूरी करने पर एक पॉइंट मिलता है और हर लक्ष्य पूरा करने पर चार पॉइंट मिलते हैं। तारों से जगमगाते शिविर को आकाश के साम्राज्य में बदलते हुए देखें।\n\nसक्रिय दिनों में आपकी लोमड़ी बड़ी होती है और छह उपकरण अनलॉक होते हैं। अपना पसंदीदा उपकरण चुनें, पिछले दो हफ्तों की तुलना करें और अगले हफ्ते के लिए लक्ष्य निर्धारित करें।\n\nअपनी डायरी, कार्य, आदतें और लक्ष्य एक साथ रखें। अपने फ़ोन के डिस्प्ले को फॉलो करें या लाइट या डार्क मोड चुनें।\n\nलोमड़ी के साथ ध्यान केंद्रित करें · 5 मिनट · पांच मिनट पूरे होने पर चिंतन करने के लिए लोमड़ी पर टैप करें। प्रतिदिन एक साम्राज्य पॉइंट जोड़ें। अन्य ऐप्स के ऊपर डिस्प्ले वैकल्पिक है। यह कैरेक्टर आपकी स्क्रीन नहीं पढ़ सकता। इसे स्थानांतरित करने के लिए ड्रैग करें। × या नोटिफिकेशन से रोकें। स्क्रीन बंद करने पर सत्र समाप्त हो जाता है।",
+      "es": "Elige una sesión de 5, 15 o 30 minutos que se ajuste a tu energía. Prueba un reinicio de dos minutos en días ajetreados.\n\nElige un hábito para una expedición semanal. Cada comprobación de hábito suma un punto y cada objetivo completado suma cuatro. Observa cómo un campamento estrellado se convierte en un reino celestial.\n\nLos días activos hacen crecer a tu zorro y desbloquean seis piezas de equipo. Equipa tu favorita, compara las dos últimas semanas y establece un objetivo para la próxima.\n\nMantén tu diario, tareas, hábitos y objetivos organizados. Personaliza la apariencia de tu teléfono o elige el modo claro u oscuro.\n\nEnfócate con el Zorro · 5 min · Completa los cinco minutos y toca el Zorro para reflexionar. Añade un punto de reino por día. Visualización opcional sobre otras aplicaciones. El personaje no puede leer tu pantalla. Arrastra para mover. Detén la sesión con × o la notificación. Apagar la pantalla finaliza la sesión.",
+      "pt": "Escolha uma sessão de 5, 15 ou 30 minutos, de acordo com sua energia. Experimente uma pausa de dois minutos em dias corridos.\n\nEscolha um hábito para uma expedição semanal. Cada verificação de hábito adiciona um ponto e cada meta concluída adiciona quatro. Veja um acampamento sob as estrelas se transformar em um reino celestial.\n\nDias ativos fazem sua raposa crescer e desbloqueiam seis peças de equipamento. Equipe seu favorito, compare as últimas duas semanas e defina uma meta para a próxima semana.\n\nMantenha seu diário, tarefas, hábitos e metas organizados. Siga a aparência do seu telefone ou escolha o modo claro ou escuro.\n\nFoco com a Raposa · 5 min · Complete cinco minutos e toque na Raposa para refletir. Adicione um ponto de reino por dia. Exibição opcional sobre outros aplicativos. O personagem não consegue ler sua tela. Arraste para mover. Pare com × ou com a notificação. Desligar a tela encerra a sessão.",
+      "fr": "Choisissez une session de 5, 15 ou 30 minutes selon votre énergie. Essayez une pause de deux minutes les jours chargés.\n\nChoisissez une habitude pour une expédition hebdomadaire. Chaque habitude validée rapporte un point et chaque objectif atteint, quatre. Voyez votre campement étoilé se transformer en royaume céleste.\n\nLes journées actives font grandir votre renard et débloquent six équipements. Équipez-vous de votre équipement préféré, comparez les deux dernières semaines et fixez-vous un objectif pour la semaine suivante.\n\nGardez votre journal, vos tâches, vos habitudes et vos objectifs au même endroit. Suivez l'apparence de votre téléphone ou choisissez le mode clair ou sombre.\n\nConcentrez-vous avec le Renard · 5 min · Après cinq minutes, touchez le Renard pour faire le point. Gagnez un point de royaume par jour. Affichage optionnel par-dessus les autres applications. Le personnage ne peut pas lire votre écran. Faites glisser pour vous déplacer. Arrêtez avec × ou la notification. Éteignez l'écran pour terminer la session.",
+      "de": "Wähle eine 5-, 15- oder 30-minütige Session, die zu deinem Energielevel passt. An stressigen Tagen hilft ein zweiminütiger Neustart.\n\nSuch dir eine Gewohnheit für deine wöchentliche Expedition aus. Jede Gewohnheitsprüfung bringt einen Punkt, jedes erreichte Ziel vier. Beobachte, wie aus einem sternenklaren Lager ein Himmelskönigreich wird.\n\nAn aktiven Tagen wächst dein Fuchs und du schaltest sechs Ausrüstungsgegenstände frei. Rüste deinen Favoriten aus, vergleiche die letzten zwei Wochen und setze dir ein Ziel für nächste Woche.\n\nBehalte Tagebuch, Aufgaben, Gewohnheiten und Ziele an einem Ort. Passe die Anzeige an das Design deines Smartphones an oder wähle den hellen oder dunklen Modus.\n\nFokussiere mit dem Fuchs · 5 Min. · Nach fünf Minuten tippe auf den Fuchs, um zu reflektieren. Erhalte täglich einen Königreichspunkt. Optionale Anzeige über anderen Apps. Die Spielfigur kann deinen Bildschirm nicht lesen. Zum Bewegen wischen. Beende mit × oder der Benachrichtigung. Bildschirm ausschalten beendet die Session.",
+      "id": "Pilih sesi 5, 15, atau 30 menit yang sesuai dengan energi Anda. Cobalah sesi istirahat dua menit di hari-hari sibuk.\n\nPilih satu kebiasaan untuk ekspedisi mingguan. Setiap pengecekan kebiasaan menambah satu poin dan setiap tujuan yang tercapai menambah empat poin. Saksikan perkemahan bertabur bintang tumbuh menjadi kerajaan langit.\n\nHari-hari aktif mengembangkan rubah Anda dan membuka enam perlengkapan. Lengkapi perlengkapan favorit Anda, bandingkan dua minggu terakhir, dan tetapkan tujuan untuk minggu depan.\n\nSimpan buku harian, tugas, kebiasaan, dan tujuan Anda secara bersamaan. Ikuti tampilan ponsel Anda atau pilih mode terang atau gelap.\n\nFokus dengan Rubah · 5 menit · Selesaikan lima menit dan ketuk Rubah untuk merenung. Tambahkan satu poin kerajaan per hari. Tampilan opsional di atas aplikasi lain. Karakter tidak dapat membaca layar Anda. Seret untuk memindahkan. Berhenti dengan × atau notifikasi. Layar mati mengakhiri sesi."
     },
     "localizedScreenshots": {
       "en": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/f4XD1NCOhDqA6ZI0v-ykJW_1j9ZOnug1Zryya0P6pOzxTlgslGy1WA-HUw2o_0srBod3DdT3xKcK2suAwUBv2A=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphY6GvVFkvAJF2IvYPoEds3JRKq_4yuxZqj9VlBlnonq_2tlemi8RsbUyAa6xJPIw3NEbCv0T6-j0R-nybmJi8qB2JdkMIs=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/FzPqK31DIAg-idW7XC6_AY16v5fL9yWzqAcuJkVZFJ3trJDDfMryL5F_cdkQlIKL1IPnP_bNGRIH12OANrw-=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaSvqVRXEUBDw7CrfGwS0E02tJaZmfm6iWbiiLP_Eg8kkJbqrbvtiTiy3DrAOoyup9L3cpnI87GCvq2Dr5ocsECuUyD21w=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/6BcGL3GTVRDKMtVkm8SaksUAjVgrkd70YKNM3zq6kbO9aQ5OBZwzY7wbVOZIUrBmWqCT-9zrAZHSZgGEdAZNSm0=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaosQc9e6dnBxojk5_d-XloDJht22Zao9z9iHjG_sF4ceE90e0NAZxx1Z_wtsA7y5wug4Ub51td67I1JTqdgThdbuu0oW0=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/cy32IsEjDl_GlTWiTMpt2ykC7mq5hJZhH__CYQkgE8sOsMTz0udd4IC-Cy2Qlcbf9Ges0ZgEQbQ6IP8MHLQjEA=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphavD_Fosdsx5BycDqWDyQEG0QmIaaWBDPby0oREuepS2EFKix_qwVhK9UJp4ppLRIzrziBpqBMOZInwnDFp3BUbHTUJrLY=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/5wa2R7T1BjHGB8jJkgcHO_XTdQ-uvLhHvJwjtU1Px423wcEk6md9-ihzsh7EBX_Hp0dpnNLMlM_7w-1oSA_6kg=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZc2t8Shp4vj6KuCBIdeqX6FN9p8-fNb-y7Ua9mDlmMwln8PjpyLPrL89E462QpFCgE_w2CIcnj2tycA92mFoKwpx9tniFl=w1000",
+          "width": 1080,
+          "height": 1920
         }
       ],
       "fil": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/nZPJ0pLS5kYpskJTDDSPJKGHJLGtHafLfCHms4IHWu1NZzwnzUsnAYqNnoy2ykSlm8KbfzAz1tXOTQlLgM6i=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaCXeqvJZ8IbomRJDFRRdMaEUgdOoWHIXGWZ08_7ZAUuoF5MrLX-SeYZKU5y4t1kovNOGUIgMYdrkngWLAaca9q3125bA=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/0qSD_azZ9u5lXxJGfruJP7J12VsJqYjcA0TQx68pbqG3Y_OWw4qscPRTtUWZdEr6d3tGL7BiJuvSTHZMpM9PRss=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaJ1WIOaHH_61tFDBZMZqfP_Xs6MmqKI4ejcoq_M0kS9RNU6s3xHZoMuDcrUvmzdVcaWMZN-2vQm2RIjaMVbx5XFc9XuOMA=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/fbYORnP4QlOfBJvmu5ZVzAd3qSyw5fARmnwG8_LpV0d_Dqf6FuQEUf7yl9stOcUJ7OHQ--iYohDB_42ssVBUhg=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYprTNYjRzfOKQsI8G7Bac-gu3va3xu1RG6mjELE2uTPWm_M_FcitjiDidhLzs6bPeOL_afoUeQ72yt6re26QrQEcoaVQ=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/LPYDM53ySB78d1s-aO9KWif0lZxgp8HkVmsKQ_fCzQPTzO73oO2XKBbEwBN1hvZSl_co6eQ6cguSNSJgS9P2WA=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaMGWYgP90g4tqqnUpil4fDbTLDZTdSm34hE_rtJ_dRxYT0U9TaGFTOeUe-UO4mE7ZePqiYubWAWpLMjkMEANEvo5I-kg=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/Rdesl7qO_xxviBWIXp12n3qFB2e3JuBugZUK6BSgy5FDW-rxFe9dD2i4Wor6yEMALAIYg7Qfn4gJ0veQJ2nVOA=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbrk6KdgeQXEkwL9FeqrL67GBa8k9uZVpEcfz1MA1Q2rthXc4p60YuY4HUoPn6EISA2XEnIixHc2doDnIAULdxO_SoG0A=w1000",
+          "width": 1080,
+          "height": 1920
         }
       ],
       "ja": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/5o9IsgTQT5TkRPPY23zMDtgvvhhByz95qTRiD5B1QrwHlhEHKC-9hO-No2v9H2Awt8YvILhvHgL3LmBwXDMfXg=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphY4iry-S0h8wocA87DbPghDHLHYqy1JZIjee0Zx4QOWUoVqtSY9dshQSXoYDYWETQXu4XFUwqCKBpOpz6TJbfA2Kix4rw=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/jtuVV7O4-7ObERiQo9_mNXVDM0PYX5AuhLCaXN0tN6ofGf_21NyPfyLrGPlteAG6hgOR-Mc3aB7cDAWEnFNKjg=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZAz5Gohc2B4gWN8Ca2VvQSqIgoCDmLy__ffw8wVRTCRxRX1A1pYxEeQxuaqaSseIV96yH-KmRKVwzvEuEF6Pu1LchG3Ho=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/OfO9huqEC86rOsD_WYbJcSozWdRPu62b0BSCsMJ6j7-X4Y8vhlgrlJMs-BlN6Qcveo6mi1Dd-eZpfZ_6kmc5Xg=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaP-2XEDzmp05LSj_GknMcE8VvGgFFOXW9neCK9OXp3WIaMS9ZQwmWKm7Uv-BokC3ZrQuMC71AMsLVEjM_pT4NaJAbI0ZB8=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/c8VwBCQXxPACGZwVf2dnP4fC3lK-2AJzblclnvV4U7wLEZQ73HF6HBmllxWCpG_JSqiauZo0t-1uh1EI--84jYo=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphY_sAoB2mbK7p1faVUqmnYN7tTUO2zp9rYmL-8QuV8g36598QbifQPCIDug810tA-y-0X7I7UXIWtvPd5i5PzE-ZJe_3mc=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/7Mju225PNUBDeEaBC7z3UfJlk6CIgS_XhDU_drXhBnsVA-Obq4uEh8tNNGU2KYQl3ky9zoZx3BTPdTSVFfEJ=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbzIkqbUfCV75TSnYxtg2VW4BeXSTKirP5k_jXnO_-U3_NXEQakpCnjvexrt9dV51MI-7-IP76cWtZnHV3tft8n3RP3FhE=w1000",
+          "width": 1080,
+          "height": 1920
         }
       ],
       "ko": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/oOQMUTlV72dzFacy8su5GUs10AExF-hF-qDQXO5269n4F910TZ_qQHgV9pigHzLCaFugnhL3L76gXTPcQ4SwT-4=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/levelday-play-20261030-01.webp",
-          "thumb": "images/screenshots/levelday-play-20261030-01-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYPs6vKPrmsdmwcS2E2OrdXZ0oxwODrY2WMGa8intiiMANmFWVtZ6rlTv0UTphfBOreUz0u_dptk3N0gtCQnDlI3ID4utU=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/iHXR7haPgRrynlgW_Sng5QJE7lCLcRC6GgNcI0-NedWIpu5_lQbad-41RG8OxiMvDAkmtbXg5Bjfprdr_6-NWa8=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/levelday-play-20261030-02.webp",
-          "thumb": "images/screenshots/levelday-play-20261030-02-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ0kdPXuByCy3xcPqyUoK2axabyml_i4zMEEqWzj7UxcBmPYtXegGXJ-KYuIXa1Qlmpp3Up70YgWkSDosY8s7buc95Q7g=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/UF4ogeU2yL1JFm460smYjAG3aQVZKiVpXsTULmnGglkfmvh1ifNpmOqcM-v9rpnW-_5_ccvYWv6uEpiLVWxdVw=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/levelday-play-20261030-03.webp",
-          "thumb": "images/screenshots/levelday-play-20261030-03-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYfVV7fEMV-fjkiRnH_oUtNhVN9EnKeL56quAsBlgG9ywbV140lmxs-pGVsV4ZhIDOKTO7mrtIAhXbzqKLVUsV_kwAUZ26c=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/u73PXT1uvJ8ypnrYzKMEwTI8yzB1td_XBykXlIuUB3KawseKQLHn9u5VkghUIrdUNQNqPnJ_-q_SHe0MbuLKE-8=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/levelday-play-20261030-04.webp",
-          "thumb": "images/screenshots/levelday-play-20261030-04-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYi23dhuOPS0vFvja9BjR_toeWMJGBU0i9xyYH8hPMGfvNqGvriorNq9na_8hWaaz4JJ6xylE2oenFzordc9N1qY9HX9w=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/PDAgj11EoMOakdpbp_lZkoxaQAlyS51Aug9m7Yas3Ylef3jGBKULdfMMG9rMhfxiKgeZBFnWrMwUU__Sn4ioWw=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/levelday-play-20261030-05.webp",
-          "thumb": "images/screenshots/levelday-play-20261030-05-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZlhHl9nUP0mQeX6gf0ryZ0a9NkVKRzkAVeoTWvlKFkl5iQomF1rK0b0a-JDhWIB04wXvXDO4PWEiQjio5VY6aH-j4Xa8uS=w1000",
+          "width": 1080,
+          "height": 1920
         }
       ],
       "ru": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/Q5Xbn292XqCRTeE7Z8em4WOXkDKw2epnpKfgPJLL-gkfsgmr3QaCHEke7KkbcP2n-rcownL3Bnr1Lqp8ElvVGw=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYXmfo4P5OB-MzKfCHnXpEkJ2Cq56nxiRUMPmKYeAUPOz_FMStEWrpfHyMi32p6agzB7yP9jrC_LYqCUOJbMsvzEqYvXTlo=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/8Bzk_frsO1p2hbjG0xk0Gvpa01GY9JOK_gLOVsxTRNzyCMKRy2G5GJQHHAISBbZSWeJTBNpI9z9fnCqL0IbHW3Y=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbur6BZHFSOGWNxlVLSyqzp35dBe49UJt-by6L6EziJfuumWWFLoprDmAZuZ0nQ8F2hYI4Celrbs4hapw1K-1YSjWVWkQ=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/PO2VvoqORn2xOmI9TpGIVGz1A0zPjvC9Tga9ZjmUziSqrLMWEgCf6KcI9ZDazGqDkeDr8NqNcq4Pt92NpPsa=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYV1ZiX9CnoaGN00n8buPLTg5YuJbwEXUDnMK30Rc8ww5rl_Ek-oALL7yLw5mVNlLnuQKBhuImQ0EyP8OW3LeRFk7E3Uw=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/Fg2rRBN7KJNfbwVvaAPHhUd-HYyZWyypEyDBZHcnbhS9kVNV4oUg25EW7-Jy28y3J1lcuLZxcrYNZTVqA95w3iE=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaOqeII8GQIumca8ulPk2Y-_WwYZmZs6gTYKq_wIa7L759RDLFpsf_8Te7jVjocUFFF0BLRNdb6F-gEdbpHnx6bhj9U4c8K=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/S9S7bIBYNpUZ8ePnaonJ6JP6FRfZ85dVygfsCn4OaZK2xEsR1DckePCtUdRKJysVEnTYry-0lJsen4UzJwVc=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZkr7TOQry3FJAdcKnFXZBiCuKlbioza8kbqenscEK09IvdisI9nE_CLrTdRLwuV_WUn9VMR-ZV5Vz1bu3TdonuZ07gFp0=w1000",
+          "width": 1080,
+          "height": 1920
         }
       ],
       "zh": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/w6TP_qT2U65f1z72tbnYxrcziT9qKDY65vwmXub4yyIwAm5pQ3AB9dALKLEhmWOG_tsxjYdSmFJjZBGMEM2D=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZO8qNWCQn3POi0iJZBoOCUNodxgpFZfpCwAd4BVIGwKEO6MdTY003d736446sCXXUrKGThkKUhC9HgNuRJTi5Pm4kJ1Sa0=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/sEsia-0fFgInqVSkCPwosXJo0f6Th69vCmMT9Ymy1PMB19IuDcZ3VlJ-v25K74jc4d4sxNRvOTvvkrpjD5ZRWA=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYGx4ydWcKR8VgtWcVeRPZPyUKSzXqTN2HnrzYMG04J4lJQr9tNe6JZmaJd4DPOdSnUvpLFFECEsaY5x7hR9gjB9cMeYQk=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/yzdy1r3-PUwFipQ6cFQvpbjH9aDAU1H4wFEqSOHVo1rToDKxZl2K3L2EInS6Rp7uY1LI8iFX1x_f3jF2Ze1s=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZjjbyGP38lIh3-tc0C79txjG8OOswtmgcvdlG95mvcD4AESIEKF4ZajsxixIYGthVqd5Aycy8hm8WhmCZ-CmOq8sNspGXm=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/Q_3BxdnceG7M3pibKMB70rhUuMhPGH7uduwSldWPrLQRvEIbTqa1MKrnTrOSR2MqNpwteOl0i-RhId_YXzt6lw=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYRxIU2mG9pu9EOYcGNFtmzncabEvHU0jR69zbn5ychWpYk7gVqCYESrrXbGvxRPJwBpDKI6G87c-ViN2_RN66hKxN3Va_M=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/PcO0NzKKw20hAh_zxKMYz6S5340O6GyA31g3vXLjnt--C_D9tiGJeSHarJG9hNTMqIghd5v0YucdUBSJ7wuysA=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYWfmSd6lc1mfbXNy4_fa1QDoWIW-tGi8fOCyqmo0VZte7uJyPVLmrzz-GkApzPaU6WSN8bNQUk0Q-eRJsuPguU2riwMQA=w1000",
+          "width": 1080,
+          "height": 1920
         }
       ]
     }
@@ -8704,32 +8700,32 @@
       "id": "Kehidupan dan catatan"
     },
     "headline": {
-      "ko": "하루 한 가지 질문으로 채우는 감성 일기. 기분·사진·태그는 내 폰에만.",
-      "en": "One question a day. Your moods, photos and moments stay on your phone.",
-      "ja": "1日ひとつの質問で綴るきもちの日記。写真もことばも、スマホの中だけに。",
-      "zh": "每天一个问题，写下心情与照片。日记只留在你的手机里。",
-      "ru": "Один вопрос в день. Настроение и фото остаются только в вашем телефоне.",
-      "fil": "Isang tanong sa isang araw. Ang iyong mga mood, litrato, at sandali ay mananatili sa iyong telepono.",
-      "hi": "LUMI DAY - Diary & Journal",
-      "es": "LUMI DAY - Diary & Journal",
-      "pt": "LUMI DAY - Diary & Journal",
-      "fr": "LUMI DAY - Diary & Journal",
-      "de": "LUMI DAY - Diary & Journal",
-      "id": "LUMI DAY - Diary & Journal"
+      "ko": "하루의 기분을 기록하고 미래의 나에게 편지를 써요. 한 달의 사진을 한 장으로 간직해요",
+      "en": "Track moods, write to your future self and make a monthly photo page",
+      "ja": "一日の気持ちを記録し、未来の自分へ手紙を書いて、月の写真を一枚に",
+      "zh": "记录一天的心情，给未来的自己写信，把每月回忆做成一页相册",
+      "ru": "Дневник настроения, письма в будущее и фотоальбом месяца",
+      "fil": "Itala ang damdamin, sumulat sa sarili at gumawa ng buwanang pahina ng larawan",
+      "hi": "एक ही दिन में सुहाना सुबह और शांत शाम दोनों का अनुभव हो सकता है",
+      "es": "Una mañana luminosa y una tarde tranquila pueden pertenecer al mismo día",
+      "pt": "Uma manhã ensolarada e uma noite tranquila podem pertencer ao mesmo dia",
+      "fr": "Une matinée lumineuse et une soirée paisible peuvent appartenir à la même journée",
+      "de": "Ein strahlender Morgen und ein ruhiger Abend können zum selben Tag gehören",
+      "id": "Pagi yang cerah dan malam yang tenang bisa terjadi dalam hari yang sama"
     },
     "desc": {
-      "ko": "매일 한 줄이면 충분해요.",
-      "en": "Some days a single line is enough.",
-      "ja": "一行だけでも、じゅうぶんです。",
-      "zh": "有些日子，写一行就够了。",
-      "ru": "Иногда достаточно одной строки.",
-      "fil": "May mga araw na sapat na ang isang linya.",
-      "hi": "अपने दिन, भावनाएँ और यादें एक निजी डायरी में दर्ज करें।",
-      "es": "Guarda tus días, emociones y recuerdos en un diario personal.",
-      "pt": "Registre seus dias, emoções e lembranças em um diário pessoal.",
-      "fr": "Consignez vos journées, vos émotions et vos souvenirs dans un journal personnel.",
-      "de": "Halte deine Tage, Gefühle und Erinnerungen in einem persönlichen Tagebuch fest.",
-      "id": "Catat hari, perasaan, dan kenangan Anda dalam jurnal pribadi."
+      "ko": "아침에는 들뜨고 저녁에는 차분했던 날, 한 가지 기분만 고르기 아쉬웠다면 하루에 여러 번 마음을 남겨 보세요. 루미가 고른 기분에 따라 다른 표정을 보여 줘요.",
+      "en": "A bright morning and a quiet evening can belong to the same day. Log more than one feeling, add a line and see Lumi react.",
+      "ja": "朝はわくわく、夜は穏やか。同じ日にも何度でも気持ちを記録できます。選んだ気分にルミが表情で応えます。",
+      "zh": "早上兴奋，晚上平静。一天可以记录多次心情，添上一句话，看看露米的表情。",
+      "ru": "Утро было радостным, а вечер спокойным? Записывайте настроение несколько раз в день и смотрите, как реагирует Луми.",
+      "fil": "Masaya sa umaga at kalmado sa gabi? Magtala ng iba’t ibang damdamin sa maghapon at tingnan ang reaksiyon ni Lumi.",
+      "hi": "एक ही दिन में सुहाना सुबह और शांत शाम दोनों का अनुभव हो सकता है। एक से अधिक भावनाओं को लिखें, एक पंक्ति जोड़ें और देखें कि Lumi कैसे प्रतिक्रिया करता है।",
+      "es": "Una mañana luminosa y una tarde tranquila pueden pertenecer al mismo día. Registra más de una emoción, añade una línea y observa la reacción de Lumi.",
+      "pt": "Uma manhã ensolarada e uma noite tranquila podem pertencer ao mesmo dia. Registre mais de um sentimento, adicione uma linha e veja a reação de Lumi.",
+      "fr": "Une matinée lumineuse et une soirée paisible peuvent appartenir à la même journée. Notez plusieurs émotions, ajoutez une ligne et observez la réaction de Lumi.",
+      "de": "Ein strahlender Morgen und ein ruhiger Abend können zum selben Tag gehören. Halte mehrere Gefühle fest, füge eine Zeile hinzu und sieh dir Lumis Reaktion an.",
+      "id": "Pagi yang cerah dan malam yang tenang bisa terjadi dalam hari yang sama. Catat lebih dari satu perasaan, tambahkan baris, dan lihat reaksi Lumi."
     },
     "tags": {
       "ko": [],
@@ -8758,201 +8754,221 @@
     "appStoreUrl": null,
     "screenshots": [
       {
-        "src": "images/screenshots/lumiday-01.webp",
-        "thumb": "images/screenshots/lumiday-01-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/m4DxoJ6xGLVWzqDK83pM5bTmBzbcI7iy-RaUqnFhKQxcusE8w7Sewk91sMdWLTBdPPE50D5znQJ8wxSowxdb=w1000",
-        "platform": "Google Play",
-        "width": 941,
-        "height": 1672
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ8RHfS_xH2jvJexZ-wixL4yadwr2Eepj-gwhV5hFYdMaeaZaLwTT8484Yf8AsLjUZa57iotR9oabSP6zBpTSYxFHp02g=w1000",
+        "width": 1080,
+        "height": 1920,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphZ8RHfS_xH2jvJexZ-wixL4yadwr2Eepj-gwhV5hFYdMaeaZaLwTT8484Yf8AsLjUZa57iotR9oabSP6zBpTSYxFHp02g=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphZ8RHfS_xH2jvJexZ-wixL4yadwr2Eepj-gwhV5hFYdMaeaZaLwTT8484Yf8AsLjUZa57iotR9oabSP6zBpTSYxFHp02g=w1000",
+        "platform": "Google Play"
       },
       {
-        "src": "images/screenshots/lumiday-02.webp",
-        "thumb": "images/screenshots/lumiday-02-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/fG4Tq2gdRd0Z_xtu2TZygJd1jpNxeYOcMjcI8MKKcPK5dfb-xN_-VFXy52U3XsgR9A7hn7USgP6MXuE4n6P2=w1000",
-        "platform": "Google Play",
-        "width": 941,
-        "height": 1672
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZaEMijgX5epcheoUQ1ur_TaZvW2TyWLhHQWosbGW4eM6NBRyDKYgkc0ckc01w0pgVT9_Y9QmUjJ9jvJwmN44Jz5-nbHXs=w1000",
+        "width": 1080,
+        "height": 1920,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphZaEMijgX5epcheoUQ1ur_TaZvW2TyWLhHQWosbGW4eM6NBRyDKYgkc0ckc01w0pgVT9_Y9QmUjJ9jvJwmN44Jz5-nbHXs=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphZaEMijgX5epcheoUQ1ur_TaZvW2TyWLhHQWosbGW4eM6NBRyDKYgkc0ckc01w0pgVT9_Y9QmUjJ9jvJwmN44Jz5-nbHXs=w1000",
+        "platform": "Google Play"
       },
       {
-        "src": "images/screenshots/lumiday-03.webp",
-        "thumb": "images/screenshots/lumiday-03-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/d941am6-caRaq9PscMwxovrnGttHmRs0VQlqhNIYnaG3mcTLLXJOxtfgdg7EdIzvv7V_tosyeH5ZiRKQP350=w1000",
-        "platform": "Google Play",
-        "width": 941,
-        "height": 1672
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZzv4mHQz0O_79BDdAqFzWP1ujXPF-C20HQP9MA6mWgEyIdIWWONh5aymsQshYkqk6VlXJfSm2LtNt9W8awVGI5P8Dj9ifi=w1000",
+        "width": 1080,
+        "height": 1920,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphZzv4mHQz0O_79BDdAqFzWP1ujXPF-C20HQP9MA6mWgEyIdIWWONh5aymsQshYkqk6VlXJfSm2LtNt9W8awVGI5P8Dj9ifi=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphZzv4mHQz0O_79BDdAqFzWP1ujXPF-C20HQP9MA6mWgEyIdIWWONh5aymsQshYkqk6VlXJfSm2LtNt9W8awVGI5P8Dj9ifi=w1000",
+        "platform": "Google Play"
       },
       {
-        "src": "images/screenshots/lumiday-04.webp",
-        "thumb": "images/screenshots/lumiday-04-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/hRMKgzOdZ9Gr2dAdOcHqPdvNA0PEccUsZ4RLFrUwdhxhJ5rQ7oxDBxb0KmlUZPKIYMcjREJpuXqojefjfjJ3=w1000",
-        "platform": "Google Play",
-        "width": 941,
-        "height": 1672
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha4OUFKMHW6RnB9RipaYmQnFeTRKb8K0jLSlDep_crIxUAILCyQrGwgXmsMqX4alE2Wjcr7tFo87IMS8vaWOZQDK5B5lg=w1000",
+        "width": 1080,
+        "height": 1920,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecpha4OUFKMHW6RnB9RipaYmQnFeTRKb8K0jLSlDep_crIxUAILCyQrGwgXmsMqX4alE2Wjcr7tFo87IMS8vaWOZQDK5B5lg=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecpha4OUFKMHW6RnB9RipaYmQnFeTRKb8K0jLSlDep_crIxUAILCyQrGwgXmsMqX4alE2Wjcr7tFo87IMS8vaWOZQDK5B5lg=w1000",
+        "platform": "Google Play"
       },
       {
-        "src": "images/screenshots/lumiday-05.webp",
-        "thumb": "images/screenshots/lumiday-05-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/hzLHFi97sDO0wH9HcSUaoBgjnYJxGTHhvpwBvuNYblLg1kITvFvN5EqDyapZVRORU1eI1L66IqkbeTfIbWlkWE8=w1000",
-        "platform": "Google Play",
-        "width": 941,
-        "height": 1672
-      },
-      {
-        "src": "images/screenshots/lumiday-06.webp",
-        "thumb": "images/screenshots/lumiday-06-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/znU7YYaNoqO3SaGzKeYUUZ8oiXxEtfDk5dDb1CEbkRVpzLbFPfH5G82s4l7gIpRBxaNz0SK4-2iOdPqG1D2x5w=w1000",
-        "platform": "Google Play",
-        "width": 941,
-        "height": 1672
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYGS5PLQkhPPF8wORDe9CNgXA0JEDv8aR-NxafGAWLzx9O5JqWYbENcnbwHMTOEuTutqVvBpdnNMfgRjNlpl3QrVBZgL2g=w1000",
+        "width": 1080,
+        "height": 1920,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphYGS5PLQkhPPF8wORDe9CNgXA0JEDv8aR-NxafGAWLzx9O5JqWYbENcnbwHMTOEuTutqVvBpdnNMfgRjNlpl3QrVBZgL2g=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphYGS5PLQkhPPF8wORDe9CNgXA0JEDv8aR-NxafGAWLzx9O5JqWYbENcnbwHMTOEuTutqVvBpdnNMfgRjNlpl3QrVBZgL2g=w1000",
+        "platform": "Google Play"
       }
     ],
     "playDescription": {
-      "ko": "매일 한 줄이면 충분해요.\n\nLUMI DAY는 하루를 가볍게 남기는 감성 일기장입니다. 무엇을 써야 할지 막막할 때, 오늘의 질문이 먼저 말을 걸어옵니다.\n\n■ 오늘의 질문\n500개의 질문이 매일 하나씩 찾아옵니다. 마음에 들지 않으면 하루 세 번까지 다시 뽑을 수 있어요.\n\n■ 오늘을 기록하기\n· 기분 6가지, 날씨, 장소, 태그\n· 사진 최대 5장 — 탭하면 전체화면으로 크게, 좌우로 넘기기\n· 스티커, 테이프, 프레임, 배경으로 꾸미기\n\n■ 다시 꺼내보기\n· 달력에서 한 달의 기분을 한눈에\n· 제목, 본문, 기분, 날씨, 태그, 기간으로 검색\n· 아끼는 날은 하트로 표시해 두기\n· 1년 기분 그래프, 자주 쓴 태그, 사진만 모아 보는 갤러리\n\n■ 함께 자라는 친구\n루미, 모모, 노리, 도리, 피피 중 한 명을 고르세요. 일기를 쓸 때마다 조금씩 자라고, 레벨이 오르면 축하해 줍니다. 연속 기록과 별을 모아 다음 보상에 다가가세요.\n\n■ 나만의 색으로\n파스텔 테마 여섯 가지. 밤에 어울리는 별밤 테마는 친구와 함께 자란 뒤 열립니다.\n\n■ 안심하고 쓰세요\n· 계정도, 회원가입도 없습니다\n· 일기와 사진은 휴대폰 안에만 저장됩니다\n· 앱 잠금(PIN)으로 남의 눈에서 지키기\n· 사진까지 담긴 백업 파일을 직접 보관\n\n■ 하루 한 번 알림\n잊지 않도록 원하는 시간에 조용히 알려드려요.\n\n■ 광고에 대해\n무료로 드리기 위해 화면 아래에 작은 배너 광고가 있습니다. 일기 내용은 광고에 사용되지 않습니다.\n\n한국어, English, 日本語, 简体中文, 繁體中文, Filipino, Русский를 지원합니다.\n\n오늘 하루도, 적어 두면 추억이 됩니다. ✨",
-      "en": "Some days a single line is enough.\n\nLUMI DAY is a gentle diary for the days you want to keep. When you don't know where to start, today's question starts for you.\n\n■ TODAY'S QUESTION\nOne of 500 questions arrives each morning. Not feeling it? Draw another, up to three times a day.\n\n■ WRITE YOUR DAY\n· Six moods, plus weather, place and tags\n· Up to five photos — tap one to open it full screen and swipe through the rest\n· Stickers, tape, frames and backgrounds to decorate\n\n■ LOOK BACK\n· A calendar that shows a whole month of moods at a glance\n· Search by title, text, mood, weather, tag or date\n· Heart the days you want to keep close\n· A year of moods as a graph, your most-used tags, and every photo in one gallery\n\n■ A FRIEND WHO GROWS WITH YOU\nChoose Lumi, Momo, Nori, Dori or Pipi. Your companion grows a little with every story you save, and celebrates with you at each new level. Keep a streak and collect stars to reach the next reward.\n\n■ MAKE IT YOURS\nSix pastel themes. Starry Night opens once you and your companion have grown together.\n\n■ YOURS ALONE\n· No account, no sign-up\n· Your stories and photos stay on your phone\n· Lock the app with a PIN\n· Keep your own backup file, photos included\n\n■ A DAILY NUDGE\nOne reminder a day, at the time you choose.\n\n■ ABOUT ADS\nA small banner sits at the bottom of the screen so the app can stay free. Your diary is never used for advertising.\n\nAvailable in English, 한국어, 日本語, 简体中文, 繁體中文, Filipino and Русский.\n\nWrite today down, and it becomes a memory. ✨",
-      "ja": "一行だけでも、じゅうぶんです。\n\nLUMI DAY は、残しておきたい一日をやさしく綴る日記帳です。何を書けばいいか迷ったときは、今日の質問のほうから声をかけてくれます。\n\n■ 今日の質問\n500問の中から、毎朝ひとつ届きます。気分に合わなければ、1日3回までひき直せます。\n\n■ 今日を記録する\n・6つのきもち、天気、場所、タグ\n・写真は最大5枚 — タップで全画面、左右にスワイプ\n・ステッカー、テープ、フレーム、背景でデコレーション\n\n■ ふりかえる\n・カレンダーで一か月のきもちをひと目で\n・タイトル、本文、きもち、天気、タグ、期間で検索\n・大切な日はハートで印を\n・1年分のきもちグラフ、よく使ったタグ、写真だけのギャラリー\n\n■ いっしょに育つ友だち\nルミ、モモ、ノリ、ドリ、ピピから相棒をひとり。日記を書くたびに少しずつ育ち、レベルが上がるといっしょに喜んでくれます。連続記録と星を集めて、次のごほうびへ。\n\n■ 自分の色に\nパステルのテーマが6種類。夜に似合う星空のテーマは、相棒と育ってから開きます。\n\n■ 安心して書けます\n・アカウントも会員登録もありません\n・日記と写真はスマホの中にだけ保存されます\n・PINロックで人目から守れます\n・写真ごと入ったバックアップファイルは自分で保管\n\n■ 1日1回のお知らせ\n忘れないように、好きな時間にそっとお知らせします。\n\n■ 広告について\n無料でお届けするため、画面下に小さなバナー広告があります。日記の内容が広告に使われることはありません。\n\n日本語、한국어、English、简体中文、繁體中文、Filipino、Русский に対応しています。\n\n今日という日も、書いておけば思い出になります。✨",
-      "zh": "有些日子，写一行就够了。\n\nLUMI DAY 是一本温柔的日记本，替你留住想留住的日子。不知道从哪里写起时，今天的问题会先开口。\n\n■ 今天的问题\n500 个问题，每天清晨送来一个。不合心意？一天最多可以重抽三次。\n\n■ 记下今天\n· 六种心情，还有天气、地点和标签\n· 最多五张照片 — 轻点即可全屏查看，左右滑动翻看\n· 用贴纸、胶带、相框和背景装饰\n\n■ 回头看看\n· 日历上一眼看完整月的心情\n· 按标题、正文、心情、天气、标签或日期搜索\n· 珍惜的日子，点一颗心收藏\n· 一年的心情折线图、最常用的标签，以及只放照片的相册\n\n■ 一起长大的伙伴\n在露米、莫莫、诺里、多里、皮皮中选一个。每写下一篇，它就长大一点；升级时会和你一起庆祝。累积连续记录与星星，去换下一份奖励。\n\n■ 换成你的颜色\n六款柔和主题。适合夜里的「星夜」主题，会在你和伙伴一同长大后开启。\n\n■ 只属于你\n· 无需账号，无需注册\n· 日记和照片只保存在你的手机上\n· 可用 PIN 码锁住应用\n· 备份文件连照片一起，由你自己保管\n\n■ 每天一次提醒\n在你选定的时间，轻声提醒一次。\n\n■ 关于广告\n为了保持免费，屏幕下方有一条小小的横幅广告。你的日记内容绝不会用于广告。\n\n支持简体中文、繁體中文、한국어、English、日本語、Filipino、Русский。\n\n把今天写下来，它就成了回忆。✨",
-      "ru": "Иногда достаточно одной строки.\n\nLUMI DAY — мягкий дневник для дней, которые хочется сохранить. Когда не знаешь, с чего начать, вопрос дня заговорит первым.\n\n■ ВОПРОС ДНЯ\nКаждое утро приходит один из 500 вопросов. Не подходит? Возьмите другой — до трёх раз в день.\n\n■ ЗАПИШИТЕ СВОЙ ДЕНЬ\n· Шесть настроений, а также погода, место и теги\n· До пяти фотографий — нажмите, чтобы открыть во весь экран и листать остальные\n· Наклейки, ленты, рамки и фоны для оформления\n\n■ ОГЛЯНИТЕСЬ НАЗАД\n· Календарь показывает настроения целого месяца одним взглядом\n· Поиск по заголовку, тексту, настроению, погоде, тегу или дате\n· Отметьте сердцем дни, которые хочется держать поближе\n· График настроений за год, самые частые теги и все фотографии в одной галерее\n\n■ ДРУГ, КОТОРЫЙ РАСТЁТ С ВАМИ\nВыберите Луми, Момо, Нори, Дори или Пипи. Спутник растёт с каждой сохранённой записью и радуется вместе с вами на каждом новом уровне. Держите серию дней и собирайте звёзды, чтобы получить следующую награду.\n\n■ СДЕЛАЙТЕ СВОИМ\nШесть пастельных тем. «Звёздная ночь» открывается, когда вы со спутником подрастёте вместе.\n\n■ ТОЛЬКО ВАШЕ\n· Без аккаунта и регистрации\n· Записи и фотографии остаются в вашем телефоне\n· Блокировка приложения PIN-кодом\n· Резервная копия с фотографиями хранится у вас\n\n■ НАПОМИНАНИЕ РАЗ В ДЕНЬ\nОдно напоминание в день, в выбранное вами время.\n\n■ О РЕКЛАМЕ\nВнизу экрана есть небольшой баннер — благодаря ему приложение остаётся бесплатным. Содержимое дневника никогда не используется в рекламе.\n\nДоступно на русском, 한국어, English, 日本語, 简体中文, 繁體中文 и Filipino.\n\nЗапишите этот день — и он станет воспоминанием. ✨",
-      "fil": "May mga araw na sapat na ang isang linya.\n\nAng LUMI DAY ay isang banayad na talaarawan para sa mga araw na gusto mong itago. Kapag hindi mo alam kung saan magsisimula, ang tanong ngayon ay magsisimula para sa iyo.\n\n■ TANONG NGAYON\nIsa sa 500 tanong ang dumarating tuwing umaga. Hindi mo ba nararamdaman? Gumuhit ng isa pa, hanggang tatlong beses sa isang araw.\n\n■ ISULAT ANG IYONG ARAW\n· Anim na mood, kasama ang panahon, lugar at mga tag\n· Hanggang limang larawan — i-tap ang isa para buksan ito sa full screen at i-swipe ang iba\n· Mga sticker, tape, frame at background para palamutihan\n\n■ LINGON\n· Isang kalendaryo na nagpapakita ng isang buong buwan ng mga mood sa isang sulyap\n· Maghanap ayon sa pamagat, teksto, mood, panahon, tag o petsa\n· Isulat ang mga araw na gusto mong panatilihing malapit\n· Isang taon ng mga mood bilang isang graph, ang iyong mga pinakaginagamit na tag, at bawat larawan sa isang gallery\n\n■ ISANG KAIBIGAN NA KASAMA MO ANG PAGLALAKI\nPiliin sina Lumi, Momo, Nori, Dori o Pipi. Medyo lumalago ang iyong kasama sa bawat kwentong iyong ini-save, at nagdiriwang kasama ka sa bawat bagong antas. Panatilihin ang isang streak at mangolekta ng mga bituin upang maabot ang susunod na gantimpala.\n\n■ GAWING IYO ITO\nAnim na pastel na tema. Magbubukas ang Starry Night kapag kayo ng iyong kasama ay lumago nang magkasama.\n\n■ IYO LANG\n· Walang account, walang pag-sign-up\n· Ang iyong mga kwento at larawan ay mananatili sa iyong telepono\n· I-lock ang app gamit ang isang PIN\n· Panatilihin ang iyong sariling backup file, kasama ang mga larawan\n\n■ ISANG PANG-ARAW-ARAW NA PAGPAPALABAS\nIsang paalala sa isang araw, sa oras na iyong pipiliin.\n\n■ TUNGKOL SA MGA AD\nMay isang maliit na banner na nakalagay sa ibaba ng screen upang manatiling libre ang app. Ang iyong talaarawan ay hindi kailanman gagamitin para sa advertising.\n\nMagagamit sa Ingles, 한국어, 日本語, 简体中文, 繁體中文, Filipino at Русский.\n\nIsulat ang araw na ito, at ito ay magiging isang alaala. ✨"
+      "ko": "아침에는 들뜨고 저녁에는 차분했던 날, 한 가지 기분만 고르기 아쉬웠다면 하루에 여러 번 마음을 남겨 보세요. 루미가 고른 기분에 따라 다른 표정을 보여 줘요.\n\n미래의 나에게 편지를 쓰고 다시 읽을 날짜를 정해요. 원하면 본문이 보이지 않는 알림을 받을 수 있어요. 지난 일기를 펼쳐 그날의 나에게 오늘의 답장을 남겨도 원래 글은 그대로예요.\n\n한 달 동안 일기에 붙인 사진 중 최대 네 장을 골라 한 줄을 더하고 사진책 한 페이지를 PNG로 저장하세요. 봄 벚꽃부터 겨울 눈꽃까지 계절을 고르거나 휴대폰의 화면 모드를 따를 수 있어요.\n\n일기는 기기에 저장해요. 앱을 삭제하거나 기기를 옮기기 전에 필요한 기록을 백업해 주세요.\n\n루미와 동행 · 캐릭터를 누르면 앱에서 기분과 한 줄 일기를 남기거나 미래 편지를 볼 수 있어요. 선택 기능이에요. 다른 앱 위에 캐릭터를 표시하며 화면 내용을 읽지 않아요. 드래그로 옮기고 × 또는 알림으로 종료하세요. 화면을 끄면 종료돼요.",
+      "en": "A bright morning and a quiet evening can belong to the same day. Log more than one feeling, add a line and see Lumi react.\n\nWrite a letter to your future self and choose when to revisit it. An optional reminder hides the message. Reply to a past entry without changing the original.\n\nChoose up to four journal photos from a month, add a caption and save a single photo book page as a PNG. Pick a season or let your diary follow the calendar and your phone’s light or dark mode.\n\nEntries stay on your device. Back up what matters before switching phones or uninstalling.\n\nWalk with Lumi · Tap Lumi to log your mood, write a short note or view your letters in the app. Optional display over other apps. The character cannot read your screen. Drag to move. Stop with × or the notification. Screen off ends the session.",
+      "ja": "朝はわくわく、夜は穏やか。同じ日にも何度でも気持ちを記録できます。選んだ気分にルミが表情で応えます。\n\n未来の自分へ手紙を書き、読み返す日を選びましょう。本文を表示しない通知も選べます。過去の日記はそのままに、今の気持ちで返事を書けます。\n\n今月の日記から写真を4枚まで選び、ひとことを添えて写真帳の1ページをPNGで保存。季節や端末のライト・ダーク設定に合わせて表示を変えられます。\n\n日記は端末に保存します。機種変更や削除の前にバックアップしてください。\n\nルミとお散歩 · ルミをタップしてアプリで気分と一言を記録したり、手紙を確認できます。 任意で他のアプリの上に表示。画面は読みません。ドラッグで移動、×または通知で終了。画面オフでも終了します。",
+      "zh": "早上兴奋，晚上平静。一天可以记录多次心情，添上一句话，看看露米的表情。\n\n给未来的自己写封信，选择重读日期。可开启隐藏正文的提醒。给过去的日记写回信，原文保持不变。\n\n从当月日记选取最多四张照片，配上一句话，把一页相册保存为PNG。手动选择四季主题，或跟随日历与手机的深浅色设置。\n\n日记保存在本机，换机或卸载前请备份。\n\n和露米散步 · 轻触露米，回到应用记录心情、写一句日记或查看未来信件。 可选悬浮显示，不读取屏幕。拖动可移动，点×或通知可结束，息屏自动停止。",
+      "ru": "Утро было радостным, а вечер спокойным? Записывайте настроение несколько раз в день и смотрите, как реагирует Луми.\n\nНапишите себе письмо и выберите дату для чтения. Напоминание может скрывать текст. Ответьте на старую запись, не меняя оригинал.\n\nВыберите до четырёх фото за месяц, добавьте подпись и сохраните страницу альбома в PNG. Меняйте сезоны вручную или следуйте календарю и теме телефона.\n\nДневник хранится на устройстве. Создайте резервную копию перед удалением или сменой телефона.\n\nПрогулка с Люми · Нажмите на Люми, чтобы записать настроение, заметку или открыть письма в приложении. Показ поверх других приложений по желанию. Содержимое экрана недоступно. Перетащите для перемещения. Закройте через × или уведомление. Выключение экрана завершает сеанс.",
+      "fil": "Masaya sa umaga at kalmado sa gabi? Magtala ng iba’t ibang damdamin sa maghapon at tingnan ang reaksiyon ni Lumi.\n\nSumulat sa sarili at pumili ng araw para basahin ito. Puwede ang paalalang walang nilalaman ng liham. Sagutin ang lumang tala nang hindi binabago ang orihinal.\n\nPumili ng hanggang apat na larawan mula sa buwan, lagyan ng maikling teksto at i-save ang isang pahina bilang PNG. Pumili ng panahon o sundin ang kalendaryo at tema ng telepono.\n\nSa device ang mga tala. Mag-backup bago lumipat ng telepono o mag-uninstall.\n\nKasama si Lumi · I-tap si Lumi para magtala ng damdamin, maikling tala o tingnan ang mga sulat sa app. Opsiyonal na patong sa ibang app. Hindi binabasa ang screen. I-drag para ilipat. Isara sa × o abiso. Hihinto kung patay ang screen.",
+      "hi": "एक ही दिन में सुहाना सुबह और शांत शाम दोनों का अनुभव हो सकता है। एक से अधिक भावनाओं को लिखें, एक पंक्ति जोड़ें और देखें कि Lumi कैसे प्रतिक्रिया करता है।\n\nअपने भविष्य के लिए एक पत्र लिखें और तय करें कि इसे कब दोबारा देखना है। एक वैकल्पिक रिमाइंडर संदेश को छुपा देता है। मूल संदेश को बदले बिना पिछली प्रविष्टि का उत्तर दें।\n\nएक महीने से अधिकतम चार जर्नल फ़ोटो चुनें, एक कैप्शन जोड़ें और एक फ़ोटोबुक पृष्ठ को PNG फ़ाइल के रूप में सहेजें। कोई मौसम चुनें या अपनी डायरी को कैलेंडर और अपने फ़ोन के लाइट या डार्क मोड के अनुसार चलने दें।\n\nप्रविष्टियाँ आपके डिवाइस पर बनी रहती हैं। फ़ोन बदलने या ऐप को अनइंस्टॉल करने से पहले महत्वपूर्ण डेटा का बैकअप लें।\n\nLumi के साथ चलें · अपनी मनोदशा को रिकॉर्ड करने, एक छोटा सा नोट लिखने या ऐप में अपने पत्रों को देखने के लिए Lumi पर टैप करें। अन्य ऐप्स के ऊपर डिस्प्ले का विकल्प उपलब्ध है। Lumi आपकी स्क्रीन को पढ़ नहीं सकता। स्थानांतरित करने के लिए ड्रैग करें। × या नोटिफिकेशन से रोकें। स्क्रीन बंद करने पर सत्र समाप्त हो जाता है।",
+      "es": "Una mañana luminosa y una tarde tranquila pueden pertenecer al mismo día. Registra más de una emoción, añade una línea y observa la reacción de Lumi.\n\nEscribe una carta a tu yo del futuro y elige cuándo releerla. Un recordatorio opcional oculta el mensaje. Responde a una entrada anterior sin modificar la original.\n\nElige hasta cuatro fotos de tu diario de un mes, añade un pie de foto y guarda una página del álbum de fotos como PNG. Selecciona una estación o deja que tu diario se ajuste al calendario y al modo claro u oscuro de tu teléfono.\n\nLas entradas se guardan en tu dispositivo. Haz una copia de seguridad de lo importante antes de cambiar de teléfono o desinstalar la aplicación.\n\nCamina con Lumi · Toca a Lumi para registrar tu estado de ánimo, escribir una nota breve o ver tus cartas en la aplicación. Visualización opcional sobre otras aplicaciones. El personaje no puede leer tu pantalla. Arrastra para mover. Detén la sesión con × o la notificación. Apagar la pantalla finaliza la sesión.",
+      "pt": "Uma manhã ensolarada e uma noite tranquila podem pertencer ao mesmo dia. Registre mais de um sentimento, adicione uma linha e veja a reação de Lumi.\n\nEscreva uma carta para o seu eu do futuro e escolha quando relê-la. Um lembrete opcional oculta a mensagem. Responda a uma entrada anterior sem alterar a original.\n\nEscolha até quatro fotos do diário de um mês, adicione uma legenda e salve uma única página do álbum de fotos como PNG. Escolha uma estação do ano ou deixe seu diário seguir o calendário e o modo claro ou escuro do seu telefone.\n\nAs entradas permanecem no seu dispositivo. Faça backup do que é importante antes de trocar de telefone ou desinstalar o aplicativo.\n\nCaminhe com Lumi · Toque em Lumi para registrar seu humor, escrever uma pequena nota ou visualizar suas cartas no aplicativo. Exibição opcional sobre outros aplicativos. O personagem não consegue ler sua tela. Arraste para mover. Pare com × ou com a notificação. Desligar a tela encerra a sessão.",
+      "fr": "Une matinée lumineuse et une soirée paisible peuvent appartenir à la même journée. Notez plusieurs émotions, ajoutez une ligne et observez la réaction de Lumi.\n\nÉcrivez une lettre à votre futur vous et choisissez quand la relire. Un rappel optionnel masque le message. Répondez à une entrée précédente sans modifier l'original.\n\nChoisissez jusqu'à quatre photos de journal par mois, ajoutez une légende et enregistrez une page de votre album photo au format PNG. Choisissez une saison ou laissez votre journal suivre le calendrier et le mode clair ou sombre de votre téléphone.\n\nVos entrées restent sur votre appareil. Sauvegardez vos données importantes avant de changer de téléphone ou de désinstaller l'application.\n\nPromenez-vous avec Lumi : touchez Lumi pour noter votre humeur, écrire une courte note ou consulter vos lettres dans l'application. Affichage optionnel par-dessus les autres applications. Le personnage ne peut pas lire votre écran. Faites glisser pour vous déplacer. Arrêtez avec × ou la notification. L'extinction de l'écran met fin à la session.",
+      "de": "Ein strahlender Morgen und ein ruhiger Abend können zum selben Tag gehören. Halte mehrere Gefühle fest, füge eine Zeile hinzu und sieh dir Lumis Reaktion an.\n\nSchreibe einen Brief an dein zukünftiges Ich und bestimme, wann du ihn wieder lesen möchtest. Eine optionale Erinnerung blendet die Nachricht aus. Antworte auf einen früheren Eintrag, ohne den Originaleintrag zu verändern.\n\nWähle bis zu vier Fotos aus einem Monat aus, füge eine Bildunterschrift hinzu und speichere eine einzelne Fotobuchseite als PNG. Wähle eine Jahreszeit oder lass dein Tagebuch dem Kalender und dem Hell- oder Dunkelmodus deines Smartphones folgen.\n\nEinträge bleiben auf deinem Gerät gespeichert. Sichere wichtige Daten, bevor du dein Smartphone wechselst oder die App deinstallierst.\n\nBegleite Lumi: Tippe auf Lumi, um deine Stimmung festzuhalten, eine kurze Notiz zu schreiben oder deine Briefe in der App anzusehen. Optionale Anzeige über anderen Apps. Die Figur kann deinen Bildschirm nicht lesen. Wische, um zu navigieren. Beende die Aktion mit × oder der Benachrichtigung. Wenn sich der Bildschirm ausschaltet, wird die Sitzung beendet.",
+      "id": "Pagi yang cerah dan malam yang tenang bisa terjadi dalam hari yang sama. Catat lebih dari satu perasaan, tambahkan baris, dan lihat reaksi Lumi.\n\nTulis surat untuk diri Anda di masa depan dan pilih kapan ingin membacanya kembali. Pengingat opsional menyembunyikan pesan. Balas entri sebelumnya tanpa mengubah aslinya.\n\nPilih hingga empat foto jurnal dari satu bulan, tambahkan keterangan, dan simpan satu halaman buku foto sebagai PNG. Pilih musim atau biarkan buku harian Anda mengikuti kalender dan mode terang atau gelap ponsel Anda.\n\nEntri tetap ada di perangkat Anda. Cadangkan hal-hal penting sebelum mengganti ponsel atau menghapus instalasi.\n\nJalan-jalan dengan Lumi · Ketuk Lumi untuk mencatat suasana hati Anda, menulis catatan singkat, atau melihat surat Anda di aplikasi. Tampilan opsional di atas aplikasi lain. Karakter tidak dapat membaca layar Anda. Seret untuk memindahkan. Berhenti dengan × atau notifikasi. Layar mati mengakhiri sesi."
     },
     "localizedScreenshots": {
       "en": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/YTSNSwZuZ5PK81lcc6jbfHredsLR_L1YFtIH9_-8u3n256NZ0odQdpJASVwLuRhj4TD5exyCvZTGFWekuUV1fQ=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZpeyG5c_D-_jE6EUBlxSXsvzEebcfHf098Po1DBDTduyKsZ0qsu2ltXFvp0q1zpN7zW4-iBYB6EETqptUKE7Gyar7YG90=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/sdSRwNowazwHGzLu3EBCoK_ViBQMNQKJ5daiQK6cOaSGgCWwO5RINZFq5C9JubmT2F_T_FBVxLUgYyrmQXRY=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphavzqcyk_W7_uAXaamQ9iOcXwMocmav0bnNFthzupVVgnte2MQuBeH8YsgF7LT0hSM-my-jYOdQrdkerg0LrM3_rkcJL3Id=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/Szp6X-Ss0jYvLCC13snRczWlDRwHM2c8nOG4c6GL3onNjVr_GK0fA5cnTLwUcnDS44mMiL9UkPVKrHPt7M0P=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphY3GXFSf-68_LWGgrIg9FPNWdzp8t72mpYA9CMqnOJA0I81MFx0S2uXGImlt4zmaPLfrumJtUuSMhmqGUOuWfncCYlriw=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/OeB7j7ZElDWKGb_wr9U0F1TTDj4uG-jQ8KCxmwvjg4Xmh090LD1G3-6qgPaRpAIctzlkT0AkG91N6x2hJVe0Gn0=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZWvOByJb9WGlJIv9N7Xw-xBYsnc_YW1-olAufbHYZpMmUSlrv22gSsyJt6xi9_bMywniu5QymNkBfkxV2PzlXR9KsKyA=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/RiH5MEP1MREMwV05v_9E3aU8Cn6KWFuBUolM2yxLnv9_mi42q-4cgXGrZqJlWg4so3I8I4lMYzEms_m-bCK6r7g=w1000",
-          "width": 600,
-          "height": 1067
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/SRdostEo6SXfEScqH5xfMtqETgVQMZCDtnP9DtmG4-_A7P-XdcL7KjQPbDPXYKKDfi22TNqtgLvU5SHjcQPGzQ=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYXut0wD3efqUrcJ_CmxQL0GkivWMUnrzhlurX2cnYxqg6D6tspLLHCDG1o0qHry-WcwWFoUCieCzJuIAQsyrSY0RUhsA=w1000",
+          "width": 1080,
+          "height": 1920
         }
       ],
       "ja": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/SkPM-0H0kAKhfceQpbXj7G94iz9_tFh2BzXlDVVpxUvdHvlzspP-6jJqGAeXjsa3VcDUavqUzpLTU24olSFd1Q=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha6mU21RXJ78PQrtXAeAPNcQy7ubcPrgGsKvIkmxlfRA9QD7hfG5olvcJfTk_ZX9rr9S5se1wuZAMyXiIQgO6DQYrF8wOI=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/EzBKNKFunXBVKljTv_5fSfy-SyFcaMrPsU1WeLCVoaSwFz1B4IZCFQeQ-gViQaXD0NO0lf5hLgqKK2vj1Hl6iQ=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb11R15ZI-qLE9nNVHOZY8sdJi55587zOzy-WgkJvFCN441kZ3eLQy5ygymOgv85omMXWtZ08GFj-HuwDHySlyldvfn-yqJ=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/HsF2iM4mXDGSp7KDTgjuOCDKDUJeJvtDK82PNWFYhA_I2Hx2xZkP5I18dE6pnkwbvvupu7JMtxuEH7hkYep6vg=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaFlfVGHwk1prEdYGlI038oV-sRtRA2Z6_r7S4L2Euxk7P67XHM501xyk6X1lvlTokRodv3jHgMrJMNU8nxn7oVTETwmA=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/eyhlji2kK796qBnT6gL9VDV4NEsfEHN_n1imxajD9S07i3os6IZ-WfDciTFFbgQP7s4Tq4NfkACFALS82VFOCQ=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha5f2AdCJXqOvqqBx9dBYVDh7OULCHlh6MLcMp4I_X8jeKlojt3JsOeutViAx1sTl3i7sR8Bt8l7GzaFesxSaVmvxNt-b0=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/wHDXhYH00HHOEoSjgR8zhTG6l1rVAiQkxMq3XKwJFNQ83h59G3opJbQQdI4kemo_uyUeUxVFJTcEX9kM3BDGEg=w1000",
-          "width": 600,
-          "height": 1067
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/CiwpcCZxfdJY3jE7Usfl4kUUGiwqlo690bQ41Y9Lv4FvzK9DgvVsJ-cZrnYLiGcbj9lmuelKTTlnRD1gClbV=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZIo2pIk78mu0eN-UdV5CkC-WDeVTpZGZ9M6ni5-fh-BxXU1ZWnJEjeSVAln8OY8nvRYh5y6VDciJAbnF-gANUUui1aqy8=w1000",
+          "width": 1080,
+          "height": 1920
         }
       ],
       "ko": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/m4DxoJ6xGLVWzqDK83pM5bTmBzbcI7iy-RaUqnFhKQxcusE8w7Sewk91sMdWLTBdPPE50D5znQJ8wxSowxdb=w1000",
-          "width": 941,
-          "height": 1672,
-          "src": "images/screenshots/lumiday-01.webp",
-          "thumb": "images/screenshots/lumiday-01-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ8RHfS_xH2jvJexZ-wixL4yadwr2Eepj-gwhV5hFYdMaeaZaLwTT8484Yf8AsLjUZa57iotR9oabSP6zBpTSYxFHp02g=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/fG4Tq2gdRd0Z_xtu2TZygJd1jpNxeYOcMjcI8MKKcPK5dfb-xN_-VFXy52U3XsgR9A7hn7USgP6MXuE4n6P2=w1000",
-          "width": 941,
-          "height": 1672,
-          "src": "images/screenshots/lumiday-02.webp",
-          "thumb": "images/screenshots/lumiday-02-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZaEMijgX5epcheoUQ1ur_TaZvW2TyWLhHQWosbGW4eM6NBRyDKYgkc0ckc01w0pgVT9_Y9QmUjJ9jvJwmN44Jz5-nbHXs=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/d941am6-caRaq9PscMwxovrnGttHmRs0VQlqhNIYnaG3mcTLLXJOxtfgdg7EdIzvv7V_tosyeH5ZiRKQP350=w1000",
-          "width": 941,
-          "height": 1672,
-          "src": "images/screenshots/lumiday-03.webp",
-          "thumb": "images/screenshots/lumiday-03-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZzv4mHQz0O_79BDdAqFzWP1ujXPF-C20HQP9MA6mWgEyIdIWWONh5aymsQshYkqk6VlXJfSm2LtNt9W8awVGI5P8Dj9ifi=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/hRMKgzOdZ9Gr2dAdOcHqPdvNA0PEccUsZ4RLFrUwdhxhJ5rQ7oxDBxb0KmlUZPKIYMcjREJpuXqojefjfjJ3=w1000",
-          "width": 941,
-          "height": 1672,
-          "src": "images/screenshots/lumiday-04.webp",
-          "thumb": "images/screenshots/lumiday-04-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha4OUFKMHW6RnB9RipaYmQnFeTRKb8K0jLSlDep_crIxUAILCyQrGwgXmsMqX4alE2Wjcr7tFo87IMS8vaWOZQDK5B5lg=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/hzLHFi97sDO0wH9HcSUaoBgjnYJxGTHhvpwBvuNYblLg1kITvFvN5EqDyapZVRORU1eI1L66IqkbeTfIbWlkWE8=w1000",
-          "width": 941,
-          "height": 1672,
-          "src": "images/screenshots/lumiday-05.webp",
-          "thumb": "images/screenshots/lumiday-05-thumb.webp"
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/znU7YYaNoqO3SaGzKeYUUZ8oiXxEtfDk5dDb1CEbkRVpzLbFPfH5G82s4l7gIpRBxaNz0SK4-2iOdPqG1D2x5w=w1000",
-          "width": 941,
-          "height": 1672,
-          "src": "images/screenshots/lumiday-06.webp",
-          "thumb": "images/screenshots/lumiday-06-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYGS5PLQkhPPF8wORDe9CNgXA0JEDv8aR-NxafGAWLzx9O5JqWYbENcnbwHMTOEuTutqVvBpdnNMfgRjNlpl3QrVBZgL2g=w1000",
+          "width": 1080,
+          "height": 1920
         }
       ],
       "zh": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/MOplMQQp3M9Z7P6M-THkeqYt647SyZqyACFxSW0pjh3oaOA7vflAhdhQODhlnmPye4JgyQ6E6pkgXTxUfaWttg=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbvuAxXRXfneYqFWC7fXhN3pzK5Gwy9N4w0GKgf14-izVGlDbTUVug_vx8nP4afyY0nKnakIAU_m7Jneimi9n3aA4lJOA=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/ctt1Fc_FFusdYCneTquBytX0WwLBKyunX7tLVkXkjFkAT2POZbVNR3qv3TpKV6h8ffDf9okceV5XfY3IvSruPM4=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbnMIUjsZNewjIl35-xklhyLdFGH0QNbGwiRaZ8DV1eFTnN2-oDB5a-FkDNv9iIFF515vaM_ag_7CrhWEdXpI6EKpZzUdan=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/mz7QmC2g0OkVo4N2bN0P9lfcR3Qw3XEy1k7QMjhgqKy-pxG4zCdt3LZ2aS9If2F32E8mdQchHXbkeq07xyLkJw=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYjzFYn770qVGykGnxnPp0ZFFVChFkfhgxq4yErDXqRoyztBjD2ih-k5hi8NQkATGxG4iyjEK_YpvD9qnJKEozyCYW8bw=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/Dd61U5EMUk-9X8aqaafPgqNQmho6iSR4dIwxb8otz36UcLRErraRblWii1sKWZJfA8fnnPVksnesxTRkvAjO=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphY7N-Y6dMavF2sueKc9Lv0xvh9MPKq67QMP8vAec9eXymnd-2KX8g7RbnFASxndRzEQcpg5Hy_wDsRGfsKxXbtn-x8pn20=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/QghnTe7jzQCznMkx5RbYTDanvVAaJUQIHN4iDFBeOiAEJPZCKMTNg5binpdIcAXs9lGrBBjfFafKaSvGfPLP6w=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphawNWdwSBw907VWxucA8QFQMGZC2w3k8Z76Qjo7-G58uSssQvbehEHWmWNQwUxZ1-yC1oX8LyIxxfxLgsf1RwNAa69jV2s=w1000",
+          "width": 1080,
+          "height": 1920
+        }
+      ],
+      "ru": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ_feblyM37pDAgU03FnlDLtcNjjsISlF9ohFQ4F6AEHiz7WrK8BjRWRCwpj3L5Lkhn60mIncL0CxwMi3z7Bsv8momyWQ=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/8WOBwhNNHXQvsCHbbbctgjlxNhYL9ktgufuw1RRfTmkgmJ6qy5_cDWVDlfWWItw30o2j49WzapYM2J5_7o-QANM=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYBH3GxSl9Bw5Vy95CVD2g8JPr3SxpyaXK4_R-6djewRabCKy7GwvypHgBfO5p4hg4usjJfhrZ7g2f4EVMFDmjEC1kgr03f=w1000",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaSIFR1hwsq35sQIupbBiQkX052JlgEMuRlHE7LcZ6d7q1BtLWM2dFRVruZRHuej1NZ21RdG-tj1JH3hXiJlSZhp0efNRU=w1000",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaFX7DzCbAtig6e6xsa_k0rGpQn9jsLdsiP58Ad-rp4bDZQuiAOYoY5Tus4b8SLqHLX9n2H1JxrZCgHutwRGKoINJ3adxA=w1000",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZwgFpPcb1lI_bX_p5lXtdav4RWWSr4nTwdB5DmLnIAIj88jEg1QAUOPbZZls3CCH7HD-XTX7qErnYCu_TssUMkDA9b9A=w1000",
+          "width": 1080,
+          "height": 1920
+        }
+      ],
+      "fil": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbxwtIGIt2FWclyny1gTvxjatVPm9LoziKzPLeJtFHJL7o59v9LUQE2LJ4OIDoOLDMydQono3cj1kOajtJU1rJ0wAHHDxoL=w1000",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYUdDjxFW4Ku4Br8IvS5rb1suecGxJ9w3QAkuWAOdCDx_8ZM0rwzVuH3Nge9EM76F9_YEjaB9Kt18Tt4rcR2_icfNOAxM0=w1000",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZjjYrgCNZIzkF_5fOAUTKVdn6Z9_WzvAfegQhtjH2G9ztqmCz2B6fv2nPCeYTiP560vzFn7sqo5eeROtNG-HxdoZoheZc=w1000",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphY5-3cFnbPuehEBeGn9g2gqYAiD6BEx9FrN1sdv32QS_SfBXwEghlZ45rHEs5zJH2ROuf9GF2y940prNCNPTC-vU90pCA=w1000",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZPqjXveby6Ep43seSW16ptLLHl31my6ueNeKqpWvUSK2EEFjVeJleBwsyRG3yFdNP2SHw3cYQrMAAj-IGZfxIf_iZEeQ=w1000",
+          "width": 1080,
+          "height": 1920
         }
       ]
     }
@@ -12890,32 +12906,32 @@
       "id": "Bermain dan berkembang"
     },
     "headline": {
-      "ko": "다섯 유령과 숨바꼭질하고 소품을 꾸며 발견 도감을 채워 보세요.",
-      "en": "Find five playful ghosts, arrange room props and fill your discovery album.",
-      "ja": "5種類のおばけとかくれんぼ。小物を飾って発見アルバムを集めよう。",
-      "zh": "与五种小幽灵捉迷藏，布置房间道具，收集发现图鉴。",
-      "ru": "Ищите пять призраков, украшайте комнату и собирайте альбом находок.",
-      "fil": "Hanapin ang limang multo, ayusin ang silid at punuin ang album ng tuklas.",
-      "hi": "पांच चंचल भूतों को ढूंढें, कमरे की सजावट करें और अपना डिस्कवरी एल्बम भरें.",
-      "es": "Encuentra cinco fantasmas juguetones, organiza los objetos de la habitación y completa tu álbum de descubrimientos.",
-      "pt": "Encontre cinco fantasmas brincalhões, organize os objetos de cena e complete seu álbum de descobertas.",
-      "fr": "Trouvez cinq fantômes espiègles, disposez les accessoires de la pièce et remplissez votre album de découverte.",
-      "de": "Finde fünf verspielte Geister, arrangiere Requisiten im Raum und fülle dein Entdeckungsalbum.",
-      "id": "Temukan lima hantu yang lucu, atur properti ruangan, dan isi album penemuanmu."
+      "ko": "다섯 유령과 숨바꼭질하고 발견한 순간을 스티커 일기에 남겨요",
+      "en": "Play hide-and-seek with five ghosts and keep a sticker diary",
+      "ja": "5人のおばけとかくれんぼ。見つけた瞬間をシール日記に",
+      "zh": "和五只小幽灵玩捉迷藏，把每次发现贴进日记",
+      "ru": "Ищите пятерых привидений и собирайте наклейки в дневнике",
+      "fil": "Makipagtaguan sa limang multo at mag-ipon ng sticker sa talaarawan",
+      "hi": "चांदनी में कौन छिपा है",
+      "es": "¿Quién se esconde a la luz de la luna",
+      "pt": "Quem está se escondendo ao luar",
+      "fr": "Qui se cache au clair de lune ",
+      "de": "Wer versteckt sich im Mondlicht",
+      "id": "Siapa yang bersembunyi di bawah sinar bulan"
     },
     "desc": {
-      "ko": "다섯 유령과 숨바꼭질하며 5종 소품 중 3개로 방을 꾸미고 25가지 발견 도감을 모으는 편안한 캐릭터 게임입니다. 갑자기 놀라게 하는 공포 연출은 없습니다.",
-      "en": "Play gentle hide-and-seek with five ghost friends. Place three of five room props and collect all 25 discoveries in a cozy character game without jump scares.",
-      "ja": "5種類のおばけとかくれんぼ。小物を飾って発見アルバムを集めよう。",
-      "zh": "与五种小幽灵捉迷藏，布置房间道具，收集发现图鉴。",
-      "ru": "Ищите пять призраков, украшайте комнату и собирайте альбом находок.",
-      "fil": "Hanapin ang limang multo, ayusin ang silid at punuin ang album ng tuklas.",
-      "hi": "पांच चंचल भूतों को ढूंढें, कमरे की सजावट करें और अपना डिस्कवरी एल्बम भरें.",
-      "es": "Encuentra cinco fantasmas juguetones, organiza los objetos de la habitación y completa tu álbum de descubrimientos.",
-      "pt": "Encontre cinco fantasmas brincalhões, organize os objetos de cena e complete seu álbum de descobertas.",
-      "fr": "Trouvez cinq fantômes espiègles, disposez les accessoires de la pièce et remplissez votre album de découverte.",
-      "de": "Finde fünf verspielte Geister, arrangiere Requisiten im Raum und fülle dein Entdeckungsalbum.",
-      "id": "Temukan lima hantu yang lucu, atur properti ruangan, dan isi album penemuanmu."
+      "ko": "창가에 달빛이 비치면 오늘은 어떤 유령과 놀까요? 펄, 미스트, 아메시스트, 엠버, 문 중 한 친구를 고르고 이름을 지어 주세요.",
+      "en": "Who is hiding in the moonlight? Meet Pearl, Mist, Amethyst, Ember and Moon. Pick a ghost, give it a name and explore its room.",
+      "ja": "月明かりの下に隠れたのは誰？ 個性の違う5人のおばけからお気に入りを選び、名前を付けましょう。",
+      "zh": "月光下藏着谁？从五只性格各异的小幽灵中选一只，为它取个名字，走进它的房间。",
+      "ru": "Кто прячется в лунном свете? Выберите одно из пяти привидений и дайте ему имя.",
+      "fil": "Sino ang nagtatago sa liwanag ng buwan? Pumili sa limang multo at bigyan ito ng pangalan.",
+      "hi": "चांदनी में कौन छिपा है? मिलिए पर्ल, मिस्ट, एमेथिस्ट, एम्बर और मून से. एक भूत चुनें, उसे नाम दें और उसके कमरे में घूमें.",
+      "es": "¿Quién se esconde a la luz de la luna? Conoce a Perla, Niebla, Amatista, Ascuas y Luna. Elige un fantasma, ponle un nombre y explora su habitación.",
+      "pt": "Quem está se escondendo ao luar? Conheça Pérola, Névoa, Ametista, Brasa e Lua. Escolha um fantasma, dê um nome a ele e explore o quarto.",
+      "fr": "Qui se cache au clair de lune ? Faites la connaissance de Perle, Brume, Améthyste, Braise et Lune. Choisissez un fantôme, donnez-lui un nom et explorez sa chambre.",
+      "de": "Wer versteckt sich im Mondlicht? Triff Pearl, Mist, Amethyst, Ember und Moon. Wähle einen Geist aus, gib ihm einen Namen und erkunde sein Zimmer.",
+      "id": "Siapa yang bersembunyi di bawah sinar bulan? Temui Pearl, Mist, Amethyst, Ember, dan Moon. Pilih hantu, beri nama, dan jelajahi ruangannya."
     },
     "tags": {
       "ko": [
@@ -12987,275 +13003,183 @@
     "icon": "images/boopiri-icon.webp",
     "screenshots": [
       {
-        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZggXvrWVqWk_WG7ueLfqy5HFTGdbAvNmd5i1I3YmsLC0xyvymnvYUOpsCpZ_XR6RtexIjE47-vaYzTGglkd3qaRqoFjO4x=w1000",
-        "width": 1000,
-        "height": 1778,
-        "src": "images/screenshots/boopiri-play-20261212-ko-01.webp",
-        "thumb": "images/screenshots/boopiri-play-20261212-ko-01-thumb.webp",
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbtqisZBXKrPyFwec_xWqSXqMP54CoIz45ZFUKc3pyJoLBkJ3sz9KKvtxluHrDvLZnsyMvZovRg5Rf3eQ8GyImAoFpEz5M=w1000",
+        "width": 1080,
+        "height": 1920,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphbtqisZBXKrPyFwec_xWqSXqMP54CoIz45ZFUKc3pyJoLBkJ3sz9KKvtxluHrDvLZnsyMvZovRg5Rf3eQ8GyImAoFpEz5M=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphbtqisZBXKrPyFwec_xWqSXqMP54CoIz45ZFUKc3pyJoLBkJ3sz9KKvtxluHrDvLZnsyMvZovRg5Rf3eQ8GyImAoFpEz5M=w1000",
         "platform": "Google Play"
       },
       {
-        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZz9WKlc-4Vfpwmixksq7i1PbeWgKKVWvcIwIALYRPDQnvyctpM30gRKfdQqgy00cMgmzRrZunmOSBQ-4U27qq3WD2O9Q=w1000",
-        "width": 1000,
-        "height": 1778,
-        "src": "images/screenshots/boopiri-play-20261212-ko-02.webp",
-        "thumb": "images/screenshots/boopiri-play-20261212-ko-02-thumb.webp",
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ-lgB4n91cUJaCwfAMq6GFs06NeMKbcdEpGXknpJiMBcs_ZIGUDrypSPcqp1P2xUxvx4xt7g3WggvHOEodqCMQ3lkOxbc=w1000",
+        "width": 1080,
+        "height": 1920,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphZ-lgB4n91cUJaCwfAMq6GFs06NeMKbcdEpGXknpJiMBcs_ZIGUDrypSPcqp1P2xUxvx4xt7g3WggvHOEodqCMQ3lkOxbc=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphZ-lgB4n91cUJaCwfAMq6GFs06NeMKbcdEpGXknpJiMBcs_ZIGUDrypSPcqp1P2xUxvx4xt7g3WggvHOEodqCMQ3lkOxbc=w1000",
         "platform": "Google Play"
       },
       {
-        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaqiBy5c9FgcZkdsi7adQcoBVSGkmuUVvUyDwQOqV27IAXqGI4FcupYxM9EddTlgHjCaEJqUKfVv7Bk4gfRLyt2uPd6znVd=w1000",
-        "width": 1000,
-        "height": 1778,
-        "src": "images/screenshots/boopiri-play-20261212-ko-03.webp",
-        "thumb": "images/screenshots/boopiri-play-20261212-ko-03-thumb.webp",
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYCm_nBx56m-ggkXTEnshXqXpanF8hEcDUZcButsU40Ya-3HvyVY6PX-nAXTwlnofv25aFU68LlkeE3wXiSqzCWDrT7QEI=w1000",
+        "width": 1080,
+        "height": 1920,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphYCm_nBx56m-ggkXTEnshXqXpanF8hEcDUZcButsU40Ya-3HvyVY6PX-nAXTwlnofv25aFU68LlkeE3wXiSqzCWDrT7QEI=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphYCm_nBx56m-ggkXTEnshXqXpanF8hEcDUZcButsU40Ya-3HvyVY6PX-nAXTwlnofv25aFU68LlkeE3wXiSqzCWDrT7QEI=w1000",
         "platform": "Google Play"
       },
       {
-        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZrKsBV-rjuKlQXVn1lTssPDdo233q1rfVkfmDMUXKip70Eyu8epl8ugIEiLqB6HvIYAONpqgQwQ3BgBbCFb-uFJewr6JVk=w1000",
-        "width": 1000,
-        "height": 1778,
-        "src": "images/screenshots/boopiri-play-20261212-ko-04.webp",
-        "thumb": "images/screenshots/boopiri-play-20261212-ko-04-thumb.webp",
-        "platform": "Google Play"
-      },
-      {
-        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZjW6uMXcrQZFWMZHliRYM-psB2jefhcr6ShoqFU-FjTULUAmufdNuJ90_24WUc2aL1ReE6qbpGlId2qRrW6Nwz2wVrnKMs=w1000",
-        "width": 1000,
-        "height": 1778,
-        "src": "images/screenshots/boopiri-play-20261212-ko-05.webp",
-        "thumb": "images/screenshots/boopiri-play-20261212-ko-05-thumb.webp",
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZtFJP2bsFX3z4M5ywUz1E-whIZ4glNjmjN557W7dyal1bQNxWqsEMA_0j6xstE0MeQbm7XZrZ0E_WtZK_RZ-zzF2g9U7JM=w1000",
+        "width": 1080,
+        "height": 1920,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphZtFJP2bsFX3z4M5ywUz1E-whIZ4glNjmjN557W7dyal1bQNxWqsEMA_0j6xstE0MeQbm7XZrZ0E_WtZK_RZ-zzF2g9U7JM=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphZtFJP2bsFX3z4M5ywUz1E-whIZ4glNjmjN557W7dyal1bQNxWqsEMA_0j6xstE0MeQbm7XZrZ0E_WtZK_RZ-zzF2g9U7JM=w1000",
         "platform": "Google Play"
       }
     ],
     "playDescription": {
-      "ko": "작은 장난을 찾아 모으는 나만의 유령 방.\r\n\r\n부피리에서 펄, 미스트, 아메시스트, 엠버, 문까지 다섯 유령을 만나 보세요. 쿠션, 책, 별 상자, 랜턴, 커튼 중 세 가지 소품을 배치하고 숨바꼭질을 시작해요. 세 곳 중 유령이 숨은 곳을 찾아 새로운 조합을 발견하세요.\r\n\r\n• 유령 5종과 방 소품 5종\r\n• 소품 3개로 꾸미는 방과 직접 찾는 숨바꼭질\r\n• 유령과 소품의 25가지 발견 도감\r\n• 최근 50개 발견 기록\r\n• 직접 시작하고 언제든 멈추는 Android 화면 속 동행\r\n• 움직임 줄이기, 6개 언어, 기기 내 진행 저장\r\n\r\n갑자기 놀라게 하는 공포 연출, 유료 기능, 광고, 계정과 서버 연결은 없어요.\r\n\r\n화면 속 동행에는 다른 앱 위에 표시 권한이 필요해요. 허용 후 앱에서 시작을 눌러 주세요. ×, 앱의 중지 또는 허용한 알림으로 종료할 수 있고 화면을 끄거나 표시 권한을 철회하면 종료돼요. 다른 앱의 화면이나 입력은 읽지 않아요.\r\n\r\n앱 데이터 삭제 또는 제거 시 기록이 삭제되며 재설치 복원은 보장하지 않아요.\r\n문의: support@kennethapps.com\r\n\r\n저장 한도와 오류 처리: 별명은 최대 24글자이며 방 분위기는 3종입니다. 한 방의 3칸에는 서로 다른 소품을 배치합니다. 설정과 진행 상태를 담은 로컬 JSON 한도는 UTF-8 기준 262144바이트입니다. 한도 초과나 저장 실패 시 변경을 취소하고 이전 상태를 보존하며, 저장 중에는 추가 입력을 잠시 막습니다. 발견 기록은 최근 50개만 유지합니다. 저장 오류를 해결하기 위해 발견 도감을 자동 삭제하지 않습니다.",
-      "en": "A little room full of discoveries.\r\n\r\nMeet Pearl, Mist, Amethyst, Ember and Moon in Boopiri. Arrange three props from a cushion, books, star box, lantern and curtain, then start hide-and-seek. Find the ghost in one of three places and discover a new pairing.\r\n\r\n• Five ghosts and five room props\r\n• A room with three chosen props and hands-on hide-and-seek\r\n• An album of 25 ghost-and-prop discoveries\r\n• Your 50 most recent discovery records\r\n• An optional Android screen companion you explicitly start and stop\r\n• Reduced motion, six languages and progress saved on your device\r\n\r\nNo jump scares, paid features, ads, accounts or server connection.\r\n\r\nThe screen companion needs display-over-other-apps access. Allow it, then press Start inside the app. Stop with ×, in the app or through an allowed notification. Screen-off or revoking overlay access stops it. It does not read other apps' screens or input.\r\n\r\nClearing app data or uninstalling deletes records. Recovery after reinstalling is not guaranteed.\r\nSupport: support@kennethapps.com\r\n\r\nStorage limits and failures: nicknames allow up to 24 characters, and there are three room moods. The three slots in a room hold distinct props. The local JSON of preferences and progress is limited to 262144 UTF-8 bytes. An oversized or failed save cancels the change and preserves the previous state; further input is temporarily blocked while saving. Only the latest 50 finds are retained. The discovery album is not automatically deleted to resolve a save error.",
-      "ja": "小さな発見を集める、おばけの部屋。\r\n\r\nBoopiriでパール、ミスト、アメシスト、エンバー、ムーンに会いましょう。クッション、本、星の箱、ランタン、カーテンから3個を配置してかくれんぼを開始。3か所から隠れたおばけを見つけ、新しい組み合わせを発見します。\r\n\r\n• 5種類のおばけと5種類の小物\r\n• 3個の小物で飾る部屋とかくれんぼ\r\n• おばけと小物の25通りの発見アルバム\r\n• 直近50件の発見履歴\r\n• 自分で開始・停止するAndroidの画面上のおとも\r\n• 動きを減らす設定、6言語、端末内への進行保存\r\n\r\n突然驚かせる演出、有料機能、広告、アカウント、サーバー接続はありません。\r\n\r\n画面上のおともには他のアプリの上に表示する権限が必要です。許可後、アプリ内で開始してください。×、アプリ内、または許可した通知から停止できます。画面消灯や権限の取り消しで終了します。他のアプリの画面や入力は読み取りません。\r\n\r\nデータ消去やアンインストールで記録が削除され、再インストール後の復元は保証しません。\r\nお問い合わせ: support@kennethapps.com\r\n\r\n保存上限とエラー処理：名前は最大24文字、部屋の雰囲気は3種類です。部屋の3か所には異なる小物を配置します。設定と進行状況を含むローカルJSONの上限はUTF-8で262144バイトです。上限超過や保存失敗時は変更を取り消し、前の状態を保ちます。保存中は追加入力を一時的に止めます。発見履歴は直近50件のみ保持します。保存エラーの解消のために図鑑を自動削除することはありません。",
-      "zh": "收集小小发现的幽灵房间。\r\n\r\n在Boopiri认识Pearl、Mist、Amethyst、Ember和Moon。由靠垫、书本、星星盒、灯笼和窗帘中选择三件道具布置房间，然后开始捉迷藏。在三处位置中找到幽灵，发现新的组合。\r\n\r\n• 五种幽灵与五种房间道具\r\n• 用三件道具布置房间并亲自寻找幽灵\r\n• 25种幽灵与道具组合图鉴\r\n• 最近50条发现记录\r\n• 自己启动和停止的可选Android屏幕伙伴\r\n• 减少动态效果、六种语言、本地保存进度\r\n\r\n没有突然惊吓、付费功能、广告、账号或服务器连接。\r\n\r\n屏幕伙伴需要悬浮显示权限。允许后请在应用内点击启动。可通过×、应用内停止或已允许的通知停止。关闭屏幕或撤销权限也会停止。不会读取其他应用的画面或输入。\r\n\r\n清除应用数据或卸载会删除记录，不保证重装后的恢复。\r\n联系：support@kennethapps.com\r\n\r\n存储上限与错误处理：昵称最多24个字符，有3种房间氛围可选。房间的3个位置需放置不同摆件。偏好和进度的本地JSON上限为262144个UTF-8字节。超出上限或保存失败时取消更改并保留之前的状态，保存期间暂时阻止其他输入。发现记录只保留最近50条，不会为解决保存错误而自动删除图鉴。",
-      "ru": "Комната маленьких открытий.\r\n\r\nПознакомьтесь с Pearl, Mist, Amethyst, Ember и Moon в Boopiri. Выберите три предмета из подушки, книг, звёздной коробки, фонаря и занавески, украсьте комнату и начните прятки. Найдите призрака в одном из трёх мест и откройте новое сочетание.\r\n\r\n• Пять призраков и пять предметов для комнаты\r\n• Три выбранных предмета и интерактивные прятки\r\n• Альбом из 25 сочетаний призраков и предметов\r\n• Последние 50 находок\r\n• Необязательный спутник поверх экрана Android с ручным запуском и остановкой\r\n• Уменьшение движения, шесть языков и локальный прогресс\r\n\r\nБез внезапного испуга, платных функций, рекламы, аккаунтов и подключения к серверу.\r\n\r\nСпутнику нужно разрешение отображаться поверх других приложений. Разрешите его и нажмите «Начать» в приложении. Остановите через ×, приложение или разрешённое уведомление. Выключение экрана или отзыв разрешения останавливает спутника. Он не читает экраны и ввод других приложений.\r\n\r\nОчистка данных или удаление приложения удаляет записи. Восстановление после переустановки не гарантируется.\r\nПоддержка: support@kennethapps.com\r\n\r\nЛимиты хранения и ошибки: имя содержит до 24 символов, доступны 3 настроения комнаты. В трёх местах комнаты размещаются разные предметы. Локальный JSON настроек и прогресса ограничен 262144 байтами UTF-8. При превышении лимита или ошибке сохранения изменение отменяется, прежнее состояние сохраняется. Во время сохранения ввод временно блокируется. История хранит только последние 50 находок. Альбом не удаляется автоматически для устранения ошибки сохранения.",
-      "fil": "Isang munting silid na puno ng mga tuklas.\r\n\r\nKilalanin sina Pearl, Mist, Amethyst, Ember at Moon sa Boopiri. Pumili ng tatlong gamit mula sa unan, mga libro, kahong bituin, parol at kurtina, ayusin ang silid at simulan ang taguan. Hanapin ang multo sa isa sa tatlong lugar upang makatuklas ng bagong kombinasyon.\r\n\r\n• Limang multo at limang gamit sa silid\r\n• Silid na may tatlong napiling gamit at larong taguan\r\n• Album ng 25 kombinasyon ng multo at gamit\r\n• Ang 50 pinakabagong tala ng tuklas\r\n• Opsyonal na kasama sa screen ng Android na ikaw ang nagsisimula at humihinto\r\n• Bawas-galaw, anim na wika at progresong naka-save sa device\r\n\r\nWalang biglaang pananakot, bayad na feature, ad, account o koneksiyon sa server.\r\n\r\nKailangan ng kasama ang pahintulot na lumitaw sa ibabaw ng ibang app. Payagan ito at pindutin ang Simulan sa app. Ihinto sa ×, sa app o sa pinayagang notification. Hihinto rin kapag naka-off ang screen o binawi ang pahintulot. Hindi nito binabasa ang screen o input ng ibang app.\r\n\r\nMabubura ang tala kapag nilinis ang app data o inalis ang app. Hindi garantisado ang pagbabalik matapos muling i-install.\r\nSuporta: support@kennethapps.com\r\n\r\nMga limitasyon at error: hanggang 24 character ang palayaw, at may 3 tema ng silid. Magkakaibang gamit ang ilalagay sa 3 puwesto. Hanggang 262144 UTF-8 byte ang lokal na JSON ng mga setting at progreso. Kapag lumampas o pumalya ang pag-save, kakanselahin ang pagbabago at pananatilihin ang dating estado. Pansamantalang hinaharangan ang ibang input habang nagse-save. Pinakahuling 50 tuklas lang ang itinatago. Hindi awtomatikong buburahin ang album para ayusin ang error."
+      "ko": "창가에 달빛이 비치면 오늘은 어떤 유령과 놀까요? 펄, 미스트, 아메시스트, 엠버, 문 중 한 친구를 고르고 이름을 지어 주세요.\n\n방에 놓을 소품을 바꾸고 숨은 유령을 찾아보세요. 유령 다섯과 소품 다섯의 조합 25개를 도감에 모을 수 있어요. 아직 찾지 못한 조합만 골라 보거나 오늘의 숨바꼭질에 도전해 보세요.\n\n발견한 조합을 날짜별 일기에 스티커로 붙여 보세요. Android에서 동행을 직접 시작하면 앱 밖에서도 친구가 따라와요. 톡 누르거나 두 번 눌러 반응을 보고, 길게 눌러 크기와 위치를 조절하거나 동행을 종료할 수 있어요.\n\n동행에는 다른 앱 위에 표시 권한이 필요해요. 권한 없이도 앱 안에서 놀 수 있어요. 선택형 광고는 앱 안에만 표시해요.",
+      "en": "Who is hiding in the moonlight? Meet Pearl, Mist, Amethyst, Ember and Moon. Pick a ghost, give it a name and explore its room.\n\nChoose the props, search for your friend and collect 25 ghost-and-prop combinations. Filter the album to see what is missing, or try the daily hunt.\n\nTurn a discovery into a sticker for a dated diary entry. Start Companion on Android to bring your ghost outside the app. Tap or double-tap for reactions. Hold to resize, pin, hide or stop.\n\nCompanion needs permission to display over other apps. You can play inside the app without it. Optional ads stay inside the app.",
+      "ja": "月明かりの下に隠れたのは誰？ 個性の違う5人のおばけからお気に入りを選び、名前を付けましょう。\n\n部屋の小物を入れ替えて、隠れた友達を探します。おばけと小物の組み合わせは25通り。未発見だけを表示したり、毎日のかくれんぼに挑戦したりできます。\n\n見つけた組み合わせを日記にシールで残しましょう。Androidの同行を開始すると、アプリの外でも一緒です。タップやダブルタップで反応し、長押しでサイズ変更、固定、非表示や終了ができます。\n\n同行には他のアプリの上に表示する権限が必要です。許可しなくてもアプリ内で遊べます。任意の広告はアプリ内のみです。",
+      "zh": "月光下藏着谁？从五只性格各异的小幽灵中选一只，为它取个名字，走进它的房间。\n\n更换房间里的道具，找出藏起来的朋友。收集幽灵与道具的25种组合，在图鉴中只看未发现的组合，或参加每日捉迷藏。\n\n把发现变成贴纸，贴进当天的日记。开启安卓陪伴模式，小幽灵就能走出应用。单击、双击看反应，长按可调整大小、固定、隐藏或结束。\n\n陪伴模式需要在其他应用上层显示的权限。拒绝后仍可在应用内游玩。可选广告只在应用内展示。",
+      "ru": "Кто прячется в лунном свете? Выберите одно из пяти привидений и дайте ему имя.\n\nМеняйте предметы в комнате и ищите друга. В альбоме 25 сочетаний привидений и предметов. Включите фильтр недостающих находок или начните ежедневную игру.\n\nСохраните находку в дневнике в виде наклейки. Включите спутника на Android, чтобы друг был рядом и вне приложения. Коснитесь один или два раза для реакции, удерживайте для изменения размера, закрепления или завершения.\n\nСпутнику нужно разрешение на показ поверх других приложений. Без него можно играть внутри приложения. Необязательная реклама только внутри.",
+      "fil": "Sino ang nagtatago sa liwanag ng buwan? Pumili sa limang multo at bigyan ito ng pangalan.\n\nPalitan ang mga gamit sa silid at hanapin ang kaibigan mo. May 25 kombinasyon ng multo at gamit sa album. Tingnan ang hindi pa nahahanap o subukan ang pang-araw-araw na laro.\n\nIdikit ang natuklasan bilang sticker sa tala ng araw. Sa Android, simulan ang pagsama para makasama ang multo sa labas ng app. I-tap nang isa o dalawang beses para sa reaksiyon. Pindutin nang matagal para baguhin ang laki, ipirmi, itago o ihinto.\n\nKailangan ang pahintulot na lumitaw sa ibabaw ng ibang app para sa pagsama. Puwede pa ring maglaro sa loob nang wala ito. Sa loob lang ng app ang opsyonal na ad.",
+      "hi": "चांदनी में कौन छिपा है? मिलिए पर्ल, मिस्ट, एमेथिस्ट, एम्बर और मून से. एक भूत चुनें, उसे नाम दें और उसके कमरे में घूमें.\n\nसामान चुनें, अपने दोस्त को खोजें और भूत और सामान के 25 संयोजन इकट्ठा करें. एल्बम को फ़िल्टर करके देखें कि क्या छूट गया है, या रोज़ाना की खोज में हिस्सा लें.\n\nअपनी खोज को स्टिकर में बदलें और डायरी में तारीख के साथ लिखें. अपने भूत को ऐप से बाहर लाने के लिए Android पर Companion शुरू करें. प्रतिक्रिया के लिए टैप या डबल-टैप करें. आकार बदलने, पिन करने, छिपाने या रोकने के लिए दबाकर रखें.\n\nCompanion को अन्य ऐप्स के ऊपर प्रदर्शित होने के लिए अनुमति की आवश्यकता होती है. आप इसके बिना भी ऐप के अंदर खेल सकते हैं. वैकल्पिक विज्ञापन ऐप के अंदर ही रहते हैं.",
+      "es": "¿Quién se esconde a la luz de la luna? Conoce a Perla, Niebla, Amatista, Ascuas y Luna. Elige un fantasma, ponle un nombre y explora su habitación.\n\nElige los objetos, busca a tu amigo y colecciona 25 combinaciones de fantasmas y objetos. Filtra el álbum para ver qué falta o prueba la búsqueda diaria.\n\nConvierte un descubrimiento en una pegatina para una entrada del diario con fecha. Inicia Companion en Android para llevar a tu fantasma fuera de la aplicación. Toca o toca dos veces para ver reacciones. Mantén pulsado para cambiar el tamaño, fijar, ocultar o detener.\n\nCompanion necesita permiso para mostrarse sobre otras aplicaciones. Puedes jugar dentro de la aplicación sin él. Los anuncios opcionales permanecen dentro de la aplicación.",
+      "pt": "Quem está se escondendo ao luar? Conheça Pérola, Névoa, Ametista, Brasa e Lua. Escolha um fantasma, dê um nome a ele e explore o quarto.\n\nEscolha os objetos de cena, procure seu amigo e colecione 25 combinações de fantasma e objeto. Filtre o álbum para ver o que está faltando ou tente a caça diária.\n\nTransforme uma descoberta em um adesivo para uma entrada de diário com data. Inicie o Companion no Android para levar seu fantasma para fora do aplicativo. Toque ou toque duas vezes para ver as reações. Segure para redimensionar, fixar, ocultar ou parar.\n\nO Companion precisa de permissão para ser exibido sobre outros aplicativos. Você pode jogar dentro do aplicativo sem essa permissão. Os anúncios opcionais permanecem dentro do aplicativo.",
+      "fr": "Qui se cache au clair de lune ? Faites la connaissance de Perle, Brume, Améthyste, Braise et Lune. Choisissez un fantôme, donnez-lui un nom et explorez sa chambre.\n\nChoisissez les accessoires, cherchez votre ami et collectionnez 25 combinaisons fantôme-accessoire. Filtrez l’album pour voir ce qui manque, ou participez à la chasse quotidienne.\n\nTransformez une découverte en autocollant pour une entrée de journal datée. Lancez l’application Companion sur Android pour emmener votre fantôme hors de l’application. Appuyez ou appuyez deux fois pour obtenir des réactions. Maintenez la pression pour redimensionner, épingler, masquer ou arrêter.\n\nL’application Companion nécessite l’autorisation de s’afficher par-dessus les autres applications. Vous pouvez jouer dans l’application sans cette autorisation. Les publicités facultatives restent dans l’application.",
+      "de": "Wer versteckt sich im Mondlicht? Triff Pearl, Mist, Amethyst, Ember und Moon. Wähle einen Geist aus, gib ihm einen Namen und erkunde sein Zimmer.\n\nWähle die Requisiten, suche nach deinem Freund und sammle 25 Geist-Requisiten-Kombinationen. Filter das Album, um zu sehen, was fehlt, oder versuche dich an der täglichen Suche.\n\nVerwandle eine Entdeckung in einen Sticker für einen datierten Tagebucheintrag. Starte Companion auf Android, um deinen Geist auch außerhalb der App zu nutzen. Tippe oder tippe zweimal, um Reaktionen auszulösen. Halte gedrückt, um die Größe zu ändern, den Geist anzuheften, ihn auszublenden oder die Aktion zu beenden.\n\nCompanion benötigt die Berechtigung, über anderen Apps angezeigt zu werden. Du kannst auch ohne Companion innerhalb der App spielen. Optionale Werbung bleibt in der App sichtbar.",
+      "id": "Siapa yang bersembunyi di bawah sinar bulan? Temui Pearl, Mist, Amethyst, Ember, dan Moon. Pilih hantu, beri nama, dan jelajahi ruangannya.\n\nPilih properti, cari temanmu, dan kumpulkan 25 kombinasi hantu dan properti. Saring album untuk melihat apa yang hilang, atau coba perburuan harian.\n\nUbah penemuan menjadi stiker untuk entri buku harian bertanggal. Jalankan Companion di Android untuk membawa hantumu keluar dari aplikasi. Ketuk atau ketuk dua kali untuk melihat reaksi. Tahan untuk mengubah ukuran, menyematkan, menyembunyikan, atau menghentikan.\n\nCompanion membutuhkan izin untuk ditampilkan di atas aplikasi lain. Anda dapat bermain di dalam aplikasi tanpa izin tersebut. Iklan opsional tetap berada di dalam aplikasi."
     },
     "localizedScreenshots": {
       "en": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaaAtbZXoCj4oBTWzTeATZbRdJ1U08j75S8YUEjnKqKCkiAR4OFhQ9FoU0PP9hWQhdm4-2lKcvvp9pfUYA2EBJOHge6eQ=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-en-01.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-en-01-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaO7-604YZC5ziHWiLAboYDG_zNEwGrrkojWoZV6H2yuM1UDHi3UtyvWmKb6_z3_pUMKLVYKi3epAO2DuZdk054mO8-0As=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYgRCuJ1i_oFLy4OL-7g8Eg1YDMDERZU-UqMEo6rheRc7A8H6FnEliyJ-yIprradj5g2-kpCMmvdHAdvv6PkR5A3FJlcnc=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-en-02.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-en-02-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ0i2XNnXHFaNTsCv6AsqXg1ayGp0ZJ-c8QXK4210PDHw2O8kLoiZs75WSpnydtvTEWZSAchG9aFcmvWiGXImq_JcW-uRk=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYqSnhetuOU1OnMHlMnUrHJA2HBfP6F27T5wx-nDuJgqr3uwDd-2dgkck8wBb15h9p1M9pCwGy-SSQdmWA2G0A9atqmPFw=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-en-03.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-en-03-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbDozLWuqeocFNy5d1i4WvceWspboHOa3kn4yFDCpUUsk3a3ydWEbztdv0EbpehfLv9HaBtWtERnLmIB9bTS8tWZ89mzcY=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaVVvMAECVgEcPNHpSAvFosA18jp0hDS1KvTG5m0k73kjQ_CYiBchyJhh3vVKEDdRewf43Br0OBb6BPXBYiyvTd4Ai6kA=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-en-04.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-en-04-thumb.webp"
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha-eEivwiX6lW4VgxYio7RnWRo8pctPrMQrU5GSO8w0OEIMbO6uYtJfwhahHhTfrOql2vX04M0ODGbI3p7E71vB0JXV3_U=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-en-05.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-en-05-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaFuMY1MM5hzAUUgiilLYP9hVtJS7VcVAE-fFYzRl-4nHUXUpNO4NJKyUlFS_8RlEx7PCnv-G11lFcp4uQxbgRlKAWzdZxB=w1000",
+          "width": 1080,
+          "height": 1920
         }
       ],
       "ko": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZggXvrWVqWk_WG7ueLfqy5HFTGdbAvNmd5i1I3YmsLC0xyvymnvYUOpsCpZ_XR6RtexIjE47-vaYzTGglkd3qaRqoFjO4x=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-ko-01.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-ko-01-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbtqisZBXKrPyFwec_xWqSXqMP54CoIz45ZFUKc3pyJoLBkJ3sz9KKvtxluHrDvLZnsyMvZovRg5Rf3eQ8GyImAoFpEz5M=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZz9WKlc-4Vfpwmixksq7i1PbeWgKKVWvcIwIALYRPDQnvyctpM30gRKfdQqgy00cMgmzRrZunmOSBQ-4U27qq3WD2O9Q=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-ko-02.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-ko-02-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ-lgB4n91cUJaCwfAMq6GFs06NeMKbcdEpGXknpJiMBcs_ZIGUDrypSPcqp1P2xUxvx4xt7g3WggvHOEodqCMQ3lkOxbc=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaqiBy5c9FgcZkdsi7adQcoBVSGkmuUVvUyDwQOqV27IAXqGI4FcupYxM9EddTlgHjCaEJqUKfVv7Bk4gfRLyt2uPd6znVd=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-ko-03.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-ko-03-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYCm_nBx56m-ggkXTEnshXqXpanF8hEcDUZcButsU40Ya-3HvyVY6PX-nAXTwlnofv25aFU68LlkeE3wXiSqzCWDrT7QEI=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZrKsBV-rjuKlQXVn1lTssPDdo233q1rfVkfmDMUXKip70Eyu8epl8ugIEiLqB6HvIYAONpqgQwQ3BgBbCFb-uFJewr6JVk=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-ko-04.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-ko-04-thumb.webp"
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZjW6uMXcrQZFWMZHliRYM-psB2jefhcr6ShoqFU-FjTULUAmufdNuJ90_24WUc2aL1ReE6qbpGlId2qRrW6Nwz2wVrnKMs=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-ko-05.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-ko-05-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZtFJP2bsFX3z4M5ywUz1E-whIZ4glNjmjN557W7dyal1bQNxWqsEMA_0j6xstE0MeQbm7XZrZ0E_WtZK_RZ-zzF2g9U7JM=w1000",
+          "width": 1080,
+          "height": 1920
         }
       ],
       "ja": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYU7vhCOG_EfXCBlcc5oCiPadjuDcaJaIfcOj-eUVmW_yqCd8sY8QE-97oDiuLyeSmwfXd5coajIAB6DA5vEanbaUheOQ=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-ja-01.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-ja-01-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYzAzmxrrt5yMkjORd-IXEHL-eby6onWXE--bk9E_KkGMjE9J_zw2W075RJcuj7xl9j4eyUz3HQRo9FEpsKLJ2isCcAQnag=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb1kRr1T52I4_tH_yheZEf7HhzyhzjCCO9GTCj_T8fgG9fyWoIvwQaIJBjGpI5pL5pjsNIsfPQ4L0P9FHElEef6v9dqNg=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-ja-02.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-ja-02-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphakK-5UdxB1wygkrCl1m-gQSHTMFuGXvNET0F9aTgAuALr8qOhC0oG3HNCQKNq_kOvoVy7mfIoOnkZ_ZW5iU05LVUyfag=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbgmBWtBZZA0lgkNepwVhZx4dB7G2wH9BEQdbWb5Yno4bxhmhiwabg2fZxtf3XWH4h9V64Nt67qfd_syKl4XT9dJSLe_R8e=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-ja-03.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-ja-03-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb1sO7mVJIPMy6Flu7H7YqWYUm2mgI5AdEU0lT0lvnDm1PKGXrZRmd30kJaihHIoPZpd2eyFzEWkcIxeLxscq2c5SY4EJM=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha06O93LxLGrwZnRMGWMgHRBbx2B2b8297DegzIRRq2y9-tEiJKbYNZSNLxWsFCPRNEvuMKhxODHeaLhE1JuHS87p-WRF0R=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-ja-04.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-ja-04-thumb.webp"
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYvAXQ6d-DauzhKiJcpaw9GDMCBiN003QzKLtiPo9b1dtuZsrHvU9rqShFdo1bdUp1SyA-GJn3OTUan4MHliSy-Zk8Sxck=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-ja-05.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-ja-05-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha__rGcP1gYZvKJpj6BmRJPlC57PuT5WdMi0CQcND9CghqL9puUazjOmzif5rQZs7_uD0QCLm0wMHTe16lQafCg3mr6DKjs=w1000",
+          "width": 1080,
+          "height": 1920
         }
       ],
       "zh": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZpwyBVLIEFxPkLraN_Yl1SJW7kcETfgH1X7MZRZao5qweiu8qoKJN4aBGOJAn1gMfacuO6KEoA1lTi9OD1xxPJ2v_GvF0=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-zh-01.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-zh-01-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbxITFDZZyQkAZbQHExHnntIASpj8Hx-9DUgQZD1NAfXQUFXnF5SYG0ewzGseaBj_Y0rilBgUbh1tJCdyaoylan__gRlqj4=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYFmVzmlYsNMc9fln4m-ksMVHPM4D36N5pkREdJt3OJb0l6h6fxcJ4voa2isb8hVNF6j8Cbo4E7Fofb22V3_nfTPWt_yvE=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-zh-02.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-zh-02-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYEk1ah_ABX1JUItKrvJQDtud5Cc0z4PGTWyWOKIn0wWV4wbwqNVuW6A2XRyRJ2LB7TS1HQOEhuSKvcXyGUWyshvWDx4w=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphY9i0KMavAbSs5Muc3RZN8rP-CTej8kdFyEkA1I_OW2zmJ-KnPOrrHUvWhMQhFmQhEgaDt9GGANVDfRVN8AUU_mO_lE8gc=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-zh-03.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-zh-03-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaPYaGHIIkOQ_hN75UxAWK5quNkY_rx_VYn0HpX8JcEmizi06VEJiZMaJdNsj5ebaKqgnpCt1XV8E4YrY1y-z-vPRHgHQVh=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaig1YVv860H9pPVo_66BM-7VBi27E03fPJuN1x2lulzGXo2Lq3TeUrTP8YVAf71jeONqv5bvuFj1wDjQdo1yrGlz99QMI=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-zh-04.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-zh-04-thumb.webp"
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbPeDaRC95mwgvpuoK6o2VsJLXM-i0nVz3PKnxstcAHFDClCBJJIkmC-tUXnxI35Le2Lj0_UApz6w_CLn8-uaFE5XfsRQ=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-zh-05.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-zh-05-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha4m9csS59HX9Zf1ew7dy1BeHhg6t_l-VIyXXrit4FsxDu2I_ScLTRr0GW6qBhoRpwYY527BHzJDggNloFdb_nuLWT5G6M=w1000",
+          "width": 1080,
+          "height": 1920
         }
       ],
       "ru": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb6j0pZfS0fqtXl-BzhHEvHEPLbtg0i1XFScbONayT64Qof4HhzGKG4t-dBLN1lNO415lxewt8xuuwRFVlcOSiXF5KIVq9c=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-ru-01.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-ru-01-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZRXgWvFnobpSWJi2KADYnnWxHV3YO5pTF3-1HURhI4X4fpES4tCJ50JoqMiTU2p23_rKWvvYEQ0IrW183iarpL2Jn-AYQ=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbDyPCi2dmd7hpNPMDoTpfWUc0HnDFDQ8iJMuav6WXLcjPGbu0zZV1X63EWSvACrrbelsp2jVoUEPU4AbfcScP_KcYDPBY=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-ru-02.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-ru-02-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaWZ6cpwS49ttZWRwcl9TdcvLSF7PO0t73-lBbD09okGFcqYJwlxdRmhL_qaZRbg27e-KZ451pT-P23I5UxNDN9oKdVJ8E=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphabZecEGvlV0vNRij6hdJxWsJZe3rL2C943lAS1K8ZaKGmIHursqX621yoSIxuw-3dVDRaikkHA70sgrTOZDIDuu-rBexM=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-ru-03.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-ru-03-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbac_vW4m_bmamvuiMnk9SAFY0LZ-cEy6zRtFcHxFCF5vnh-lng1_QtkK33dQO_h7ufsJDaL6DzJu6bw07qODTJaoSZJdx7=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaGGgE4PBcMlE6mPID_P0LL73_w7ltOXs2DeMRBxGftKNXRcNCmtOCZ7Ga8HsbvHQVQzMRv9RGWoD_vOlAyxBAaAxf4wA=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-ru-04.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-ru-04-thumb.webp"
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ7WwKqj5zgLBB4ii5qrhFu4abS9wOMKrrOTy5hvi2oCH-Qf9Szy5P5nv50PFkVrQEx7qbZsmfzGY3zaTN2fAXqI-2uJQ=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-ru-05.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-ru-05-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphafbJ-ckkJPCdqnTEc-JMgY2SJgIXg9hvUnibwjVZieVpAp8HdCuMYXXu27nEkq1tFk1ZIJdDeCfGVt8yyIctMe_IvFnYk=w1000",
+          "width": 1080,
+          "height": 1920
         }
       ],
       "fil": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb75MlR21gQBFpzd3WGmMBX5NMQ0kgYSlv8dIYM7GL6_alG16JhgKtAxPMN2BNakwnhYD9Y8uHZoKhvy-A6dDjEDGT2OYQ=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-fil-01.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-fil-01-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbQMhFuVuaDUZWXaGA8O54fSblBBs6SUmmdReiAx516wK4LfxgfsJ0_Xz2RZPTTPCPJ8dGTZ0r4QcoNlv9ZezeLJES0fNmv=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb6Logb_XgxtxQ0-noUIYcv_TBb1A6fmCv7wafy_7LXDv048HIktsVB1JfUz6o45p1IlJM386yrLZ0PrmhK8r92cG6mZA0=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-fil-02.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-fil-02-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb9DA0fOngdDZs9sDKYyWUElLgHIZ3_6nOOS5YnwWouReMg1yx-DIbWgFncbujfm0mznot3dUpaFb4rJVbFdKK8VizIjw=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaGaRiSnBNa-cxEJAtw34kbqpEdKdnChovG2j2IHaoRzXRX00dUPdkZXa0qo7kbPJi-HLuQe5125ibphDlYG1x-FhepLawW=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-fil-03.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-fil-03-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaSttrvFacJk8dTsUaQczJN7Igxqgukae4Efb6xRwVjOzRXb0kstXr2mTN2p7UI8Ljg7R6Aa6CTZW6MlDlMOvjkCKS6-NDU=w1000",
+          "width": 1080,
+          "height": 1920
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaAKaLTHLdV5CBu8z3LMgBTJ4BJO6UGds7CexzBiQCiasPFsQCShYY_tVzcXUPMaqJkSiu93MPq3OTcqgtdzixIIKlL3p4=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-fil-04.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-fil-04-thumb.webp"
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha4rpsMmSdHd03M2TXRvMYtU7ysTBKf2XLSBXFeFoi9uZHXdN7R0w0DbFG0AFFPbfwqxIj7_XYem-sXX58IF7YG8grMiA=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/boopiri-play-20261212-fil-05.webp",
-          "thumb": "images/screenshots/boopiri-play-20261212-fil-05-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbWtq2etZAHSAQ7M2wFWdJmQg5_Wy8nDvFIQzSCbPRqqhHIl84eCBlwoOdN19IL4gIB-iX_vEP9R82DIP01UQ9GJDBf8g=w1000",
+          "width": 1080,
+          "height": 1920
         }
       ]
     }

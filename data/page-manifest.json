@@ -4,8 +4,8 @@
     "path": "index.html",
     "lang": "ko",
     "app": null,
-    "lastmod": "2026-12-25",
-    "sha256": "6c84861acae738f3bd67f697dc2d7cc76fe1e65a4b70c3c010b0e7df940e14c1"
+    "lastmod": "2026-12-26",
+    "sha256": "4d8f182ef643b520f3802ba62e590ed949e371c38439954bd27e45355dd42dcc"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/bdayori/",
@@ -124,8 +124,8 @@
     "path": "apps/levelday/index.html",
     "lang": "ko",
     "app": "levelday",
-    "lastmod": "2026-12-25",
-    "sha256": "a73f9f324184f8d26f53f253b0d37dc7d141e2045d1134801302660dcee54965"
+    "lastmod": "2026-12-26",
+    "sha256": "a4796f98f4c0e3e2591f53366207d297901a6854b3e6875f5216e3395ddc5b4e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/littleheroes/",
@@ -220,8 +220,8 @@
     "path": "apps/lumiday/index.html",
     "lang": "ko",
     "app": "lumiday",
-    "lastmod": "2026-12-25",
-    "sha256": "95b80f65fbc850016c15775170df53e59e1d18ce349c57febd5eeea3d55a2a9d"
+    "lastmod": "2026-12-26",
+    "sha256": "fa2654c22ebe00ee9f9fa678cc2fad50fd944d3881613f151d15db1be08c6c31"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/maeum/",
@@ -348,16 +348,16 @@
     "path": "apps/boopiri/index.html",
     "lang": "ko",
     "app": "boopiri",
-    "lastmod": "2026-12-25",
-    "sha256": "259da7694fb723106c9c7c0bddc2dc68158bf959f532c1e49f34f60bacb1ebf5"
+    "lastmod": "2026-12-26",
+    "sha256": "528f09c3e8121d4816133041b1c5987262318572457adb3a644738520a6ec5c8"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/",
     "path": "en/index.html",
     "lang": "en",
     "app": null,
-    "lastmod": "2026-12-25",
-    "sha256": "895af48f7f1ce45a251a94b1e36558376da266cd384330d21e630097df434def"
+    "lastmod": "2026-12-26",
+    "sha256": "a238b79b10c8280ffdadb9dbb9dade14041e3068e1694955cee0313c04af86c7"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/bdayori/",
@@ -476,8 +476,8 @@
     "path": "en/apps/levelday/index.html",
     "lang": "en",
     "app": "levelday",
-    "lastmod": "2026-12-25",
-    "sha256": "f5e8571580bfcdba96f20091553b20608defe12118d0958b4dc2f26407a11002"
+    "lastmod": "2026-12-26",
+    "sha256": "bcc1370df5ca7dc62a9ed53ffd3b7cdee1583e8295a532784f8b49a026200be2"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/littleheroes/",
@@ -572,8 +572,8 @@
     "path": "en/apps/lumiday/index.html",
     "lang": "en",
     "app": "lumiday",
-    "lastmod": "2026-12-25",
-    "sha256": "14c8ea18c11ab372808010385f571a3d71f4f919f40b6c42c93e1430f099084e"
+    "lastmod": "2026-12-26",
+    "sha256": "5bd361ad4e5d387768ed59d935dbf63120578e6def242e5e0bc137a5ae1966d9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/maeum/",
@@ -700,16 +700,16 @@
     "path": "en/apps/boopiri/index.html",
     "lang": "en",
     "app": "boopiri",
-    "lastmod": "2026-12-25",
-    "sha256": "040c679b7f7f4e0e898f5fa06a588260fc26fb3b9bf491d6e7c352ae9a262c92"
+    "lastmod": "2026-12-26",
+    "sha256": "0a800cca4fc52b2aa5ced2995e232f1d5581fce5457da08c7db69b2d3f3afd8e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/",
     "path": "ja/index.html",
     "lang": "ja",
     "app": null,
-    "lastmod": "2026-12-25",
-    "sha256": "e0b0ac9f3aef350a0a4a845310dd0c767addb943af767410551ae602166a20fa"
+    "lastmod": "2026-12-26",
+    "sha256": "73d9829d0c00cc79485129693da71ce764f98512ef3c8de88c43821daf39b6ea"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/bdayori/",
@@ -828,8 +828,8 @@
     "path": "ja/apps/levelday/index.html",
     "lang": "ja",
     "app": "levelday",
-    "lastmod": "2026-12-25",
-    "sha256": "1f4379a14a14101aca3fb749d18a94b3801762ac3ffc31c7240d511120facf69"
+    "lastmod": "2026-12-26",
+    "sha256": "60568a4def85d416f9d25da8ac4c6d4d28a329514235ea5b75c50d0be760839c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/littleheroes/",
@@ -924,8 +924,8 @@
     "path": "ja/apps/lumiday/index.html",
     "lang": "ja",
     "app": "lumiday",
-    "lastmod": "2026-12-25",
-    "sha256": "7f61ef4dcd7258a4fa0c7d28fd98c1766452b05471536170817138b297321715"
+    "lastmod": "2026-12-26",
+    "sha256": "0be0aaebdd91f10c25beb9b0eb618224d44e845837df3968ca0a3e51bd7c40a4"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/maeum/",
@@ -1052,16 +1052,16 @@
     "path": "ja/apps/boopiri/index.html",
     "lang": "ja",
     "app": "boopiri",
-    "lastmod": "2026-12-25",
-    "sha256": "196625a756be49055b8c9cebb8407f2f64894a8c27587901d18736b9dabf03b0"
+    "lastmod": "2026-12-26",
+    "sha256": "dac6f19177e821c383cda7e6b539807fa53ef15d79795e61992c24e21d4a4e13"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/",
     "path": "zh/index.html",
     "lang": "zh",
     "app": null,
-    "lastmod": "2026-12-25",
-    "sha256": "ee91c8d7f76a57ee748dfdf42df6c2d02f206ee080a4730cbfb3d6d9a79519bc"
+    "lastmod": "2026-12-26",
+    "sha256": "c8d6ed7aa86c95e22e085818f00e8d20a7713ef3ad42d2b24a1933f5d66fce8d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/bdayori/",
@@ -1180,8 +1180,8 @@
     "path": "zh/apps/levelday/index.html",
     "lang": "zh",
     "app": "levelday",
-    "lastmod": "2026-12-25",
-    "sha256": "9090b5d698eafc293d48aa217f7a38786e2c3aabbf43e77ef1c54b5a49603eb8"
+    "lastmod": "2026-12-26",
+    "sha256": "768b62864baac3fa5556eda82af02a835c04f61fa25a9aa267b2f22ec1a77204"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/littleheroes/",
@@ -1276,8 +1276,8 @@
     "path": "zh/apps/lumiday/index.html",
     "lang": "zh",
     "app": "lumiday",
-    "lastmod": "2026-12-25",
-    "sha256": "0e19673ace2a98a60e2b2aee919b7853abc21fbab08039a2d6cfa4b335d2453b"
+    "lastmod": "2026-12-26",
+    "sha256": "d0ef485d82ef404918bc5fb194121b346f34a9178b45c7ddc72c56a2fb228e79"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/maeum/",
@@ -1404,16 +1404,16 @@
     "path": "zh/apps/boopiri/index.html",
     "lang": "zh",
     "app": "boopiri",
-    "lastmod": "2026-12-25",
-    "sha256": "ff3c7e5812c883f7163b5c25f7023af657097f9254dbcf285c715325ffbbc36e"
+    "lastmod": "2026-12-26",
+    "sha256": "a0a81a7910c0e03008fcc20de5b5cceabddd5e043e11f3539c864f8c0eac7c6c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/",
     "path": "ru/index.html",
     "lang": "ru",
     "app": null,
-    "lastmod": "2026-12-25",
-    "sha256": "805ad18d2f0649646f05ef7651d1739b81f6100f699c6b00b7ce988576862ba4"
+    "lastmod": "2026-12-26",
+    "sha256": "888fcd8ca7010bcfa4bde5eea5f02f2fb43320ec4636158b0c5a750afa4a668a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/bdayori/",
@@ -1532,8 +1532,8 @@
     "path": "ru/apps/levelday/index.html",
     "lang": "ru",
     "app": "levelday",
-    "lastmod": "2026-12-25",
-    "sha256": "affbb31b5362ade4a5302e5b480cee793d54981d0da31fb58aa8412b2f578676"
+    "lastmod": "2026-12-26",
+    "sha256": "8c392bcb343869cd4a7957ea2972ca6454e8da5c05272fc59b8257fc3af6c383"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/littleheroes/",
@@ -1628,8 +1628,8 @@
     "path": "ru/apps/lumiday/index.html",
     "lang": "ru",
     "app": "lumiday",
-    "lastmod": "2026-12-25",
-    "sha256": "7a89d73a3eb116e6304f38f35a0e629f0f0f39a112c520994058688d62c5a2c6"
+    "lastmod": "2026-12-26",
+    "sha256": "98a32ae33a979b90ac2ea4d1fb1d75d642aa6be1cecbfa8044e2ec7098b97cba"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/maeum/",
@@ -1756,16 +1756,16 @@
     "path": "ru/apps/boopiri/index.html",
     "lang": "ru",
     "app": "boopiri",
-    "lastmod": "2026-12-25",
-    "sha256": "5bbdcef3fd05bb851adc60293b709147f4aadacfba0fe3d543c303cabde6912c"
+    "lastmod": "2026-12-26",
+    "sha256": "beb5db8afd0836a74128287dc069951f93f4b29a01f6caff33bf5185a2990c2d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/",
     "path": "fil/index.html",
     "lang": "fil",
     "app": null,
-    "lastmod": "2026-12-25",
-    "sha256": "635869beea99ce8b62e50d1c9e3643e0b55689d88ca7afb7577457d6f10755cc"
+    "lastmod": "2026-12-26",
+    "sha256": "31b057ef9153fafeb5bc8d43f26740ae0a4981343f4a075a7debfb9146f76c28"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/bdayori/",
@@ -1884,8 +1884,8 @@
     "path": "fil/apps/levelday/index.html",
     "lang": "fil",
     "app": "levelday",
-    "lastmod": "2026-12-25",
-    "sha256": "569d3e7b5e5103d99c47f8083f473870370f69ab652bf4d0ab1a52d49c81602b"
+    "lastmod": "2026-12-26",
+    "sha256": "afc31332a8c4a613b279adb057825a6f5d39e1ebe389f31d82326c10d5c9731c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/littleheroes/",
@@ -1980,8 +1980,8 @@
     "path": "fil/apps/lumiday/index.html",
     "lang": "fil",
     "app": "lumiday",
-    "lastmod": "2026-12-25",
-    "sha256": "906b1435dbc05844f011b944b89b1440999c9b91c18c7809d9aa7102a9bb23e5"
+    "lastmod": "2026-12-26",
+    "sha256": "f9d2f5ae80f283a9a1c815229e1bb281606bc5a1470e43e009120430adf3aeb9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/maeum/",
@@ -2108,16 +2108,16 @@
     "path": "fil/apps/boopiri/index.html",
     "lang": "fil",
     "app": "boopiri",
-    "lastmod": "2026-12-25",
-    "sha256": "3af7f6d8233496c0a2e56d60ca899be5b7bf81e6cf8045f46c72ebb8bb3d0252"
+    "lastmod": "2026-12-26",
+    "sha256": "af2a529e8ffd8cef00dd1370216e37d0c4c3c8782478e5f4020d5ff387c2b0f5"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/",
     "path": "hi/index.html",
     "lang": "hi",
     "app": null,
-    "lastmod": "2026-12-25",
-    "sha256": "f5b6209d7e2cec00643c4942b941e7b3108652523cbc5ae83295ddfe60626d7c"
+    "lastmod": "2026-12-26",
+    "sha256": "c9ac87d6a8eb77908608e59958d91e30b8a2c60bb3068047312521bf14580eb7"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/bdayori/",
@@ -2236,8 +2236,8 @@
     "path": "hi/apps/levelday/index.html",
     "lang": "hi",
     "app": "levelday",
-    "lastmod": "2026-12-25",
-    "sha256": "2e95991588570c5d372ef736715f3157e0ba6021610106bddd5659f23cfded13"
+    "lastmod": "2026-12-26",
+    "sha256": "5f447519e7d69d0f454a18b70735665bd1c41d71e1d9df84501be81d9d472c12"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/littleheroes/",
@@ -2332,8 +2332,8 @@
     "path": "hi/apps/lumiday/index.html",
     "lang": "hi",
     "app": "lumiday",
-    "lastmod": "2026-12-25",
-    "sha256": "9602da9e7ec19cc207edfe0f9b87432000e01bd44a5916b1adeb5094877a34c2"
+    "lastmod": "2026-12-26",
+    "sha256": "ed653cb56bd379166376767c621019708c0bc3f80fee48672d832924f8a00603"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/maeum/",
@@ -2460,16 +2460,16 @@
     "path": "hi/apps/boopiri/index.html",
     "lang": "hi",
     "app": "boopiri",
-    "lastmod": "2026-12-25",
-    "sha256": "c2a1f47846e437d09db2484723d75a166b629cda65f8b8b631134090bb00a232"
+    "lastmod": "2026-12-26",
+    "sha256": "0a481a8320767c061a0c3fda95b7f3fc2ace724bf90fd3593b7a523486631b71"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/",
     "path": "es/index.html",
     "lang": "es",
     "app": null,
-    "lastmod": "2026-12-25",
-    "sha256": "07902675b6918c03f5f518673af4897757aaa88bfc2d04139b4c29c9ce29eb49"
+    "lastmod": "2026-12-26",
+    "sha256": "1ad35179a3f5eb0b760fa7316631abf184962da35bc3686fd2dbef43de4a731e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/bdayori/",
@@ -2588,8 +2588,8 @@
     "path": "es/apps/levelday/index.html",
     "lang": "es",
     "app": "levelday",
-    "lastmod": "2026-12-25",
-    "sha256": "200e53079c3a64a48e6697e9dbcaa90994cd2412b766f251e2f6f303db9d3fec"
+    "lastmod": "2026-12-26",
+    "sha256": "d8e17c9a105497874345c7a9441215db8f7e74d90873af6780e04b757cf1ab7e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/littleheroes/",
@@ -2684,8 +2684,8 @@
     "path": "es/apps/lumiday/index.html",
     "lang": "es",
     "app": "lumiday",
-    "lastmod": "2026-12-25",
-    "sha256": "28e14e6844843c94c2d918de2da25f172615c5927029a3d421659813a4a97ee1"
+    "lastmod": "2026-12-26",
+    "sha256": "9447863f6333f7945d4f547ae874ae445a49d0b38a640f59acfa1e5e1c789de6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/maeum/",
@@ -2812,16 +2812,16 @@
     "path": "es/apps/boopiri/index.html",
     "lang": "es",
     "app": "boopiri",
-    "lastmod": "2026-12-25",
-    "sha256": "f26a82ece604d75b879932f275b39ccc13d288999ca030798fa92778fe80a562"
+    "lastmod": "2026-12-26",
+    "sha256": "1f096ff7359d43fdea8d8fb14909136f7753fd83842677bedb2ad04f13ec2cf9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/",
     "path": "pt/index.html",
     "lang": "pt",
     "app": null,
-    "lastmod": "2026-12-25",
-    "sha256": "0ae36035c4e08511f8fe72552139482760978eb98a2ef73ddcccd98b989755e6"
+    "lastmod": "2026-12-26",
+    "sha256": "089c4e154ffd883393620fef06ebd6d7ab0b643f2a6017a2a032224e4a0f66f2"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/bdayori/",
@@ -2940,8 +2940,8 @@
     "path": "pt/apps/levelday/index.html",
     "lang": "pt",
     "app": "levelday",
-    "lastmod": "2026-12-25",
-    "sha256": "46eba6f370d0098ac1451e0f16ff98932ff8f2bf4e3f2533f9b9d8731672276c"
+    "lastmod": "2026-12-26",
+    "sha256": "ae5e4a1a1bfd38754d4cbf5021946639d39f4c5a68ca96c07d35dd511d1e0054"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/littleheroes/",
@@ -3036,8 +3036,8 @@
     "path": "pt/apps/lumiday/index.html",
     "lang": "pt",
     "app": "lumiday",
-    "lastmod": "2026-12-25",
-    "sha256": "0fa0293ff54ada3f06fcf14cc3b2a0fa6cc2e4e769a7e8efea86e75a07a0dda4"
+    "lastmod": "2026-12-26",
+    "sha256": "21c17d2cbacc8b0ad55375731d1afded3097b0b854dbc562d29ec60b987addb0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/maeum/",
@@ -3164,16 +3164,16 @@
     "path": "pt/apps/boopiri/index.html",
     "lang": "pt",
     "app": "boopiri",
-    "lastmod": "2026-12-25",
-    "sha256": "0d60bb3c49f4f82921891a7757faeca5f87dde46b5a94cbd3b4c4ecea319b762"
+    "lastmod": "2026-12-26",
+    "sha256": "0992a0c6b410ae25c1e1ad081267e72ffc799f54fce48bf36387b6ebed62ee32"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/",
     "path": "fr/index.html",
     "lang": "fr",
     "app": null,
-    "lastmod": "2026-12-25",
-    "sha256": "71e90db1fc7ae7dfd75695c455567914a2056a56d0d2b870c966777eddcc2104"
+    "lastmod": "2026-12-26",
+    "sha256": "4a030264419539d8b562328f8a11848441cb3799fbdfe112a6d31a1c77c66cd8"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/bdayori/",
@@ -3292,8 +3292,8 @@
     "path": "fr/apps/levelday/index.html",
     "lang": "fr",
     "app": "levelday",
-    "lastmod": "2026-12-25",
-    "sha256": "429cf758e82580ca5ca71fb25f4c6bad77394d3284e49adec790ca0d99be7787"
+    "lastmod": "2026-12-26",
+    "sha256": "624fc9be4254a759d9e2337a782f832dee86fe0c3961fbe8fdde84355ebf45f0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/littleheroes/",
@@ -3388,8 +3388,8 @@
     "path": "fr/apps/lumiday/index.html",
     "lang": "fr",
     "app": "lumiday",
-    "lastmod": "2026-12-25",
-    "sha256": "6f6a14df7e38f8155936ca5d3e905ae8d1e5030760e8b3115b69bd6a553447e5"
+    "lastmod": "2026-12-26",
+    "sha256": "ebde0cf59ae83397f96a639439c2d4019040211b28b892d915373dbdf0bea2f2"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/maeum/",
@@ -3516,16 +3516,16 @@
     "path": "fr/apps/boopiri/index.html",
     "lang": "fr",
     "app": "boopiri",
-    "lastmod": "2026-12-25",
-    "sha256": "f4d8d5ba2218dce2ea0dd75fb4dde5a617f46588160fef00d31f94e437f9767a"
+    "lastmod": "2026-12-26",
+    "sha256": "8ba91ef1bc8744695480307a1acc9bd6ca1725f32ac9f08cbc0ab86de1ac79ef"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/",
     "path": "de/index.html",
     "lang": "de",
     "app": null,
-    "lastmod": "2026-12-25",
-    "sha256": "78ea11e321c1be869199cc0005429fe5121e68fcc87c3538720fd9fbf7728c36"
+    "lastmod": "2026-12-26",
+    "sha256": "af7ce018fb34766065a43a64866246461b64841c72e60d456973b9036e86deac"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/bdayori/",
@@ -3644,8 +3644,8 @@
     "path": "de/apps/levelday/index.html",
     "lang": "de",
     "app": "levelday",
-    "lastmod": "2026-12-25",
-    "sha256": "2fcf9b42d4cb16175ca518d4d3cedfeb5df7d37352e7841de1cf2405d1d5ce37"
+    "lastmod": "2026-12-26",
+    "sha256": "db81e7c7b811564c23d7d4414935431636d4479af269f28cbfcff7e035c4d5d5"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/littleheroes/",
@@ -3740,8 +3740,8 @@
     "path": "de/apps/lumiday/index.html",
     "lang": "de",
     "app": "lumiday",
-    "lastmod": "2026-12-25",
-    "sha256": "93bd393c0f3a0018645c7d930a2919678eb535e945d4d73e971b5f1899608f85"
+    "lastmod": "2026-12-26",
+    "sha256": "71c7bd9abf325283efd28e8b9f28935734390b65d7164efd2fda9d344cb19ffe"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/maeum/",
@@ -3868,16 +3868,16 @@
     "path": "de/apps/boopiri/index.html",
     "lang": "de",
     "app": "boopiri",
-    "lastmod": "2026-12-25",
-    "sha256": "8e968f275dc337b995690bc13c2f355107175fa8e6e544b6f06ae01ce2071292"
+    "lastmod": "2026-12-26",
+    "sha256": "81e6433a1d1e18b64c396714723e7d3349dfabed4077293dc19c3cd7e689cf76"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/",
     "path": "id/index.html",
     "lang": "id",
     "app": null,
-    "lastmod": "2026-12-25",
-    "sha256": "9ee57966d839b7d36a124fc1a26c4e96661f532a0669bb19c7fb274971761454"
+    "lastmod": "2026-12-26",
+    "sha256": "26364eef9150aa4a5cc0f10a7cdb6711879e039c31329b1e74dd56461a581f6e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/bdayori/",
@@ -3996,8 +3996,8 @@
     "path": "id/apps/levelday/index.html",
     "lang": "id",
     "app": "levelday",
-    "lastmod": "2026-12-25",
-    "sha256": "ac19102c567d08d439bc48d9db9788b9980b93ba0d388b17201f7614e68fb222"
+    "lastmod": "2026-12-26",
+    "sha256": "fed422ec9a47e7b714b3f9bc3f67e1ee9c4f8c88180c8ac3a5a422fc386001ab"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/littleheroes/",
@@ -4092,8 +4092,8 @@
     "path": "id/apps/lumiday/index.html",
     "lang": "id",
     "app": "lumiday",
-    "lastmod": "2026-12-25",
-    "sha256": "f58a94aa4bcc9a773c0d547d3ab0dd26f9504a606ed83e46dffb1e871d351834"
+    "lastmod": "2026-12-26",
+    "sha256": "00468f5f6cfd4dc5d7c5aea293474766cf0f32e874cc1e6afafafecbba390269"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/maeum/",
@@ -4220,7 +4220,7 @@
     "path": "id/apps/boopiri/index.html",
     "lang": "id",
     "app": "boopiri",
-    "lastmod": "2026-12-25",
-    "sha256": "55db50bc6af1c8c2c7c13fe1f3d37f344fe04e78244271553fc9a6521dd87ebe"
+    "lastmod": "2026-12-26",
+    "sha256": "a33b37de89407aa1b2060aa79fff8b70ce637b1f52117b426ff95a94ff6a90fe"
   }
 ]

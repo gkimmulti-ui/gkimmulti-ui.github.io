@@ -234,6 +234,27 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-26",
+          "kind": "update",
+          "version": "1.2.4",
+          "storeDate": "2026-12-26",
+          "verified": true,
+          "notes": "공식 고객센터, 이용약관 및 개인정보처리방침 링크를 최신화하고 광고 및 인앱결제 관련 안내를 정비했습니다. 기존 게임 진행 데이터와 구매 복원 기능을 유지했습니다.",
+          "translations": {
+            "en": "Updated links to official support, terms of service and the privacy policy, along with advertising and in-app purchase information. Existing game progress and purchase restoration remain supported.",
+            "ja": "公式サポート、利用規約、プライバシーポリシーへのリンクと、広告・アプリ内購入に関する案内を更新しました。既存のゲーム進行データと購入の復元機能は引き続き利用できます。",
+            "zh": "更新了官方客服、服务条款、隐私政策链接以及广告和应用内购买相关说明。保留已有游戏进度和购买恢复功能。",
+            "ru": "Обновлены ссылки на официальную поддержку, условия использования и политику конфиденциальности, а также сведения о рекламе и встроенных покупках. Сохраняется поддержка существующего игрового прогресса и восстановления покупок.",
+            "fil": "Na-update ang mga link sa opisyal na suporta, mga tuntunin ng serbisyo at patakaran sa privacy, pati ang impormasyon tungkol sa ads at in-app purchases. Nananatili ang suporta sa kasalukuyang progreso ng laro at pagpapanumbalik ng mga pagbili.",
+            "hi": "आधिकारिक सहायता, सेवा शर्तों और गोपनीयता नीति के लिंक तथा विज्ञापन और इन-ऐप खरीदारी की जानकारी अपडेट की गई। मौजूदा गेम प्रगति और खरीदारी बहाल करने का समर्थन बना हुआ है।",
+            "es": "Se actualizaron los enlaces de asistencia oficial, condiciones de servicio y política de privacidad, junto con la información de publicidad y compras dentro de la aplicación. Se mantiene la compatibilidad con el progreso existente del juego y la restauración de compras.",
+            "pt": "Foram atualizadas as ligações para o apoio oficial, termos de serviço e política de privacidade, assim como as informações sobre publicidade e compras na aplicação. Mantém-se o suporte ao progresso existente do jogo e ao restauro de compras.",
+            "fr": "Les liens vers l’assistance officielle, les conditions d’utilisation et la politique de confidentialité ont été actualisés, ainsi que les informations sur la publicité et les achats intégrés. La progression de jeu existante et la restauration des achats restent prises en charge.",
+            "de": "Links zum offiziellen Support, zu den Nutzungsbedingungen und zur Datenschutzerklärung sowie Informationen zu Werbung und In-App-Käufen wurden aktualisiert. Der bestehende Spielfortschritt und die Wiederherstellung von Käufen werden weiterhin unterstützt.",
+            "id": "Tautan dukungan resmi, ketentuan layanan, dan kebijakan privasi serta informasi iklan dan pembelian dalam aplikasi diperbarui. Progres permainan yang sudah ada dan pemulihan pembelian tetap didukung."
+          }
+        },
+        {
           "date": "2026-12-20",
           "kind": "update",
           "version": "1.2.3",
@@ -1618,6 +1639,27 @@
       "slug": "ttirang",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-26",
+          "kind": "update",
+          "version": "1.6.13",
+          "storeDate": "2026-12-26",
+          "verified": true,
+          "notes": "공식 고객센터, 이용약관 및 개인정보처리방침 링크를 최신화했습니다. 날씨를 위한 위치 권한은 선택 사항이며, 대략적인 위치만 사용합니다. 직접 도시를 선택하는 기능과 기존 프리미엄 구매 복원 기능을 유지했습니다.",
+          "translations": {
+            "en": "Updated links to official support, terms of service and the privacy policy. Location permission for weather is optional and uses approximate location only. Manual city selection and restoration of existing premium purchases remain available.",
+            "ja": "公式サポート、利用規約、プライバシーポリシーへのリンクを更新しました。天気情報の位置情報許可は任意で、おおよその位置のみを使用します。都市の手動選択と既存のプレミアム購入の復元機能も引き続き利用できます。",
+            "zh": "更新了官方客服、服务条款和隐私政策链接。天气定位权限为可选项，仅使用大致位置。仍支持手动选择城市和恢复已有的高级版购买。",
+            "ru": "Обновлены ссылки на официальную поддержку, условия использования и политику конфиденциальности. Разрешение на геопозицию для погоды необязательно; используется только приблизительное местоположение. Сохранены ручной выбор города и восстановление ранее приобретённого премиум-доступа.",
+            "fil": "Na-update ang mga link sa opisyal na suporta, mga tuntunin ng serbisyo at patakaran sa privacy. Opsyonal ang pahintulot sa lokasyon para sa panahon at tinatayang lokasyon lamang ang ginagamit. Nananatili ang manwal na pagpili ng lungsod at pagpapanumbalik ng mga dating premium na pagbili.",
+            "hi": "आधिकारिक सहायता, सेवा शर्तों और गोपनीयता नीति के लिंक अपडेट किए गए। मौसम के लिए स्थान की अनुमति वैकल्पिक है और केवल अनुमानित स्थान का उपयोग होता है। शहर का मैन्युअल चयन और पहले की प्रीमियम खरीदारी बहाल करने की सुविधा बनी हुई है।",
+            "es": "Se actualizaron los enlaces de asistencia oficial, condiciones de servicio y política de privacidad. El permiso de ubicación para el tiempo es opcional y solo utiliza la ubicación aproximada. Se mantienen la selección manual de ciudad y la restauración de compras prémium existentes.",
+            "pt": "Foram atualizadas as ligações para o apoio oficial, termos de serviço e política de privacidade. A permissão de localização para a meteorologia é opcional e utiliza apenas a localização aproximada. Mantêm-se a seleção manual da cidade e o restauro de compras premium existentes.",
+            "fr": "Les liens vers l’assistance officielle, les conditions d’utilisation et la politique de confidentialité ont été actualisés. L’autorisation de localisation pour la météo est facultative et seule la position approximative est utilisée. Le choix manuel de la ville et la restauration des achats premium existants restent disponibles.",
+            "de": "Links zum offiziellen Support, zu den Nutzungsbedingungen und zur Datenschutzerklärung wurden aktualisiert. Die Standortberechtigung für das Wetter ist optional; es wird nur der ungefähre Standort verwendet. Die manuelle Stadtauswahl und die Wiederherstellung vorhandener Premiumkäufe bleiben verfügbar.",
+            "id": "Tautan dukungan resmi, ketentuan layanan, dan kebijakan privasi diperbarui. Izin lokasi untuk cuaca bersifat opsional dan hanya menggunakan perkiraan lokasi. Pemilihan kota secara manual dan pemulihan pembelian premium yang sudah ada tetap tersedia."
+          }
+        },
         {
           "date": "2026-12-02",
           "kind": "update",

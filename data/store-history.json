@@ -173,6 +173,19 @@
       "history": [
         {
           "date": "2026-12-26",
+          "kind": "update",
+          "version": "1.1.4",
+          "notes": "설정에서 광고 표시를 끄면 다음 앱 업데이트까지 광고가 중지됩니다. 업데이트 후에도 다시 끌 수 있습니다.",
+          "translations": {
+            "en": "Turn off ads in Settings to hide them until the next app update. You can turn them off again after updating.",
+            "ja": "設定で広告をオフにすると、次回のアプリ更新まで広告が非表示になります。更新後も再びオフにできます。",
+            "zh": "可在设置中关闭广告，直至下次应用更新。更新后可再次关闭。",
+            "ru": "В настройках можно отключить рекламу до следующего обновления приложения. После обновления её можно отключить снова.",
+            "fil": "I-off ang mga ad sa Mga Setting hanggang sa susunod na update ng app. Maaari mong i-off muli ang mga ito pagkatapos mag-update."
+          }
+        },
+        {
+          "date": "2026-12-26",
           "version": "1.1.3",
           "kind": "update",
           "verified": true,
@@ -339,10 +352,58 @@
     },
     {
       "store": "play",
+      "id": "com.kennethapp.christmiles",
+      "slug": "christ-miles",
+      "firstSeen": "2026-12-27",
+      "history": [
+        {
+          "kind": "release",
+          "date": "2026-12-27",
+          "publishedAt": "2026-12-27T13:14:00+09:00",
+          "verified": true,
+          "version": "1.1.5",
+          "notes": "공식 고객센터 공지·문의 링크와 광고 개인정보 선택·연령 보호 기능을 추가했습니다. 헬스 커넥트 연동 시 광고를 표시하지 않습니다.",
+          "translations": {
+            "en": "Added links to official customer support notices and inquiries, advertising privacy choices and age safeguards. Ads are not displayed when Health Connect is linked.",
+            "ja": "公式サポートのお知らせ・お問い合わせリンク、広告のプライバシー設定、年齢保護機能を追加しました。ヘルスコネクト連携時は広告を表示しません。",
+            "zh": "新增官方客服公告和咨询链接、广告隐私选项及年龄保护功能。连接健康数据共享平台 Health Connect 时不显示广告。",
+            "ru": "Добавлены ссылки на объявления и обращения в официальную службу поддержки, настройки конфиденциальности рекламы и возрастные ограничения. При подключении Health Connect реклама не отображается.",
+            "fil": "Idinagdag ang mga link sa opisyal na abiso at suporta, mga pagpipilian sa privacy ng ad at proteksyon ayon sa edad. Walang ads kapag nakakonekta ang Health Connect.",
+            "hi": "आधिकारिक ग्राहक सहायता की सूचनाओं और पूछताछ के लिंक, विज्ञापन गोपनीयता विकल्प और आयु सुरक्षा जोड़ी गई। Health Connect लिंक होने पर विज्ञापन नहीं दिखाए जाते।",
+            "es": "Añadimos enlaces a avisos y consultas del soporte oficial, opciones de privacidad publicitaria y protección por edad. No se muestran anuncios al conectar Health Connect.",
+            "pt": "Adicionamos links para avisos e consultas do suporte oficial, opções de privacidade de anúncios e proteção por idade. Não há anúncios quando o Health Connect está vinculado.",
+            "fr": "Ajout de liens vers les annonces et demandes du support officiel, de choix de confidentialité publicitaire et de protections liées à l’âge. Aucune publicité lorsque Health Connect est connecté.",
+            "de": "Links zu offiziellen Support-Mitteilungen und Anfragen, Datenschutzoptionen für Werbung und Altersschutz wurden ergänzt. Bei verbundenem Health Connect wird keine Werbung angezeigt.",
+            "id": "Menambahkan tautan pengumuman dan pertanyaan dukungan resmi, pilihan privasi iklan, serta perlindungan usia. Iklan tidak ditampilkan ketika Health Connect ditautkan."
+          },
+          "storeMetadataUpdateDate": "2026-12-25",
+          "storeDate": "2026-12-25"
+        }
+      ],
+      "name": "Christ Miles: 예수님과 걷기",
+      "summary": "걸음을 기록하고 성경 이야기와 음성 묵상으로 순례의 시간을 가져보세요.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYk0SxBsfQxg33FFlECTEUUy6ExVIdfE0eFqHBW3zwAmi1MIAzWrNgJNvDDTE5MZ8j9qYBPkQE6CI0hXZB7PxSZDtUZpfRn",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.christmiles"
+    },
+    {
+      "store": "play",
       "id": "com.kennethapp.deepdig",
       "slug": "deepdig",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-27",
+          "kind": "update",
+          "version": "1.2.8",
+          "notes": "세로 화면 배치와 앱 아이콘을 개선했습니다. 채굴 기록 이관과 구매 복원 처리를 업데이트하고 광고 설정과 보상 표시를 다듬었습니다.",
+          "translations": {
+            "en": "Improved portrait layout and the app icon. Updated how the game carries over mining progress and restores purchases. Adjusted the ad settings and rewarded boost display.",
+            "ja": "縦画面のレイアウトとアプリアイコンを改善しました。採掘データの引き継ぎと購入の復元処理を更新し、広告設定と動画視聴特典の表示を調整しました。",
+            "zh": "优化了竖屏布局和应用图标。更新了挖矿进度迁移和恢复购买功能，并调整了广告设置和观看奖励的显示方式。",
+            "ru": "Улучшены вертикальная разметка и значок приложения. Обновлены перенос прогресса добычи и восстановление покупок. Уточнено отображение настроек рекламы и наград за просмотр.",
+            "fil": "Pinahusay ang patayong layout at icon ng app. Inayos ang paglilipat ng progreso sa pagmimina at pagpapanumbalik ng mga binili. Mas malinaw na ang mga setting ng ad at bonus sa panonood."
+          }
+        },
         {
           "date": "2026-12-26",
           "kind": "update",
@@ -965,6 +1026,18 @@
         {
           "date": "2026-12-26",
           "kind": "update",
+          "version": "1.6.3",
+          "notes": "설정에서 광고 표시를 끄면 다음 앱 업데이트까지 광고가 중지됩니다. 업데이트 후에도 다시 끌 수 있습니다.",
+          "translations": {
+            "en": "Turn off ads in Settings to hide them until the next app update. You can turn them off again after updating.",
+            "ja": "設定で広告をオフにすると、次回のアプリ更新まで広告が非表示になります。更新後も再びオフにできます。",
+            "zh": "可在设置中关闭广告，直至下次应用更新。更新后可再次关闭。",
+            "ru": "В настройках можно отключить рекламу до следующего обновления приложения. После обновления её можно отключить снова."
+          }
+        },
+        {
+          "date": "2026-12-26",
+          "kind": "update",
           "version": "1.6.2",
           "storeDate": "2026-12-26",
           "verified": true,
@@ -1414,6 +1487,22 @@
         {
           "date": "2026-12-26",
           "kind": "update",
+          "version": "1.7.5",
+          "notes": "설정에서 광고를 끄면 다음 앱 업데이트까지 광고가 중지됩니다. 업데이트 후 다시 끌 수 있으며 올인원 프리패스의 광고 제거 혜택은 계속 유지됩니다.",
+          "translations": {
+            "en": "Turn off ads in Settings until your next app update. You can turn them off again after updating. The all-in-one pass still removes ads.",
+            "ja": "設定で広告をオフにすると、次回のアプリ更新まで広告が非表示になります。更新後も再びオフにできます。",
+            "zh": "可在设置中关闭广告，直至下次应用更新。更新后可再次关闭。",
+            "es": "Desactiva los anuncios en Ajustes hasta la próxima actualización de la aplicación. Después, puedes volver a desactivarlos.",
+            "pt": "Desative os anúncios nas configurações até a próxima atualização do app. Depois, você poderá desativá-los novamente.",
+            "fr": "Désactivez les annonces dans les paramètres jusqu’à la prochaine mise à jour de l’application. Vous pourrez ensuite les désactiver à nouveau.",
+            "de": "In den Einstellungen können Sie Werbung bis zum nächsten App-Update ausschalten. Nach dem Update können Sie sie erneut ausschalten.",
+            "id": "Matikan iklan di Setelan hingga pembaruan aplikasi berikutnya. Anda dapat mematikannya lagi setelah memperbarui aplikasi."
+          }
+        },
+        {
+          "date": "2026-12-26",
+          "kind": "update",
           "version": "1.7.4",
           "storeDate": "2026-12-26",
           "verified": true,
@@ -1637,6 +1726,24 @@
       "slug": "pocketsanta",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-26",
+          "kind": "update",
+          "version": "1.8.5",
+          "notes": "‘광고 및 개인정보’에서 광고 표시를 끄면 다음 앱 업데이트까지 광고가 중지됩니다. 업데이트 후 다시 끌 수 있으며 PRO 광고 제거 혜택은 계속 유지됩니다.",
+          "translations": {
+            "en": "In Ads and privacy, turn off ads until the next app update. You can turn them off again after updating. PRO stays ad-free.",
+            "ja": "設定で広告をオフにすると、次回のアプリ更新まで広告が非表示になります。更新後も再びオフにできます。",
+            "zh": "可在设置中关闭广告，直至下次应用更新。更新后可再次关闭。",
+            "ru": "В настройках можно отключить рекламу до следующего обновления приложения. После обновления её можно отключить снова.",
+            "fil": "I-off ang mga ad sa Mga Setting hanggang sa susunod na update ng app. Maaari mong i-off muli ang mga ito pagkatapos mag-update.",
+            "es": "Desactiva los anuncios en Ajustes hasta la próxima actualización de la aplicación. Después, puedes volver a desactivarlos.",
+            "pt": "Desative os anúncios nas configurações até a próxima atualização do app. Depois, você poderá desativá-los novamente.",
+            "fr": "Désactivez les annonces dans les paramètres jusqu’à la prochaine mise à jour de l’application. Vous pourrez ensuite les désactiver à nouveau.",
+            "de": "In den Einstellungen können Sie Werbung bis zum nächsten App-Update ausschalten. Nach dem Update können Sie sie erneut ausschalten.",
+            "id": "Matikan iklan di Setelan hingga pembaruan aplikasi berikutnya. Anda dapat mematikannya lagi setelah memperbarui aplikasi."
+          }
+        },
         {
           "date": "2026-12-26",
           "kind": "update",
@@ -2248,6 +2355,24 @@
         {
           "date": "2026-12-26",
           "kind": "update",
+          "version": "1.6.14",
+          "notes": "설정에서 광고 표시를 끄면 다음 앱 업데이트까지 광고가 중지됩니다. 업데이트 후에도 다시 끌 수 있습니다.",
+          "translations": {
+            "en": "Turn off ads in Settings to hide them until the next app update. You can turn them off again after updating.",
+            "ja": "設定で広告をオフにすると、次回のアプリ更新まで広告が非表示になります。更新後も再びオフにできます。",
+            "zh": "可在设置中关闭广告，直至下次应用更新。更新后可再次关闭。",
+            "ru": "В настройках можно отключить рекламу до следующего обновления приложения. После обновления её можно отключить снова.",
+            "fil": "I-off ang mga ad sa Mga Setting hanggang sa susunod na update ng app. Maaari mong i-off muli ang mga ito pagkatapos mag-update.",
+            "es": "Desactiva los anuncios en Ajustes hasta la próxima actualización de la aplicación. Después, puedes volver a desactivarlos.",
+            "pt": "Desative os anúncios nas configurações até a próxima atualização do app. Depois, você poderá desativá-los novamente.",
+            "fr": "Désactivez les annonces dans les paramètres jusqu’à la prochaine mise à jour de l’application. Vous pourrez ensuite les désactiver à nouveau.",
+            "de": "In den Einstellungen können Sie Werbung bis zum nächsten App-Update ausschalten. Nach dem Update können Sie sie erneut ausschalten.",
+            "id": "Matikan iklan di Setelan hingga pembaruan aplikasi berikutnya. Anda dapat mematikannya lagi setelah memperbarui aplikasi."
+          }
+        },
+        {
+          "date": "2026-12-26",
+          "kind": "update",
           "version": "1.6.13",
           "storeDate": "2026-12-26",
           "verified": true,
@@ -2403,41 +2528,6 @@
       "summary": "12별자리 점 잇기와 별이야기, 나만의 밤 꾸미기와 화면 속 동행",
       "icon": "https://play-lh.googleusercontent.com/FudvjWm5YcZx6IkULcCqOhqI3I02j25jumzJCUH0vHMSVyXnxQSDcOs8YCZRmV5peGJ08VW9qcgPeq7O9JNFJw",
       "url": "https://play.google.com/store/apps/details?id=com.kennethapp.zodimi"
-    },
-    {
-      "store": "play",
-      "id": "com.kennethapp.christmiles",
-      "slug": "christ-miles",
-      "firstSeen": "2026-12-27",
-      "history": [
-        {
-          "kind": "release",
-          "date": "2026-12-27",
-          "publishedAt": "2026-12-27T13:14:00+09:00",
-          "verified": true,
-          "version": "1.1.5",
-          "notes": "공식 고객센터 공지·문의 링크와 광고 개인정보 선택·연령 보호 기능을 추가했습니다. 헬스 커넥트 연동 시 광고를 표시하지 않습니다.",
-          "translations": {
-            "en": "Added links to official customer support notices and inquiries, advertising privacy choices and age safeguards. Ads are not displayed when Health Connect is linked.",
-            "ja": "公式サポートのお知らせ・お問い合わせリンク、広告のプライバシー設定、年齢保護機能を追加しました。ヘルスコネクト連携時は広告を表示しません。",
-            "zh": "新增官方客服公告和咨询链接、广告隐私选项及年龄保护功能。连接健康数据共享平台 Health Connect 时不显示广告。",
-            "ru": "Добавлены ссылки на объявления и обращения в официальную службу поддержки, настройки конфиденциальности рекламы и возрастные ограничения. При подключении Health Connect реклама не отображается.",
-            "fil": "Idinagdag ang mga link sa opisyal na abiso at suporta, mga pagpipilian sa privacy ng ad at proteksyon ayon sa edad. Walang ads kapag nakakonekta ang Health Connect.",
-            "hi": "आधिकारिक ग्राहक सहायता की सूचनाओं और पूछताछ के लिंक, विज्ञापन गोपनीयता विकल्प और आयु सुरक्षा जोड़ी गई। Health Connect लिंक होने पर विज्ञापन नहीं दिखाए जाते।",
-            "es": "Añadimos enlaces a avisos y consultas del soporte oficial, opciones de privacidad publicitaria y protección por edad. No se muestran anuncios al conectar Health Connect.",
-            "pt": "Adicionamos links para avisos e consultas do suporte oficial, opções de privacidade de anúncios e proteção por idade. Não há anúncios quando o Health Connect está vinculado.",
-            "fr": "Ajout de liens vers les annonces et demandes du support officiel, de choix de confidentialité publicitaire et de protections liées à l’âge. Aucune publicité lorsque Health Connect est connecté.",
-            "de": "Links zu offiziellen Support-Mitteilungen und Anfragen, Datenschutzoptionen für Werbung und Altersschutz wurden ergänzt. Bei verbundenem Health Connect wird keine Werbung angezeigt.",
-            "id": "Menambahkan tautan pengumuman dan pertanyaan dukungan resmi, pilihan privasi iklan, serta perlindungan usia. Iklan tidak ditampilkan ketika Health Connect ditautkan."
-          },
-          "storeMetadataUpdateDate": "2026-12-25",
-          "storeDate": "2026-12-25"
-        }
-      ],
-      "name": "Christ Miles: 예수님과 걷기",
-      "summary": "걸음을 기록하고 성경 이야기와 음성 묵상으로 순례의 시간을 가져보세요.",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYk0SxBsfQxg33FFlECTEUUy6ExVIdfE0eFqHBW3zwAmi1MIAzWrNgJNvDDTE5MZ8j9qYBPkQE6CI0hXZB7PxSZDtUZpfRn",
-      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.christmiles"
     }
   ]
 }

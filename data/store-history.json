@@ -1276,6 +1276,7 @@
           "version": "1.0.19",
           "notes": "Improved app stability and Android compatibility for managing your records.",
           "translations": {
+            "ko": "기록을 관리할 때 앱의 안정성과 Android 호환성을 개선했습니다.",
             "en": "Improved app stability and Android compatibility for managing your records.",
             "de": "Die App-Stabilität und Android-Kompatibilität für die Verwaltung deiner Aufzeichnungen wurden verbessert.",
             "es": "Mejoramos la estabilidad de la aplicación y la compatibilidad con Android para gestionar tus registros.",

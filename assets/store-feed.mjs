@@ -27,7 +27,7 @@ export function localMidnight(fn){
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()});
 }
 export function releaseNote(e,lang,app){
- const text=lang==='ko'?e.notes:e.translations?.[lang];
+ const text=lang==='ko'?(e.translations?.ko||e.notes):e.translations?.[lang];
  if(text)return text;
  if(e.translations?.en)return e.translations.en;
  if(e.kind==='release')return app?.desc?.[lang]||app?.desc?.en||(lang==='ko'?'정식 출시':'Initial release');

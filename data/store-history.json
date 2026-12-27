@@ -16,7 +16,14 @@
             "en": "Updated advertising support while keeping the existing banner layout. Full-screen ads are limited to natural breaks after completed sessions. Added access to advertising privacy choices when required and updated privacy information.",
             "ja": "既存のバナー配置を維持しながら広告連携を改善しました。全画面広告はセッション完了後の自然な区切りに限って表示されます。必要に応じて広告のプライバシー設定を変更できるメニューを追加し、プライバシー情報を更新しました。",
             "zh": "在保留现有横幅广告位置的同时改进了广告集成。全屏广告仅在会话完成后的自然间歇适量展示。新增按需访问广告隐私选项的菜单，并更新了隐私说明。",
-            "ru": "Улучшена интеграция рекламы с сохранением прежнего расположения баннера. Полноэкранная реклама показывается ограниченно, только в естественных паузах после завершения сеанса. Добавлен доступ к настройкам конфиденциальности рекламы, когда это требуется, и обновлена информация о конфиденциальности."
+            "ru": "Улучшена интеграция рекламы с сохранением прежнего расположения баннера. Полноэкранная реклама показывается ограниченно, только в естественных паузах после завершения сеанса. Добавлен доступ к настройкам конфиденциальности рекламы, когда это требуется, и обновлена информация о конфиденциальности.",
+            "de": "Die Anzeigenintegration wurde verbessert, wobei die bisherige Bannerposition erhalten bleibt. Vollbildanzeigen sind auf natürliche Übergänge nach abgeschlossenen Sitzungen begrenzt. Ein Menü zum Ändern der Datenschutzoptionen für Anzeigen bei Bedarf wurde ergänzt und die Datenschutzhinweise wurden aktualisiert.",
+            "es": "Mejoramos la integración publicitaria manteniendo la posición del banner. Los anuncios de pantalla completa se limitan a las transiciones naturales al finalizar una sesión. Añadimos un menú para cambiar las opciones de privacidad publicitaria cuando sea necesario y actualizamos la información de privacidad.",
+            "fil": "Pinahusay ang pagsasama ng mga ad habang pinananatili ang dating puwesto ng banner. Limitado ang mga full-screen ad sa mga natural na sandali ng paglipat matapos ang isang sesyon. Nagdagdag ng menu upang baguhin ang mga pagpipilian sa privacy ng ad kapag kinakailangan, at in-update ang impormasyon sa privacy.",
+            "fr": "Amélioration de l’intégration publicitaire en conservant l’emplacement de la bannière. Les publicités plein écran sont limitées aux transitions naturelles après la fin d’une session. Ajout d’un menu permettant de modifier les choix de confidentialité publicitaire si nécessaire, et mise à jour des informations de confidentialité.",
+            "hi": "मौजूदा बैनर की जगह बनाए रखते हुए विज्ञापन एकीकरण बेहतर किया गया है। फ़ुल-स्क्रीन विज्ञापन केवल सत्र पूरे होने के बाद स्वाभाविक बदलाव के समय सीमित रूप से दिखते हैं। ज़रूरत होने पर विज्ञापन गोपनीयता विकल्प बदलने का मेनू जोड़ा गया है और गोपनीयता जानकारी अपडेट की गई है।",
+            "id": "Integrasi iklan ditingkatkan dengan mempertahankan posisi banner yang ada. Iklan layar penuh dibatasi pada transisi alami setelah sesi selesai. Ditambahkan menu untuk mengubah pilihan privasi iklan bila diperlukan dan informasi privasi diperbarui.",
+            "pt": "Melhoramos a integração de anúncios mantendo a posição do banner existente. Anúncios em tela cheia são limitados às transições naturais após o fim de uma sessão. Adicionamos um menu para alterar as opções de privacidade de anúncios quando necessário e atualizamos as informações de privacidade."
           }
         },
         {
@@ -139,7 +146,17 @@
           "notes": "공식 고객센터 공지사항·1:1 문의 링크와 광고 개인정보 선택·연령 보호 기능을 개선했습니다. 생일 알림과 위젯을 유지했습니다.",
           "storeDate": "2026-12-25",
           "translations": {
-            "en": "Added official support notices and contact links, improved ad privacy choices and age-based safeguards, and maintained birthday reminders and widgets."
+            "en": "Added official support notices and contact links, improved ad privacy choices and age-based safeguards, and maintained birthday reminders and widgets.",
+            "de": "Links zu Mitteilungen und Einzelanfragen des offiziellen Kundendienstes, Datenschutzoptionen für Anzeigen und altersbezogene Schutzfunktionen wurden verbessert. Geburtstagserinnerungen und Widgets bleiben erhalten.",
+            "es": "Mejoramos los enlaces a los avisos y consultas individuales del soporte oficial, las opciones de privacidad de anuncios y las protecciones por edad. Se mantienen los recordatorios de cumpleaños y los widgets.",
+            "fil": "Pinahusay ang mga link sa mga anunsyo at 1:1 na inquiry ng opisyal na suporta, mga pagpipilian sa privacy ng ad, at proteksiyon batay sa edad. Pinanatili ang mga paalala sa kaarawan at widget.",
+            "fr": "Amélioration des liens vers les annonces et les demandes individuelles du support officiel, des choix de confidentialité publicitaire et des protections liées à l’âge. Les rappels d’anniversaire et les widgets sont conservés.",
+            "hi": "आधिकारिक सहायता की सूचनाओं और 1:1 पूछताछ लिंक, विज्ञापन गोपनीयता विकल्प और आयु सुरक्षा सुविधाओं को बेहतर किया गया है। जन्मदिन रिमाइंडर और विजेट बनाए रखे गए हैं।",
+            "id": "Tautan pengumuman dan pertanyaan 1:1 layanan pelanggan resmi, pilihan privasi iklan, dan fitur perlindungan berdasarkan usia ditingkatkan. Pengingat ulang tahun dan widget tetap tersedia.",
+            "ja": "公式サポートの お知らせ・1対1のお問い合わせへのリンク、広告プライバシーの選択および年齢保護機能を改善しました。誕生日通知とウィジェットは維持しています。",
+            "pt": "Melhoramos os links de avisos e atendimento individual do suporte oficial, as opções de privacidade de anúncios e as proteções por idade. Os lembretes de aniversário e widgets foram mantidos.",
+            "ru": "Улучшены ссылки на объявления официальной службы поддержки и индивидуальные обращения, выбор настроек конфиденциальности рекламы и функции защиты по возрасту. Напоминания о днях рождения и виджеты сохранены.",
+            "zh": "改进了官方客服的公告和一对一咨询链接、广告隐私选择及年龄保护功能。保留生日提醒和小组件。"
           }
         }
       ],
@@ -210,7 +227,13 @@
             "ja": "トーナメント画面の安定性を改善し、アプリアイコンを更新しました。",
             "zh": "改善了锦标赛界面的稳定性，并更新了应用图标。",
             "ru": "Повысили стабильность экрана турнира и обновили значок приложения.",
-            "fil": "Pinahusay ang katatagan ng screen ng paligsahan at na-update ang icon ng app."
+            "fil": "Pinahusay ang katatagan ng screen ng paligsahan at na-update ang icon ng app.",
+            "de": "Die Stabilität des Turnierbildschirms wurde verbessert und das App-Symbol aktualisiert.",
+            "es": "Mejoramos la estabilidad de la pantalla de torneos y actualizamos el icono de la aplicación.",
+            "fr": "Amélioration de la stabilité de l’écran des tournois et mise à jour de l’icône de l’application.",
+            "hi": "टूर्नामेंट स्क्रीन की स्थिरता बेहतर की गई है और ऐप आइकन अपडेट किया गया है।",
+            "id": "Stabilitas layar turnamen ditingkatkan dan ikon aplikasi diperbarui.",
+            "pt": "Melhoramos a estabilidade da tela de torneios e atualizamos o ícone do aplicativo."
           }
         },
         {
@@ -238,7 +261,17 @@
           "notes": "• 오늘, 보관함, 캘린더 화면을 정리해 생활 일정과 자주 쓰는 기능을 더 쉽게 찾을 수 있어요.\n• 물건 빌림장부, 가전 보증기간, 냉장고, 반복 청소, 식물 관리 화면을 개선했어요.\n• 새 iCloud 수동 백업은 일부 일정 정보만 저장해 메모·사진·비밀번호를 제외해요. 기존 기기 기록과 이전 백업은 그대로 유지돼요.",
           "kind": "update",
           "translations": {
-            "en": "The Today, Library and Calendar screens are easier to navigate. Lending records, appliance warranties, fridge inventory, recurring cleaning and plant care have been improved. New manual iCloud backups include selected schedule information only and exclude notes, photos and passwords. Existing records and backups are unchanged."
+            "en": "The Today, Library and Calendar screens are easier to navigate. Lending records, appliance warranties, fridge inventory, recurring cleaning and plant care have been improved. New manual iCloud backups include selected schedule information only and exclude notes, photos and passwords. Existing records and backups are unchanged.",
+            "de": "• Die Ansichten Heute, Ablage und Kalender wurden neu geordnet, damit Alltagstermine und häufig genutzte Funktionen leichter zu finden sind.\n• Die Ansichten für verliehene Gegenstände, Garantiezeiten von Haushaltsgeräten, Kühlschrank, wiederkehrende Reinigung und Pflanzenpflege wurden verbessert.\n• Das neue manuelle iCloud-Backup speichert nur einen Teil der Termindaten und schließt Notizen, Fotos und Passwörter aus. Vorhandene Gerätedaten und frühere Backups bleiben erhalten.",
+            "es": "• Reorganizamos las pantallas Hoy, Almacén y Calendario para encontrar con más facilidad los horarios cotidianos y las funciones habituales.\n• Mejoramos las pantallas del registro de objetos prestados, garantía de electrodomésticos, nevera, limpieza recurrente y cuidado de plantas.\n• La nueva copia manual de iCloud guarda solo parte de los datos de agenda; excluye notas, fotos y contraseñas. Los registros existentes en el dispositivo y las copias anteriores se conservan.",
+            "fil": "• Inayos ang mga screen ng Ngayon, Imbakan, at Kalendaryo para mas madaling mahanap ang mga iskedyul sa araw-araw at madalas gamitin na function.\n• Pinahusay ang mga screen ng talaan ng hiniram na gamit, warranty ng appliances, refrigerator, paulit-ulit na paglilinis, at pag-aalaga ng halaman.\n• Ang bagong manual iCloud backup ay nagse-save lamang ng ilang impormasyon sa iskedyul; hindi kasama ang mga memo, larawan at password. Mananatili ang kasalukuyang tala sa device at mga naunang backup.",
+            "fr": "• Réorganisation des écrans Aujourd’hui, Rangement et Calendrier pour trouver plus facilement le planning quotidien et les fonctions fréquentes.\n• Amélioration du registre des objets prêtés, des garanties d’électroménager, du réfrigérateur, du nettoyage récurrent et de l’entretien des plantes.\n• La nouvelle sauvegarde manuelle iCloud n’enregistre qu’une partie des données de planning et exclut les notes, photos et mots de passe. Les enregistrements existants sur l’appareil et les sauvegardes antérieures sont conservés.",
+            "hi": "• आज, संग्रह और कैलेंडर स्क्रीन को व्यवस्थित किया गया है ताकि दैनिक कार्यक्रम और अक्सर इस्तेमाल होने वाली सुविधाएँ आसानी से मिलें।\n• उधार ली गई वस्तुओं का रिकॉर्ड, उपकरणों की वारंटी अवधि, फ्रिज, नियमित सफ़ाई और पौधों की देखभाल की स्क्रीन बेहतर की गई हैं।\n• नया मैन्युअल iCloud बैकअप केवल कुछ कार्यक्रम संबंधी जानकारी सहेजता है; नोट, फ़ोटो और पासवर्ड शामिल नहीं होते। डिवाइस के मौजूदा रिकॉर्ड और पिछले बैकअप यथावत रहते हैं।",
+            "id": "• Layar Hari Ini, Penyimpanan, dan Kalender ditata ulang agar jadwal sehari-hari dan fungsi yang sering digunakan lebih mudah ditemukan.\n• Layar catatan barang pinjaman, masa garansi peralatan rumah tangga, kulkas, pembersihan berulang, dan perawatan tanaman ditingkatkan.\n• Cadangan iCloud manual yang baru hanya menyimpan sebagian informasi jadwal, tidak termasuk memo, foto, dan kata sandi. Catatan yang sudah ada di perangkat dan cadangan sebelumnya tetap dipertahankan.",
+            "ja": "• 今日、保管庫、カレンダーの画面を整理し、生活の予定やよく使う機能を見つけやすくしました。\n• 貸し借り台帳、家電の保証期間、冷蔵庫、繰り返し掃除、植物管理の画面を改善しました。\n• 新しいiCloud手動バックアップは一部の予定情報のみ保存し、メモ・写真・パスワードを除外します。既存の端末記録と以前のバックアップはそのまま維持されます。",
+            "pt": "• Reorganizamos as telas Hoje, Armazenamento e Calendário para facilitar a localização de compromissos do dia a dia e funções frequentes.\n• Melhoramos as telas de registro de itens emprestados, garantia de eletrodomésticos, geladeira, limpeza recorrente e cuidados com plantas.\n• O novo backup manual do iCloud salva apenas parte das informações de agenda, excluindo notas, fotos e senhas. Os registros existentes no dispositivo e os backups anteriores são mantidos.",
+            "ru": "• Упорядочены экраны «Сегодня», хранилища и календаря, чтобы проще находить повседневные планы и часто используемые функции.\n• Улучшены экраны учёта одолженных вещей, гарантий бытовой техники, холодильника, регулярной уборки и ухода за растениями.\n• Новое ручное резервное копирование iCloud сохраняет лишь часть сведений о расписании, исключая заметки, фотографии и пароли. Имеющиеся записи на устройстве и прежние резервные копии сохраняются.",
+            "zh": "• 整理了今天、储物箱和日历页面，更容易找到生活日程和常用功能。\n• 改进了物品借贷记录、家电保修期、冰箱、重复清洁和植物管理页面。\n• 新的 iCloud 手动备份仅保存部分日程信息，不包括备忘录、照片或密码。保留设备上的现有记录和以前的备份。"
           },
           "englishSource": "editorial"
         },
@@ -260,6 +293,25 @@
       "slug": "chaengkim",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-27",
+          "kind": "update",
+          "version": "1.0.17",
+          "notes": "설정에서 광고 표시를 끄면 다음 앱 업데이트까지 광고가 중지됩니다. 업데이트 후에도 다시 끌 수 있습니다. 개인정보 수집과 국외이전 동의 상태는 그대로 유지됩니다.",
+          "translations": {
+            "en": "You can turn off ad display in Settings until the next app update. After updating, you can turn it off again. Your consent status for personal data collection and international transfers remains unchanged.",
+            "ja": "設定で広告表示をオフにすると、次回のアプリアップデートまで広告が停止します。アップデート後も再度オフにできます。 個人情報の収集と国外移転に関する同意の状態はそのまま維持されます。",
+            "zh": "在设置中关闭广告显示后，广告将暂停至下一次应用更新。更新后也可以再次关闭。 个人信息收集和跨境传输的同意状态保持不变。",
+            "ru": "Если отключить показ рекламы в настройках, реклама будет приостановлена до следующего обновления приложения. После обновления её можно отключить снова. Статус согласия на сбор и трансграничную передачу персональных данных остаётся прежним.",
+            "fil": "Kapag pinatay ang pagpapakita ng mga ad sa Mga Setting, hihinto ang mga ad hanggang sa susunod na update ng app. Maaari itong patayin muli pagkatapos mag-update. Mananatiling hindi nagbabago ang katayuan ng iyong pahintulot sa pangongolekta at internasyonal na paglilipat ng personal na data.",
+            "hi": "सेटिंग में विज्ञापन दिखाना बंद करने पर अगले ऐप अपडेट तक विज्ञापन रुक जाते हैं। अपडेट के बाद भी उन्हें फिर बंद कर सकते हैं। व्यक्तिगत डेटा के संग्रह और अंतरराष्ट्रीय स्थानांतरण की सहमति की स्थिति अपरिवर्तित रहती है।",
+            "es": "Al desactivar la visualización de anuncios en Ajustes, se suspenden hasta la próxima actualización de la aplicación. Tras actualizar, puedes desactivarlos de nuevo. Se conserva el estado de consentimiento para la recogida y la transferencia internacional de datos personales.",
+            "pt": "Ao desativar a exibição de anúncios nas configurações, eles ficam suspensos até a próxima atualização do app. Após atualizar, é possível desativá-los novamente. O estado de consentimento para coleta e transferência internacional de dados pessoais permanece inalterado.",
+            "fr": "Si vous désactivez l’affichage des publicités dans les paramètres, elles sont suspendues jusqu’à la prochaine mise à jour de l’application. Après la mise à jour, vous pouvez les désactiver à nouveau. L’état du consentement à la collecte et au transfert international de données personnelles reste inchangé.",
+            "de": "Wenn du die Anzeigenanzeige in den Einstellungen deaktivierst, werden Anzeigen bis zum nächsten App-Update ausgesetzt. Nach dem Update kannst du sie erneut deaktivieren. Der Einwilligungsstatus für die Erhebung und internationale Übermittlung personenbezogener Daten bleibt unverändert.",
+            "id": "Jika tampilan iklan dinonaktifkan di pengaturan, iklan akan dihentikan hingga pembaruan aplikasi berikutnya. Setelah memperbarui, Anda dapat menonaktifkannya lagi. Status persetujuan untuk pengumpulan dan transfer internasional data pribadi tetap tidak berubah."
+          }
+        },
         {
           "date": "2026-12-24",
           "kind": "update",
@@ -389,6 +441,25 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-27",
+          "kind": "update",
+          "version": "1.1.7",
+          "notes": "설정에서 광고 표시를 끄면 다음 앱 업데이트까지 광고가 중지됩니다. 업데이트 후에도 다시 끌 수 있습니다.",
+          "translations": {
+            "en": "You can turn off ad display in Settings until the next app update. After updating, you can turn it off again.",
+            "ja": "設定で広告表示をオフにすると、次回のアプリアップデートまで広告が停止します。アップデート後も再度オフにできます。",
+            "zh": "在设置中关闭广告显示后，广告将暂停至下一次应用更新。更新后也可以再次关闭。",
+            "ru": "Если отключить показ рекламы в настройках, реклама будет приостановлена до следующего обновления приложения. После обновления её можно отключить снова.",
+            "fil": "Kapag pinatay ang pagpapakita ng mga ad sa Mga Setting, hihinto ang mga ad hanggang sa susunod na update ng app. Maaari itong patayin muli pagkatapos mag-update.",
+            "hi": "सेटिंग में विज्ञापन दिखाना बंद करने पर अगले ऐप अपडेट तक विज्ञापन रुक जाते हैं। अपडेट के बाद भी उन्हें फिर बंद कर सकते हैं।",
+            "es": "Al desactivar la visualización de anuncios en Ajustes, se suspenden hasta la próxima actualización de la aplicación. Tras actualizar, puedes desactivarlos de nuevo.",
+            "pt": "Ao desativar a exibição de anúncios nas configurações, eles ficam suspensos até a próxima atualização do app. Após atualizar, é possível desativá-los novamente.",
+            "fr": "Si vous désactivez l’affichage des publicités dans les paramètres, elles sont suspendues jusqu’à la prochaine mise à jour de l’application. Après la mise à jour, vous pouvez les désactiver à nouveau.",
+            "de": "Wenn du die Anzeigenanzeige in den Einstellungen deaktivierst, werden Anzeigen bis zum nächsten App-Update ausgesetzt. Nach dem Update kannst du sie erneut deaktivieren.",
+            "id": "Jika tampilan iklan dinonaktifkan di pengaturan, iklan akan dihentikan hingga pembaruan aplikasi berikutnya. Setelah memperbarui, Anda dapat menonaktifkannya lagi."
+          }
+        },
+        {
           "date": "2026-12-24",
           "kind": "update",
           "version": "1.1.6",
@@ -427,6 +498,25 @@
       "slug": "halopip",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-27",
+          "kind": "update",
+          "version": "1.1.7",
+          "notes": "설정에서 광고 표시를 끄면 다음 앱 업데이트까지 광고가 중지됩니다. 업데이트 후에도 다시 끌 수 있습니다.",
+          "translations": {
+            "en": "You can turn off ad display in Settings until the next app update. After updating, you can turn it off again.",
+            "ja": "設定で広告表示をオフにすると、次回のアプリアップデートまで広告が停止します。アップデート後も再度オフにできます。",
+            "zh": "在设置中关闭广告显示后，广告将暂停至下一次应用更新。更新后也可以再次关闭。",
+            "ru": "Если отключить показ рекламы в настройках, реклама будет приостановлена до следующего обновления приложения. После обновления её можно отключить снова.",
+            "fil": "Kapag pinatay ang pagpapakita ng mga ad sa Mga Setting, hihinto ang mga ad hanggang sa susunod na update ng app. Maaari itong patayin muli pagkatapos mag-update.",
+            "hi": "सेटिंग में विज्ञापन दिखाना बंद करने पर अगले ऐप अपडेट तक विज्ञापन रुक जाते हैं। अपडेट के बाद भी उन्हें फिर बंद कर सकते हैं।",
+            "es": "Al desactivar la visualización de anuncios en Ajustes, se suspenden hasta la próxima actualización de la aplicación. Tras actualizar, puedes desactivarlos de nuevo.",
+            "pt": "Ao desativar a exibição de anúncios nas configurações, eles ficam suspensos até a próxima atualização do app. Após atualizar, é possível desativá-los novamente.",
+            "fr": "Si vous désactivez l’affichage des publicités dans les paramètres, elles sont suspendues jusqu’à la prochaine mise à jour de l’application. Après la mise à jour, vous pouvez les désactiver à nouveau.",
+            "de": "Wenn du die Anzeigenanzeige in den Einstellungen deaktivierst, werden Anzeigen bis zum nächsten App-Update ausgesetzt. Nach dem Update kannst du sie erneut deaktivieren.",
+            "id": "Jika tampilan iklan dinonaktifkan di pengaturan, iklan akan dihentikan hingga pembaruan aplikasi berikutnya. Setelah memperbarui, Anda dapat menonaktifkannya lagi."
+          }
+        },
         {
           "date": "2026-12-24",
           "kind": "update",
@@ -580,7 +670,13 @@
             "ja": "アプリの起動直後に終了することがある問題を修正しました。",
             "zh": "修复了应用启动后可能立即退出的问题。",
             "ru": "Исправлена ошибка, из-за которой приложение могло закрываться сразу после запуска.",
-            "fil": "Inayos ang problemang maaaring magpasara agad sa app pagkabukas."
+            "fil": "Inayos ang problemang maaaring magpasara agad sa app pagkabukas.",
+            "de": "Ein Problem wurde behoben, durch das sich die App unmittelbar nach dem Öffnen schließen konnte.",
+            "es": "Corregimos un problema que podía hacer que la aplicación se cerrase al abrirla.",
+            "fr": "Correction d’un problème pouvant entraîner la fermeture de l’application dès son ouverture.",
+            "hi": "ऐप खोलते ही बंद हो जाने की समस्या को ठीक किया गया है।",
+            "id": "Memperbaiki masalah yang dapat menyebabkan aplikasi tertutup segera setelah dibuka.",
+            "pt": "Corrigimos um problema que podia fazer o aplicativo fechar logo após ser aberto."
           }
         },
         {
@@ -602,6 +698,25 @@
       "slug": "kingdom",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-27",
+          "kind": "update",
+          "version": "2.1.7",
+          "notes": "설정에서 광고 표시를 끄면 다음 앱 업데이트까지 광고가 중지됩니다. 업데이트 후에도 다시 끌 수 있습니다.",
+          "translations": {
+            "en": "You can turn off ad display in Settings until the next app update. After updating, you can turn it off again.",
+            "ja": "設定で広告表示をオフにすると、次回のアプリアップデートまで広告が停止します。アップデート後も再度オフにできます。",
+            "zh": "在设置中关闭广告显示后，广告将暂停至下一次应用更新。更新后也可以再次关闭。",
+            "ru": "Если отключить показ рекламы в настройках, реклама будет приостановлена до следующего обновления приложения. После обновления её можно отключить снова.",
+            "fil": "Kapag pinatay ang pagpapakita ng mga ad sa Mga Setting, hihinto ang mga ad hanggang sa susunod na update ng app. Maaari itong patayin muli pagkatapos mag-update.",
+            "hi": "सेटिंग में विज्ञापन दिखाना बंद करने पर अगले ऐप अपडेट तक विज्ञापन रुक जाते हैं। अपडेट के बाद भी उन्हें फिर बंद कर सकते हैं।",
+            "es": "Al desactivar la visualización de anuncios en Ajustes, se suspenden hasta la próxima actualización de la aplicación. Tras actualizar, puedes desactivarlos de nuevo.",
+            "pt": "Ao desativar a exibição de anúncios nas configurações, eles ficam suspensos até a próxima atualização do app. Após atualizar, é possível desativá-los novamente.",
+            "fr": "Si vous désactivez l’affichage des publicités dans les paramètres, elles sont suspendues jusqu’à la prochaine mise à jour de l’application. Après la mise à jour, vous pouvez les désactiver à nouveau.",
+            "de": "Wenn du die Anzeigenanzeige in den Einstellungen deaktivierst, werden Anzeigen bis zum nächsten App-Update ausgesetzt. Nach dem Update kannst du sie erneut deaktivieren.",
+            "id": "Jika tampilan iklan dinonaktifkan di pengaturan, iklan akan dihentikan hingga pembaruan aplikasi berikutnya. Setelah memperbarui, Anda dapat menonaktifkannya lagi."
+          }
+        },
         {
           "date": "2026-12-23",
           "kind": "update",
@@ -779,7 +894,14 @@
             "en": "Added guided Photo Shuffle setup for iPhone. Export eligible temple photos into the Light Wall Photo Shuffle album, then select the album in iOS Wallpaper settings and choose On Lock. Improved permission and export-result feedback. Wallpaper rotation is managed by iOS.",
             "ja": "iPhoneの写真シャッフル設定ガイドを追加しました。対象写真をLight Wall Photo Shuffleアルバムに保存し、iOSの壁紙設定でアルバムと「ロック時」を選択できます。写真へのアクセス許可と書き出し結果の表示を改善しました。切り替えはiOSが管理します。",
             "zh": "新增 iPhone 照片随机播放设置指南。将符合条件的圣殿照片保存至 Light Wall Photo Shuffle 相册，在 iOS 墙纸设置中选择相册及锁定时切换。改进照片权限和导出结果提示。墙纸切换由 iOS 管理。",
-            "ru": "Добавлено руководство по перемешиванию фотографий на iPhone. Сохраните доступные фотографии в альбом Light Wall Photo Shuffle, выберите его в настройках обоев iOS и включите смену при блокировке. Улучшены подсказки о разрешениях и результатах экспорта. Сменой обоев управляет iOS."
+            "ru": "Добавлено руководство по перемешиванию фотографий на iPhone. Сохраните доступные фотографии в альбом Light Wall Photo Shuffle, выберите его в настройках обоев iOS и включите смену при блокировке. Улучшены подсказки о разрешениях и результатах экспорта. Сменой обоев управляет iOS.",
+            "de": "Eine Anleitung zum Einrichten der Fotomischung auf dem iPhone wurde ergänzt. Speichere Tempelfotos im Album „Light Wall Photo Shuffle“ und wähle in den iOS-Hintergrundeinstellungen dieses Album sowie den Wechsel beim Sperren. Hinweise zur Fotoberechtigung und zu Exportergebnissen wurden verbessert. Reihenfolge und Zeitpunkt des Hintergrundwechsels werden von iOS gesteuert.",
+            "es": "Añadimos instrucciones para configurar la mezcla de fotos del iPhone. Puedes guardar las fotos de templos en el álbum Light Wall Photo Shuffle y seleccionar ese álbum y el cambio al bloquear en los ajustes de fondo de pantalla de iOS. Mejoramos la información sobre el permiso de acceso a fotos y los resultados de exportación. iOS controla el orden y el momento de los cambios de fondo.",
+            "fil": "Nagdagdag ng gabay sa pag-set up ng iPhone Photo Shuffle. Maaaring i-save ang mga larawan ng templo sa album na Light Wall Photo Shuffle, pagkatapos ay piliin ang album at ang pagpapalit kapag naka-lock sa mga setting ng wallpaper ng iOS. Pinahusay ang gabay tungkol sa pahintulot sa larawan at resulta ng pag-export. Ang iOS ang namamahala sa pagkakasunod-sunod at oras ng pagpapalit ng wallpaper.",
+            "fr": "Ajout d’un guide de configuration du mélange de photos sur iPhone. Enregistrez les photos des temples dans l’album Light Wall Photo Shuffle, puis choisissez cet album et le changement au verrouillage dans les réglages de fond d’écran iOS. Amélioration des informations sur l’autorisation d’accès aux photos et les résultats d’exportation. L’ordre et le moment des changements de fond d’écran sont gérés par iOS.",
+            "hi": "iPhone फ़ोटो शफ़ल सेटअप की गाइड जोड़ी गई है। मंदिर की फ़ोटो Light Wall Photo Shuffle एल्बम में सहेजें और iOS वॉलपेपर सेटिंग में वह एल्बम तथा लॉक करते समय बदलाव चुनें। फ़ोटो एक्सेस अनुमति और निर्यात परिणाम की जानकारी बेहतर की गई है। वॉलपेपर बदलने का क्रम और समय iOS नियंत्रित करता है।",
+            "id": "Ditambahkan panduan pengaturan Photo Shuffle iPhone. Simpan foto bait suci ke album Light Wall Photo Shuffle, lalu pilih album tersebut dan perubahan saat layar terkunci di pengaturan wallpaper iOS. Panduan izin akses foto dan hasil ekspor ditingkatkan. Urutan dan waktu perubahan wallpaper dikelola oleh iOS.",
+            "pt": "Adicionamos instruções para configurar a mistura de fotos do iPhone. Você pode salvar fotos dos templos no álbum Light Wall Photo Shuffle e selecionar esse álbum e a opção de alterar ao bloquear nas configurações de papel de parede do iOS. Melhoramos as orientações sobre a permissão de acesso às fotos e o resultado da exportação. O iOS controla a ordem e o momento das alterações do papel de parede."
           }
         },
         {
@@ -822,7 +944,10 @@
             "fil": "Pinahusay ang pagganap at katatagan ng app.",
             "hi": "ऐप के प्रदर्शन और स्थिरता में सुधार किया गया है।",
             "fr": "Amélioration des performances et de la stabilité de l’application.",
-            "de": "Leistung und Stabilität der App wurden verbessert."
+            "de": "Leistung und Stabilität der App wurden verbessert.",
+            "es": "Mejoramos el rendimiento y la estabilidad de la aplicación.",
+            "id": "Kinerja dan stabilitas aplikasi ditingkatkan.",
+            "pt": "Melhoramos o desempenho e a estabilidade do aplicativo."
           }
         }
       ],
@@ -888,7 +1013,17 @@
           "notes": "QR코드 당첨번호등록 및 조회기능추가",
           "kind": "update",
           "translations": {
-            "en": "Added QR code support for registering and checking winning numbers."
+            "en": "Added QR code support for registering and checking winning numbers.",
+            "de": "Eine Funktion zur Registrierung und Abfrage von Gewinnzahlen per QR-Code wurde hinzugefügt.",
+            "es": "Añadimos la función de registrar y consultar números ganadores mediante código QR.",
+            "fil": "Idinagdag ang pagrehistro at pagtingin sa mga nanalong numero gamit ang QR code.",
+            "fr": "Ajout d’une fonction d’enregistrement et de consultation des numéros gagnants par code QR.",
+            "hi": "QR कोड से विजेता नंबर दर्ज करने और देखने की सुविधा जोड़ी गई है।",
+            "id": "Ditambahkan fitur pendaftaran dan pengecekan nomor pemenang menggunakan kode QR.",
+            "ja": "QRコードによる当選番号の登録・照会機能を追加しました。",
+            "pt": "Adicionamos a função de registrar e consultar números premiados por código QR.",
+            "ru": "Добавлена функция регистрации и просмотра выигрышных номеров с помощью QR-кода.",
+            "zh": "新增了通过二维码登记和查询中奖号码的功能。"
           },
           "englishSource": "editorial"
         },
@@ -952,7 +1087,17 @@
           "version": "1.0.15",
           "notes": "첫 화면을 건너뛸 때 알림 권한 처리로 앱이 멈출 수 있는 문제를 수정했습니다.",
           "translations": {
-            "en": "Fixed a freeze when handling notification permissions after skipping the first screen."
+            "en": "Fixed a freeze when handling notification permissions after skipping the first screen.",
+            "de": "Ein Problem wurde behoben, bei dem die App beim Überspringen des Startbildschirms wegen der Verarbeitung der Benachrichtigungsberechtigung hängen bleiben konnte.",
+            "es": "Corregimos un problema por el que la aplicación podía quedarse bloqueada al omitir la pantalla inicial debido al procesamiento del permiso de notificaciones.",
+            "fil": "Inayos ang problemang maaaring magdulot ng paghinto ng app kapag nilalaktawan ang unang screen dahil sa pagproseso ng pahintulot sa mga abiso.",
+            "fr": "Correction d’un problème pouvant bloquer l’application lors du passage de l’écran initial, en raison du traitement de l’autorisation de notifications.",
+            "hi": "पहली स्क्रीन छोड़ते समय सूचना अनुमति की प्रक्रिया के कारण ऐप अटकने की समस्या ठीक की गई है।",
+            "id": "Memperbaiki masalah yang dapat membuat aplikasi macet ketika layar awal dilewati akibat proses izin notifikasi.",
+            "ja": "初期画面をスキップする際、通知権限の処理によってアプリが停止することがある問題を修正しました。",
+            "pt": "Corrigimos um problema que podia travar o aplicativo ao pular a tela inicial durante o processamento da permissão de notificações.",
+            "ru": "Исправлена проблема, из-за которой приложение могло зависать при пропуске начального экрана из-за обработки разрешения на уведомления.",
+            "zh": "修复了跳过初始页面时，因通知权限处理而可能导致应用卡住的问题。"
           },
           "englishSource": "editorial"
         }
@@ -1083,7 +1228,17 @@
           "notes": "• 사진 속 이름과 금액을 기기에서 인식하도록 변경하고, 인식 결과 확인 절차를 보완했습니다.\n• 광고 개인정보 설정을 추가했습니다.\n• 서비스 이용약관과 개인정보처리방침을 최신 내용으로 정리했습니다.\n• 약관 화면의 닫기 버튼과 하단 여백을 개선했습니다.",
           "kind": "update",
           "translations": {
-            "en": "Names and amounts in photos are now recognized on your device, and the review step has been improved. Added ad privacy controls, updated the terms and privacy policy, and improved the close button and bottom spacing on the terms screen."
+            "en": "Names and amounts in photos are now recognized on your device, and the review step has been improved. Added ad privacy controls, updated the terms and privacy policy, and improved the close button and bottom spacing on the terms screen.",
+            "de": "• Namen und Beträge auf Fotos werden jetzt auf dem Gerät erkannt; die Überprüfung der Erkennungsergebnisse wurde verbessert.\n• Datenschutzoptionen für Anzeigen wurden hinzugefügt.\n• Nutzungsbedingungen und Datenschutzerklärung wurden aktualisiert.\n• Schließen-Schaltfläche und unterer Abstand auf dem Bildschirm mit den Nutzungsbedingungen wurden verbessert.",
+            "es": "• El reconocimiento de nombres e importes en las fotos pasa a realizarse en el dispositivo, con mejoras en la confirmación de los resultados.\n• Añadimos ajustes de privacidad publicitaria.\n• Actualizamos las condiciones del servicio y la política de privacidad.\n• Mejoramos el botón de cierre y el margen inferior de la pantalla de condiciones.",
+            "fil": "• Binago ang pagkilala sa mga pangalan at halaga sa larawan upang gawin ito sa device at pinahusay ang proseso ng pagkumpirma sa resulta ng pagkilala.\n• Nagdagdag ng mga setting sa privacy ng ad.\n• In-update ang mga tuntunin ng serbisyo at patakaran sa privacy.\n• Pinahusay ang close button at espasyo sa ibaba ng screen ng mga tuntunin.",
+            "fr": "• La reconnaissance des noms et montants sur les photos s’effectue désormais sur l’appareil, et la vérification des résultats a été améliorée.\n• Ajout de paramètres de confidentialité publicitaire.\n• Mise à jour des conditions de service et de la politique de confidentialité.\n• Amélioration du bouton de fermeture et de la marge inférieure de l’écran des conditions.",
+            "hi": "• फ़ोटो में नाम और राशि की पहचान अब डिवाइस पर होती है; पहचान परिणाम की पुष्टि की प्रक्रिया बेहतर की गई है।\n• विज्ञापन गोपनीयता सेटिंग जोड़ी गई है।\n• सेवा की शर्तें और गोपनीयता नीति नवीनतम सामग्री के अनुसार अपडेट की गई हैं।\n• शर्तों की स्क्रीन में बंद करने का बटन और नीचे का खाली स्थान बेहतर किया गया है।",
+            "id": "• Pengenalan nama dan jumlah pada foto kini dilakukan di perangkat, dengan proses konfirmasi hasil pengenalan yang ditingkatkan.\n• Ditambahkan pengaturan privasi iklan.\n• Ketentuan layanan dan kebijakan privasi diperbarui.\n• Tombol tutup dan ruang kosong di bagian bawah layar ketentuan ditingkatkan.",
+            "ja": "• 写真内の名前と金額を端末上で認識する方式に変更し、認識結果の確認手順を改善しました。\n• 広告プライバシー設定を追加しました。\n• 利用規約とプライバシーポリシーを最新の内容に更新しました。\n• 規約画面の閉じるボタンと下部余白を改善しました。",
+            "pt": "• O reconhecimento de nomes e valores nas fotos passou a ser feito no dispositivo, com melhorias no processo de confirmação dos resultados.\n• Adicionamos configurações de privacidade de anúncios.\n• Atualizamos os termos de serviço e a política de privacidade.\n• Melhoramos o botão de fechar e a margem inferior da tela de termos.",
+            "ru": "• Распознавание имён и сумм на фотографиях перенесено на устройство, улучшена проверка результатов распознавания.\n• Добавлены настройки конфиденциальности рекламы.\n• Обновлены условия использования и политика конфиденциальности.\n• Улучшены кнопка закрытия и нижний отступ на экране условий.",
+            "zh": "• 改为在设备上识别照片中的姓名和金额，并完善了识别结果的确认流程。\n• 添加了广告隐私设置。\n• 更新了服务条款和隐私政策。\n• 改进了条款页面的关闭按钮和底部留白。"
           },
           "englishSource": "editorial"
         },
@@ -1121,7 +1276,17 @@
           "version": "1.0.19",
           "notes": "Improved app stability and Android compatibility for managing your records.",
           "translations": {
-            "en": "Improved app stability and Android compatibility for managing your records."
+            "en": "Improved app stability and Android compatibility for managing your records.",
+            "de": "Die App-Stabilität und Android-Kompatibilität für die Verwaltung deiner Aufzeichnungen wurden verbessert.",
+            "es": "Mejoramos la estabilidad de la aplicación y la compatibilidad con Android para gestionar tus registros.",
+            "fil": "Pinahusay ang katatagan ng app at pagiging tugma sa Android para sa pamamahala ng iyong mga tala.",
+            "fr": "Amélioration de la stabilité de l’application et de la compatibilité Android pour gérer vos enregistrements.",
+            "hi": "आपके रिकॉर्ड प्रबंधित करने के लिए ऐप की स्थिरता और Android संगतता बेहतर की गई है।",
+            "id": "Stabilitas aplikasi dan kompatibilitas Android ditingkatkan untuk mengelola catatan Anda.",
+            "ja": "記録を管理するためのアプリの安定性とAndroidとの互換性を改善しました。",
+            "pt": "Melhoramos a estabilidade do app e a compatibilidade com Android para gerenciar seus registros.",
+            "ru": "Улучшены стабильность приложения и совместимость с Android для управления вашими записями.",
+            "zh": "改进了管理记录时的应用稳定性及 Android 兼容性。"
           }
         }
       ],
@@ -1136,6 +1301,25 @@
       "slug": "meowbini",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-27",
+          "kind": "update",
+          "version": "1.1.7",
+          "notes": "설정에서 광고 표시를 끄면 다음 앱 업데이트까지 광고가 중지됩니다. 업데이트 후에도 다시 끌 수 있습니다.",
+          "translations": {
+            "en": "You can turn off ad display in Settings until the next app update. After updating, you can turn it off again.",
+            "ja": "設定で広告表示をオフにすると、次回のアプリアップデートまで広告が停止します。アップデート後も再度オフにできます。",
+            "zh": "在设置中关闭广告显示后，广告将暂停至下一次应用更新。更新后也可以再次关闭。",
+            "ru": "Если отключить показ рекламы в настройках, реклама будет приостановлена до следующего обновления приложения. После обновления её можно отключить снова.",
+            "fil": "Kapag pinatay ang pagpapakita ng mga ad sa Mga Setting, hihinto ang mga ad hanggang sa susunod na update ng app. Maaari itong patayin muli pagkatapos mag-update.",
+            "hi": "सेटिंग में विज्ञापन दिखाना बंद करने पर अगले ऐप अपडेट तक विज्ञापन रुक जाते हैं। अपडेट के बाद भी उन्हें फिर बंद कर सकते हैं।",
+            "es": "Al desactivar la visualización de anuncios en Ajustes, se suspenden hasta la próxima actualización de la aplicación. Tras actualizar, puedes desactivarlos de nuevo.",
+            "pt": "Ao desativar a exibição de anúncios nas configurações, eles ficam suspensos até a próxima atualização do app. Após atualizar, é possível desativá-los novamente.",
+            "fr": "Si vous désactivez l’affichage des publicités dans les paramètres, elles sont suspendues jusqu’à la prochaine mise à jour de l’application. Après la mise à jour, vous pouvez les désactiver à nouveau.",
+            "de": "Wenn du die Anzeigenanzeige in den Einstellungen deaktivierst, werden Anzeigen bis zum nächsten App-Update ausgesetzt. Nach dem Update kannst du sie erneut deaktivieren.",
+            "id": "Jika tampilan iklan dinonaktifkan di pengaturan, iklan akan dihentikan hingga pembaruan aplikasi berikutnya. Setelah memperbarui, Anda dapat menonaktifkannya lagi."
+          }
+        },
         {
           "date": "2026-12-24",
           "kind": "update",
@@ -1554,7 +1738,16 @@
           "notes": "앱 코드와 리소스를 최적화했습니다. 긴 월별 PDF 보고서를 한 페이지씩 처리해 메모리 부담을 줄이고, 백그라운드에서 사용하지 않는 광고 자원을 해제합니다. 앱 시작 연결과 오류 분석용 정보를 개선했습니다.",
           "translations": {
             "en": "Optimized app code and resources. Long monthly PDF reports are processed one page at a time to reduce memory use. Unused ads are released in the background. Improved app startup handling and crash diagnostics.",
-            "ja": "アプリのコードとリソースを最適化しました。長い月別PDFレポートを1ページずつ処理してメモリ使用量を抑え、バックグラウンドで未使用の広告リソースを解放します。起動処理とエラー解析用の情報を改善しました。"
+            "ja": "アプリのコードとリソースを最適化しました。長い月別PDFレポートを1ページずつ処理してメモリ使用量を抑え、バックグラウンドで未使用の広告リソースを解放します。起動処理とエラー解析用の情報を改善しました。",
+            "de": "App-Code und Ressourcen wurden optimiert. Lange monatliche PDF-Berichte werden seitenweise verarbeitet, um den Speicherverbrauch zu senken, und ungenutzte Anzeigenressourcen im Hintergrund werden freigegeben. Die Verbindung beim App-Start und Informationen zur Fehleranalyse wurden verbessert.",
+            "es": "Optimizamos el código y los recursos de la aplicación. Los informes PDF mensuales largos se procesan página a página para reducir el uso de memoria y se liberan los recursos publicitarios que no se utilizan en segundo plano. Mejoramos la conexión al iniciar la aplicación y la información para analizar errores.",
+            "fil": "In-optimize ang code at mga resource ng app. Pinoproseso ang mahahabang buwanang PDF report nang paisa-isang pahina upang mabawasan ang paggamit ng memory, at inilalabas ang mga hindi ginagamit na resource ng ad sa background. Pinahusay ang koneksyon sa pagsisimula ng app at impormasyon para sa pagsusuri ng error.",
+            "fr": "Optimisation du code et des ressources de l’application. Les longs rapports PDF mensuels sont traités page par page pour réduire la charge mémoire, et les ressources publicitaires inutilisées en arrière-plan sont libérées. Amélioration de la connexion au lancement et des informations d’analyse des erreurs.",
+            "hi": "ऐप कोड और संसाधन अनुकूलित किए गए हैं। लंबी मासिक PDF रिपोर्ट को एक-एक पेज करके संसाधित किया जाता है ताकि मेमोरी का भार कम हो, और बैकग्राउंड के अनुपयोगी विज्ञापन संसाधन मुक्त होते हैं। ऐप शुरू होने के समय कनेक्शन और त्रुटि विश्लेषण की जानकारी बेहतर की गई है।",
+            "id": "Kode dan sumber daya aplikasi dioptimalkan. Laporan PDF bulanan yang panjang diproses per halaman untuk mengurangi beban memori, dan sumber daya iklan yang tidak digunakan di latar belakang dilepaskan. Koneksi saat aplikasi dimulai dan informasi untuk analisis kesalahan ditingkatkan.",
+            "pt": "Otimizamos o código e os recursos do aplicativo. Relatórios mensais longos em PDF são processados página por página para reduzir o uso de memória, e os recursos publicitários não utilizados em segundo plano são liberados. Melhoramos a conexão ao iniciar o app e as informações para análise de erros.",
+            "ru": "Оптимизированы код и ресурсы приложения. Длинные ежемесячные PDF-отчёты обрабатываются постранично для снижения нагрузки на память, а неиспользуемые рекламные ресурсы в фоне освобождаются. Улучшены подключение при запуске приложения и информация для анализа ошибок.",
+            "zh": "优化了应用代码和资源。较长的月度 PDF 报告逐页处理以减轻内存负担，并在后台释放不使用的广告资源。改进了应用启动时的连接和错误分析信息。"
           }
         }
       ],
@@ -1579,7 +1772,13 @@
             "ja": "キャラクターのデザインとホーム画面での操作を一新。設定の各項目からお知らせ、お問い合わせ、利用規約、プライバシーポリシーを開けます。任意のアプリ内広告を追加しました。",
             "zh": "更新角色设计和主屏幕陪伴操作。现在可以在设置项下方展开公告、一对一客服、服务条款和隐私政策。新增可选的应用内广告。",
             "ru": "Обновили персонажей и управление спутником на главном экране. Новости, поддержка, условия и политика конфиденциальности теперь открываются прямо в настройках. Добавили необязательную рекламу в приложении.",
-            "fil": "Bagong disenyo ng mga karakter at kontrol sa home screen. Makikita na sa Mga Setting ang mga anunsyo, suporta, tuntunin at privacy. May opsyonal na mga ad sa app."
+            "fil": "Bagong disenyo ng mga karakter at kontrol sa home screen. Makikita na sa Mga Setting ang mga anunsyo, suporta, tuntunin at privacy. May opsyonal na mga ad sa app.",
+            "de": "Figurendesign und Steuerung der Begleiter auf dem Startbildschirm wurden erneuert. Direkt unter den Einstellungen lassen sich Mitteilungen, Einzelanfragen, Nutzungsbedingungen und Datenschutzerklärung öffnen. Optionale In-App-Anzeigen wurden hinzugefügt.",
+            "es": "Renovamos el diseño de los personajes y los controles de los compañeros en la pantalla de inicio. Justo debajo de los ajustes puedes abrir los avisos, las consultas individuales, las condiciones de uso y la política de privacidad. Añadimos anuncios opcionales dentro de la aplicación.",
+            "fr": "Le design des personnages et les commandes des compagnons sur l’écran d’accueil ont été renouvelés. Juste sous les réglages, vous pouvez ouvrir les annonces, les demandes individuelles, les conditions d’utilisation et la politique de confidentialité. Ajout de publicités facultatives dans l’application.",
+            "hi": "पात्रों के डिज़ाइन और होम स्क्रीन पर साथ रहने वाले पात्रों के नियंत्रण को नया रूप दिया गया है। सेटिंग के ठीक नीचे से सूचनाएँ, 1:1 पूछताछ, सेवा की शर्तें और गोपनीयता नीति खोल सकते हैं। वैकल्पिक इन-ऐप विज्ञापन जोड़े गए हैं।",
+            "id": "Desain karakter dan kontrol pendamping di layar utama diperbarui. Tepat di bawah pengaturan, Anda dapat membuka pengumuman, pertanyaan 1:1, ketentuan penggunaan, dan kebijakan privasi. Iklan dalam aplikasi yang bersifat opsional ditambahkan.",
+            "pt": "Renovamos o design dos personagens e os controles dos companheiros na tela inicial. Logo abaixo das configurações é possível abrir avisos, atendimento individual, termos de uso e política de privacidade. Adicionamos anúncios opcionais no aplicativo."
           }
         },
         {
@@ -1719,7 +1918,14 @@
             "en": "Improved app performance and stability.",
             "ja": "アプリのパフォーマンスと安定性を改善しました。",
             "zh": "优化了应用性能和稳定性。",
-            "ru": "Улучшены производительность и стабильность приложения."
+            "ru": "Улучшены производительность и стабильность приложения.",
+            "de": "Leistung und Stabilität der App wurden verbessert.",
+            "es": "Mejoramos el rendimiento y la estabilidad de la aplicación.",
+            "fil": "Pinahusay ang performance at katatagan ng app.",
+            "fr": "Amélioration des performances et de la stabilité de l’application.",
+            "hi": "ऐप का प्रदर्शन और स्थिरता बेहतर की गई है।",
+            "id": "Kinerja dan stabilitas aplikasi ditingkatkan.",
+            "pt": "Melhoramos o desempenho e a estabilidade do aplicativo."
           }
         }
       ],
@@ -1848,6 +2054,25 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-26",
+          "kind": "update",
+          "version": "1.6.15",
+          "notes": "설정에서 광고 표시를 끄면 다음 앱 업데이트까지 광고가 중지됩니다. 업데이트 후에도 다시 끌 수 있습니다.",
+          "translations": {
+            "en": "You can turn off ad display in Settings until the next app update. After updating, you can turn it off again.",
+            "ja": "設定で広告表示をオフにすると、次回のアプリアップデートまで広告が停止します。アップデート後も再度オフにできます。",
+            "zh": "在设置中关闭广告显示后，广告将暂停至下一次应用更新。更新后也可以再次关闭。",
+            "ru": "Если отключить показ рекламы в настройках, реклама будет приостановлена до следующего обновления приложения. После обновления её можно отключить снова.",
+            "fil": "Kapag pinatay ang pagpapakita ng mga ad sa Mga Setting, hihinto ang mga ad hanggang sa susunod na update ng app. Maaari itong patayin muli pagkatapos mag-update.",
+            "hi": "सेटिंग में विज्ञापन दिखाना बंद करने पर अगले ऐप अपडेट तक विज्ञापन रुक जाते हैं। अपडेट के बाद भी उन्हें फिर बंद कर सकते हैं।",
+            "es": "Al desactivar la visualización de anuncios en Ajustes, se suspenden hasta la próxima actualización de la aplicación. Tras actualizar, puedes desactivarlos de nuevo.",
+            "pt": "Ao desativar a exibição de anúncios nas configurações, eles ficam suspensos até a próxima atualização do app. Após atualizar, é possível desativá-los novamente.",
+            "fr": "Si vous désactivez l’affichage des publicités dans les paramètres, elles sont suspendues jusqu’à la prochaine mise à jour de l’application. Après la mise à jour, vous pouvez les désactiver à nouveau.",
+            "de": "Wenn du die Anzeigenanzeige in den Einstellungen deaktivierst, werden Anzeigen bis zum nächsten App-Update ausgesetzt. Nach dem Update kannst du sie erneut deaktivieren.",
+            "id": "Jika tampilan iklan dinonaktifkan di pengaturan, iklan akan dihentikan hingga pembaruan aplikasi berikutnya. Setelah memperbarui, Anda dapat menonaktifkannya lagi."
+          }
+        },
+        {
           "date": "2026-12-25",
           "kind": "update",
           "version": "1.6.14",
@@ -1911,7 +2136,13 @@
             "ja": "画面の回転やウィンドウサイズの変更時にゲームの表示を改善しました。",
             "zh": "优化了设备旋转和窗口大小变化时的游戏布局。",
             "ru": "Улучшили отображение игры при повороте устройства и изменении размера окна.",
-            "fil": "Mas maayos na ang layout ng laro kapag iniikot ang device o binabago ang laki ng window."
+            "fil": "Mas maayos na ang layout ng laro kapag iniikot ang device o binabago ang laki ng window.",
+            "de": "Die Spielanzeige passt sich beim Drehen des Geräts oder Ändern der Fenstergröße besser an.",
+            "es": "Mejoramos el ajuste de la pantalla del juego al girar el dispositivo o cambiar el tamaño de la ventana.",
+            "fr": "Amélioration de l’adaptation de l’écran du jeu lorsque l’appareil est tourné ou la fenêtre redimensionnée.",
+            "hi": "डिवाइस घुमाने या विंडो का आकार बदलने पर गेम स्क्रीन बेहतर ढंग से फ़िट होने के लिए सुधार किया गया है।",
+            "id": "Tampilan permainan ditingkatkan agar lebih sesuai ketika perangkat diputar atau ukuran jendela diubah.",
+            "pt": "Melhoramos o ajuste da tela do jogo ao girar o dispositivo ou alterar o tamanho da janela."
           }
         }
       ],
@@ -1936,7 +2167,13 @@
             "ja": "キャラクターのデザインとホーム画面での操作を一新。設定の各項目からお知らせ、お問い合わせ、利用規約、プライバシーポリシーを開けます。任意のアプリ内広告を追加しました。",
             "zh": "更新角色设计和主屏幕陪伴操作。现在可以在设置项下方展开公告、一对一客服、服务条款和隐私政策。新增可选的应用内广告。",
             "ru": "Обновили персонажей и управление спутником на главном экране. Новости, поддержка, условия и политика конфиденциальности теперь открываются прямо в настройках. Добавили необязательную рекламу в приложении.",
-            "fil": "Bagong disenyo ng mga karakter at kontrol sa home screen. Makikita na sa Mga Setting ang mga anunsyo, suporta, tuntunin at privacy. May opsyonal na mga ad sa app."
+            "fil": "Bagong disenyo ng mga karakter at kontrol sa home screen. Makikita na sa Mga Setting ang mga anunsyo, suporta, tuntunin at privacy. May opsyonal na mga ad sa app.",
+            "de": "Figurendesign und Steuerung der Begleiter auf dem Startbildschirm wurden erneuert. Direkt unter den Einstellungen lassen sich Mitteilungen, Einzelanfragen, Nutzungsbedingungen und Datenschutzerklärung öffnen. Optionale In-App-Anzeigen wurden hinzugefügt.",
+            "es": "Renovamos el diseño de los personajes y los controles de los compañeros en la pantalla de inicio. Justo debajo de los ajustes puedes abrir los avisos, las consultas individuales, las condiciones de uso y la política de privacidad. Añadimos anuncios opcionales dentro de la aplicación.",
+            "fr": "Le design des personnages et les commandes des compagnons sur l’écran d’accueil ont été renouvelés. Juste sous les réglages, vous pouvez ouvrir les annonces, les demandes individuelles, les conditions d’utilisation et la politique de confidentialité. Ajout de publicités facultatives dans l’application.",
+            "hi": "पात्रों के डिज़ाइन और होम स्क्रीन पर साथ रहने वाले पात्रों के नियंत्रण को नया रूप दिया गया है। सेटिंग के ठीक नीचे से सूचनाएँ, 1:1 पूछताछ, सेवा की शर्तें और गोपनीयता नीति खोल सकते हैं। वैकल्पिक इन-ऐप विज्ञापन जोड़े गए हैं।",
+            "id": "Desain karakter dan kontrol pendamping di layar utama diperbarui. Tepat di bawah pengaturan, Anda dapat membuka pengumuman, pertanyaan 1:1, ketentuan penggunaan, dan kebijakan privasi. Iklan dalam aplikasi yang bersifat opsional ditambahkan.",
+            "pt": "Renovamos o design dos personagens e os controles dos companheiros na tela inicial. Logo abaixo das configurações é possível abrir avisos, atendimento individual, termos de uso e política de privacidade. Adicionamos anúncios opcionais no aplicativo."
           }
         },
         {
@@ -2015,6 +2252,25 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-27",
+          "kind": "update",
+          "version": "1.1.7",
+          "notes": "설정에서 광고 표시를 끄면 다음 앱 업데이트까지 광고가 중지됩니다. 업데이트 후에도 다시 끌 수 있습니다.",
+          "translations": {
+            "en": "You can turn off ad display in Settings until the next app update. After updating, you can turn it off again.",
+            "ja": "設定で広告表示をオフにすると、次回のアプリアップデートまで広告が停止します。アップデート後も再度オフにできます。",
+            "zh": "在设置中关闭广告显示后，广告将暂停至下一次应用更新。更新后也可以再次关闭。",
+            "ru": "Если отключить показ рекламы в настройках, реклама будет приостановлена до следующего обновления приложения. После обновления её можно отключить снова.",
+            "fil": "Kapag pinatay ang pagpapakita ng mga ad sa Mga Setting, hihinto ang mga ad hanggang sa susunod na update ng app. Maaari itong patayin muli pagkatapos mag-update.",
+            "hi": "सेटिंग में विज्ञापन दिखाना बंद करने पर अगले ऐप अपडेट तक विज्ञापन रुक जाते हैं। अपडेट के बाद भी उन्हें फिर बंद कर सकते हैं।",
+            "es": "Al desactivar la visualización de anuncios en Ajustes, se suspenden hasta la próxima actualización de la aplicación. Tras actualizar, puedes desactivarlos de nuevo.",
+            "pt": "Ao desativar a exibição de anúncios nas configurações, eles ficam suspensos até a próxima atualização do app. Após atualizar, é possível desativá-los novamente.",
+            "fr": "Si vous désactivez l’affichage des publicités dans les paramètres, elles sont suspendues jusqu’à la prochaine mise à jour de l’application. Après la mise à jour, vous pouvez les désactiver à nouveau.",
+            "de": "Wenn du die Anzeigenanzeige in den Einstellungen deaktivierst, werden Anzeigen bis zum nächsten App-Update ausgesetzt. Nach dem Update kannst du sie erneut deaktivieren.",
+            "id": "Jika tampilan iklan dinonaktifkan di pengaturan, iklan akan dihentikan hingga pembaruan aplikasi berikutnya. Setelah memperbarui, Anda dapat menonaktifkannya lagi."
+          }
+        },
+        {
           "date": "2026-12-24",
           "kind": "update",
           "version": "1.1.6",
@@ -2053,6 +2309,25 @@
       "slug": "zodimi",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-27",
+          "kind": "update",
+          "version": "1.1.7",
+          "notes": "설정에서 광고 표시를 끄면 다음 앱 업데이트까지 광고가 중지됩니다. 업데이트 후에도 다시 끌 수 있습니다.",
+          "translations": {
+            "en": "You can turn off ad display in Settings until the next app update. After updating, you can turn it off again.",
+            "ja": "設定で広告表示をオフにすると、次回のアプリアップデートまで広告が停止します。アップデート後も再度オフにできます。",
+            "zh": "在设置中关闭广告显示后，广告将暂停至下一次应用更新。更新后也可以再次关闭。",
+            "ru": "Если отключить показ рекламы в настройках, реклама будет приостановлена до следующего обновления приложения. После обновления её можно отключить снова.",
+            "fil": "Kapag pinatay ang pagpapakita ng mga ad sa Mga Setting, hihinto ang mga ad hanggang sa susunod na update ng app. Maaari itong patayin muli pagkatapos mag-update.",
+            "hi": "सेटिंग में विज्ञापन दिखाना बंद करने पर अगले ऐप अपडेट तक विज्ञापन रुक जाते हैं। अपडेट के बाद भी उन्हें फिर बंद कर सकते हैं।",
+            "es": "Al desactivar la visualización de anuncios en Ajustes, se suspenden hasta la próxima actualización de la aplicación. Tras actualizar, puedes desactivarlos de nuevo.",
+            "pt": "Ao desativar a exibição de anúncios nas configurações, eles ficam suspensos até a próxima atualização do app. Após atualizar, é possível desativá-los novamente.",
+            "fr": "Si vous désactivez l’affichage des publicités dans les paramètres, elles sont suspendues jusqu’à la prochaine mise à jour de l’application. Après la mise à jour, vous pouvez les désactiver à nouveau.",
+            "de": "Wenn du die Anzeigenanzeige in den Einstellungen deaktivierst, werden Anzeigen bis zum nächsten App-Update ausgesetzt. Nach dem Update kannst du sie erneut deaktivieren.",
+            "id": "Jika tampilan iklan dinonaktifkan di pengaturan, iklan akan dihentikan hingga pembaruan aplikasi berikutnya. Setelah memperbarui, Anda dapat menonaktifkannya lagi."
+          }
+        },
         {
           "date": "2026-12-24",
           "kind": "update",

@@ -159,3 +159,15 @@
 .release-announcement-apps>a{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:5px 11px;border:1px solid #d6e2d9;border-radius:999px;background:#fff;font-size:.87rem;font-weight:600;color:#244b3e;max-width:100%;overflow-wrap:anywhere}
 .release-announcement-apps>a:hover,.release-announcement-apps>a:focus-visible{border-color:#244b3e;outline-offset:2px}.release-announcement-apps img{border-radius:7px;flex:none}
 @media(max-width:480px){.release-announcement{padding:12px}.release-announcement-heading{gap:6px 10px}.release-announcement-heading>a{margin-left:0}.release-announcement-apps{gap:6px}.release-announcement-apps>a{font-size:.81rem;min-height:40px;padding:4px 8px}}
+
+/* Local interest and discovery controls (no extra images or network). */
+.ka-follow{font:inherit;display:inline-flex;align-self:flex-start;width:max-content;max-width:100%;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--white);color:var(--green);white-space:normal;text-align:left;line-height:1.35}
+.ka-follow[hidden]{display:none}.ka-follow[aria-pressed=true]{background:var(--green);color:var(--white)}
+.ka-follow-filter{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;min-height:42px;border:1px solid var(--line);border-radius:14px;background:var(--white)}
+.ka-follow-filter input{margin:0;accent-color:var(--green);width:18px;height:18px}
+#app-order{max-width:100%;min-width:0}.ka-faq{margin:24px 0;padding:20px;background:var(--white);border:1px solid var(--line);border-radius:var(--radius)}.ka-faq details{padding:12px 0;border-bottom:1px solid var(--line)}.ka-faq details:last-child{border-bottom:0}.ka-faq summary{font-weight:650}.ka-faq p{margin:10px 0;line-height:1.6}.ka-faq a{text-decoration:underline}.ka-rss{display:inline-flex;min-height:44px;align-items:center;text-decoration:underline}
+@media(max-width:600px){.ka-follow-filter,#app-order{width:100%}.ka-faq{padding:16px}.search-tools{flex-wrap:wrap;gap:8px}.search-tools .search-box{width:100%}}
+
+body.seasons #app-grid .ka-follow{display:none}
+
+.ka-follow-help{max-width:30rem;color:var(--muted);font-size:.8rem;line-height:1.4}

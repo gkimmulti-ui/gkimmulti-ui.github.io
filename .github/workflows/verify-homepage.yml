@@ -45,7 +45,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data assets/catalog.js index.html apps en ja zh ru fil hi es pt fr de id sitemap.xml feed.xml
+          git add data assets/catalog.js index.html apps en ja zh ru fil hi es pt fr de id sitemap.xml feed.xml feeds upcoming/index.html
           if ! git diff --cached --quiet; then
             git commit -m 'Build 23 apps in 12 languages with verified SEO [skip ci]'
             git push
@@ -71,4 +71,6 @@ jobs:
             id
             sitemap.xml
             feed.xml
+            feeds
+            upcoming
             data/page-manifest.json

@@ -42,6 +42,7 @@ export function start(){
   }bookmarks()
  }
  window.addEventListener('kenneth:cards',decorate);
+ window.addEventListener('kenneth:follow',()=>{try{saved=new Set(JSON.parse(localStorage.getItem('kenneth:saved')||'[]'));bookmarks()}catch{}});
  function recs(slot=time){
   const ids=[['levelday','chaengkim','lumiday'],['boopiri','snapclean',['meowbini','pocketdino','lumascape','pocketsanta'][season]],['snaplog','lightwall','hushmio']];
   return ids[slot].map(app).filter(Boolean)
@@ -77,7 +78,7 @@ export function start(){
  function fold(button,box){box.hidden=!box.hidden;button.setAttribute('aria-expanded',!box.hidden)}
  document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
-  if(b.dataset.save){const id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('kenneth:saved',JSON.stringify([...saved]))}catch{}bookmarks()}
+  if(b.dataset.save){const id=b.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);try{localStorage.setItem('kenneth:saved',JSON.stringify([...saved]))}catch{}bookmarks();window.dispatchEvent(new Event('kenneth:bookmarks'))}
   if(b.id==='saved'){const other=el('#ka .navmore');if(!other.hidden)fold(el('#menu'),other);fold(b,el('#bookmarks'));}
   if(b.id==='menu'){const other=el('#bookmarks');if(!other.hidden)fold(el('#saved'),other);fold(b,el('#ka .navmore'));}
   if(b.matches('.pill'))fold(b,el('#ka .season-options'));

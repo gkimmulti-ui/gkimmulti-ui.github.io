@@ -34,7 +34,7 @@
   function heroSlides(lang) {
     return heroEntries(lang).map(({app,shot},index) => {
       const name=escape(local(app.name,lang));
-      return `<li data-screenshot-locale="${screenshotLocale(app,lang)}" class="hero-slide tone-${app.tone}${shot.width>shot.height?' is-landscape':''}"><a class="hero-screen" href="#app-${app.slug}" aria-label="${name} · ${escape(t('hero.open',lang))}"><span class="hero-screen-image"><img src="${asset(shot.thumb)}" alt="${name} · ${escape(t('gallery.label',lang))} (${shot.platform} · ${screenshotLocale(app,lang).toUpperCase()})" referrerpolicy="no-referrer" width="${shot.width}" height="${shot.height}" loading="${index<6?'eager':'lazy'}" decoding="async"${index===0?' fetchpriority="high"':''}></span><span class="hero-screen-caption"><img src="${asset(app.icon)}" alt="" width="30" height="30" loading="lazy"><span><strong>${name}</strong><span>${escape(local(app.category,lang))}${screenshotLocale(app,lang)!==lang?' · EN':''}</span></span><span class="hero-screen-arrow" aria-hidden="true">↗</span></span></a></li>`;
+      return `<li data-screenshot-locale="${screenshotLocale(app,lang)}" class="hero-slide tone-${app.tone}${shot.width>shot.height?' is-landscape':''}"><a class="hero-screen" href="#app-${app.slug}" aria-label="${name} · ${escape(t('hero.open',lang))}"><span class="hero-screen-image"><img src="${asset(shot.thumb)}" alt="${name} · ${escape(t('gallery.label',lang))} (${shot.platform} · ${screenshotLocale(app,lang).toUpperCase()})" referrerpolicy="no-referrer" width="${shot.width}" height="${shot.height}" loading="${index===0?'eager':'lazy'}" decoding="async"${index===0?' fetchpriority="high"':''}></span><span class="hero-screen-caption"><img src="${asset(app.icon)}" alt="" width="30" height="30" loading="lazy"><span><strong>${name}</strong><span>${escape(local(app.category,lang))}${screenshotLocale(app,lang)!==lang?' · EN':''}</span></span><span class="hero-screen-arrow" aria-hidden="true">↗</span></span></a></li>`;
     }).join('');
   }
   function storeOption(app, store, lang) {
@@ -59,7 +59,7 @@
       ${detail?'':`<div class="app-intro">${intro}</div>`}
       <div class="gallery-wrap" data-screenshot-locale="${screenshotLocale(app,lang)??'unavailable'}">${screenshotNotice(app,lang)}<div class="screenshot-track" id="gallery-${app.slug}" role="group" aria-label="${name} · ${escape(t('gallery.label',lang))}">${gallery}</div>
       ${shots.length?`<div class="gallery-footer"><span>${escape(t('gallery.hint',lang))}</span><div class="gallery-controls"><button class="icon-btn gallery-prev" type="button" data-gallery="${app.slug}" data-direction="-1" aria-label="${name} · ${escape(t('gallery.prev',lang))}">${arrow}</button><button class="icon-btn" type="button" data-gallery="${app.slug}" data-direction="1" aria-label="${name} · ${escape(t('gallery.next',lang))}">${arrow}</button></div></div>`:''}</div>
-      <div class="app-copy">${detail?`<h4>${escape(headline)}</h4>${intro}`:''}<ul class="app-tags">${(local(app.tags,lang)||[]).map(tag=>`<li>${escape(tag)}</li>`).join('')}</ul>
+      <div class="app-copy"><button type="button" class="ka-follow" data-ka-follow="${escape(app.slug)}" hidden></button>${detail?`<h4>${escape(headline)}</h4>${intro}`:''}<ul class="app-tags">${(local(app.tags,lang)||[]).map(tag=>`<li>${escape(tag)}</li>`).join('')}</ul>
       ${app.note?.[lang]?`<details class="app-note"><summary>${escape(t('details',lang))}</summary><p>${escape(local(app.note,lang))}</p></details>`:''}
       ${app.playDescription?.[lang]?`<details class="app-note store-description"><summary>Google Play · ${escape(t('details',lang))}</summary><p>${escape(app.playDescription[lang])}</p></details>`:''}
       ${app.iosDescription?'<details class="app-note store-description"><summary>App Store · '+escape(t('details',lang))+'</summary><p>'+escape(app.iosDescription)+'</p></details>':''}
@@ -70,7 +70,17 @@
   function filters(lang, selected='all') {
     return groups.map(g=>[g,g==='all'?data.apps.length:data.apps.filter(app=>app.group===g).length]).filter(([,count])=>count>0).map(([g,count])=>`<button class="filter-chip${g===selected?' active':''}" type="button" data-filter="${g}" aria-pressed="${g===selected}">${escape(t('filter.'+g,lang))}<span>${count}</span></button>`).join('');
   }
-  if (typeof module !== 'undefined' && module.exports) { module.exports={card,filters,escape,heroEntries,heroSlides,homePath,appPath,shotsFor,screenshotLocale,asset}; return; }
+  function latestRelease(app){return (app.updates||[]).filter(x=>x.kind==='release').map(x=>x.date).sort().at(-1)||'';}
+  function discoverApps(apps,lang,{query='',group='all',platform='all',order='featured',onlySaved=false,isSaved=()=>false}={}){
+    const words=query.normalize('NFKC').trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+    const searchable=app=>[local(app.name,lang),app.name?.en,app.name?.ko,app.slug,local(app.category,lang),local(app.desc,lang),...(local(app.tags,lang)||[])].join(' ').normalize('NFKC').toLocaleLowerCase();
+    const result=apps.filter(app=>(group==='all'||app.group===group)&&(platform!=='appstore'||app.appStoreUrl)&&(platform!=='play'||app.playUrl)&&(!onlySaved||isSaved(app.slug))&&words.every(word=>searchable(app).includes(word)));
+    if(order==='recent')result.sort((a,b)=>(b.updates?.[0]?.date||'').localeCompare(a.updates?.[0]?.date||''));
+    if(order==='release')result.sort((a,b)=>latestRelease(b).localeCompare(latestRelease(a)));
+    if(order==='name')result.sort((a,b)=>String(local(a.name,lang)).localeCompare(String(local(b.name,lang)),lang));
+    return result;
+  }
+  if (typeof module !== 'undefined' && module.exports) { module.exports={discoverApps,card,filters,escape,heroEntries,heroSlides,homePath,appPath,shotsFor,screenshotLocale,asset}; return; }
 
   // A URL always serves one language, including before JavaScript runs.
   const lang=document.documentElement.dataset.locale||'ko';
@@ -80,6 +90,8 @@
     return;
   }
   let activeGroup='all';
+  const order=document.getElementById('app-order');
+  const followed=document.getElementById('app-followed');
   const grid=document.getElementById('app-grid');
   const search=document.getElementById('app-search');
   const platform=document.getElementById('platform');
@@ -87,8 +99,7 @@
   const viewerImage=document.getElementById('viewer-image');
   let currentApp=null, currentShot=0, lastTrigger=null;
   function renderApps() {
-    const query=search.value.trim().toLocaleLowerCase();
-    const apps=data.apps.filter(app=> (activeGroup==='all'||app.group===activeGroup) && (platform.value!=='appstore'||app.appStoreUrl) && (platform.value!=='play'||app.playUrl) && (!query||[local(app.name,lang),local(app.category,lang),local(app.desc,lang),...local(app.tags,lang)].join(' ').toLocaleLowerCase().includes(query)));
+    const apps=discoverApps(data.apps,lang,{query:search.value,group:activeGroup,platform:platform.value,order:order?.value,onlySaved:followed?.checked,isSaved:slug=>window.kennethFollow?.has(slug)});
     grid.innerHTML=apps.map(app=>card(app,lang)).join('');
     document.getElementById('result-count').textContent=apps.length+' '+t('results',lang);
     document.getElementById('empty-state').hidden=apps.length!==0;
@@ -132,9 +143,12 @@
     const button=event.target.closest('[data-filter]');if(!button)return;activeGroup=button.dataset.filter;
     document.querySelectorAll('[data-filter]').forEach(b=>{b.classList.toggle('active',b.dataset.filter===activeGroup);b.setAttribute('aria-pressed',b.dataset.filter===activeGroup);});renderApps();
   });
-  search.addEventListener('input',renderApps);
+  let searchTimer; search.addEventListener('input',()=>{clearTimeout(searchTimer);searchTimer=setTimeout(renderApps,120)});
+  order?.addEventListener('change',renderApps);
+  followed?.addEventListener('change',renderApps);
+  window.addEventListener('kenneth:follow',()=>{if(followed?.checked)renderApps()});
   platform.addEventListener('change',renderApps);
-  document.getElementById('reset-filters').addEventListener('click',()=>{activeGroup='all';search.value='';platform.value='all';render();search.focus();});
+  document.getElementById('reset-filters').addEventListener('click',()=>{activeGroup='all';search.value='';platform.value='all';if(order)order.value='featured';if(followed)followed.checked=false;render();search.focus();});
   document.getElementById('lang-picker').addEventListener('change',event=>{
     window.kennethLanguage.navigate(event.target.value);
   });
@@ -203,7 +217,7 @@
   // Hero links still reach an app when a previous search has hidden its card.
   document.addEventListener('click',event=>{
     const link=event.target.closest('a[href^="#app-"]');
-    if(link&&!document.getElementById(link.hash.slice(1))){activeGroup='all';search.value='';platform.value='all';document.getElementById('app-filters').innerHTML=filters(lang);renderApps();}
+    if(link&&!document.getElementById(link.hash.slice(1))){activeGroup='all';search.value='';platform.value='all';if(order)order.value='featured';if(followed)followed.checked=false;document.getElementById('app-filters').innerHTML=filters(lang);renderApps();}
   });
   render();
   window.addEventListener('kenneth:data',()=>{document.getElementById('app-filters').innerHTML=filters(lang,activeGroup);renderApps();renderHero()});

@@ -192,6 +192,11 @@ function legalLinks(app,lang){
    return '<a href="/'+file+anchor+'">'+escape(label)+'</a>';
  }).join(' · ')+(['deepdig','lightled','littleheroes','lumascape','nightmarket','pocketdino','pocketjesus','pocketsanta','snapclean','snaplog','ttirang'].includes(app.slug)?' · <a href="mailto:support@kennethapps.com">support@kennethapps.com</a>':'')+'</p>';
 }
+function faq(app,lang){
+ const f=k=>escape(t('discover.'+k,lang));
+ const support='https://kennethapps.com/support/?app='+encodeURIComponent(app.slug)+'&amp;lang='+encodeURIComponent(lang)+'&amp;tab=inquiry';
+ return '<section class="ka-faq" aria-labelledby="faq-title"><h2 id="faq-title">'+f('faq')+'</h2><details><summary>'+f('what')+'</summary><p>'+escape(local(app.desc,lang))+'</p></details><details><summary>'+f('install')+'</summary><p>'+f('installHelp')+'</p>'+installLinks(app,lang)+'</details><details><summary>'+f('help')+'</summary><p>'+f('helpText')+'</p><a href="'+support+'">'+escape(t('discover.help',lang))+'</a></details><a class="ka-rss" href="/feeds/'+lang+'.xml">'+f('rss')+'</a></section>';
+}
 function detailContent(app,lang){
  const name=escape(local(app.name,lang));
  const heading=escape(seoCopy[lang]?.[app.slug]?.[0]?.replace(/ \| /g,' · ')??local(app.name,lang));
@@ -200,7 +205,7 @@ function detailContent(app,lang){
  if(lang==='ko'&&storeName&&storeName!==local(app.name,lang))appCard=appCard.replace('<div class="app-downloads">',`<p class="store-listing-name">${escape(t('seo.storeName',lang))}: ${escape(storeName)}</p><div class="app-downloads">`);
  const suggested=searchIntents.head[lang]?(searchIntents.rel[app.slug]??[]):[];
  const related=[...new Set([...suggested.map(slug=>{const a=apps.find(x=>x.slug===slug&&x.slug!==app.slug);if(!a)throw Error('Invalid related app: '+slug);return a;}),...apps.filter(a=>a.slug!==app.slug&&a.group===app.group),...apps.filter(a=>a.slug!==app.slug&&a.group!==app.group)])].slice(0,3);
- return `<main id="main" class="container detail-main app-detail"><nav aria-label="${escape(t('seo.home',lang))}"><ol class="breadcrumbs"><li><a href="${homePath(lang)}">Kenneth App</a></li><li><a href="${homePath(lang)}#apps">${escape(t('nav.apps',lang))}</a></li><li aria-current="page">${name}</li></ol></nav><div class="detail-heading"><img src="/${app.icon}" alt="" width="84" height="84"><div><p class="eyebrow">${escape(local(app.category,lang))}</p><h1 id="detail-title">${heading}</h1><p>${escape(local(app.headline,lang))}</p></div></div>${installLinks(app,lang)}${appCard}${legalLinks(app,lang)}<section class="related-apps" aria-labelledby="related-title"><h2 id="related-title">${escape(t('seo.related',lang))}</h2><div class="related-grid">${related.map(a=>`<a class="related-app" href="${appPath(a,lang)}"><img src="/${a.icon}" alt="" width="40" height="40" loading="lazy"><span><strong>${escape(local(a.name,lang))}</strong><small>${escape(local(a.category,lang))}</small></span></a>`).join('')}</div></section></main>`;
+ return `<main id="main" class="container detail-main app-detail"><nav aria-label="${escape(t('seo.home',lang))}"><ol class="breadcrumbs"><li><a href="${homePath(lang)}">Kenneth App</a></li><li><a href="${homePath(lang)}#apps">${escape(t('nav.apps',lang))}</a></li><li aria-current="page">${name}</li></ol></nav><div class="detail-heading"><img src="/${app.icon}" alt="" width="84" height="84"><div><p class="eyebrow">${escape(local(app.category,lang))}</p><h1 id="detail-title">${heading}</h1><p>${escape(local(app.headline,lang))}</p></div></div>${installLinks(app,lang)}${appCard}${legalLinks(app,lang)}${faq(app,lang)}<section class="related-apps" aria-labelledby="related-title"><h2 id="related-title">${escape(t('seo.related',lang))}</h2><div class="related-grid">${related.map(a=>`<a class="related-app" href="${appPath(a,lang)}"><img src="/${a.icon}" alt="" width="40" height="40" loading="lazy"><span><strong>${escape(local(a.name,lang))}</strong><small>${escape(local(a.category,lang))}</small></span></a>`).join('')}</div></section></main>`;
 }
 const styleVersion=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/home.css'))).digest('hex').slice(0,16);
 function render(lang,app){
@@ -238,6 +243,8 @@ function render(lang,app){
  }
  html=html.replace('assets/home.css?v=20261030-global','assets/home.css?v='+styleVersion);
  html=html.replace('{{LANGUAGE_OPTIONS}}',languages.map(code=>`<option value="${code}">${languageNames[code]}</option>`).join('')+`<optgroup label="${escape(t('languages.more',lang))}">`+Object.entries(extraLanguages).map(([code,name])=>`<option value="translate:${code}">${escape(name)} ↗</option>`).join('')+'</optgroup>');
+ html=html.replace('href="/feed.xml"','href="/feeds/'+lang+'.xml"').replace('href="feed.xml"','href="/feeds/'+lang+'.xml"');
+ if(!app)html=html.replace('</main>', '<div class="container"><a class="ka-rss" href="/feeds/'+lang+'.xml">'+escape(t('discover.rss',lang))+'</a></div></main>');
  html=html.replaceAll('{{LANGUAGE_COUNT}}',String(languages.length));
  html=html.replaceAll('{{HOME_PATH}}',homePath(lang)).replace('{{ALTERNATES}}',alternateLinks(lang,app)).replace('{{LANGUAGE_LINKS}}',languageLinks(lang,app));
  html=html.replaceAll('{{APP_COUNT}}',String(apps.length)).replaceAll('{{APP_RANGE}}','01—'+String(apps.length).padStart(2,'0'));
@@ -313,4 +320,18 @@ const feedItems=apps.map(app=>{
  return `<item><title>${escape(local(app.name,'ko'))}</title><link>${escape(page.url)}</link><guid isPermaLink="true">${escape(page.url)}</guid><description>${escape(body)}</description><pubDate>${new Date(page.lastmod+'T00:00:00+09:00').toUTCString()}</pubDate></item>`;
 }).join('\n');
 fs.writeFileSync(path.join(root,'feed.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>케네스앱 · Kenneth App</title><link>${site}/</link><description>${escape(t('meta.desc','ko'))}</description><language>ko</language><atom:link href="${site}/feed.xml" rel="self" type="application/rss+xml"/>${feedItems}</channel></rss>\n`);
+// Dedicated RSS updates, stable event GUID; only known store history entries.
+fs.mkdirSync(path.join(root,'feeds'),{recursive:true});
+const history=require('../data/store-history.json').listings;
+for(const lang of languages){
+ const href=site+'/feeds/'+lang+'.xml';
+ const entries=history.flatMap(o=>o.history.map(h=>({...h,o}))).filter(h=>/^\d{4}-\d{2}-\d{2}$/.test(h.date)&&h.version&&h.kind&&(lang==='ko'?h.notes:h.translations?.[lang])).sort((a,b)=>b.date.localeCompare(a.date));
+ const items=entries.slice(0,100).map(h=>{
+ const a=apps.find(a=>a.slug===h.o.slug);
+ const text=lang==='ko'?h.notes:h.translations[lang];
+ const url=a?site+appPath(a,lang):h.o.url;
+ return '<item><title>'+escape((a?local(a.name,lang):h.o.name)+' · '+(h.o.store==='ios'?'App Store':'Google Play')+' '+h.version)+'</title><link>'+escape(url)+'</link><guid isPermaLink="false">'+escape('kenneth-release:'+h.o.store+':'+h.o.id+':'+h.version+':'+h.date)+'</guid><description>'+escape(text)+'</description><pubDate>'+new Date(h.date+'T00:00:00+09:00').toUTCString()+'</pubDate></item>';
+ }).join('\n');
+ fs.writeFileSync(path.join(root,'feeds',lang+'.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Kenneth App · '+escape(t('discover.rss',lang))+'</title><link>'+site+homePath(lang)+'</link><description>'+escape(t('meta.desc',lang))+'</description><language>'+htmlLang[lang]+'</language><atom:link href="'+href+'" rel="self" type="application/rss+xml"/>'+items+'</channel></rss>\n');
+}
 console.log(`Built ${pages.length} indexable pages (${languages.length} languages × ${apps.length} apps + homepages), sitemap and RSS.`);

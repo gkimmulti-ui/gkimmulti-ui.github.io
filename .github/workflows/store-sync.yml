@@ -30,8 +30,10 @@ jobs:
           elif [ "$code" != 0 ]; then exit "$code"; fi
       - name: Verify and publish changed data
         run: |
-          node --test scripts/store-sync.test.mjs scripts/seasons.test.mjs
-          git add data/store-history.json data/store-media
+          node scripts/build.cjs
+          node --test scripts/store-sync.test.mjs scripts/home-news.test.mjs scripts/seasons.test.mjs scripts/discovery.test.cjs
+          node scripts/check-global.cjs
+          git add data/store-history.json data/store-media data/page-manifest.json data/public-app-catalog.json data assets/catalog.js index.html apps en ja zh ru fil hi es pt fr de id sitemap.xml feed.xml feeds upcoming/index.html
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

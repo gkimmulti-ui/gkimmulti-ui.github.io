@@ -149,11 +149,17 @@
           "verified": true,
           "notes": "다섯 유령과 방, 숨바꼭질과 기록 화면을 새롭게 꾸몄어요. 시작 직후 앱이 종료되던 문제를 고치고 동행 종료와 선택적 광고 설정을 개선했어요.",
           "translations": {
-            "en": "Five new ghosts, rooms, hide-and-seek and a sticker diary. Fixed a launch crash and improved companion controls and optional ad choices.",
-            "ja": "5人のおばけと部屋、かくれんぼ、日記を一新。起動時の不具合を修正し、相棒の終了操作と広告設定を改善しました。",
-            "zh": "更新了五位幽灵、房间、捉迷藏和日记。修复启动崩溃，改进陪伴控制与广告选项。",
-            "ru": "Обновлены пять призраков, комнаты, прятки и дневник. Исправлен сбой при запуске, улучшено управление спутником и выбор рекламы.",
-            "fil": "Bagong limang multo, mga silid, taguan at talaarawan. Inayos ang pag-crash sa pagbukas, kontrol at pagpili sa ad."
+            "en": "Meet the five ghosts in their redesigned rooms and explore the new hide-and-seek and journal screens. We fixed a crash at launch and made it easier to stop Companion and manage optional ads.",
+            "ja": "5人のおばけとお部屋、かくれんぼ、記録画面をリニューアルしました。起動直後にアプリが終了する不具合を修正し、おでかけの終了操作と任意の広告設定を改善しました。",
+            "zh": "五只小幽灵和房间换了新装，捉迷藏和记录页面也焕然一新。我们修复了启动时闪退的问题，并优化了结束陪伴和选择是否接收广告的操作。",
+            "ru": "Мы обновили облик пяти привидений, их комнаты и экраны пряток и записей. Исправили сбой при запуске. Теперь проще завершить прогулку с привидением и настроить показ необязательной рекламы.",
+            "fil": "May bagong hitsura ang limang multo, mga kuwarto, taguan at talaan. Inayos namin ang biglang pagsara ng app sa pagbukas. Mas madali na ring ihinto ang pagsama ng multo at piliin kung papayagan ang mga ad.",
+            "hi": "पाँचों भूतों, उनके कमरों, लुका-छिपी और डायरी को नया रूप मिला है। ऐप खुलते ही बंद हो जाने की समस्या ठीक की गई है। अब साथी को विदा करना और विज्ञापन देखने का विकल्प बदलना आसान है।",
+            "es": "Renovamos los cinco fantasmas, sus habitaciones y las pantallas del escondite y del diario. Corregimos un fallo que cerraba la aplicación al abrirla. Ahora es más fácil despedir al acompañante y elegir si quieres ver anuncios.",
+            "pt": "Os cinco fantasmas, os quartos e as telas de esconde-esconde e do diário ganharam um novo visual. Corrigimos o fechamento inesperado ao abrir o app. Agora é mais fácil encerrar a companhia do fantasma e escolher se quer ver anúncios.",
+            "fr": "Les cinq fantômes, leurs chambres, le jeu de cache-cache et le journal font peau neuve. Nous avons corrigé un plantage au démarrage et simplifié l’arrêt du mode compagnon et le choix d’afficher ou non des publicités.",
+            "de": "Die fünf Geister, ihre Zimmer, das Versteckspiel und das Tagebuch haben ein neues Design. Wir haben einen Absturz beim Start behoben. Jetzt lässt sich die Begleitung leichter beenden und die optionale Werbung einfacher einstellen.",
+            "id": "Lima hantu, kamar mereka, permainan petak umpet, dan layar catatan kini tampil baru. Kami memperbaiki masalah aplikasi yang langsung tertutup saat dibuka. Kini lebih mudah mengakhiri mode pendamping dan memilih apakah ingin melihat iklan."
           }
         },
         {
@@ -279,13 +285,19 @@
           "version": "1.2.4",
           "storeDate": "2026-12-26",
           "verified": true,
-          "notes": "공식 고객센터, 공지사항, 1:1 문의, 이용약관·개인정보처리방침으로 연결되는 바로가기를 추가했습니다. 기존 게임 진행, 광고 및 인앱결제 기능은 유지됩니다.",
+          "notes": "공식 고객센터, 이용약관 및 개인정보처리방침 링크를 최신화하고 광고 및 인앱결제 관련 안내를 정비했습니다. 기존 게임 진행 데이터와 구매 복원 기능을 유지했습니다.",
           "translations": {
-            "en": "Added quick access to official support, notices, inquiries, terms and privacy. Existing game progress, ads and purchases are preserved.",
-            "ja": "公式サポート、お知らせ、お問い合わせ、利用規約、プライバシーへのアクセスを追加。既存のゲーム進行、広告、購入機能は維持します。",
-            "zh": "新增官方客服、公告、咨询、使用条款及隐私政策快捷入口。保留现有游戏进度、广告和购买功能。",
-            "ru": "Добавлен быстрый доступ к официальной поддержке, новостям, обращениям и правилам. Сохранены прогресс игры, реклама и покупки.",
-            "fil": "Idinagdag ang mabilis na access sa opisyal na suporta, mga anunsyo, pagtatanong, tuntunin at privacy. Nananatili ang progreso ng laro, mga ad at pagbili."
+            "en": "Updated links to official support, terms of service and the privacy policy, along with advertising and in-app purchase information. Existing game progress and purchase restoration remain supported.",
+            "ja": "公式サポート、利用規約、プライバシーポリシーへのリンクと、広告・アプリ内購入に関する案内を更新しました。既存のゲーム進行データと購入の復元機能は引き続き利用できます。",
+            "zh": "更新了官方客服、服务条款、隐私政策链接以及广告和应用内购买相关说明。保留已有游戏进度和购买恢复功能。",
+            "ru": "Обновлены ссылки на официальную поддержку, условия использования и политику конфиденциальности, а также сведения о рекламе и встроенных покупках. Сохраняется поддержка существующего игрового прогресса и восстановления покупок.",
+            "fil": "Na-update ang mga link sa opisyal na suporta, mga tuntunin ng serbisyo at patakaran sa privacy, pati ang impormasyon tungkol sa ads at in-app purchases. Nananatili ang suporta sa kasalukuyang progreso ng laro at pagpapanumbalik ng mga pagbili.",
+            "hi": "आधिकारिक सहायता, सेवा शर्तों और गोपनीयता नीति के लिंक तथा विज्ञापन और इन-ऐप खरीदारी की जानकारी अपडेट की गई। मौजूदा गेम प्रगति और खरीदारी बहाल करने का समर्थन बना हुआ है।",
+            "es": "Se actualizaron los enlaces de asistencia oficial, condiciones de servicio y política de privacidad, junto con la información de publicidad y compras dentro de la aplicación. Se mantiene la compatibilidad con el progreso existente del juego y la restauración de compras.",
+            "pt": "Foram atualizadas as ligações para o apoio oficial, termos de serviço e política de privacidade, assim como as informações sobre publicidade e compras na aplicação. Mantém-se o suporte ao progresso existente do jogo e ao restauro de compras.",
+            "fr": "Les liens vers l’assistance officielle, les conditions d’utilisation et la politique de confidentialité ont été actualisés, ainsi que les informations sur la publicité et les achats intégrés. La progression de jeu existante et la restauration des achats restent prises en charge.",
+            "de": "Links zum offiziellen Support, zu den Nutzungsbedingungen und zur Datenschutzerklärung sowie Informationen zu Werbung und In-App-Käufen wurden aktualisiert. Der bestehende Spielfortschritt und die Wiederherstellung von Käufen werden weiterhin unterstützt.",
+            "id": "Tautan dukungan resmi, ketentuan layanan, dan kebijakan privasi serta informasi iklan dan pembelian dalam aplikasi diperbarui. Progres permainan yang sudah ada dan pemulihan pembelian tetap didukung."
           }
         },
         {
@@ -442,12 +454,19 @@
           "version": "1.1.5",
           "storeDate": "2026-12-26",
           "verified": true,
-          "notes": "Google Drive 백업·복원 사용 전 선택적 별도 동의를 추가하고 개인정보 국외이전 및 동의 철회 안내를 강화했습니다. 동의하지 않아도 기기 내 기능은 계속 사용할 수 있습니다. 무광고·인앱결제 없음 정책을 유지합니다.",
+          "notes": "Google Drive 선택 백업을 이용하기 전에 개인정보 국외이전 안내와 동의 절차를 추가했습니다. 동의를 철회해도 기기 내 신앙 기록 기능을 계속 이용할 수 있으며 고객센터 및 약관을 최신화했습니다. 광고와 인앱결제는 없습니다.",
           "translations": {
-            "en": "Added a separate optional consent step before using Google Drive backup and restore, with clearer information about international processing and withdrawal. Local features remain available without consent. The app remains free of ads and in-app purchases.",
-            "ja": "Google Drive のバックアップ・復元利用前に任意の個別同意を追加し、国外でのデータ処理と同意撤回の説明を改善しました。同意しなくても端末内の機能を利用できます。広告・アプリ内購入はありません。",
-            "zh": "新增使用 Google Drive 备份和恢复前的单独可选同意，完善数据跨境处理及撤回同意说明。不同意也可继续使用设备内功能。应用保持无广告、无应用内购。",
-            "ru": "Добавлено отдельное добровольное согласие перед резервным копированием и восстановлением через Google Drive, уточнена информация о трансграничной обработке и отзыве согласия. Локальные функции доступны без согласия. Рекламы и покупок в приложении нет."
+            "en": "Added international-transfer information and consent before optional Google Drive backup. Local faith records remain available after withdrawal of consent. Updated support and legal information; no ads or in-app purchases.",
+            "ja": "任意の Google Drive バックアップ前に国外移転の案内と同意手続きを追加しました。同意を撤回しても端末内の信仰記録を利用できます。サポートと法的案内を更新しました。広告・アプリ内購入はありません。",
+            "zh": "在可选 Google Drive 备份前新增跨境传输说明和同意流程。撤回同意后仍可使用设备内的信仰记录。更新客服与法律说明，无广告和应用内购买。",
+            "ru": "Добавлено уведомление о международной передаче данных и согласие перед необязательным резервным копированием в Google Drive. После отзыва согласия локальные записи о вере остаются доступны. Обновлены поддержка и правовая информация; рекламы и покупок нет.",
+            "fil": "Idinagdag ang impormasyon sa paglilipat ng data sa ibang bansa at pahintulot bago ang opsyonal na Google Drive backup. Magagamit pa rin ang lokal na tala ng pananampalataya matapos bawiin ang pahintulot. Na-update ang suporta at mga legal na dokumento; walang ads o in-app na pagbili.",
+            "hi": "वैकल्पिक Google Drive बैकअप से पहले अंतरराष्ट्रीय डेटा अंतरण की जानकारी और सहमति जोड़ी गई। सहमति वापस लेने पर भी डिवाइस पर आस्था संबंधी रिकॉर्ड उपलब्ध रहते हैं। सहायता और कानूनी जानकारी अपडेट की गई; कोई विज्ञापन या इन-ऐप खरीदारी नहीं।",
+            "es": "Añadimos información sobre transferencias internacionales y consentimiento antes de la copia de seguridad opcional de Google Drive. Los registros locales de fe siguen disponibles tras retirar el consentimiento. Actualizamos asistencia y documentos legales; sin anuncios ni compras integradas.",
+            "pt": "Adicionámos informações sobre a transferência internacional e consentimento antes do backup opcional do Google Drive. Os registos locais de fé continuam disponíveis após a retirada do consentimento. Atualizámos o suporte e os documentos legais; sem anúncios ou compras na app.",
+            "fr": "Ajout d’informations sur les transferts internationaux et du consentement avant la sauvegarde facultative Google Drive. Les notes de foi locales restent disponibles après retrait du consentement. Assistance et informations légales actualisées ; sans publicité ni achats intégrés.",
+            "de": "Informationen zur internationalen Datenübermittlung und Einwilligung vor der optionalen Google-Drive-Sicherung hinzugefügt. Lokale Glaubensaufzeichnungen bleiben nach Widerruf nutzbar. Support und rechtliche Informationen aktualisiert; keine Werbung oder In-App-Käufe.",
+            "id": "Menambahkan informasi transfer data internasional dan persetujuan sebelum pencadangan Google Drive opsional. Catatan iman lokal tetap dapat digunakan setelah menarik persetujuan. Dukungan dan informasi hukum diperbarui; tanpa iklan atau pembelian dalam aplikasi."
           }
         },
         {
@@ -492,15 +511,19 @@
           "version": "1.0.10",
           "storeDate": "2026-12-26",
           "verified": true,
-          "notes": "공식 홈페이지, 고객지원, 이용약관 및 개인정보처리방침 링크를 최신화했습니다. 선택형 광고는 대상 성인에게만 제공되며 날짜 계산과 위젯 기능은 유지됩니다.",
+          "notes": "광고용 중립적 연령 선택을 추가했습니다. 만 18세 미만·미선택·건너뛰기에서는 앱이 새 광고 요청을 시작하지 않으며, 성인 선택 후 동의 조건을 충족할 때 비개인 맞춤 광고만 요청합니다. 40개 언어 개인정보처리방침·이용약관과 공식 고객센터를 최신화했습니다. 인앱결제는 없으며 날짜 계산과 저장·위젯 기능은 유지됩니다.",
           "translations": {
-            "en": "Updated official website, support and policy links. Optional advertising is available only for eligible adults; core date and widget features remain available.",
-            "ja": "公式サイト、サポート、規約・プライバシーへのリンクを更新。任意の広告は対象となる成人のみ。日付計算とウィジェットは引き続き利用できます。",
-            "zh": "更新官方网站、客服及政策链接。可选广告仅向符合条件的成年人提供；日期计算和小组件功能保持不变。",
-            "ru": "Обновлены ссылки на официальный сайт, поддержку и правила. Необязательная реклама только для подходящих взрослых; функции дат и виджетов сохранены.",
-            "es": "Actualizamos el sitio oficial, la ayuda y los enlaces de políticas. La publicidad opcional es solo para adultos elegibles; se mantienen las funciones de fechas y widgets.",
-            "fr": "Site officiel, assistance et liens des politiques actualisés. Publicité facultative réservée aux adultes éligibles ; fonctions de dates et widgets conservées.",
-            "id": "Situs resmi, dukungan, dan tautan kebijakan diperbarui. Iklan opsional hanya untuk orang dewasa yang memenuhi syarat; fitur tanggal dan widget tetap tersedia."
+            "en": "Added a neutral advertising age choice. The app does not initiate new ad requests when age is under 18, unset or skipped; non-personalized ads are requested only after selecting adult and meeting consent conditions. Updated terms and privacy in 40 languages and official support. There are no in-app purchases; date calculations, saved dates and widgets remain available.",
+            "ja": "広告用の中立的な年齢選択を追加しました。18歳未満・未選択・スキップでは新たな広告リクエストを開始せず、成人を選択して同意条件を満たす場合のみ非パーソナライズ広告をリクエストします。40言語のプライバシーポリシー・利用規約と公式サポートを更新しました。アプリ内購入はなく、日付計算・保存・ウィジェットは利用できます。",
+            "zh": "新增中立的广告年龄选择。未满18岁、未选择或跳过时不主动发起新广告请求；仅选择成人并满足同意条件时请求非个性化广告。更新40种语言的隐私政策、服务条款及官方客服。无应用内购买，日期计算、保存及小组件功能保留。",
+            "ru": "Добавлен нейтральный выбор возраста для рекламы. При возрасте до 18, неизвестном возрасте или пропуске приложение не инициирует новые рекламные запросы; только неперсонализированные запросы после выбора взрослого и выполнения требований согласия. Обновлены политика конфиденциальности и условия на 40 языках и официальная поддержка. Покупок в приложении нет; расчёт дат, сохранение и виджеты доступны.",
+            "es": "Añadimos una elección neutral de edad para anuncios. Si la edad es inferior a 18, no se indica o se omite, la app no inicia nuevas solicitudes de anuncios; solo solicita anuncios no personalizados tras la elección de adulto y el cumplimiento del consentimiento. Actualizamos privacidad y términos en 40 idiomas y asistencia oficial. Sin compras integradas; cálculos, fechas guardadas y widgets siguen disponibles.",
+            "fr": "Ajout d’un choix d’âge neutre pour la publicité. Moins de 18 ans, âge non indiqué ou choix ignoré : aucune nouvelle requête lancée par l’app ; seules les annonces non personnalisées sont demandées après sélection adulte et conditions de consentement remplies. Confidentialité et conditions actualisées dans 40 langues, ainsi que l’assistance officielle. Aucun achat intégré ; calculs, dates enregistrées et widgets restent accessibles.",
+            "id": "Menambahkan pilihan usia netral untuk iklan. Di bawah 18, belum memilih atau dilewati: aplikasi tidak memulai permintaan iklan baru; hanya iklan nonpersonalisasi setelah memilih dewasa dan memenuhi ketentuan persetujuan. Privasi dan ketentuan dalam 40 bahasa serta dukungan resmi diperbarui. Tidak ada pembelian dalam aplikasi; perhitungan tanggal, tanggal tersimpan dan widget tetap tersedia.",
+            "fil": "Idinagdag ang neutral na pagpili ng edad para sa ads. Hindi magsisimula ang app ng bagong ad request kung wala pang 18, walang pagpili o nilaktawan; non-personalized ads lamang matapos pumili ng nasa hustong gulang at matugunan ang mga kondisyon ng pahintulot. Na-update ang privacy at terms sa 40 wika at opisyal na suporta. Walang in-app na pagbili; nananatili ang pagkalkula, saved dates at widgets.",
+            "hi": "विज्ञापन के लिए तटस्थ आयु विकल्प जोड़ा गया। 18 से कम, विकल्प अज्ञात या छोड़ने पर ऐप नए विज्ञापन अनुरोध शुरू नहीं करता; वयस्क चुनकर सहमति की शर्तें पूरी करने पर ही गैर-व्यक्तिगत विज्ञापन माँगे जाते हैं। 40 भाषाओं में गोपनीयता नीति, सेवा शर्तें और आधिकारिक सहायता अपडेट की गईं। कोई इन-ऐप खरीदारी नहीं; तारीख गणना, सहेजी तारीखें और विजेट उपलब्ध रहते हैं।",
+            "pt": "Adicionámos uma escolha neutra de idade para anúncios. Menos de 18 anos, sem seleção ou ignorada: a app não inicia novos pedidos; só solicita anúncios não personalizados após a escolha de adulto e o cumprimento das condições de consentimento. Atualizámos privacidade e termos em 40 idiomas e apoio oficial. Sem compras na app; cálculos, datas guardadas e widgets mantêm-se disponíveis.",
+            "de": "Neutrale Altersauswahl für Werbung hinzugefügt. Unter 18, unbekannt oder übersprungen: Die App startet keine neuen Anzeigenanfragen; nur nicht personalisierte Werbung nach Erwachsenenauswahl und erfüllter Einwilligungsbedingung. Datenschutz und Nutzungsbedingungen in 40 Sprachen sowie offizieller Support aktualisiert. Keine In-App-Käufe; Datumsberechnungen, gespeicherte Daten und Widgets bleiben nutzbar."
           }
         },
         {
@@ -595,11 +618,17 @@
           "verified": true,
           "notes": "여우와 5분 집중. 5분을 채우고 여우를 눌러 회고를 남겨 보세요. 하루 한 번 왕국에 1점이 쌓여요.",
           "translations": {
-            "en": "Focus with Fox · 5 min. Finish five minutes and tap Fox to reflect. Add one kingdom point per day.",
-            "ja": "キツネと5分集中. 5分集中してキツネをタップ。振り返りで1日1回王国に1点。",
-            "zh": "跟狐狸专注5分钟. 完成5分钟后轻触狐狸写下感想，每天为王国加1分。",
-            "ru": "5 минут с лисёнком. Через 5 минут нажмите на лисёнка и запишите итог. Это даёт один балл в день.",
-            "fil": "5 minuto kasama si Fox. Tapusin ang 5 minuto at i-tap si Fox para magsulat. Isang puntos bawat araw para sa kaharian."
+            "en": "Focus with the fox for five minutes. When the timer ends, tap the fox to write a reflection. Your kingdom earns one point for this once a day.",
+            "ja": "キツネと一緒に5分間集中。タイマーが終わったらキツネをタップして、振り返りを書きましょう。1日1回、王国に1ポイントが加わります。",
+            "zh": "与小狐狸一起专注5分钟。计时结束后，轻点小狐狸写下回顾。每天可借此为王国获得1点积分。",
+            "ru": "Сосредоточьтесь на пять минут вместе с лисёнком. Когда время истечёт, нажмите на него и запишите свои впечатления. Так королевство получает одно очко раз в день.",
+            "fil": "Magpokus kasama ang soro sa loob ng limang minuto. Pagkatapos, i-tap ang soro at isulat ang iyong pagninilay. Makakakuha ang kaharian mo ng isang puntos sa ganitong paraan isang beses bawat araw.",
+            "hi": "लोमड़ी के साथ पाँच मिनट ध्यान लगाएँ। समय पूरा होने पर लोमड़ी पर टैप करें और अपना अनुभव लिखें। इससे आपके राज्य को दिन में एक बार एक अंक मिलता है।",
+            "es": "Concéntrate cinco minutos con el zorro. Cuando termine el tiempo, toca al zorro y escribe una reflexión. Así tu reino puede ganar un punto una vez al día.",
+            "pt": "Concentre-se por cinco minutos com a raposa. Quando o tempo acabar, toque nela e registre uma reflexão. Assim, seu reino pode ganhar um ponto uma vez por dia.",
+            "fr": "Concentrez-vous cinq minutes avec le renard. Une fois le temps écoulé, touchez le renard et notez vos impressions. Votre royaume peut ainsi gagner un point une fois par jour.",
+            "de": "Konzentriere dich fünf Minuten lang mit dem Fuchs. Tippe danach auf ihn und halte fest, wie es gelaufen ist. Dafür bekommt dein Königreich einmal täglich einen Punkt.",
+            "id": "Fokus bersama rubah selama lima menit. Setelah waktunya habis, ketuk rubah untuk menulis refleksi. Kerajaanmu bisa memperoleh satu poin dari kegiatan ini sekali sehari."
           }
         },
         {
@@ -790,12 +819,19 @@
           "version": "1.6.2",
           "storeDate": "2026-12-26",
           "verified": true,
-          "notes": "공식 홈페이지, 서비스 이용약관, 개인정보처리방침 및 고객센터 링크를 최신화했습니다. 앱 공지사항과 1:1 문의 연결을 추가하고 출시 설정을 개선했습니다.",
+          "notes": "공식 홈페이지, 고객센터·공지사항·1:1 문의 및 개인정보처리방침·이용약관 연결을 최신화했습니다. 기존 Google Play 구매 복원과 게임의 기본 동작을 점검했습니다.",
           "translations": {
-            "en": "Updated the official website, terms of service, privacy policy and customer support links. Added app announcements and one-to-one support. Improved release configuration.",
-            "ja": "公式サイト、利用規約、プライバシーポリシー、サポートへのリンクを更新しました。アプリのお知らせと個別問い合わせへのアクセスを追加し、リリース設定を改善しました。",
-            "zh": "更新官方网站、服务条款、隐私政策及客服链接，新增应用公告和一对一客服入口，并改善发布配置。",
-            "ru": "Обновлены ссылки на официальный сайт, условия, конфиденциальность и поддержку. Добавлен доступ к объявлениям и индивидуальным обращениям. Улучшены настройки выпуска."
+            "en": "Updated links to the official website, support, notices and one-to-one inquiries, privacy policy and terms of service. Checked existing Google Play purchase restoration and core gameplay.",
+            "ja": "公式サイト、サポート・お知らせ・個別問い合わせ、プライバシーポリシーと利用規約へのリンクを更新しました。既存の Google Play 購入復元とゲームの基本動作を確認しました。",
+            "zh": "更新官方网站、客服、公告、一对一咨询、隐私政策与服务条款链接，并检查现有 Google Play 购买恢复和游戏核心功能。",
+            "ru": "Обновлены ссылки на официальный сайт, поддержку, объявления, индивидуальные обращения, политику конфиденциальности и условия использования. Проверены существующее восстановление покупок Google Play и основные игровые функции.",
+            "fil": "Na-update ang mga link sa opisyal na website, suporta, mga abiso at 1:1 na inquiry, patakaran sa privacy at mga tuntunin. Sinuri ang kasalukuyang pagpapanumbalik ng binili sa Google Play at pangunahing gameplay.",
+            "hi": "आधिकारिक वेबसाइट, सहायता, सूचनाओं और व्यक्तिगत पूछताछ, गोपनीयता नीति व सेवा शर्तों के लिंक अपडेट किए गए। मौजूदा Google Play खरीद पुनर्स्थापन और गेम की मुख्य सुविधाओं की जाँच की गई।",
+            "es": "Actualizamos los enlaces al sitio oficial, asistencia, avisos, consultas individuales, privacidad y condiciones. Comprobamos la restauración existente de compras Google Play y las funciones básicas del juego.",
+            "pt": "Atualizámos os links para o site oficial, suporte, avisos e pedidos individuais, privacidade e termos. Verificámos a restauração de compras Google Play existente e as principais funções do jogo.",
+            "fr": "Actualisation des liens vers le site officiel, l’assistance, les annonces, les demandes individuelles, la confidentialité et les conditions. Vérification de la restauration des achats Google Play existante et des fonctions principales du jeu.",
+            "de": "Offizielle Website, Support, Mitteilungen und Einzelanfragen sowie Datenschutz- und Nutzungsbedingungen-Links aktualisiert. Bestehende Wiederherstellung von Google-Play-Käufen und grundlegende Spielabläufe geprüft.",
+            "id": "Tautan situs resmi, dukungan, pemberitahuan, pertanyaan pribadi, kebijakan privasi dan ketentuan diperbarui. Pemulihan pembelian Google Play yang sudah ada dan fungsi inti permainan diperiksa."
           }
         },
         {
@@ -974,11 +1010,17 @@
           "verified": true,
           "notes": "루미와 동행. 캐릭터를 누르면 앱에서 기분과 한 줄 일기를 남기거나 미래 편지를 볼 수 있어요. 동행은 최대 30분간 유지돼요.",
           "translations": {
-            "en": "Walk with Lumi. Tap Lumi to log your mood, write a short note or view your letters in the app. The session lasts up to 30 minutes.",
-            "ja": "ルミとお散歩. ルミをタップしてアプリで気分と一言を記録したり、手紙を確認できます。 最長30分です。",
-            "zh": "和露米散步. 轻触露米，回到应用记录心情、写一句日记或查看未来信件。 最长30分钟。",
-            "ru": "Прогулка с Люми. Нажмите на Люми, чтобы записать настроение, заметку или открыть письма в приложении. До 30 минут.",
-            "fil": "Kasama si Lumi. I-tap si Lumi para magtala ng damdamin, maikling tala o tingnan ang mga sulat sa app. Hanggang 30 minuto."
+            "en": "Keep Lumi by your side for up to 30 minutes. Tap Lumi to open the app and log your mood, write a one-line journal entry or read a letter to your future self.",
+            "ja": "ルミと最長30分間、一緒に過ごせます。ルミをタップするとアプリが開き、気分やひとこと日記を記録したり、未来の自分への手紙を読んだりできます。",
+            "zh": "让露米陪伴你最多30分钟。轻点露米即可打开应用，记录心情、写一句日记，或查看写给未来自己的信。",
+            "ru": "Люми может сопровождать вас до 30 минут. Нажмите на Люми, чтобы открыть приложение, отметить настроение, написать строчку в дневнике или прочитать письмо себе в будущее.",
+            "fil": "Makakasama mo si Lumi nang hanggang 30 minuto. I-tap si Lumi para buksan ang app, itala ang iyong damdamin, sumulat ng isang linya sa talaarawan o basahin ang sulat para sa sarili mo sa hinaharap.",
+            "hi": "लूमी अब 30 मिनट तक आपके साथ रह सकती है। लूमी पर टैप करके ऐप में अपना मूड दर्ज करें, डायरी में एक पंक्ति लिखें या भविष्य के अपने नाम लिखा पत्र पढ़ें।",
+            "es": "Lumi puede acompañarte hasta 30 minutos. Toca a Lumi para abrir la app y registrar tu estado de ánimo, escribir una línea en tu diario o leer una carta para tu yo del futuro.",
+            "pt": "Lumi pode acompanhar você por até 30 minutos. Toque na personagem para abrir o app, registrar seu humor, escrever uma linha no diário ou ler uma carta para seu eu do futuro.",
+            "fr": "Lumi peut vous accompagner pendant 30 minutes maximum. Touchez Lumi pour ouvrir l’application, noter votre humeur, écrire une ligne dans votre journal ou relire une lettre destinée à votre futur vous.",
+            "de": "Lumi begleitet dich bis zu 30 Minuten. Tippe auf Lumi, um in der App deine Stimmung festzuhalten, eine Zeile ins Tagebuch zu schreiben oder einen Brief an dein zukünftiges Ich zu lesen.",
+            "id": "Lumi bisa menemanimu hingga 30 menit. Ketuk Lumi untuk membuka aplikasi, mencatat suasana hati, menulis satu baris di buku harian, atau membaca surat untuk dirimu di masa depan."
           }
         },
         {
@@ -1154,16 +1196,19 @@
           "version": "1.7.4",
           "storeDate": "2026-12-26",
           "verified": true,
-          "notes": "공식 홈페이지, 서비스 이용약관 및 개인정보처리방침 링크를 최신화했습니다. 앱 공지사항과 1:1 문의 연결을 추가하고 출시 설정과 안정성을 개선했습니다.",
+          "notes": "공식 홈페이지와 고객센터·공지사항·1:1 문의, 개인정보처리방침 및 이용약관 연결을 최신화하고 Android 출시 구성을 정비했습니다.",
           "translations": {
-            "en": "Updated the official website, terms of service and privacy policy links. Added access to app announcements and one-to-one support. Improved release configuration and stability.",
-            "ja": "公式サイト、利用規約、プライバシーポリシーへのリンクを更新しました。アプリのお知らせと個別問い合わせへのアクセスを追加し、リリース設定と安定性を改善しました。",
-            "zh": "更新官方网站、服务条款和隐私政策链接，新增应用公告和一对一客服入口，并改善发布配置及稳定性。",
-            "es": "Actualizados los enlaces al sitio oficial, condiciones y privacidad. Añadido acceso a avisos de la aplicación y asistencia individual. Mejoras de configuración y estabilidad.",
-            "pt": "Links do site oficial, termos e política de privacidade atualizados. Adicionado acesso a avisos do aplicativo e suporte individual. Configuração e estabilidade aprimoradas.",
-            "fr": "Liens vers le site officiel, les conditions et la confidentialité mis à jour. Accès aux annonces et à l’assistance individuelle ajouté. Configuration et stabilité améliorées.",
-            "de": "Links zur offiziellen Website, zu den Nutzungsbedingungen und zum Datenschutz aktualisiert. App-Mitteilungen und direkter Support hinzugefügt. Veröffentlichungskonfiguration und Stabilität verbessert.",
-            "id": "Memperbarui tautan situs resmi, ketentuan layanan dan kebijakan privasi. Menambahkan akses pengumuman aplikasi dan bantuan satu lawan satu. Meningkatkan konfigurasi dan stabilitas."
+            "en": "Updated links to the official website, support, notices, one-to-one inquiries, the privacy policy and terms of service, and refined the Android release configuration.",
+            "ja": "公式サイト、サポートのお知らせ・個別問い合わせ、プライバシーポリシーと利用規約へのリンクを更新し、Android のリリース構成を整備しました。",
+            "zh": "更新官方网站、客服、公告、一对一咨询、隐私政策及服务条款链接，并完善 Android 发布配置。",
+            "es": "Actualizamos los enlaces al sitio oficial, asistencia, avisos, consultas individuales, privacidad y condiciones de servicio, y ajustamos la configuración de la versión Android.",
+            "pt": "Atualizámos os links para o site oficial, suporte, avisos, pedidos individuais, privacidade e termos de serviço, e ajustámos a configuração da versão Android.",
+            "fr": "Mise à jour des liens vers le site officiel, l’assistance, les annonces, les demandes individuelles, la confidentialité et les conditions d’utilisation, et ajustement de la configuration de publication Android.",
+            "de": "Links zur offiziellen Website, zum Support, zu Mitteilungen, Einzelanfragen, Datenschutz und Nutzungsbedingungen aktualisiert und die Android-Veröffentlichungskonfiguration angepasst.",
+            "id": "Tautan situs resmi, dukungan, pemberitahuan, pertanyaan pribadi, kebijakan privasi dan ketentuan layanan diperbarui; konfigurasi rilis Android disesuaikan.",
+            "ru": "Обновлены ссылки на официальный сайт, поддержку, объявления, индивидуальные обращения, политику конфиденциальности и условия использования. Уточнена конфигурация выпуска Android.",
+            "fil": "Na-update ang mga link sa opisyal na website, suporta, abiso, 1:1 na inquiry, patakaran sa privacy at mga tuntunin, at inayos ang Android release configuration.",
+            "hi": "आधिकारिक वेबसाइट, सहायता, सूचनाओं, व्यक्तिगत पूछताछ, गोपनीयता नीति और सेवा शर्तों के लिंक अपडेट किए गए तथा Android रिलीज़ कॉन्फ़िगरेशन व्यवस्थित किया गया।"
           }
         },
         {
@@ -1369,18 +1414,19 @@
           "version": "1.8.4",
           "storeDate": "2026-12-26",
           "verified": true,
-          "notes": "공식 홈페이지, 이용약관, 개인정보처리방침 및 고객센터 링크를 최신화했습니다. 겨울 정원 미리보기와 캐릭터 애니메이션 표시 오류를 수정했습니다.",
+          "notes": "겨울 동행 캐릭터의 애니메이션 표시를 개선했습니다. 공식 고객센터와 개인정보처리방침·이용약관 링크, 기존 Google Play 구매 복원 기능을 유지하고 점검했습니다.",
           "translations": {
-            "en": "Updated official website, terms, privacy and support links. Fixed winter garden preview and character animation.",
-            "ja": "公式サイト、利用規約、プライバシー、サポートへのリンクを更新しました。冬の庭のプレビューとキャラクターアニメーションを修正しました。",
-            "zh": "更新官方网站、服务条款、隐私政策及客服链接，修复冬季花园预览和角色动画。",
-            "ru": "Обновлены ссылки на официальный сайт, условия, конфиденциальность и поддержку. Исправлены просмотр зимнего сада и анимация персонажа.",
-            "fil": "In-update ang opisyal na website, mga tuntunin, privacy at suporta. Inayos ang winter garden preview at animation ng karakter.",
-            "es": "Actualizados los enlaces oficiales, condiciones, privacidad y asistencia. Corregidas la vista del jardín de invierno y la animación del personaje.",
-            "pt": "Links oficiais, termos, privacidade e suporte atualizados. Corrigidas a prévia do jardim de inverno e a animação do personagem.",
-            "fr": "Liens officiels, conditions, confidentialité et assistance mis à jour. Aperçu du jardin d’hiver et animation du personnage corrigés.",
-            "de": "Offizielle Website, Nutzungsbedingungen, Datenschutz und Support aktualisiert. Vorschau des Wintergartens und Charakteranimation korrigiert.",
-            "id": "Memperbarui tautan resmi, ketentuan, privasi, dan bantuan. Memperbaiki pratinjau taman musim dingin dan animasi karakter."
+            "en": "Improved the animation display of the winter companion characters. Maintained and checked official support, privacy and terms links and existing Google Play purchase restoration.",
+            "ja": "冬の仲間キャラクターのアニメーション表示を改善しました。公式サポート、プライバシーポリシー・利用規約へのリンク、既存の Google Play 購入復元機能を維持し、確認しました。",
+            "zh": "改善冬季陪伴角色的动画显示。保留并检查官方客服、隐私政策及服务条款链接与现有 Google Play 购买恢复功能。",
+            "ru": "Улучшено отображение анимации зимних персонажей-спутников. Сохранены и проверены ссылки на официальную поддержку, политику конфиденциальности, условия использования и восстановление покупок Google Play.",
+            "fil": "Pinahusay ang pagpapakita ng animation ng mga kasama sa taglamig. Pinanatili at sinuri ang opisyal na suporta, mga link sa privacy at tuntunin, at kasalukuyang pagpapanumbalik ng pagbili sa Google Play.",
+            "es": "Mejoramos la visualización de la animación de los personajes compañeros de invierno. Mantuvimos y comprobamos los enlaces oficiales de asistencia, privacidad y condiciones, así como la restauración de compras de Google Play.",
+            "pt": "Melhorámos a apresentação das animações das personagens companheiras de inverno. Mantivemos e verificámos os links oficiais de suporte, privacidade e termos, e o restauro de compras Google Play.",
+            "fr": "Amélioration de l’affichage des animations des personnages compagnons d’hiver. Maintien et vérification des liens officiels d’assistance, de confidentialité et de conditions, ainsi que de la restauration des achats Google Play.",
+            "de": "Animationsdarstellung der Winterbegleiter verbessert. Offizielle Links zu Support, Datenschutz und Nutzungsbedingungen sowie die bestehende Wiederherstellung von Google-Play-Käufen beibehalten und geprüft.",
+            "id": "Tampilan animasi karakter pendamping musim dingin ditingkatkan. Tautan dukungan, privasi dan ketentuan resmi serta fitur pemulihan pembelian Google Play dipertahankan dan diperiksa.",
+            "hi": "सर्दियों के साथी पात्रों के एनीमेशन का प्रदर्शन सुधारा गया। आधिकारिक सहायता, गोपनीयता और सेवा शर्तों के लिंक तथा मौजूदा Google Play खरीद पुनर्स्थापन बनाए रखे और जाँचे गए।"
           }
         },
         {
@@ -1856,18 +1902,19 @@
           "version": "1.6.13",
           "storeDate": "2026-12-26",
           "verified": true,
-          "notes": "첫 실행 안내 및 캐릭터 선택 저장 오류를 수정했습니다. 공식 고객센터·정책 링크를 최신화하고 날씨에는 선택적인 대략 위치만 사용합니다. 기존 광고·인앱결제 기능은 유지됩니다.",
+          "notes": "공식 고객센터, 이용약관 및 개인정보처리방침 링크를 최신화했습니다. 날씨를 위한 위치 권한은 선택 사항이며, 대략적인 위치만 사용합니다. 직접 도시를 선택하는 기능과 기존 프리미엄 구매 복원 기능을 유지했습니다.",
           "translations": {
-            "en": "Fixed the first-run guide and character selection persistence. Updated official support and policy links; weather uses optional approximate location. Existing purchases and advertising remain supported.",
-            "ja": "初回ガイドとキャラクター選択の保存を修正しました。公式サポートとポリシーのリンクを更新し、天気には任意の大まかな位置情報を使用します。購入と広告機能は維持しています。",
-            "zh": "修复首次使用引导与角色选择保存问题。更新官方客服和政策链接；天气仅使用可选的大致位置。保留原有购买和广告功能。",
-            "ru": "Исправлены начальное руководство и сохранение выбора персонажа. Обновлены ссылки поддержки и правил; для погоды используется необязательное приблизительное местоположение. Покупки и реклама сохранены.",
-            "fil": "Inayos ang unang gabay at pag-save ng karakter. Na-update ang opisyal na suporta at mga patakaran; opsyonal ang tinatayang lokasyon para sa panahon. Nananatili ang mga pagbili at ad.",
-            "es": "Corregida la guía inicial y el guardado del personaje. Enlaces oficiales de ayuda y políticas actualizados; el tiempo usa ubicación aproximada opcional. Se mantienen compras y anuncios.",
-            "pt": "Corrigidos o guia inicial e o salvamento do personagem. Links oficiais de suporte e políticas atualizados; clima com localização aproximada opcional. Compras e anúncios mantidos.",
-            "fr": "Correction du guide de démarrage et de la sauvegarde du personnage. Liens d’assistance et de politiques actualisés ; météo avec localisation approximative facultative. Achats et publicités conservés.",
-            "de": "Einführungsassistent und Speicherung der Charakterauswahl korrigiert. Offizielle Support- und Richtlinienlinks aktualisiert; Wetter nutzt optionale ungefähre Position. Käufe und Werbung bleiben verfügbar.",
-            "id": "Panduan awal dan penyimpanan pilihan karakter diperbaiki. Tautan dukungan dan kebijakan resmi diperbarui; cuaca memakai lokasi perkiraan opsional. Pembelian dan iklan tetap tersedia."
+            "en": "Updated links to official support, terms of service and the privacy policy. Location permission for weather is optional and uses approximate location only. Manual city selection and restoration of existing premium purchases remain available.",
+            "ja": "公式サポート、利用規約、プライバシーポリシーへのリンクを更新しました。天気情報の位置情報許可は任意で、おおよその位置のみを使用します。都市の手動選択と既存のプレミアム購入の復元機能も引き続き利用できます。",
+            "zh": "更新了官方客服、服务条款和隐私政策链接。天气定位权限为可选项，仅使用大致位置。仍支持手动选择城市和恢复已有的高级版购买。",
+            "ru": "Обновлены ссылки на официальную поддержку, условия использования и политику конфиденциальности. Разрешение на геопозицию для погоды необязательно; используется только приблизительное местоположение. Сохранены ручной выбор города и восстановление ранее приобретённого премиум-доступа.",
+            "fil": "Na-update ang mga link sa opisyal na suporta, mga tuntunin ng serbisyo at patakaran sa privacy. Opsyonal ang pahintulot sa lokasyon para sa panahon at tinatayang lokasyon lamang ang ginagamit. Nananatili ang manwal na pagpili ng lungsod at pagpapanumbalik ng mga dating premium na pagbili.",
+            "es": "Se actualizaron los enlaces de asistencia oficial, condiciones de servicio y política de privacidad. El permiso de ubicación para el tiempo es opcional y solo utiliza la ubicación aproximada. Se mantienen la selección manual de ciudad y la restauración de compras prémium existentes.",
+            "pt": "Foram atualizadas as ligações para o apoio oficial, termos de serviço e política de privacidade. A permissão de localização para a meteorologia é opcional e utiliza apenas a localização aproximada. Mantêm-se a seleção manual da cidade e o restauro de compras premium existentes.",
+            "fr": "Les liens vers l’assistance officielle, les conditions d’utilisation et la politique de confidentialité ont été actualisés. L’autorisation de localisation pour la météo est facultative et seule la position approximative est utilisée. Le choix manuel de la ville et la restauration des achats premium existants restent disponibles.",
+            "de": "Links zum offiziellen Support, zu den Nutzungsbedingungen und zur Datenschutzerklärung wurden aktualisiert. Die Standortberechtigung für das Wetter ist optional; es wird nur der ungefähre Standort verwendet. Die manuelle Stadtauswahl und die Wiederherstellung vorhandener Premiumkäufe bleiben verfügbar.",
+            "id": "Tautan dukungan resmi, ketentuan layanan, dan kebijakan privasi diperbarui. Izin lokasi untuk cuaca bersifat opsional dan hanya menggunakan perkiraan lokasi. Pemilihan kota secara manual dan pemulihan pembelian premium yang sudah ada tetap tersedia.",
+            "hi": "आधिकारिक सहायता, सेवा शर्तों और गोपनीयता नीति के लिंक अपडेट किए गए। मौसम के लिए स्थान की अनुमति वैकल्पिक है और केवल अनुमानित स्थान का उपयोग होता है। शहर का मैन्युअल चयन और पहले की प्रीमियम खरीदारी बहाल करने की सुविधा बनी हुई है।"
           }
         },
         {

@@ -69,20 +69,28 @@ export function iosHistory(html){
   })
 }
 const regions={en:'us',ja:'jp',zh:'cn',ru:'ru',fil:'ph',hi:'in',es:'es',pt:'br',fr:'fr',de:'de',id:'id'};
-function recordLocale(event,lang,note){
- if(!event||!note)return;
- if(/[가-힣]/.test(note)){if(lang!=='en'&&event.translations)delete event.translations[lang];return}
+// Once an exact release has a complete editorial locale set, a storefront sync
+// may update the listing/media, but must not rewrite the release copy.
+export function completeReleaseCopy(event){
+ return !!event?.notes?.trim() && Object.keys(locales).filter(l=>l!=='ko').every(l=>typeof event.translations?.[l]==='string'&&event.translations[l].trim());
+}
+export function recordLocale(event,lang,note){
+ if(!event||!note||completeReleaseCopy(event))return;
+ // An invalid store fallback cannot erase an independently reviewed locale.
+ if(event.translations?.[lang]?.trim())return;
+ if(/[가-힣]/.test(note))return;
  if(lang==='en'&&/[ぁ-ゟァ-ヿ一-鿿А-Яа-яऀ-ॿ]/.test(note))return;
- if(lang!=='en'&&event.translations?.en===note){delete event.translations[lang];return}
+ if(lang!=='en'&&event.translations?.en===note)return;
  if(lang==='en')delete event.englishSource;
  event.translations??={};event.translations[lang]=note;
 }
 function updateEntry(old,e){
-  if(!old.version&&e.version)old.version=e.version;
-  if(e.notes&&old.notes!==e.notes){
-    if(old.englishSource==='editorial'){delete old.translations.en;delete old.englishSource}
-    old.notes=e.notes;
-  }
+ if(!old.version&&e.version)old.version=e.version;
+ // Do not mix revised source text with previously localized copy. An explicit
+ // reviewed editorial change should replace the whole version row together.
+ if(e.notes&&old.notes!==e.notes&&!Object.values(old.translations||{}).some(t=>typeof t==='string'&&t.trim())){
+   old.notes=e.notes;
+ }
 }
 export function addEntry(obj,e){
   if(!safeDay(e.date))throw Error('Invalid date');
@@ -101,6 +109,22 @@ export function addPlayEntry(obj,{date,version:v,notes},known,launch){
  if(existing)return updateEntry(existing,{version:v,notes});
  addEntry(obj,{date:launch?today:date,kind:launch?'release':'update',...(launch?{verified:true,storeDate:date}:{}),version:v,notes});
 }
+// Prevent a bad storefront response from dropping any previously saved release
+// or changing localized source text. A newly discovered version remains allowed.
+export function assertPreservedHistory(previous,listings){
+ const incoming=new Map(listings.map(a=>[a.store+':'+a.id,a]));
+ for(const a of previous.listings){
+   const b=incoming.get(a.store+':'+a.id);
+   if(!b)throw Error('Missing prior listing '+a.id);
+   for(const e of a.history){
+     const h=b.history.find(x=>x.date===e.date&&(e.version?x.version===e.version:!x.version||x.kind===e.kind));
+     if(!h)throw Error('Missing prior release '+a.id+' '+e.version+' '+e.date);
+     for(const [l,note] of Object.entries(e.translations||{}))if(note&&h.translations?.[l]!==note)throw Error('Lost or changed prior locale '+a.id+' '+e.version+' '+l);
+     if(Object.values(e.translations||{}).some(Boolean)&&h.notes!==e.notes)throw Error('Changed localized source '+a.id+' '+e.version);
+   }
+ }
+}
+
 async function main(){
 fs.mkdirSync(mediaDir,{recursive:true});
 const media=loadMedia('ko'), ios=loadMedia('ios');
@@ -221,6 +245,7 @@ if(!process.argv.includes('--primary-only')){
  }
 }
 const listings=[...map.values()].sort((a,b)=>a.slug.localeCompare(b.slug,'en')||a.store.localeCompare(b.store));
+assertPreservedHistory(previous,listings);
 const json=JSON.stringify({schema:1,listings},null,2)+'\n';
 if(JSON.stringify(previous.listings)!==JSON.stringify(listings)){
  fs.writeFileSync(file+'.tmp',json);fs.renameSync(file+'.tmp',file);

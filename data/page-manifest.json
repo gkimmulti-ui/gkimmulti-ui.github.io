@@ -5,7 +5,7 @@
     "lang": "ko",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "a3baf73471aa0ee1ead6876f765fa653a714a5a04e9398afb706129ef4ab57e3"
+    "sha256": "e49fcbed4fcae3f6d94fddff0ccbdcdea9ef80d0dc98f4614620673a67c3bb70"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/christ-miles/",
@@ -181,7 +181,7 @@
     "lang": "ko",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "ab2a217b76fbb846671121a5ac35b641c603acdf0f148249027a15777d9da86e"
+    "sha256": "fd51a609ac438bc0f9917122216552a8affa81a1f5169f8a71ef13f689e08451"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/howlong/",
@@ -197,7 +197,7 @@
     "lang": "ko",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "00cddbfa8d6fd709ee259d74c060285f5834fb501e55b858a7606b5645e618f9"
+    "sha256": "f0a1a0b69044c6c14e6bf7b920c9d38137aaa9b40caa52ad5b49e18160465746"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/deepdig/",
@@ -365,7 +365,7 @@
     "lang": "en",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "7e293f746ab5376467dad46c469ab923e44622c5554d46a048ea86e52a5829c4"
+    "sha256": "7c2d8435e42b4ea92a5c0b827a97f50ba43187fa45e92cda6154feea92a6c3b5"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/christ-miles/",
@@ -541,7 +541,7 @@
     "lang": "en",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "d7f320334bbad7ee3703f5f4d92c02b391504cff2ee73e0383a70b0699e842c4"
+    "sha256": "28b939eef8c41825fc6d58791665dd958160db5f031c2eb2d5863268c8bdfb6f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/howlong/",
@@ -557,7 +557,7 @@
     "lang": "en",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "59fae96bfc45b3f09abd131792f26ff805eccd580a4a4b9b3b5faa518b13c827"
+    "sha256": "dca0a6a1c059b9c09ba3bcc64ff9916672619b2574e299d087f8b4baa0a7d572"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/deepdig/",
@@ -725,7 +725,7 @@
     "lang": "ja",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "08c4457ce707b8f04442cdd877822d5b1fccd8745b3699cc1f1bf280687efa51"
+    "sha256": "df73e1d03b0f2e4790d6dbae52a62ccb72a9470bc569baf2b8197f5bbffb9f74"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/christ-miles/",
@@ -901,7 +901,7 @@
     "lang": "ja",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "153df2199cbda2b070df90e37e4d6537682b02871074088412bf6740767a8415"
+    "sha256": "57385d5be08e018d2ddace5f05f7aff096bc1e8da6199ede0e606302eee977d1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/howlong/",
@@ -917,7 +917,7 @@
     "lang": "ja",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "12b5a0e677e7d038d54b937780ea274f032c709a3a053460346b86789db04e32"
+    "sha256": "4f10fe841d215b34ef07880b7ac1eb043070c1d965f534ed198b2095dabfa0a7"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/deepdig/",
@@ -1085,7 +1085,7 @@
     "lang": "zh",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "344e6328a8881689fd382e1cbe04eb7e42497e6566f8786ab66d8e14396daa18"
+    "sha256": "6eddf3cdd1d8852a9f6c7fb3123b70baf60623bbe4fe28acd9cf4e611f31a7c8"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/christ-miles/",
@@ -1261,7 +1261,7 @@
     "lang": "zh",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "0d56b37867c1715a1e0c6d24c85aff41baa8d2e2e132ccf2012cdbabe9e55a95"
+    "sha256": "d9d3c64aad9d25ee6bb0d7d25be4eda0372d7df98594f7cdbd428e3d8c49e53e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/howlong/",
@@ -1277,7 +1277,7 @@
     "lang": "zh",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "2d74e52452d32b64db8b59c4d9ca25e8a2ad7a31c569e992681d0583c9a9ac7f"
+    "sha256": "60e7b483e10ee9e38319a567292c980a3fc64fc5409f9b7346308f0effd83f61"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/deepdig/",
@@ -1445,7 +1445,7 @@
     "lang": "ru",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "f194847bdd2b723ef3cadeb4f91cdb67f5707089802ee2ae0be15bf1ee78671d"
+    "sha256": "ca266c62dffd370cabb00433163b5687cc7159564b399eab519c4ed2d8ae6dbe"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/christ-miles/",
@@ -1621,7 +1621,7 @@
     "lang": "ru",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "56e7304d62b274942ddd1f42e764116b81c7b77142aa7317c6fe1f0cc800ad20"
+    "sha256": "46d80bc53f2b9f1dbb0054e1ddbfd778800576559c78a784fc3953c89f69165b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/howlong/",
@@ -1637,7 +1637,7 @@
     "lang": "ru",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "dfad2892ec2a69bcdd1e04dd58b5da7d63f3d28131b2c5f9d0db5fe3c8fc9cb7"
+    "sha256": "6fba88cc728debf84412badc6486cd08073f1d8202078577502827f98f82a337"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/deepdig/",
@@ -1805,7 +1805,7 @@
     "lang": "fil",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "8925ba79884eeb18c164928a22d3b1e40e6e8362b39ab14e1179913ff64ce3b3"
+    "sha256": "25124c78fa1c077a7660477efea7f7fe4d49b7264ca005b77e64683a2475b855"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/christ-miles/",
@@ -1981,7 +1981,7 @@
     "lang": "fil",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "889f0a785ffe14ed4f5f64149d895ab817f8cfbe64a86cc7e8e836efd8384363"
+    "sha256": "a0ae623783727fd66926a3edae3dbbed4f564a4d86fe2fd587ce033baf945f23"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/howlong/",
@@ -1997,7 +1997,7 @@
     "lang": "fil",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "aec038f8812a7b10e01d66f0180df7bd613ff8d9c0cc3c66e414a52c39625af0"
+    "sha256": "bc52f7f485194e9b50b7c6bafd597b54f27346d5867eb4ae9af6ca5584473914"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/deepdig/",
@@ -2165,7 +2165,7 @@
     "lang": "hi",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "019fed672292d12f3f974d7f5390969bbae6d2116ef9108c1dbe27de3363858f"
+    "sha256": "62acb498cd46bc852eeae6ba4eba74f9d2b6113c3df00379adc13870d3ced179"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/christ-miles/",
@@ -2341,7 +2341,7 @@
     "lang": "hi",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "ea328ad8790696a84b45c6ad27680fef0c05519efd5b1d6e83a1f24b41718925"
+    "sha256": "473f2c97174024d4644e1774c17a845e439b2bb26bd1804c92bd445322280cbf"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/howlong/",
@@ -2357,7 +2357,7 @@
     "lang": "hi",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "b0091691d89527aa98847504e0f7db91a4e7a355cd88fdb5973320803d7ce916"
+    "sha256": "afc5ad742f7d15525cc50901dfc87162cb1b09d1a1b6c1ad6bf61e94363d8c1c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/deepdig/",
@@ -2525,7 +2525,7 @@
     "lang": "es",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "c80e51249c6116789bef5d69982ac8bad103c3ec06905d4370451c2f2bbb6faa"
+    "sha256": "087e2a5920717237f3357cbc70a493c57d70aa898faa25d2358edc77c0ac7272"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/christ-miles/",
@@ -2701,7 +2701,7 @@
     "lang": "es",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "c894e770512c63304b457ab4512ae6b39b64847ea5ac2c18ee30e60cff40d5e3"
+    "sha256": "82719fcfbc2a1fb83fcc0dad3c997e790d58b7f5e304cd6822bb7ddf387d2142"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/howlong/",
@@ -2717,7 +2717,7 @@
     "lang": "es",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "a22e2dbc3e520a34fde224a7229a97218a939bdf8a436357c7993a0fb6234628"
+    "sha256": "944a201ba59cb0492ff243be6d352e4e533117f7f90d142cf5fb0f8fcd8bb0bf"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/deepdig/",
@@ -2885,7 +2885,7 @@
     "lang": "pt",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "85adcf2cd06e3f9a103e1391b7d2d8930d83b13950b71335cbe2ba41fdb3b248"
+    "sha256": "fde31ee1feae6d2b0ec7eb74f3a8d755d34041e789a6cb5ffe6ed3dfa849cf16"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/christ-miles/",
@@ -3061,7 +3061,7 @@
     "lang": "pt",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "1f0f22129337ba4155bd797519c668460e256df7296bd9fa6c26b86f41ae2b6e"
+    "sha256": "ac7c1d7b119e1387d353cbbfbaa6012d86520d32cb9a327bb93ea73608f61917"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/howlong/",
@@ -3077,7 +3077,7 @@
     "lang": "pt",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "3524f088594ac41f089590a5f58c2191aa436d70331172be796485fea7f9bb3c"
+    "sha256": "58c6b102103ee509baa629c212cdc72161e517a3711e114d59a6555cc56830b5"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/deepdig/",
@@ -3245,7 +3245,7 @@
     "lang": "fr",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "e29d6cc26ef6e6758a07dafdb64887727a6e27baa32c260c486166ab31a00598"
+    "sha256": "4e42efd962d6d2778c8d04d15d316cb989fa1a07b4e66a3d4a24130893c4fcdf"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/christ-miles/",
@@ -3421,7 +3421,7 @@
     "lang": "fr",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "3af2e0b2da1f63237c56cd97af531058985beca367f8a817dbf16a311e337f84"
+    "sha256": "ee738528c38eaf3fe5a464b803d9cd506c7a5c69700b8af7a77b306f200899e9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/howlong/",
@@ -3437,7 +3437,7 @@
     "lang": "fr",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "4cdb5f960c256b5a3e59bd037786833d5f3ed4683e02d2e816923b366838994e"
+    "sha256": "3e767eb830769707cd68bda1f2047c7bb5fdc3c856c3e04c9320c1735ecfe612"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/deepdig/",
@@ -3605,7 +3605,7 @@
     "lang": "de",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "eaf1acd2c3caf70c57f9acd12714c452b684dd04955fdf93be83993c02492223"
+    "sha256": "882ba2b6edab5263b08dddd3865b952d136b770fa8234a62b6cba05e6f78cf73"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/christ-miles/",
@@ -3781,7 +3781,7 @@
     "lang": "de",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "ffd664245a8d582e69f403e910987ea7fe8815f920e21f40a6d2fa85bfc7dfb9"
+    "sha256": "8b22fbc6e65926e95811013436ab9ce79fcddc926074a206d423a047fbf8eeb5"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/howlong/",
@@ -3797,7 +3797,7 @@
     "lang": "de",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "746b16cf5873f3d07df61ddaf2d9b92b65b094690859b4738162e0edc589fdd1"
+    "sha256": "91c5d0915807f3c710698045e3e4e63463cc4fde9d14dfe1c4c11e098da4ba7a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/deepdig/",
@@ -3965,7 +3965,7 @@
     "lang": "id",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "5cc10e8eb00e61a9d6853c9c9830ae80cdc11e0dd43c99b2796ff9d70aba42bb"
+    "sha256": "2adfbed132949a2b9e04fc26a1f7f1a9146559fca9841c510e98e2c270e16465"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/christ-miles/",
@@ -4141,7 +4141,7 @@
     "lang": "id",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "c49d5c9693c8c5d7bcee428e815e0615d9948787b7569d6e9340df8d612cfb56"
+    "sha256": "cd17bf69554a6effafe7c80dde9047e8d98eeb27776e28e5feeaabc72f50f5c1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/howlong/",
@@ -4157,7 +4157,7 @@
     "lang": "id",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "8b1b309860e0a10013d35e3dfcf0430f7ecc32c9f465eef97eac77d8fd943925"
+    "sha256": "f59fa2fb70b7e9c4ae5ca23efc91e03b07e90a94649bfe7c5b94399903eba563"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/deepdig/",

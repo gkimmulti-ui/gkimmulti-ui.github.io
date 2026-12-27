@@ -7454,12 +7454,18 @@
   },
   {
     "name": {
-      "ko": "세이브시티: 절약하고 도시 키우기",
-      "en": "SaveCity: Save Money, Build",
-      "ja": "SaveCity: 節約して街を育てる",
-      "zh": "SaveCity: 省钱建造我的城市",
-      "ru": "SaveCity: копи и строй город",
-      "fil": "SaveCity: Save Money, Build"
+      "ko": "SaveCity 세이브시티 절약 마을",
+      "en": "SaveCity Savings Town",
+      "ja": "SaveCity 節約で育てる街",
+      "zh": "SaveCity 节约小镇",
+      "ru": "SaveCity Город сбережений",
+      "fil": "SaveCity Bayan ng Ipon",
+      "hi": "SaveCity बचत का शहर",
+      "es": "SaveCity Savings Town",
+      "pt": "SaveCity Savings Town",
+      "fr": "SaveCity Savings Town",
+      "de": "SaveCity Savings Town",
+      "id": "SaveCity Savings Town"
     },
     "slug": "savecity",
     "group": "play",
@@ -7479,32 +7485,32 @@
       "id": "Bermain dan berkembang"
     },
     "headline": {
-      "ko": "안 쓴 돈을 기록하면 코인이 쌓이고, 그만큼 내 도시가 자라납니다.",
-      "en": "Log what you didn't spend, earn coins, and grow a city out of your savings.",
-      "ja": "使わなかったお金を記録するとコインが貯まり、あなたの街が育ちます。",
-      "zh": "记录省下的每一笔钱，赚取金币，让你的城市一点点长大。",
-      "ru": "Записывайте сэкономленное, копите монеты и растите собственный город.",
-      "fil": "Itala ang mga hindi mo ginastos, kumita ng mga barya, at palaguin ang isang lungsod gamit ang iyong ipon.",
-      "hi": "SaveCity: Save Money, Build",
-      "es": "SaveCity: Save Money, Build",
-      "pt": "SaveCity: Save Money, Build",
-      "fr": "SaveCity: Save Money, Build",
-      "de": "SaveCity: Save Money, Build",
-      "id": "SaveCity: Save Money, Build"
+      "ko": "오늘 아낀 돈을 기록하고 코인으로 마을을 가꿔요. 수달 모리와 함께하는 절약 습관 게임.",
+      "en": "Log small savings, build a seaside town and play a memory game with Mori.",
+      "ja": "小さな節約を記録して港町を育てよう。ラッコのモリと記憶ゲームも楽しめます。",
+      "zh": "记下每次省下的钱，用金币建设海滨小镇，和水獭莫里一起挑战记忆游戏。",
+      "ru": "Отмечайте экономию, стройте город у моря и тренируйте память с Мори.",
+      "fil": "Itala ang natipid, magtayo ng bayan at maglaro ng memory game kasama si Mori.",
+      "hi": "बचत लिखें, समुद्र किनारे शहर बनाएँ और मोरी के साथ याददाश्त का खेल खेलें।",
+      "es": "Anota lo que ahorras y construye una ciudad portuaria con Mori.",
+      "pt": "Registre suas economias e construa uma cidade portuária com Mori.",
+      "fr": "Notez vos économies et bâtissez une ville portuaire avec Mori.",
+      "de": "Halte Ersparnisse fest und baue mit Mori eine Hafenstadt auf.",
+      "id": "Catat penghematan dan bangun kota pelabuhan bersama Mori."
     },
     "desc": {
-      "ko": "작은 소비 하나를 참을 때마다, 내 도시가 조금씩 자랍니다.",
-      "en": "Every time you skip a small purchase, your city gets a little bigger.",
-      "ja": "小さな買い物をひとつ我慢するたび、あなたの街が少しずつ大きくなります。",
-      "zh": "每忍住一笔小开销，你的城市就长大一点。",
-      "ru": "Каждый раз, когда вы отказываетесь от мелкой покупки, ваш город становится чуть больше.",
-      "fil": "Sa tuwing nilalaktawan mo ang isang maliit na pagbili, mas lumalaki nang kaunti ang iyong lungsod.",
-      "hi": "छोटी बचत दर्ज करके खेल के सिक्के कमाएँ और अपना शहर बढ़ाएँ। यह बैंक खाता नहीं है; खेल के सिक्कों का वास्तविक धन मूल्य नहीं है।",
-      "es": "Registra pequeños ahorros, gana monedas virtuales y construye tu ciudad. No es una cuenta bancaria y las monedas no tienen valor monetario.",
-      "pt": "Registre pequenas economias, ganhe moedas virtuais e construa sua cidade. Não é uma conta bancária e as moedas não têm valor em dinheiro.",
-      "fr": "Notez vos petites économies, gagnez des pièces virtuelles et construisez votre ville. Ce n’est pas un compte bancaire et les pièces n’ont pas de valeur monétaire.",
-      "de": "Halte kleine Ersparnisse fest, verdiene Spielmünzen und baue deine Stadt. Dies ist kein Bankkonto; Spielmünzen haben keinen Geldwert.",
-      "id": "Catat penghematan kecil, dapatkan koin virtual, dan bangun kota. Aplikasi ini bukan rekening bank dan koinnya tidak bernilai uang."
+      "ko": "오늘 아낀 돈을 기록하고 코인으로 마을을 가꿔요. 수달 모리와 함께하는 절약 습관 게임.",
+      "en": "Log small savings, build a seaside town and play a memory game with Mori.",
+      "ja": "小さな節約を記録して港町を育てよう。ラッコのモリと記憶ゲームも楽しめます。",
+      "zh": "记下每次省下的钱，用金币建设海滨小镇，和水獭莫里一起挑战记忆游戏。",
+      "ru": "Отмечайте экономию, стройте город у моря и тренируйте память с Мори.",
+      "fil": "Itala ang natipid, magtayo ng bayan at maglaro ng memory game kasama si Mori.",
+      "hi": "बचत लिखें, समुद्र किनारे शहर बनाएँ और मोरी के साथ याददाश्त का खेल खेलें।",
+      "es": "Anota lo que ahorras y construye una ciudad portuaria con Mori.",
+      "pt": "Registre suas economias e construa uma cidade portuária com Mori.",
+      "fr": "Notez vos économies et bâtissez une ville portuaire avec Mori.",
+      "de": "Halte Ersparnisse fest und baue mit Mori eine Hafenstadt auf.",
+      "id": "Catat penghematan dan bangun kota pelabuhan bersama Mori."
     },
     "tags": {
       "ko": [],
@@ -7529,202 +7535,252 @@
       "fil": "Manu-manong inilalagay ang natipid. Hindi kumokonekta sa bank account o humahawak at naglilipat ng pera ang laro. Walang katumbas na tunay na pera ang coins at gusali."
     },
     "playUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.savecity",
-    "icon": "images/savecity-icon.webp",
+    "icon": "images/savecity-11-icon.png",
     "appStoreUrl": null,
     "screenshots": [
       {
-        "src": "images/screenshots/savecity-play-20261018-01.webp",
-        "thumb": "images/screenshots/savecity-play-20261018-01-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/mRIgAJ-UZ88CS1LHfCwJBQ0DrJmx_wl8V2jMYZfH1Au42fu9geTftDvGBDEuO3nq9sHAd9q5LBSzAsE9P6F8=w1000",
-        "platform": "Google Play",
-        "width": 1000,
-        "height": 1778
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphagqDR6-NZECKP_Fonhgaak7lkvHEiihFjNlY0w_Y5t9ENCvWvqceUYT0C71NJvmJVLxbyvL_eo0bNZwqEinWhmynk_We4=w1000",
+        "width": 1080,
+        "height": 2160,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphagqDR6-NZECKP_Fonhgaak7lkvHEiihFjNlY0w_Y5t9ENCvWvqceUYT0C71NJvmJVLxbyvL_eo0bNZwqEinWhmynk_We4=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphagqDR6-NZECKP_Fonhgaak7lkvHEiihFjNlY0w_Y5t9ENCvWvqceUYT0C71NJvmJVLxbyvL_eo0bNZwqEinWhmynk_We4=w1000",
+        "platform": "Google Play"
       },
       {
-        "src": "images/screenshots/savecity-play-20261018-02.webp",
-        "thumb": "images/screenshots/savecity-play-20261018-02-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/IngJzej7v9Er43xoF9IP2x38KOciWPJQko4UGQKaWJhyoho427VagphdAbDgyK23K2qwA18gAWYYR6gcCWmp=w1000",
-        "platform": "Google Play",
-        "width": 1000,
-        "height": 1778
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb-hiYUBzI678ZO1P2yxCimJP_7XXiWr6L29HTeo8td9FFVLJjNmo4KDsv_6X-DsqIO_2_Uq1iBCPPqSuhBjJk_TmzcWMry=w1000",
+        "width": 1080,
+        "height": 2160,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphb-hiYUBzI678ZO1P2yxCimJP_7XXiWr6L29HTeo8td9FFVLJjNmo4KDsv_6X-DsqIO_2_Uq1iBCPPqSuhBjJk_TmzcWMry=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphb-hiYUBzI678ZO1P2yxCimJP_7XXiWr6L29HTeo8td9FFVLJjNmo4KDsv_6X-DsqIO_2_Uq1iBCPPqSuhBjJk_TmzcWMry=w1000",
+        "platform": "Google Play"
       },
       {
-        "src": "images/screenshots/savecity-play-20261018-03.webp",
-        "thumb": "images/screenshots/savecity-play-20261018-03-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/9fa--728KwRqE-BJoA5RNhwbMu1JBoCiiU2xf9yapf1LU0Y4B-vKjJIxYjKsmewv1POvjzAFQrOXDQ8TYgFRmQ=w1000",
-        "platform": "Google Play",
-        "width": 1000,
-        "height": 1778
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZCCWyV8M4bL41SO5MtMh6f4yNK_nbM7hW1_WmbrPlV9RtQi7KLamRahhk0TyZmLq_V9S1LnCAPgbX4A-umHymuZh-ing=w1000",
+        "width": 1080,
+        "height": 2160,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphZCCWyV8M4bL41SO5MtMh6f4yNK_nbM7hW1_WmbrPlV9RtQi7KLamRahhk0TyZmLq_V9S1LnCAPgbX4A-umHymuZh-ing=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphZCCWyV8M4bL41SO5MtMh6f4yNK_nbM7hW1_WmbrPlV9RtQi7KLamRahhk0TyZmLq_V9S1LnCAPgbX4A-umHymuZh-ing=w1000",
+        "platform": "Google Play"
       },
       {
-        "src": "images/screenshots/savecity-play-20261018-04.webp",
-        "thumb": "images/screenshots/savecity-play-20261018-04-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/uc6zzlUYqa91O98wgMB8ptTCbfqwtaTU9b8Fxp_ABFLER8SsO4KhVdnWAccMnU3TNxhBeolqIasMeyGIgYXrWQ=w1000",
-        "platform": "Google Play",
-        "width": 1000,
-        "height": 1778
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbyDfiFpgU-fRPH8txj-I1C_YYpvBRxzXYftDD5kXyIYO4m1ujgF6hb8K3V_etMk38mW3VUL9S0mhRYAntdiKmzC8PsNoI=w1000",
+        "width": 1080,
+        "height": 2160,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphbyDfiFpgU-fRPH8txj-I1C_YYpvBRxzXYftDD5kXyIYO4m1ujgF6hb8K3V_etMk38mW3VUL9S0mhRYAntdiKmzC8PsNoI=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphbyDfiFpgU-fRPH8txj-I1C_YYpvBRxzXYftDD5kXyIYO4m1ujgF6hb8K3V_etMk38mW3VUL9S0mhRYAntdiKmzC8PsNoI=w1000",
+        "platform": "Google Play"
       },
       {
-        "src": "images/screenshots/savecity-play-20261018-05.webp",
-        "thumb": "images/screenshots/savecity-play-20261018-05-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/Ej-6HpyDIhWPKyjhGAqcEp6dYo_SuvvUEj6JxQryuj_mWjxJ4u_Cofsnsw_Jx2dWo_UomZjTAlU0itU3yJPT_Q=w1000",
-        "platform": "Google Play",
-        "width": 1000,
-        "height": 1778
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYH9qDE4P2Md_3wCcEo5eEvei3GY0GS-YvjaipgiHugw017sZw6ahyGuvslw5YZy3pLjJddl53GN61C533QAG3qR1jEnzcX=w1000",
+        "width": 1080,
+        "height": 2160,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphYH9qDE4P2Md_3wCcEo5eEvei3GY0GS-YvjaipgiHugw017sZw6ahyGuvslw5YZy3pLjJddl53GN61C533QAG3qR1jEnzcX=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphYH9qDE4P2Md_3wCcEo5eEvei3GY0GS-YvjaipgiHugw017sZw6ahyGuvslw5YZy3pLjJddl53GN61C533QAG3qR1jEnzcX=w1000",
+        "platform": "Google Play"
       }
     ],
     "playDescription": {
-      "ko": "작은 소비 하나를 참을 때마다, 내 도시가 조금씩 자랍니다.\n\nSaveCity는 절약을 도시 키우기 게임으로 바꿔 줍니다. 오늘 커피 한 잔을 참았나요? 배달 대신 집에서 해 먹었나요? 택시 대신 걸었나요? 두 번만 누르면 기록되고, 쓰지 않은 그 돈이 코인과 경험치, 그리고 지도 위의 새 건물이 됩니다.\n\n■ 이렇게 씁니다\n1. 아낀 금액을 넣고 카테고리를 고릅니다 - 커피, 배달, 교통, 쇼핑, 간식, 기타\n2. 그 선택만큼 코인과 XP를 받습니다\n3. 코인으로 건물을 짓고 업그레이드합니다\n4. 조용한 마을에서 미래 도시까지, 도시를 키워 나갑니다\n\n■ 담긴 것\n- 내 통화에 맞춘 빠른 금액 버튼, 두 번 탭이면 기록 끝\n- 건물 9종 - 집, 공원, 카페, 오피스 타워, 학교, 은행, 항구, 랜드마크, 퓨처 타워 - 각각 3단계까지 업그레이드\n- 첫 집에서 미래 도시까지 이어지는 도시 레벨 6단계\n- 매일 이어 가면 쌓이는 연속 기록, 최고 기록도 함께 보관\n- 하나씩 열어 가는 업적 9개\n- 쓸모 있는 통계 - 오늘, 이번 주, 이번 달, 누적, 주간 그래프, 카테고리별 절약 비중\n- 원하는 시각으로 맞추는 일일 알림 (선택)\n- 캐릭터 2종\n- 끄고 켤 수 있는 효과음\n\n■ 8개 통화, 6개 언어\n영어, 한국어, 일본어, 중국어 간체, 러시아어, 타갈로그어를 지원하고, 금액은 그 나라가 쓰는 방식 그대로 보여 줍니다 - 12,000원, 1,200엔, 120.00위안, 12.00달러, 1 200,00루블. 빠른 추가 버튼도 통화에 맞춰 바뀌어서, 천 원을 넣으려다 1을 누르는 일이 없습니다.\n\n■ 데이터는 휴대폰 안에만\n계정도, 이메일도, 카드나 계좌 정보도 요구하지 않습니다. 기록과 메모, 코인, 도시는 모두 기기 안 데이터베이스에 저장되고 어디로도 업로드되지 않습니다. 원할 때 앱에서 바로 지울 수 있습니다.\n\n■ 무료, 업그레이드는 선택\nSaveCity는 무료이고 광고로 운영됩니다. 원하면 광고를 보고 그 절약의 코인을 두 배로 받을 수 있습니다 - 하루 5번까지, 언제나 선택 사항입니다. 일회성 인앱 구매로 배너 광고를 없앨 수 있습니다.\n\n■ 미리 밝혀 둡니다\nSaveCity는 게임이지 은행이 아닙니다. 계좌에 연결하지 않고, 실제 돈을 보관하거나 옮기지 않으며, 금융 자문을 제공하지 않습니다. 무엇을 절약으로 볼지는 사용자가 정하고 직접 입력합니다. 코인과 건물, 도시 레벨은 앱 안에만 존재하며 금전적 가치가 없습니다.\n\n오늘 참은 커피 한 잔부터 시작해 보세요. 한 달 뒤 도시가 어떻게 달라져 있는지 보시면 됩니다.",
-      "en": "Every time you skip a small purchase, your city gets a little bigger.\n\nSaveCity turns saving money into a city-building game. Skipped the coffee run? Cooked instead of ordering delivery? Walked instead of taking a cab? Log it in two taps, and the money you did not spend becomes coins, experience, and a new building on your map.\n\nHOW IT WORKS\n1. Enter the amount you saved and pick a category - coffee, delivery, transport, shopping, snacks or other.\n2. Earn coins and XP for the choice you made.\n3. Spend coins to build and upgrade your city.\n4. Grow from a quiet town all the way to a Future City.\n\nWHAT'S INSIDE\n- Quick amount buttons sized to your own currency, so a record takes two taps\n- Nine buildings - house, park, cafe, office tower, school, bank, harbor, landmark and future tower - each upgradeable through three tiers\n- Six city levels, from your first house to the Future City\n- Daily streaks that reward showing up, with your personal best kept\n- Nine achievements to unlock along the way\n- Stats that actually say something: today, this week, this month, all time, a weekly chart, and where your savings come from\n- An optional daily reminder at a time you choose\n- Two characters to play as\n- Sound effects you can switch off\n\nEIGHT CURRENCIES, SIX LANGUAGES\nSaveCity speaks English, Korean, Japanese, Simplified Chinese, Russian and Tagalog, and writes money the way your country writes it: $12.00, 12,000 won, 1,200 yen, 120.00 yuan, 1 200,00 rubles. The quick-add buttons follow your currency too, so you are never tapping +1 when you meant a thousand.\n\nYOUR DATA STAYS ON YOUR PHONE\nNo account, no email address, no card or bank details. Your entries, notes, coins and city live in a database on your device and are not uploaded anywhere. Delete them in the app whenever you want.\n\nFREE, WITH AN OPTIONAL UPGRADE\nSaveCity is free and supported by ads. You can choose to watch an ad to double the coins from a saving - up to five times a day, and only if you want to. A one-time in-app purchase removes the banner ads.\n\nONE THING TO BE CLEAR ABOUT\nSaveCity is a game, not a bank. It never connects to your accounts, never holds or moves real money, and does not give financial advice. You decide what counts as a saving and type it in yourself. Coins, buildings and city levels exist only inside the app and have no monetary value.\n\nStart with one coffee you skipped today. See what your city looks like in a month.",
-      "ja": "小さな買い物をひとつ我慢するたび、あなたの街が少しずつ大きくなります。\n\nSaveCityは、節約を街づくりゲームに変えるアプリです。今日はコーヒーを我慢した。デリバリーをやめて自炊した。タクシーではなく歩いた。二回タップするだけで記録され、使わなかったそのお金がコインと経験値に、そして地図の上の新しい建物になります。\n\n■ 使い方\n1. 節約した金額を入れて、カテゴリーを選びます - コーヒー、デリバリー、交通、買い物、おやつ、その他\n2. その選択に応じてコインとXPがもらえます\n3. コインで建物を建て、アップグレードします\n4. 静かな町から未来都市まで、街を育てていきます\n\n■ できること\n- 自分の通貨に合わせたクイック金額ボタン。記録は二タップ\n- 建物9種類 - 家、公園、カフェ、オフィスタワー、学校、銀行、港、ランドマーク、フューチャータワー - それぞれTier 3までアップグレード可能\n- 最初の一軒から未来都市まで、6段階の街レベル\n- 続けた日数を数える連続記録。自己ベストも残ります\n- 少しずつ解放していく実績9種\n- ちゃんと役に立つ統計 - 今日、今週、今月、累計、週間グラフ、カテゴリー別の内訳\n- 好きな時刻に設定できる毎日のリマインダー（任意）\n- キャラクター2人\n- オフにできる効果音\n\n■ 8通貨・6言語\n英語、韓国語、日本語、中国語（簡体字）、ロシア語、タガログ語に対応。金額はその国の書き方どおりに表示されます - 1,200円、12,000ウォン、120.00元、12.00ドル、1 200,00ルーブル。クイック追加ボタンも通貨に合わせて変わるので、100円のつもりで1を押してしまうことはありません。\n\n■ データは端末の中だけ\nアカウントもメールアドレスも、カードや口座の情報も一切必要ありません。記録、メモ、コイン、街のデータはすべて端末内のデータベースに保存され、どこにもアップロードされません。消したいときはアプリから削除できます。\n\n■ 無料。アップグレードは任意\nSaveCityは無料で、広告によって運営されています。広告を見ればその節約のコインを2倍にできます - 1日5回まで、いつでも任意です。買い切りのアプリ内購入でバナー広告を消せます。\n\n■ はじめにお伝えしておくこと\nSaveCityはゲームであり、銀行ではありません。口座に接続することはなく、実際のお金を預かったり動かしたりもせず、金融アドバイスも行いません。何を節約とするかは利用者が決め、自分で入力します。コイン、建物、街レベルはアプリの中にだけ存在し、金銭的価値はありません。\n\n我慢したコーヒー一杯から始めてみてください。一か月後、街がどうなっているか見てみましょう。",
-      "zh": "每忍住一笔小开销，你的城市就长大一点。\n\nSaveCity 把省钱变成一款城市建造游戏。今天没买那杯咖啡？自己做饭没点外卖？没打车而是走了过去？两次点击就能记下来，省下的这笔钱会变成金币、经验，以及地图上一座新的建筑。\n\n■ 怎么玩\n1. 输入省下的金额，选一个类别 - 咖啡、外卖、交通、购物、零食、其他\n2. 根据这次选择获得金币和经验\n3. 用金币建造和升级建筑\n4. 从安静的小镇一路发展到未来都市\n\n■ 内容\n- 按你的货币调整的快捷金额按钮，两次点击完成记录\n- 9 种建筑 - 房屋、公园、咖啡馆、办公大楼、学校、银行、港口、地标、未来之塔 - 每种可升级到 Tier 3\n- 6 个城市等级，从第一间房子到未来都市\n- 连续记录天数，最佳纪录会一直保留\n- 9 项可解锁的成就\n- 真正有用的统计 - 今日、本周、本月、累计、每周图表，以及按类别的省钱构成\n- 可自定义时间的每日提醒（可选）\n- 两个可选角色\n- 可关闭的音效\n\n■ 8 种货币，6 种语言\n支持英语、韩语、日语、简体中文、俄语和他加禄语，金额按你所在国家的写法显示 - 120.00元、12,000韩元、1,200日元、12.00美元、1 200,00卢布。快捷按钮也会随货币变化，不会出现想输一百却按成 1 的情况。\n\n■ 数据只留在你的手机里\n不需要账号、不需要邮箱，也不需要银行卡或账户信息。你的记录、备注、金币和城市都保存在设备本地的数据库中，不会上传到任何地方。你可以随时在应用内删除。\n\n■ 免费，升级可选\nSaveCity 免费，由广告支持。你可以选择看一段广告，把这次省钱的金币翻倍 - 每天最多 5 次，始终由你决定。一次性内购可以移除横幅广告。\n\n■ 先说清楚\nSaveCity 是一款游戏，不是银行。它不会连接你的账户，不保管也不转移真实资金，也不提供理财建议。什么算省钱由你决定并自己填写。金币、建筑和城市等级只存在于应用内，没有货币价值。\n\n从今天忍住的那杯咖啡开始。一个月后再看看你的城市。",
-      "ru": "Каждый раз, когда вы отказываетесь от мелкой покупки, ваш город становится чуть больше.\n\nSaveCity превращает экономию в игру о строительстве города. Не купили кофе по дороге? Приготовили дома вместо доставки? Прошли пешком вместо такси? Два касания - и деньги, которые вы не потратили, становятся монетами, опытом и новым зданием на карте.\n\n■ Как это работает\n1. Введите сэкономленную сумму и выберите категорию - кофе, доставка, транспорт, покупки, перекусы, другое\n2. Получите монеты и опыт за своё решение\n3. Тратьте монеты на постройку и улучшение зданий\n4. Ведите город от тихого посёлка до Города будущего\n\n■ Что внутри\n- Быстрые кнопки сумм под вашу валюту: запись занимает два касания\n- Девять зданий - дом, парк, кафе, офисная башня, школа, банк, порт, достопримечательность и башня будущего - каждое улучшается до третьего уровня\n- Шесть уровней города, от первого дома до Города будущего\n- Серия дней подряд, и ваш личный рекорд сохраняется\n- Девять достижений\n- Статистика, которая правда что-то говорит: сегодня, неделя, месяц, всего, недельный график и разбивка по категориям\n- Ежедневное напоминание в удобное вам время (по желанию)\n- Два персонажа на выбор\n- Звуковые эффекты можно выключить\n\n■ Восемь валют и шесть языков\nSaveCity говорит на английском, корейском, японском, китайском, русском и тагальском и показывает деньги так, как их пишут в вашей стране: 1 200,00 руб., 12.00 долл., 12 000 вон, 1 200 иен, 120.00 юаней. Кнопки быстрого ввода тоже подстраиваются под валюту.\n\n■ Данные остаются на вашем телефоне\nНи аккаунта, ни адреса электронной почты, ни данных карты или счёта. Ваши записи, заметки, монеты и город хранятся в базе данных на устройстве и никуда не загружаются. Удалить их можно прямо в приложении.\n\n■ Бесплатно, улучшение по желанию\nSaveCity бесплатен и поддерживается рекламой. При желании можно посмотреть рекламу и удвоить монеты за запись - до пяти раз в день, и только если вы сами захотите. Разовая покупка внутри приложения убирает баннерную рекламу.\n\n■ Сразу проясним\nSaveCity - игра, а не банк. Приложение не подключается к вашим счетам, не хранит и не переводит реальные деньги и не даёт финансовых советов. Что считать экономией, решаете вы сами и вводите вручную. Монеты, здания и уровни города существуют только внутри приложения и не имеют денежной ценности.\n\nНачните с одного кофе, от которого сегодня отказались. Посмотрите, каким станет город через месяц.",
-      "fil": "Sa tuwing nilalaktawan mo ang isang maliit na pagbili, mas lumalaki nang kaunti ang iyong lungsod.\n\nGinagawa ng SaveCity ang pagtitipid ng pera bilang isang laro sa pagbuo ng lungsod. Nilaktawan ang pag-inom ng kape? Nagluto sa halip na umorder ng delivery? Naglakad sa halip na sumakay ng taxi? Mag-log in sa dalawang tap, at ang perang hindi mo ginastos ay magiging mga barya, karanasan, at isang bagong gusali sa iyong mapa.\n\nPAANO ITO GUMAGANA\n1. Ilagay ang halagang iyong natipid at pumili ng isang kategorya - kape, delivery, transportasyon, pamimili, meryenda o iba pa.\n2. Kumita ng mga barya at XP para sa napili mong pagpili.\n3. Gumastos ng mga barya para buuin at i-upgrade ang iyong lungsod.\n4. Lumago mula sa isang tahimik na bayan hanggang sa isang Future City.\n\nANO ANG NASA LOOB\n- Mabilisang mga buton para sa dami na sukat ayon sa iyong sariling pera, kaya ang isang record ay kailangan ng dalawang tap\n- Siyam na gusali - bahay, parke, cafe, tore ng opisina, paaralan, bangko, daungan, palatandaan at tore sa hinaharap - bawat isa ay maaaring i-upgrade sa tatlong antas\n- Anim na antas ng lungsod, mula sa iyong unang bahay hanggang sa Future City\n- Pang-araw-araw na mga streak na nagbibigay ng gantimpala, kasama ang iyong personal na pinakamahusay na naingatan\n- Siyam na mga achievement na maa-unlock sa daan\n- Mga istatistika na talagang nagsasabi ng isang bagay: ngayon, ngayong linggo, ngayong buwan, sa lahat ng oras, isang lingguhang tsart, at kung saan nagmumula ang iyong mga ipon\n- Isang opsyonal na pang-araw-araw na paalala sa oras na iyong pipiliin\n- Dalawang karakter na gagampanan\n- Mga sound effect na maaari mong patayin\n\nWALONG PERA, ANIM NA WIKA\nAng SaveCity ay nagsasalita ng Ingles, Koreano, Hapon, Pinasimpleng Tsino, Ruso at Tagalog, at nagsusulat ng pera sa paraan ng pagsulat nito ng iyong bansa: $12.00, 12,000 won, 1,200 yen, 120.00 yuan, 1 200,00 rubles. Ang mga button na quick-add ay sumusunod din sa iyong pera, kaya hindi mo na tinatapik ang +1 kung ang ibig mong sabihin ay isang libo.\n\nANG IYONG DATA AY NANANATILI SA IYONG TELEPONO\nWalang account, walang email address, walang card o detalye ng bangko. Ang iyong mga entry, tala, barya at lungsod ay nasa isang database sa iyong device at hindi ina-upload kahit saan. Burahin ang mga ito sa app kahit kailan mo gusto.\n\nLIBRE, MAY OPSYONAL NA PAG-UPGRADE\nAng SaveCity ay libre at sinusuportahan ng mga ad. Maaari kang pumili na manood ng isang ad upang madoble ang mga barya mula sa isang ipon - hanggang limang beses sa isang araw, at kung gusto mo lamang. Ang isang beses na in-app purchase ay nag-aalis ng mga banner ad.\n\nISANG BAGAY NA DAPAT MALINAWIN\nAng SaveCity ay isang laro, hindi isang bangko. Hindi ito kailanman kumokonekta sa iyong mga account, hindi kailanman humahawak o naglilipat ng totoong pera, at hindi nagbibigay ng payo sa pananalapi. Ikaw ang magpapasya kung ano ang maituturing na isang ipon at ita-type ito sa iyong sarili. Ang mga barya, gusali at antas ng lungsod ay umiiral lamang sa loob ng app at walang halaga sa pera.\n\nMagsimula sa isang kape na hindi mo binayaran ngayon. Tingnan kung ano ang hitsura ng iyong lungsod sa isang buwan."
+      "ko": "도시락을 챙긴 날이나 한 정거장을 걸은 날, 실제로 아낀 금액을 적어 보세요. 한 줄의 기록이 마을을 키우는 코인과 경험치가 됩니다.\n\n달력에서 날짜를 고르고 항목과 금액을 확인한 뒤 저장해요. 월간 리포트에서 항목별 합계를 통화별로 따로 살펴보세요. 빈 땅에 집을 놓고, 건물을 옮기거나 한 단계씩 키울 수 있어요.\n\n모리의 기억 놀이로 도장을 모으고 HARBOR-03에서 서로 다른 사흘에 기록해 보세요. 친구에게 보낼 QR 엽서에는 금액과 날짜, 메모가 나오지 않아요.\n\n계좌를 연결하거나 돈을 이체하지 않습니다. 기록은 이 기기에 저장됩니다. 네 가지 색상 테마를 무료로 쓸 수 있고 광고와 장식 팩은 선택 사항입니다.\n\n휴대폰 언어에 맞춰 한국어, 영어, 일본어, 중국어 간체, 러시아어, 필리핀어, 힌디어 중 하나로 메뉴가 자동 표시됩니다.",
+      "en": "Packed lunch or walked part of the way home? Enter what you actually saved. Each entry earns coins and experience for your harbor town.\n\nChoose a date, check the category and amount, and save. See monthly totals by category, with currencies kept separate. Place buildings on empty lots, move them and upgrade them.\n\nEarn stamps with Mori in a memory game. Try HARBOR-03 by logging savings on three different days. Share a QR postcard without publishing amounts, dates or notes.\n\nNo bank connection or transfers. Records stay on this device. Four color themes are free. Ads and the cosmetic pack are optional.\n\nMenus follow your phone’s language automatically. Supported languages include English, Korean, Japanese, Simplified Chinese, Russian, Filipino and Hindi.",
+      "ja": "お弁当を作った日や、ひと駅歩いた日。実際に節約した金額を入力すると、港町を育てるコインと経験値が手に入ります。\n\nカレンダーで日付を選び、項目と金額を確認して保存。月間レポートでは通貨ごとに項目別の合計を確認できます。空き地に建物を置き、移動やレベルアップもできます。\n\nモリとの記憶ゲームでスタンプを集め、HARBOR-03 では異なる3日に記録しましょう。友だちに送るQR付き絵はがきには金額、日付、メモを載せません。\n\n銀行との連携や送金はありません。記録は端末内に保存します。無料の配色は4種類。広告と装飾パックは選択制です。\n\n端末の言語に合わせて、日本語、韓国語、英語、簡体字中国語、ロシア語、フィリピン語、ヒンディー語の7言語に自動で切り替わります。",
+      "zh": "自己带午餐或提前一站下车步行？记下实际省下的金额，让每条记录变成建设港口小镇的金币和经验。\n\n在日历上选好日期，核对类别和金额后保存。月度报告按币种分别汇总每个类别。在空地上建造房屋，移动并升级建筑。\n\n和莫里玩记忆游戏，收集印章。在 HARBOR-03 挑战中，任选三个不同的日子记录节约。分享的二维码明信片不包含金额、日期或备注。\n\n不连接银行，不进行转账。记录保存在本机。提供四套免费配色，广告及装饰主题包可自行选择。\n\n菜单会根据手机语言自动切换，支持简体中文、韩语、英语、日语、俄语、菲律宾语和印地语。",
+      "ru": "Взяли обед с собой или прошли пешком одну остановку? Введите сэкономленную сумму. Каждая запись приносит монеты и опыт для развития города.\n\nВыберите дату в календаре, проверьте сумму и категорию. В отчёте за месяц итоги разделены по категориям и валютам. Стройте дома на пустых участках, перемещайте и улучшайте их.\n\nСобирайте печати в игре на память с Мори. Для испытания HARBOR-03 добавьте записи в три разных дня. На открытке с QR-кодом нет сумм, дат и заметок.\n\nНет привязки к банку и переводов. Записи хранятся на устройстве. Четыре цветовые темы бесплатны. Реклама и набор оформления по желанию.\n\nЯзык меню выбирается автоматически по настройкам телефона. Доступны русский, корейский, английский, японский, упрощённый китайский, филиппинский и хинди.",
+      "fil": "Nagbaon ka o naglakad sa halip na sumakay? Ilagay ang halagang natipid mo. Nagbibigay ang tala ng barya at XP para sa iyong bayan sa tabi ng dagat.\n\nPumili ng petsa sa kalendaryo. Suriin ang kategorya at halaga bago i-save. Hiwalay ang buwanang kabuuan ng bawat pera. Magtayo, maglipat at mag-upgrade ng mga gusali.\n\nMangolekta ng selyo sa laro ni Mori. Magtala sa tatlong magkaibang araw sa HARBOR-03. Walang halaga, petsa o personal na tala sa postcard na may QR na ipapadala mo.\n\nWalang koneksyon sa bangko o paglilipat ng pera. Sa device lang ang rekord. Libre ang apat na kulay. Opsyonal ang ad at dekorasyon.\n\nAwtomatikong sumusunod sa wika ng telepono ang menu. Suportado ang Filipino, Korean, English, Japanese, Simplified Chinese, Russian at Hindi.",
+      "hi": "आज घर से खाना लाए या एक स्टॉप पैदल चले? असल में जितने पैसे बचे, उतने दर्ज करें। हर रिकॉर्ड से शहर के लिए सिक्के और अनुभव मिलते हैं।\n\nकैलेंडर में तारीख चुनें और राशि और श्रेणी जाँचकर सेव करें। महीने की रिपोर्ट में हर मुद्रा का अलग हिसाब देखें। खाली जगह पर घर बनाएँ, उन्हें खिसकाएँ और उनका स्तर बढ़ाएँ।\n\nमोरी के साथ याददाश्त का खेल खेलकर मुहरें पाएँ। HARBOR-03 में तीन अलग दिनों की बचत दर्ज करें। दोस्तों को भेजे गए क्यूआर पोस्टकार्ड में राशि, तारीख और नोट नहीं होते।\n\nबैंक से कोई जुड़ाव या पैसा ट्रांसफ़र नहीं होता। रिकॉर्ड डिवाइस पर रहता है। चार रंग मुफ़्त हैं। विज्ञापन और सजावट वैकल्पिक हैं।\n\nमेन्यू अपने आप फ़ोन की भाषा में दिखते हैं। हिंदी, अंग्रेज़ी, कोरियाई, जापानी, सरल चीनी, रूसी और फ़िलिपीनो उपलब्ध हैं।",
+      "es": "¿Llevaste comida de casa o fuiste a pie? Anota la fecha, la categoría y la cantidad que ahorraste. Gana monedas y experiencia para colocar, mover y mejorar edificios. El informe mensual separa los totales por moneda.\n\nGana sellos con el juego de memoria de Mori. En HARBOR-03, registra ahorros en tres días distintos. La postal con código QR no muestra cantidades, fechas ni notas.\n\nNo se vinculan cuentas bancarias ni se transfiere dinero. El progreso se guarda en este dispositivo. Hay cuatro temas gratuitos. Los anuncios son opcionales. Puedes comprar un tema especial o quitar los anuncios.\n\nLos menús se adaptan al idioma del teléfono y están disponibles en coreano, inglés, japonés, chino simplificado, ruso, filipino e hindi.",
+      "pt": "Levou marmita ou foi a pé? Escolha o dia no calendário e registre a categoria e o valor economizado. Ganhe moedas e experiência para construir, mover e melhorar edifícios. O relatório mensal mostra os totais por moeda.\n\nColecione carimbos no jogo da memória de Mori e registre economias em três dias diferentes no HARBOR-03. O cartão-postal com QR não exibe valores, datas nem anotações.\n\nO jogo não conecta contas bancárias nem transfere dinheiro. O progresso fica salvo neste aparelho. Há quatro temas gratuitos e os anúncios são opcionais. Você pode comprar um tema especial ou remover os anúncios.\n\nOs menus seguem o idioma do celular e estão disponíveis em coreano, inglês, japonês, chinês simplificado, russo, filipino e hindi.",
+      "fr": "Un repas préparé à la maison ou un trajet à pied ? Sélectionnez la date, la catégorie et la somme économisée. Gagnez des pièces et de l’expérience pour placer, déplacer ou améliorer vos bâtiments. Le bilan mensuel distingue chaque devise.\n\nGagnez des tampons au jeu de mémoire de Mori et notez vos économies sur trois jours distincts dans HARBOR-03. La carte postale avec code QR ne révèle ni montants, ni dates, ni notes.\n\nLe jeu ne se connecte à aucun compte bancaire et n’effectue aucun virement. La progression est enregistrée sur cet appareil. Quatre thèmes sont gratuits. Les publicités sont facultatives et vous pouvez acheter un thème spécial ou supprimer les publicités.\n\nLes menus suivent la langue du téléphone parmi le coréen, l’anglais, le japonais, le chinois simplifié, le russe, le filipino et le hindi.",
+      "de": "Hast du Essen mitgenommen oder bist zu Fuß gegangen? Wähle im Kalender das Datum aus und trage Kategorie und Ersparnis ein. Mit Münzen und Erfahrung kannst du Gebäude platzieren, verschieben und ausbauen. Der Monatsbericht trennt die Beträge nach Währung.\n\nSammle Stempel in Moris Gedächtnisspiel und spare bei HARBOR-03 an drei verschiedenen Tagen. Deine QR-Postkarte enthält keine Beträge, Daten oder Notizen.\n\nDas Spiel greift auf kein Bankkonto zu und überweist kein Geld. Dein Fortschritt bleibt auf diesem Gerät. Vier Farbdesigns sind kostenlos. Werbung ist freiwillig. Ein besonderes Design und die Werbefreiheit sind separat erhältlich.\n\nDas Menü richtet sich nach der Gerätesprache und unterstützt Koreanisch, Englisch, Japanisch, vereinfachtes Chinesisch, Russisch, Filipino und Hindi.",
+      "id": "Membawa bekal atau berjalan kaki? Pilih tanggal, kategori, dan jumlah yang dihemat. Kumpulkan koin dan pengalaman untuk menempatkan, memindahkan, dan meningkatkan bangunan. Laporan bulanan menampilkan total per mata uang.\n\nKumpulkan stempel lewat permainan memori Mori. Catat penghematan pada tiga hari berbeda di HARBOR-03. Kartu pos QR tidak menampilkan nominal, tanggal, atau catatan.\n\nGim ini tidak terhubung ke rekening bank dan tidak mentransfer uang. Progres tersimpan di perangkat ini. Tersedia empat tema gratis. Iklan bersifat opsional. Kamu bisa membeli tema khusus atau menghapus iklan.\n\nMenu mengikuti bahasa ponsel dan tersedia dalam bahasa Korea, Inggris, Jepang, Mandarin sederhana, Rusia, Filipino, dan Hindi."
     },
     "localizedScreenshots": {
+      "ko": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphagqDR6-NZECKP_Fonhgaak7lkvHEiihFjNlY0w_Y5t9ENCvWvqceUYT0C71NJvmJVLxbyvL_eo0bNZwqEinWhmynk_We4=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb-hiYUBzI678ZO1P2yxCimJP_7XXiWr6L29HTeo8td9FFVLJjNmo4KDsv_6X-DsqIO_2_Uq1iBCPPqSuhBjJk_TmzcWMry=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZCCWyV8M4bL41SO5MtMh6f4yNK_nbM7hW1_WmbrPlV9RtQi7KLamRahhk0TyZmLq_V9S1LnCAPgbX4A-umHymuZh-ing=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbyDfiFpgU-fRPH8txj-I1C_YYpvBRxzXYftDD5kXyIYO4m1ujgF6hb8K3V_etMk38mW3VUL9S0mhRYAntdiKmzC8PsNoI=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYH9qDE4P2Md_3wCcEo5eEvei3GY0GS-YvjaipgiHugw017sZw6ahyGuvslw5YZy3pLjJddl53GN61C533QAG3qR1jEnzcX=w1000",
+          "width": 1080,
+          "height": 2160
+        }
+      ],
       "en": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/2XqiMgKgYq-YTZvxQIDsurhsNzitpdeA6Ulp9LtPh_MGYGgVcSPNpn4SqjXuSZ-gjDK40ALh01DlUZExBLGitw=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaa62Ep--Fl6UuO4E4J1nwV_eq_uuy-Dfb3nE7_UZAZ5bw9au7HQtxLzB5_VdWUepqv7qXsitGtXLtfO9NkugrM60Wkgt0=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/dKlpGpNZBDpRR92xI4GSe7ouUatZTaBvU6W_dxY808nLzO0m5ze9MPbhEf4REQLKXgBVCzbLy2ePmwm9BkB6EA=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb5JHdlsUic-qvydy9578ZFpCShp7DgfK6XOov3LorFx3-9jbU6tuCbsC_3Ogb02sihzf___2FH1Hmen3Y73jiSGgarDyE=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/QczqWYOLvlz_jlH8ktUoFT6W2SX7uzAxeYR1V9C1ASHHvqEYOSwhVadq9ivy5uY-AiULR00zxdyLeF0_KsiaVg=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYDaqciPghsBOqXgJdTd985R3Qr_q2aRXvmNr7L9XJ9gksrLkmYoFT-EpoIhjAnuGXyuyajTmhBho_59TV4FOiYPMTc7d8=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/dv0PcsFaWDFJeVUAn8Jl5C-4EHoe8WJl7VcKKUsILWussVcIV7l3xHHS8NYHtcqj4MfcqGIyEdIfmfHGswULTW0=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZFnWS55G9LH0hH0CgxIRN0yOqkIKGZFpjAvLed5CTyydmguyNATh_v8XIPNnQyn_UMah7f_KkzCmVKX5x1u7nZBXYMMH9L=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/P1WjGlyzp77ugaDPpOfA6EnDIZ1gQwgYTKptNiq5PvByoP8es_aW0Fk6FZqoRsAkw9abcp-21-ljWP_VgqdcXFs=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbKZDuHTEpJUcQlqbpuKIBUeoyP7UDMVr0OancaeOsXdYypx2UD9OI9YMRnvCfZJQkInM-Dp3ZIKA3bFhUB73VKf57eKAs=w1000",
+          "width": 1080,
+          "height": 2160
         }
       ],
       "ja": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/iK8YC8wiL6HmQyMTGxvK54FhLRP4M2Tfru6G4JoI1zKEAmQad4M3Dg3GhxINSgdt5yuezpy9h8lqzVS_giacfA=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYfwQQ9qgxFWICgflHRWKVsedg2XMGAG1mh7Y5jT1twwA4sRVb2Zj3l0lJ17gVIiCfwVbwIwzCxOw2wQYi7Xu4YsdPYNU8=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/2Mn-jUyBNTG9SCo0DfOc3ldYwM_PQXF__gpWjw-xy5_zfdewMAtzQC-dzhI_i-k6Pq6-zv5jqPtF4voclt0UBg=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbU9GUVnPJ3JEGd6Bcp4veEJzKpD4en2fDq3zmM8R5ldSyHvrhMfQGj_VHcVfrTfriEA1ZUyq9hmrhKJdButQUtJLWW4b8=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/d7YTmpYsFWhWnExIDc2sTp-cwJay1NvlKwlpKVeOfkAHdApRX8MkbidwpqpC-KjcK0manQ1eaeCUxe52vw2hk1Y=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZOfa3clM-sS7akG2CMlwgdBHb6sC38cqmSuFL0bnnrbZh0pYUyH_Hp4VuvD43iXJA-8gIal_wzAb0_j_Z9sOHKnzbX-5mD=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/4Hr4bCsPWeVVvXf8GraVKauUSBb3rz6ZppRMKhNU9FCimHmj0TtUyEhdnt38O6lyRgl_r5Er7xn84hC7dW7ZgA=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaD5zv4vdr05PZUAvzEhU0AQjBKdPvtYSsAQljF6BWjUstmHIr7CEkTe91cZm7V2pj8IU9yO1kTOnS1oCl7PU3QBazOr-U=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/_9GV98srL0Ro-x9CqNwgkzGfNlql2uA62FT2A11mBRHO0kqEjEPaAAE8CFRf4PjaqZDFJ-WXmJd0IonUibrTcw=w1000",
-          "width": 600,
-          "height": 1067
-        }
-      ],
-      "ko": [
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/mRIgAJ-UZ88CS1LHfCwJBQ0DrJmx_wl8V2jMYZfH1Au42fu9geTftDvGBDEuO3nq9sHAd9q5LBSzAsE9P6F8=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/savecity-play-20261018-01.webp",
-          "thumb": "images/screenshots/savecity-play-20261018-01-thumb.webp"
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/IngJzej7v9Er43xoF9IP2x38KOciWPJQko4UGQKaWJhyoho427VagphdAbDgyK23K2qwA18gAWYYR6gcCWmp=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/savecity-play-20261018-02.webp",
-          "thumb": "images/screenshots/savecity-play-20261018-02-thumb.webp"
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/9fa--728KwRqE-BJoA5RNhwbMu1JBoCiiU2xf9yapf1LU0Y4B-vKjJIxYjKsmewv1POvjzAFQrOXDQ8TYgFRmQ=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/savecity-play-20261018-03.webp",
-          "thumb": "images/screenshots/savecity-play-20261018-03-thumb.webp"
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/uc6zzlUYqa91O98wgMB8ptTCbfqwtaTU9b8Fxp_ABFLER8SsO4KhVdnWAccMnU3TNxhBeolqIasMeyGIgYXrWQ=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/savecity-play-20261018-04.webp",
-          "thumb": "images/screenshots/savecity-play-20261018-04-thumb.webp"
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/Ej-6HpyDIhWPKyjhGAqcEp6dYo_SuvvUEj6JxQryuj_mWjxJ4u_Cofsnsw_Jx2dWo_UomZjTAlU0itU3yJPT_Q=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/savecity-play-20261018-05.webp",
-          "thumb": "images/screenshots/savecity-play-20261018-05-thumb.webp"
-        }
-      ],
-      "ru": [
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/EjT2Q8kmKXoBbLdAbpJIMBVYGEzSbKU0tv6Y0_M_S7T727BgQYxoGhAPTsxdIULQte33DEt_7Mf-j_SNTTA4l-I=w1000",
-          "width": 600,
-          "height": 1067
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/aeU_t7jmSHppcV6ULFgndcYAS3-lEcQ5ca1T8gJqoXf7ojEOlHYHMAOuo2jG88fydh3yUV0gAGyTYhv8Yi6D8g=w1000",
-          "width": 600,
-          "height": 1067
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/3wFEjC_INWGqK5IlQnYLnModK9k1hyuMYflX5EOX0b1Di7xfvxOoZsGN3vDklSlG97lfcVNpAMBcGFPScE3JgQ=w1000",
-          "width": 600,
-          "height": 1067
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/l8Q_juA-mFQqlZFMtcoyguBtrKSNY6QqF-YHfR5UB3JdsQBu_7RS_-T1l4YZVs5EOIHo096HgDKYl06PR6XfUg=w1000",
-          "width": 600,
-          "height": 1067
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/zSkHzJRjBe565ewWwHb3Hy-7LLRyDqtibz76hBznIBMF4vXdJK8G5PeXhcUyv6onvhLiuAz_GSNQO3EQ3H4f=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphby6zT8NO2Vv1nmTONQf9mqYKJ8hH-PnCHtqDDdl4Uw2Wb-82mRIJBa5BEwV00Vf5bHeuHvb-zaCBdpxozWILoWG8MeTko=w1000",
+          "width": 1080,
+          "height": 2160
         }
       ],
       "zh": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/SYbAyVWE4rMIhIukWHXJVPijNq-Nl14OCcYVTcAcV0aQ2IphsdVwLy2ZGjYz9PqcHpVmeT8RjzIUvfjsJUqHQA=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZet9AreL09iPy3R7mqqRLLQhGCkJFmDqgVZsXJFyQrASYmjzSEQDGIWv1uYtuPhrAZrpTQ2Jd7p8Gr4NOJhHRp_ACxJA=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/vH0s3Bs2OPtSCWA0Kc7luuMfVrsO_wBR66LQqIJ4zlF09VjoW0yK0m_2nVesc7UGSL__wTGvwod4HNKmEKkb2g=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYmT04ZSilmZ2-EJMRHsABAXesqSYScZ0AlR5YSnWHEASoiT4u9jm42ULWNEq09JTyntP23ubBg5zvTmCUV2XPn0iV3aVgy=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/00pcf-WSh3akgaX9LbS6r7VTsH_q2gqUilObO68YvIVYQ_sskIKLLzSM4Dmv_7AGdPrJWF7OOuPQ_dmEuifR=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYcvXJE4BgKde_OmU-VKm5ton_CZLCDKS5F9BsywD8BWO_QbTQwwRXO6IaKS1lWWDungIfopdPk1buOjQ4CCKQ1-AZleFw=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/jKCL325MqaEkoew97X3LYfsuUGgGaQ277SkRQuBuD7nsdGhGsEO7wH4fYcJTDzRRSAOtIQkJc0rGr_bScyt0DAA=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb_FHAttrL3DLyYORRPtyyH49QUEUz-9hMmRehM2Gqlm0IIHWBn4_BQ5i5PgKr8LqI1jARtO5avZzdm-YeqKe3ENH0TPw=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/kB474Nmhicg0RfRtJFpft0gY_4FHZlaWHMyL6jW8kcZQH7JJPSSPq5PK7fF0OCn0G0lH75G6dP43br25JyJQzA=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaX7iazQu0rwY9kunTp5HTnHHT-Lm9uRMGTdOfGGFP5UPG2NcZ9iDxtaYHc5fBUn4MyivX1zDvIo4ki6X4mM7v1ClH7odU=w1000",
+          "width": 1080,
+          "height": 2160
+        }
+      ],
+      "ru": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYmFLCaR2-K-QWqFiKJQPE2eSm4FkJaGwkXvSKgBr0i6Ne0Pb-IIu-4w25PYgGAvl8dQpsncihVJVDSlVnWH7oIVl31Ew=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbveXbO1ZzNic01ZJZoZrwmRbTnzEj_iYCBBaTR8eY7yX7rxMs24dBSTkvkX3OASJBhSLHZYnB308IhgRYAA2AlpVlRX2M=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYxMCMXViwU1kHSSHSP9LpYEVZSWh38TIHzO39onfHRb5I4NJPrzb6REfV2aIJKcyroPchsUMQnVR_3I0rx-KnRA6f4BRMI=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbDpGDGVF6mSIdEIN3L52Fxpt4idTiqjKbMrEMRietuawQADDcllkAez1Qtm9w9I8SjaqG95h1sOz_f5Kz-2wyWV6oJEnI=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ0oZhFSdh4K2DHVhGsCGz3_zfDweYE9b0GgQa0L3z-Y8dJ3yfHlDBYTO4BBVzeeAtJcq6CxPUyLO2lQcI0PQniFnBwBmI=w1000",
+          "width": 1080,
+          "height": 2160
+        }
+      ],
+      "fil": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbCybgSMs5MXDWw4DDE2F-UtRxxqC_3iF9EHJIAazRMd-uFjyNR9qtnzIILiwScN7zMc3Ldxeg4mADS_WmA7vXpAPzwMxQ=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYvGa37MYiDPj7mQD8NNG_sHBu5LyVlbqP4PMtgctC_vIQYXiNdrAWJ55XfBx5eZsOBO_ktKyaTrS15ELudHTrCuV9xEMk=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbDqnCSzAMoFXREalPo41aCfZNj4nrZOOr5Tk8-XZxIXcCiPx41hWa89Q3XcmE4mmY0H6PpFfLBz9bFxN2M25UrHflfum_Y=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaC5NrcZB1QxAQNxWNh7MQ6JLSdEdPhJ_tyoTgp_TOEuSlwGq3ZlddglRjt1gfhgqhk8uHfyWZ6pt7zdhz5fR55eDG_ebrE=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha0m_KVddtbIHqGPENF8e8yDnp8t4L-diiwjnxNNSl8N3cDKOJljnjbXk8nuBBnI5QTwtGrefPhu4aETJXejdqCOa6UtuA=w1000",
+          "width": 1080,
+          "height": 2160
+        }
+      ],
+      "hi": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYFY9Ck2IRZM1pNFDvepv9D5Im3xjbHUJw3T89wSG2enP-lQ8JZgpPrsZia1AYs-Xhq_cAHqDLL0prI2gmammf2dNW5rwU=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYhgq3KO89NrIn9H_1a9_nrvtXMEclFOOS3W-KsdCzpq0tPlcki2ALMXnQ_JEyqVOc2MMj2Cdh8PbLZC9TUpi_mQjq7OsY=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb2X14Wt0mFQRKm4B5sU7eaXf_oNURnEUBtiU9P0vzBHa5DFHqRNT6TTn5eX1wt4KlDDXCGOAh81B86yNTHbg-uYSLn1Q=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZXcOqIZsqlL-39Oasw7IyqXlD1PKrqW0t54WlD43VjKTYg90PAIEuzgt8BR_FWKscSy035qfOr1ys57Zpqlwg1SAHXKO0=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZU6Xi_EHx7Sm45YNFZ4jlFOakMMiciU2mGjVQ2xBZIhJ76l1ql0uqJlOvqI-D8ybW0SUKlbQqduGAaGb-2KpZB6EVlVRM=w1000",
+          "width": 1080,
+          "height": 2160
         }
       ]
     }
@@ -8000,12 +8056,18 @@
   },
   {
     "name": {
-      "ko": "Star Stock",
-      "en": "Star Stock",
-      "ja": "Star Stock",
-      "zh": "Star Stock",
-      "ru": "Star Stock",
-      "fil": "Star Stock"
+      "ko": "Star Stock 스타스톡 모의투자",
+      "en": "Star Stock Market Simulator",
+      "ja": "Star Stock 株取引シミュレーション",
+      "zh": "Star Stock 模拟交易所",
+      "ru": "Star Stock Симулятор биржи",
+      "fil": "Star Stock Larong Kalakalan",
+      "hi": "Star Stock शेयर बाज़ार गेम",
+      "es": "Star Stock Market Simulator",
+      "pt": "Star Stock Market Simulator",
+      "fr": "Star Stock Market Simulator",
+      "de": "Star Stock Market Simulator",
+      "id": "Star Stock Market Simulator"
     },
     "slug": "starstock",
     "group": "play",
@@ -8025,32 +8087,32 @@
       "id": "Bermain dan berkembang"
     },
     "headline": {
-      "ko": "가상 주식 거래와 IPO, 미션, 사무실 꾸미기를 즐기는 투자 시뮬레이션 게임",
-      "en": "Trade virtual stocks, explore IPOs and grow your office in a market sim.",
-      "ja": "架空の株式売買やIPO、ミッション、オフィスづくりを楽しむ投資シミュレーションゲーム",
-      "zh": "在虚拟股市中体验股票交易、新股申购、任务挑战和办公室装扮",
-      "ru": "Торгуйте виртуальными акциями, участвуйте в IPO и обустраивайте офис.",
-      "fil": "Mag-trade ng virtual stocks, sumali sa IPO at palaguin ang iyong opisina.",
-      "hi": "Star Stock",
-      "es": "Star Stock",
-      "pt": "Star Stock",
-      "fr": "Star Stock",
-      "de": "Star Stock",
-      "id": "Star Stock"
+      "ko": "가상 시세를 읽고 매매해 보세요. 뉴스 퀴즈로 수집품을 모으고 나만의 사무실을 꾸며요.",
+      "en": "Trade fictional stocks, solve news quizzes and decorate your own office.",
+      "ja": "架空の相場で売買を体験。ニュースクイズを解いて、自分だけのオフィスを飾ろう。",
+      "zh": "体验虚拟行情，解答新闻谜题，收集物品并装饰你的专属办公室。",
+      "ru": "Торгуйте в игре, решайте викторины и украшайте собственный офис.",
+      "fil": "Subukan ang kalakalan, sagutin ang mga tanong at palamutian ang opisina.",
+      "hi": "खेल में शेयर खरीदें, खबरों की पहेली सुलझाएँ और अपना दफ़्तर सजाएँ।",
+      "es": "Opera en un mercado ficticio, supera retos y decora tu oficina.",
+      "pt": "Negocie ações fictícias, cumpra missões e decore seu escritório.",
+      "fr": "Suivez un marché fictif et décorez votre bureau au fil des missions.",
+      "de": "Handle mit fiktiven Aktien und richte dein Büro mit gesammelten Objekten ein.",
+      "id": "Coba jual beli saham fiktif dan hias kantormu dengan hadiah misi."
     },
     "desc": {
-      "ko": "차트를 살펴보고, 거래를 선택하고, 나만의 투자 사무실을 꾸며보세요. 스타스톡은 주식·암호화폐 모의 거래에 아이템 수집과 미션을 더한 투자 시뮬레이션 게임입니다.",
-      "en": "Read the charts, make your next move, and build an office that feels like yours. Star Stock combines simulated stock and crypto trading with item collecting, missions, and office decoration.",
-      "ja": "チャートを見て、次の一手を選び、自分好みのオフィスを作ろう。スターストックは、株・暗号資産の模擬売買に、アイテム収集とミッションを組み合わせた投資シミュレーションゲームです。",
-      "zh": "看懂圖表、選擇下一步，再打造屬於自己的辦公室。星股 Star Stock 結合股票與加密貨幣模擬交易、道具收集和任務，讓每次遊玩都有新的目標。",
-      "ru": "Star Stock — симулятор фондового рынка с вымышленными компаниями и виртуальными средствами. Читайте игровые новости, следите за графиками и выбирайте момент для покупки или продажи, управляя своим портфелем.",
-      "fil": "Bumuo ng sarili mong diskarte sa Star Stock, isang stock market simulation game na gumagamit ng kathang-isip na mga kumpanya at virtual na pondo. Basahin ang balita sa laro, tingnan ang mga chart at pumili kung kailan bibili o magbebenta habang pinamamahalaan ang iyong portfolio.",
-      "hi": "आभासी शेयर बाज़ार वाले खेल में खरीद-बिक्री और पोर्टफोलियो प्रबंधन का अनुभव लें। वास्तविक निवेश नहीं होता।",
-      "es": "Experimenta con operaciones y carteras en un juego de bolsa virtual. No se realizan inversiones reales.",
-      "pt": "Experimente negociações e carteiras em um jogo de bolsa virtual. Não há investimentos reais.",
-      "fr": "Découvrez les opérations et la gestion de portefeuille dans un jeu de bourse virtuel. Aucun investissement réel n’est effectué.",
-      "de": "Erlebe Handel und Portfolioverwaltung in einem virtuellen Börsenspiel. Es werden keine echten Investitionen getätigt.",
-      "id": "Coba perdagangan dan pengelolaan portofolio dalam game pasar saham virtual. Tidak ada investasi uang nyata."
+      "ko": "가상 시세를 읽고 매매해 보세요. 뉴스 퀴즈로 수집품을 모으고 나만의 사무실을 꾸며요.",
+      "en": "Trade fictional stocks, solve news quizzes and decorate your own office.",
+      "ja": "架空の相場で売買を体験。ニュースクイズを解いて、自分だけのオフィスを飾ろう。",
+      "zh": "体验虚拟行情，解答新闻谜题，收集物品并装饰你的专属办公室。",
+      "ru": "Торгуйте в игре, решайте викторины и украшайте собственный офис.",
+      "fil": "Subukan ang kalakalan, sagutin ang mga tanong at palamutian ang opisina.",
+      "hi": "खेल में शेयर खरीदें, खबरों की पहेली सुलझाएँ और अपना दफ़्तर सजाएँ।",
+      "es": "Opera en un mercado ficticio, supera retos y decora tu oficina.",
+      "pt": "Negocie ações fictícias, cumpra missões e decore seu escritório.",
+      "fr": "Suivez un marché fictif et décorez votre bureau au fil des missions.",
+      "de": "Handle mit fiktiven Aktien und richte dein Büro mit gesammelten Objekten ein.",
+      "id": "Coba jual beli saham fiktif dan hias kantormu dengan hadiah misi."
     },
     "tags": {
       "ko": [],
@@ -8075,148 +8137,252 @@
       "fil": "Kathang-isip ang mga kumpanya, presyo at pondo. Walang tunay na stock trading o investment advice. Hindi maaaring ipalit o i-withdraw bilang cash ang game assets."
     },
     "playUrl": "https://play.google.com/store/apps/details?id=com.starstock.app",
-    "icon": "images/starstock-icon.webp",
+    "icon": "images/starstock-20-icon.png",
     "appStoreUrl": null,
     "screenshots": [
       {
-        "src": "images/screenshots/starstock-play-20261030-01.webp",
-        "thumb": "images/screenshots/starstock-play-20261030-01-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/E4A4Xyx7-jQwjSsN20AMGsflwSjjNjGhRWzgvu-_qlWAMm46p2o5W-F0C26OX_rZJmb_FZHVMFGkLTsfkho9eg=w1000",
-        "platform": "Google Play",
-        "width": 1000,
-        "height": 1778
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphar5cP1l8gYKRidegTp3cvobY7hImYP4mJgFRB5lnr9W6fyyHrwca8J1xppPyEfQ_MDTx3dJ7zSgZ0U8_cx8MMXjOS66w=w1000",
+        "width": 1080,
+        "height": 2160,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphar5cP1l8gYKRidegTp3cvobY7hImYP4mJgFRB5lnr9W6fyyHrwca8J1xppPyEfQ_MDTx3dJ7zSgZ0U8_cx8MMXjOS66w=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphar5cP1l8gYKRidegTp3cvobY7hImYP4mJgFRB5lnr9W6fyyHrwca8J1xppPyEfQ_MDTx3dJ7zSgZ0U8_cx8MMXjOS66w=w1000",
+        "platform": "Google Play"
       },
       {
-        "src": "images/screenshots/starstock-play-20261030-02.webp",
-        "thumb": "images/screenshots/starstock-play-20261030-02-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/Ghg_Xr9J8swQ4MbmqpZa7v6vHPJnVHZVXRArReZIWEWI4JUFyVOeI7S0bdxBgn35Mr7hpk8j8n9BQV7WjPY8wg=w1000",
-        "platform": "Google Play",
-        "width": 1000,
-        "height": 1778
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbsZldtmzYC40ioO7c3d_hMMB-d8bmz8F7t2YZUtZYvEd7jSEg3hBmeqld2Is9Hj6BJbPebPX1s-28CpLXoUOA_dpXD-Z8=w1000",
+        "width": 1080,
+        "height": 2160,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphbsZldtmzYC40ioO7c3d_hMMB-d8bmz8F7t2YZUtZYvEd7jSEg3hBmeqld2Is9Hj6BJbPebPX1s-28CpLXoUOA_dpXD-Z8=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphbsZldtmzYC40ioO7c3d_hMMB-d8bmz8F7t2YZUtZYvEd7jSEg3hBmeqld2Is9Hj6BJbPebPX1s-28CpLXoUOA_dpXD-Z8=w1000",
+        "platform": "Google Play"
       },
       {
-        "src": "images/screenshots/starstock-play-20261030-03.webp",
-        "thumb": "images/screenshots/starstock-play-20261030-03-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/74VTc3LEFP8876YgGWjj3DiVfAmfCl5HUBPL8F4gxhr2XAYB5KbvXj_C9ZKq8Pb9jfMej_aVXoeGqRP6_co5=w1000",
-        "platform": "Google Play",
-        "width": 1000,
-        "height": 1778
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYN8JWDTQtUVwZNfbR-isvTleG5jTuQelU3X5ae_WXsjZa2KrK0zw8emY7mmk6-AXRlOPEeD0cmIdHQ3Uq8DTamTP7NH0o=w1000",
+        "width": 1080,
+        "height": 2160,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphYN8JWDTQtUVwZNfbR-isvTleG5jTuQelU3X5ae_WXsjZa2KrK0zw8emY7mmk6-AXRlOPEeD0cmIdHQ3Uq8DTamTP7NH0o=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphYN8JWDTQtUVwZNfbR-isvTleG5jTuQelU3X5ae_WXsjZa2KrK0zw8emY7mmk6-AXRlOPEeD0cmIdHQ3Uq8DTamTP7NH0o=w1000",
+        "platform": "Google Play"
       },
       {
-        "src": "images/screenshots/starstock-play-20261030-04.webp",
-        "thumb": "images/screenshots/starstock-play-20261030-04-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/UoZ5SNOdMlQ_UPtd47BqtbEl0XAUg-XrkbMgNk0_AeI9Ge36zy4xrEqbZaK9swwkVyYM7-74LTxxCHXCcEPkwyM=w1000",
-        "platform": "Google Play",
-        "width": 1000,
-        "height": 1778
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaBqbh1VGFTOl3w5sXinun3mV3RzvSkT7FkviXJxxXNMjkgMJYkFOE8cvp4gOdizp6yyJuiYWZbq1SKS2GKpz4PHnfu2Yg=w1000",
+        "width": 1080,
+        "height": 2160,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphaBqbh1VGFTOl3w5sXinun3mV3RzvSkT7FkviXJxxXNMjkgMJYkFOE8cvp4gOdizp6yyJuiYWZbq1SKS2GKpz4PHnfu2Yg=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphaBqbh1VGFTOl3w5sXinun3mV3RzvSkT7FkviXJxxXNMjkgMJYkFOE8cvp4gOdizp6yyJuiYWZbq1SKS2GKpz4PHnfu2Yg=w1000",
+        "platform": "Google Play"
       },
       {
-        "src": "images/screenshots/starstock-play-20261030-05.webp",
-        "thumb": "images/screenshots/starstock-play-20261030-05-thumb.webp",
-        "sourceUrl": "https://play-lh.googleusercontent.com/Zsel8QKNroC-2n1cWIBj7vzBI2H-6iZI8HYNQaUfkBhyZcdp42Y-Sjbfbl0LUgKSxb9xmcS6K9L9JhddHYVezA=w1000",
-        "platform": "Google Play",
-        "width": 1000,
-        "height": 1778
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYTIfIk6botDxYQKxPnyoxpIynKR1zpwj29R2pyj6UrghGQ91QzCOMo_bQAtqcpsgLgU3HpUeWIVbYmmXpC11rbTzBnOR4=w1000",
+        "width": 1080,
+        "height": 2160,
+        "src": "https://play-lh.googleusercontent.com/pcsb/AEecphYTIfIk6botDxYQKxPnyoxpIynKR1zpwj29R2pyj6UrghGQ91QzCOMo_bQAtqcpsgLgU3HpUeWIVbYmmXpC11rbTzBnOR4=w1000",
+        "thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphYTIfIk6botDxYQKxPnyoxpIynKR1zpwj29R2pyj6UrghGQ91QzCOMo_bQAtqcpsgLgU3HpUeWIVbYmmXpC11rbTzBnOR4=w1000",
+        "platform": "Google Play"
       }
     ],
     "playDescription": {
-      "ko": "차트를 살펴보고, 거래를 선택하고, 나만의 투자 사무실을 꾸며보세요. 스타스톡은 주식·암호화폐 모의 거래에 아이템 수집과 미션을 더한 투자 시뮬레이션 게임입니다.\n\n■ 내 타이밍에 즐기는 모의 거래\n게임 속 주식과 암호화폐의 가격 흐름을 확인하고 매수·매도해 보세요. 보유 현금과 자산을 살펴보며 나만의 포트폴리오를 만들어갈 수 있습니다. 가격은 게임 시뮬레이션으로 움직이며 실제 시장의 실시간 시세가 아닙니다.\n\n■ 모으고 사용하는 아이템\n장비와 소모품, 가구와 장식을 살펴보세요. 경험치를 얻거나 거래 수수료에 영향을 주는 아이템을 활용하고, 게임 속 별로 컬렉션을 늘려갈 수 있습니다.\n\n■ 내 취향으로 꾸미는 사무실\n구매한 가구와 장식을 사무실에 배치하세요. 끌어서 이동하고 좌우 방향을 바꾸거나 보관함으로 회수할 수 있습니다. 배치 상태는 기기에 자동 저장됩니다.\n\n■ 다음 목표를 만드는 미션\n일일·주간·시즌 미션을 진행하고 별, 경험치, 아이템 보상을 받으세요. 거래와 아이템 활용을 통해 레벨을 올려보세요.\n\n현재 게임 UI는 한국어로 제공됩니다. 광고가 포함되어 있습니다. 거래·아이템·보상은 게임 내 가상 데이터이며 실제 금융 거래나 현금 수익을 제공하지 않습니다. 투자 조언을 제공하는 앱이 아닙니다. 저장 데이터는 현재 기기에 보관됩니다.\n\n개발자: Kenneth App\n문의: support@kennethapps.com\n웹사이트: https://gkimmulti-ui.github.io/",
-      "en": "Read the charts, make your next move, and build an office that feels like yours. Star Stock combines simulated stock and crypto trading with item collecting, missions, and office decoration.\n\nMAKE YOUR NEXT MOVE\nFollow price movements in a fictional market and choose when to buy or sell. Check your cash and holdings as you build a virtual portfolio. Prices are generated by the game, not taken from live financial markets.\n\nCOLLECT AND USE ITEMS\nExplore equipment, consumables, furniture, and decorations. Use items that grant experience or affect in-game trading fees, and spend earned stars to expand your collection.\n\nMAKE YOUR OFFICE YOUR OWN\nBuy furniture and decorations, then place them in your office. Drag objects to new spots, flip their direction, or return them to storage. Your layout is saved automatically on your device.\n\nPLAY TOWARD YOUR NEXT GOAL\nWork through daily, weekly, and season missions. Earn stars, experience, and item rewards as you trade, use items, and level up.\n\nLANGUAGE AND GAME INFORMATION\nThe game interface is currently available in Korean. This English store listing describes the Korean-language game. Contains ads. All trades, assets, items, and rewards are virtual game data. The game does not offer real-money trading, cash earnings, or investment advice. Save data is stored on your current device.\n\nDeveloper: Kenneth App\nSupport: support@kennethapps.com\nWebsite: https://gkimmulti-ui.github.io/",
-      "ja": "チャートを見て、次の一手を選び、自分好みのオフィスを作ろう。スターストックは、株・暗号資産の模擬売買に、アイテム収集とミッションを組み合わせた投資シミュレーションゲームです。\n\n■ 自分のタイミングで模擬売買\nゲーム内の株や暗号資産の値動きを確認して、買う・売るを選択。所持金や保有資産をチェックしながら、仮想のポートフォリオを作れます。価格はゲーム内で生成され、実際の市場のリアルタイム価格とは異なります。\n\n■ 集めて使うアイテム\n装備、消耗品、家具、装飾をチェック。経験値を獲得したり、ゲーム内の取引手数料に影響を与えたりするアイテムを活用できます。獲得したスターでコレクションを増やしましょう。\n\n■ 自分好みのオフィスに\n購入した家具や装飾をオフィスに配置。ドラッグで移動し、左右を反転したり、保管庫に戻したりできます。配置は端末に自動保存されます。\n\n■ ミッションで次の目標へ\nデイリー・ウィークリー・シーズンミッションに挑戦。取引やアイテム活用を進めて、スター、経験値、アイテムの報酬を獲得し、レベルアップを目指しましょう。\n\n【言語とゲームについて】\n現在、ゲーム内UIは韓国語です。この日本語のストア説明は韓国語版ゲームを紹介しています。広告が含まれます。取引・資産・アイテム・報酬はすべてゲーム内の仮想データです。現金による取引や換金、投資助言は提供しません。セーブデータは使用中の端末に保存されます。\n\n開発者：Kenneth App\nお問い合わせ：support@kennethapps.com\nウェブサイト：https://gkimmulti-ui.github.io/",
-      "zh": "看懂圖表、選擇下一步，再打造屬於自己的辦公室。星股 Star Stock 結合股票與加密貨幣模擬交易、道具收集和任務，讓每次遊玩都有新的目標。\n\n■ 掌握自己的交易節奏\n觀察遊戲內股票與加密貨幣的價格走勢，決定買進或賣出。查看持有現金與資產，建立自己的虛擬投資組合。價格由遊戲模擬產生，並非真實市場的即時報價。\n\n■ 收集道具，打造玩法\n探索裝備、消耗品、家具與裝飾。使用可獲得經驗值或影響遊戲內交易手續費的道具，也能用獲得的星星擴充收藏。\n\n■ 佈置專屬辦公室\n購買家具與裝飾後，自由選擇擺放位置。拖曳移動、左右翻轉，或收回保管箱，慢慢打造喜歡的空間。佈置會自動儲存在裝置上。\n\n■ 完成任務，持續成長\n挑戰每日、每週與賽季任務，透過交易和使用道具達成目標，獲得星星、經驗值與道具獎勵，朝下一個等級前進。\n\n【語言與遊戲說明】\n目前遊戲介面為韓文。本繁體中文商店介紹說明的是韓文版遊戲。遊戲含廣告。所有交易、資產、道具與獎勵皆為遊戲內虛擬資料，不提供真實金錢交易、現金收益、兌現或投資建議。遊戲進度儲存於目前使用的裝置。\n\n開發者：Kenneth App\n聯絡信箱：support@kennethapps.com\n網站：https://gkimmulti-ui.github.io/",
-      "ru": "Star Stock — симулятор фондового рынка с вымышленными компаниями и виртуальными средствами. Читайте игровые новости, следите за графиками и выбирайте момент для покупки или продажи, управляя своим портфелем.\n\nИзучайте меняющийся рынок\nНаходите акции разных отраслей и наблюдайте, как новости компаний и отчёты влияют на игровые цены. Добавляйте акции в список наблюдения и задавайте уведомления о целевой цене.\n\nТорговля, IPO и дивиденды\nПокупайте и продавайте акции, размещайте лимитные заявки и стоп-приказы. Подавайте заявки на IPO вымышленных компаний и отслеживайте игровые дивиденды по своим акциям.\n\nЗадания и развитие офиса\nВыполняйте ежедневные задания и открывайте достижения, чтобы получать звёзды и опыт. Улучшайте офис по мере роста личного рекорда стоимости активов и тратьте звёзды на растения, мониторы, кресла и другие предметы декора.\n\nИспытания и разбор сделок\nПопробуйте сценарии обвала технологических акций, энергетического кризиса и IPO. Испытания проходят на отдельном счёте; основной рынок на это время приостанавливается. Изучайте историю активов, реализованную прибыль и убытки, дивиденды и заметки к сделкам.\n\nИгра продолжается при смене приложения\nНа Android рынок, заявки, IPO и дивиденды продолжают обрабатываться, пока работает игровая служба, даже при переходе на другие экраны или в другие приложения. Разрешите уведомления, чтобы видеть состояние игры и сообщения о ценах, сделках, листингах и дивидендах. Нажмите на уведомление, чтобы вернуться в игру. Принудительная остановка, ограничения батареи или остановка службы системой могут приостановить игру. Она возобновляется с последнего сохранения без расчёта сделок за время остановки.\n\nСохранение и восстановление из файла\nЭкспортируйте игру в файл JSON и импортируйте его в настройках. Автосохранения на Android шифруются на устройстве; экспортированные резервные копии не зашифрованы. Начните новый портфель, сохранив достижения, звёзды, опыт и прогресс офиса.\n\nЯзыки\nКорейский, английский, японский, упрощённый китайский, русский и филиппинский (тагалог).\n\nО симуляции\nКомпании, новости, цены и средства — вымышленные игровые данные. Приложение не предоставляет реальную торговлю акциями, финансовые котировки в реальном времени или инвестиционные рекомендации. Игровые активы и награды нельзя обменять на реальные деньги или вывести.",
-      "fil": "Bumuo ng sarili mong diskarte sa Star Stock, isang stock market simulation game na gumagamit ng kathang-isip na mga kumpanya at virtual na pondo. Basahin ang balita sa laro, tingnan ang mga chart at pumili kung kailan bibili o magbebenta habang pinamamahalaan ang iyong portfolio.\n\nTuklasin ang nagbabagong merkado\nSuriin ang mga stock mula sa iba't ibang sektor at tingnan kung paano naaapektuhan ng balita at ulat ng kumpanya ang mga presyo sa laro. Gumawa ng watchlist at magtakda ng alerto para sa target na presyo.\n\nTrading, IPO at dibidendo\nBumili at magbenta ng mga stock, o magtakda ng limit buy, limit sell at stop-loss order. Sumali sa IPO ng mga kathang-isip na kumpanya at subaybayan ang mga dibidendo sa laro mula sa hawak mong stock.\n\nMga misyon at paglago ng opisina\nKumpletuhin ang mga pang-araw-araw na misyon at achievement para makakuha ng mga bituin at XP. Habang tumataas ang pinakamataas mong naitalang halaga ng asset, umuunlad din ang iyong opisina. Gamitin ang mga bituin para sa halaman, monitor, upuan at iba pang dekorasyon.\n\nMga hamon at pagsusuri ng mga trade\nSubukan ang pagbagsak ng tech stocks, krisis sa enerhiya at IPO challenge. Hiwalay na account ang gamit sa mga hamon, at pansamantalang hihinto ang pangunahing merkado. Balikan ang kasaysayan ng iyong mga asset, kita at pagkalugi mula sa mga natapos na trade, dibidendo at mga tala sa trade.\n\nPatuloy ang laro habang gumagamit ng ibang app\nSa Android, nagpapatuloy ang merkado, mga order, IPO at dibidendo habang tumatakbo ang serbisyo ng laro, kahit lumipat ka ng screen o app. Payagan ang mga notification para makita ang kalagayan ng laro at mga update sa presyo, trade, listing at dibidendo. I-tap ang notification para bumalik sa laro. Maaaring huminto ang laro dahil sa force-stop, limitasyon sa baterya o paghinto ng serbisyo ng system. Magpapatuloy ito mula sa huling save at hindi kakalkulahin ang mga trade para sa panahong nakahinto ito.\n\nMag-save at mag-restore gamit ang file\nI-export ang laro bilang JSON file at i-import ito sa Settings. Naka-encrypt sa device ang mga awtomatikong save sa Android; hindi naka-encrypt ang mga na-export na backup file. Magsimula ng bagong portfolio habang pinapanatili ang mga achievement, bituin, XP at progreso ng opisina.\n\nMga suportadong wika\nKorean, English, Japanese, Simplified Chinese, Russian at Filipino (Tagalog).\n\nTungkol sa simulation\nKathang-isip na datos para sa laro ang mga kumpanya, balita, presyo at pondo. Walang aktuwal na stock trading, live na presyong pinansyal o payo sa pamumuhunan. Hindi maaaring ipalit sa totoong pera o i-withdraw ang mga asset at gantimpala sa laro."
+      "ko": "솔스티스 반도체의 새 공장이 문을 엽니다. 지금 살까요, 하루를 더 지켜볼까요? 종목을 골라 가상 가격과 보유 수량을 확인하고 주문 전에 수수료까지 계산해 보세요.\n\n14개 가상 종목을 살피고 매수·매도 내역과 순자산 변화를 확인하세요. 뉴스 퀴즈와 미션으로 모은 아이템은 사무실에 직접 배치할 수 있어요.\n\nMOON-07 도전은 기존 자산과 분리된 100만 CR로 시작합니다. 같은 시세로 7일을 보내고 모의 수익률 카드와 QR을 친구에게 보내 보세요. 기본 색상 테마는 네 가지입니다.\n\n실제 금융 거래나 투자 자문을 제공하지 않습니다. 진행 기록은 이 기기에 저장됩니다. 광고는 선택할 수 있고 장식 팩은 그림을 먼저 볼 수 있어요.\n\n휴대폰 언어에 맞춰 한국어, 영어, 일본어, 중국어 간체, 러시아어, 필리핀어, 힌디어 중 하나로 메뉴가 자동 표시됩니다.",
+      "en": "A new chip factory is opening. Buy now or wait another day? Pick a stock, read the chart and check the fee before placing your virtual order.\n\nExplore 14 simulated markets. Review holdings, recent orders and changes in net worth. Solve news quizzes and complete missions to collect items for your office.\n\nStart MOON-07 with 1,000,000 CR in a separate portfolio. Compare seven days of decisions by sharing a return card with a Play QR code. Choose from four free color themes.\n\nNo real trades or investment advice. Progress is stored on the device. Ads are optional. You can preview the cosmetic pack.\n\nMenus follow your phone’s language automatically. Supported languages include English, Korean, Japanese, Simplified Chinese, Russian, Filipino and Hindi.",
+      "ja": "新しい半導体工場がもうすぐ完成。今買う？ それとも明日まで待つ？ 銘柄を選び、注文前に価格と手数料をチェックしましょう。\n\n仮想の14銘柄を見比べ、保有数や取引履歴、純資産の変化を確認。ニュースクイズやミッションで集めたアイテムをオフィスに飾れます。\n\nMOON-07 は通常の資産と分けた100万CRで開始。同じ7日間の相場を体験し、仮想収益率とQR付きのカードを友だちに送れます。無料の配色は4種類。\n\n実際の取引や投資助言はありません。記録は端末に保存されます。広告は選択制で、装飾テーマをプレビューできます。\n\n端末の言語に合わせて、日本語、韓国語、英語、簡体字中国語、ロシア語、フィリピン語、ヒンディー語の7言語に自動で切り替わります。",
+      "zh": "芯片工厂即将开业。现在买入，还是再等一天？选择品种，查看虚拟价格、持仓和手续费，然后确认订单。\n\n比较14个模拟交易品种，了解最近的买卖记录与净资产变化。解答新闻问题，完成任务，用收集品装饰办公室。\n\nMOON-07 使用单独的100万 CR 资金。和朋友体验相同的七天行情，分享附带二维码和模拟收益率的卡片。可选用四套免费配色。\n\n不提供真实交易或投资建议。记录保存在设备上。广告可自行选择，装饰主题可预览。\n\n菜单会根据手机语言自动切换，支持简体中文、韩语、英语、日语、俄语、菲律宾语和印地语。",
+      "ru": "Открывается новая фабрика чипов. Купить акции сейчас или подождать до завтра? Сначала изучите график, число акций и комиссию за сделку.\n\nСравнивайте 14 виртуальных активов. Проверяйте портфель, историю сделок и динамику капитала. Выполняйте задания и отвечайте на вопросы по новостям, чтобы украсить офис.\n\nВ испытании MOON-07 у вас отдельный миллион CR и семь игровых дней. Отправьте друзьям карточку с результатом и QR-кодом. На выбор четыре бесплатные цветовые темы.\n\nРеальных сделок и советов по инвестициям нет. Прогресс хранится на устройстве. Рекламу можно отключить. Доступен просмотр оформления.\n\nЯзык меню выбирается автоматически по настройкам телефона. Доступны русский, корейский, английский, японский, упрощённый китайский, филиппинский и хинди.",
+      "fil": "May bagong pabrika ng chip. Bibili ka ba ngayon o bukas? Pumili ng stock, tingnan ang graph at suriin muna ang bayad bago mag-order.\n\nIhambing ang 14 na virtual na asset. Tingnan ang mga hawak mo, nakaraang order at halaga ng portfolio. Maglaro ng pagsusulit at tapusin ang mga misyon para sa mga dekorasyon.\n\nHiwalay na isang milyong CR ang puhunan sa MOON-07. Pagkatapos ng pitong araw sa laro, magbahagi ng card na may resulta at QR. May apat na libreng kulay ng tema.\n\nWalang tunay na bentahan o payo sa pamumuhunan. Sa device naka-save ang laro. Opsyonal ang mga ad at puwedeng silipin ang tema.\n\nAwtomatikong sumusunod sa wika ng telepono ang menu. Suportado ang Filipino, Korean, English, Japanese, Simplified Chinese, Russian at Hindi.",
+      "hi": "चिप की नई फ़ैक्टरी खुल रही है। आज शेयर खरीदें या कल तक रुकें? सौदे से पहले भाव, अपने शेयर और शुल्क देखें।\n\n14 काल्पनिक परिसंपत्तियों की तुलना करें। अपने सौदों और कुल संपत्ति में बदलाव देखें। खबरों पर आधारित सवालों के जवाब दें और मिशन पूरे करके दफ़्तर सजाएँ।\n\nMOON-07 के लिए अलग से दस लाख CR मिलते हैं। सात दिन के एक जैसे बाज़ार में अपने फ़ैसले आज़माएँ और नतीजे का कार्ड क्यूआर के साथ भेजें। चार रंगों की थीम मुफ़्त हैं।\n\nइसमें असली लेनदेन या निवेश की सलाह नहीं है। रिकॉर्ड डिवाइस पर रहता है। विज्ञापन वैकल्पिक हैं। थीम खरीदने से पहले देख सकते हैं।\n\nमेन्यू अपने आप फ़ोन की भाषा में दिखते हैं। हिंदी, अंग्रेज़ी, कोरियाई, जापानी, सरल चीनी, रूसी और फ़िलिपीनो उपलब्ध हैं।",
+      "es": "Elige entre 14 valores ficticios y comprueba las comisiones antes de operar. Sigue tu patrimonio y revisa las compras y ventas. Resuelve preguntas sobre las noticias del juego y completa misiones para conseguir objetos para tu oficina.\n\nEn MOON-07 empiezas con 1 000 000 CR, sin tocar tu cartera principal. Tienes siete días para probar tu estrategia. Comparte el resultado en una tarjeta con código QR.\n\nEs un juego de simulación sin operaciones financieras reales ni asesoramiento de inversión. El progreso se guarda en este dispositivo. Hay cuatro temas gratuitos. Los anuncios son opcionales. Puedes comprar un tema especial o quitar los anuncios.\n\nLos menús se adaptan al idioma del teléfono y están disponibles en coreano, inglés, japonés, chino simplificado, ruso, filipino e hindi.",
+      "pt": "Escolha entre 14 ativos fictícios e confira as taxas antes de negociar. Acompanhe seu patrimônio e o histórico de compras e vendas. Responda a perguntas sobre as notícias do jogo e cumpra missões para ganhar objetos para o escritório.\n\nO desafio MOON-07 dura sete dias e começa com 1 milhão de CR, sem alterar sua carteira principal. Compartilhe o resultado em um cartão com código QR.\n\nO jogo não realiza transações financeiras reais nem oferece orientação de investimento. O progresso fica salvo neste aparelho. Há quatro temas gratuitos e os anúncios são opcionais. Você pode comprar um tema especial ou remover os anúncios.\n\nOs menus seguem o idioma do celular e estão disponíveis em coreano, inglês, japonês, chinês simplificado, russo, filipino e hindi.",
+      "fr": "Choisissez parmi 14 titres fictifs et vérifiez les frais avant de passer un ordre. Suivez la valeur de votre portefeuille et retrouvez vos achats et vos ventes. Répondez aux quiz sur l’actualité du jeu pour gagner des objets de décoration.\n\nDans MOON-07, vous disposez de 1 000 000 CR pour sept jours, indépendamment de votre portefeuille habituel. Partagez votre résultat sur une carte avec un code QR.\n\nCette simulation ne permet aucune transaction réelle et ne fournit aucun conseil en investissement. La progression est enregistrée sur cet appareil. Quatre thèmes sont gratuits. Les publicités sont facultatives et vous pouvez acheter un thème spécial ou supprimer les publicités.\n\nLes menus suivent la langue du téléphone parmi le coréen, l’anglais, le japonais, le chinois simplifié, le russe, le filipino et le hindi.",
+      "de": "Wähle aus 14 fiktiven Werten und prüfe die Gebühren, bevor du einen Auftrag erteilst. Verfolge dein Vermögen und sieh dir frühere Käufe und Verkäufe an. Mit Quizfragen zu Spielnachrichten und Missionen verdienst du neue Einrichtungsgegenstände.\n\nBei MOON-07 startest du mit 1.000.000 CR, getrennt von deinem normalen Depot. Nach sieben Tagen kannst du dein Ergebnis als Karte mit QR-Code teilen.\n\nEs handelt sich um ein Spiel ohne echte Finanzgeschäfte oder Anlageberatung. Dein Fortschritt bleibt auf diesem Gerät. Vier Farbdesigns sind kostenlos. Werbung ist freiwillig. Ein besonderes Design und die Werbefreiheit sind separat erhältlich.\n\nDas Menü richtet sich nach der Gerätesprache und unterstützt Koreanisch, Englisch, Japanisch, vereinfachtes Chinesisch, Russisch, Filipino und Hindi.",
+      "id": "Pilih dari 14 aset fiktif dan periksa biaya sebelum bertransaksi. Pantau nilai portofolio dan riwayat jual beli. Jawab kuis berita dalam gim dan selesaikan misi untuk mengumpulkan hiasan kantor.\n\nDi MOON-07, kamu memulai tantangan tujuh hari dengan 1.000.000 CR, terpisah dari portofolio utama. Bagikan kartu hasil dengan kode QR.\n\nGim simulasi ini tidak menyediakan transaksi keuangan nyata atau saran investasi. Progres tersimpan di perangkat ini. Tersedia empat tema gratis. Iklan bersifat opsional. Kamu bisa membeli tema khusus atau menghapus iklan.\n\nMenu mengikuti bahasa ponsel dan tersedia dalam bahasa Korea, Inggris, Jepang, Mandarin sederhana, Rusia, Filipino, dan Hindi."
     },
     "localizedScreenshots": {
-      "fil": [
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/B_N2j7KsY-3NoSm-_Wag-CCwY1CxbZN2fzlMjP5DjFg8UuWLKF-eba6-kXax-dNwTFlAlk3O9zyi24GTYuAx=w1000",
-          "width": 600,
-          "height": 1067
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/krGSya7PvWfVboeTpL5SGCL-e07_XUTRfsTOOOdAG96zwovL5vXw3v6x2t3BNSLKT49Wi69V4LCJu6iOvtW4-VE=w1000",
-          "width": 600,
-          "height": 1067
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/hokWOqnarif1AFpSAYJ9p7Fav497aLpTvPJ6UJjH6aWZRKZyP7MLbRzazjVfR1RXS_kp0GYKdZsjJnkY4s7V9w=w1000",
-          "width": 600,
-          "height": 1067
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/9cATk3_ORjjoVhmv6ks3EJK-K7KWaruzOCk0_Pjg2xbaBY5OJzhca6pSkBrQjtF0AnoO7IlfZqJ0hx_0r9ThBw=w1000",
-          "width": 600,
-          "height": 1067
-        },
-        {
-          "sourceUrl": "https://play-lh.googleusercontent.com/7kkaOMZLqPmMdgjlBRzZeXXUYYOxMlGC6saRQT4Krb0jBBRThOxJvKP8hTWo4BFn8-WJlFM34fYAXHIqXgBfr-Y=w1000",
-          "width": 600,
-          "height": 1067
-        }
-      ],
       "ko": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/E4A4Xyx7-jQwjSsN20AMGsflwSjjNjGhRWzgvu-_qlWAMm46p2o5W-F0C26OX_rZJmb_FZHVMFGkLTsfkho9eg=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/starstock-play-20261030-01.webp",
-          "thumb": "images/screenshots/starstock-play-20261030-01-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphar5cP1l8gYKRidegTp3cvobY7hImYP4mJgFRB5lnr9W6fyyHrwca8J1xppPyEfQ_MDTx3dJ7zSgZ0U8_cx8MMXjOS66w=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/Ghg_Xr9J8swQ4MbmqpZa7v6vHPJnVHZVXRArReZIWEWI4JUFyVOeI7S0bdxBgn35Mr7hpk8j8n9BQV7WjPY8wg=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/starstock-play-20261030-02.webp",
-          "thumb": "images/screenshots/starstock-play-20261030-02-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbsZldtmzYC40ioO7c3d_hMMB-d8bmz8F7t2YZUtZYvEd7jSEg3hBmeqld2Is9Hj6BJbPebPX1s-28CpLXoUOA_dpXD-Z8=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/74VTc3LEFP8876YgGWjj3DiVfAmfCl5HUBPL8F4gxhr2XAYB5KbvXj_C9ZKq8Pb9jfMej_aVXoeGqRP6_co5=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/starstock-play-20261030-03.webp",
-          "thumb": "images/screenshots/starstock-play-20261030-03-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYN8JWDTQtUVwZNfbR-isvTleG5jTuQelU3X5ae_WXsjZa2KrK0zw8emY7mmk6-AXRlOPEeD0cmIdHQ3Uq8DTamTP7NH0o=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/UoZ5SNOdMlQ_UPtd47BqtbEl0XAUg-XrkbMgNk0_AeI9Ge36zy4xrEqbZaK9swwkVyYM7-74LTxxCHXCcEPkwyM=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/starstock-play-20261030-04.webp",
-          "thumb": "images/screenshots/starstock-play-20261030-04-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaBqbh1VGFTOl3w5sXinun3mV3RzvSkT7FkviXJxxXNMjkgMJYkFOE8cvp4gOdizp6yyJuiYWZbq1SKS2GKpz4PHnfu2Yg=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/Zsel8QKNroC-2n1cWIBj7vzBI2H-6iZI8HYNQaUfkBhyZcdp42Y-Sjbfbl0LUgKSxb9xmcS6K9L9JhddHYVezA=w1000",
-          "width": 1000,
-          "height": 1778,
-          "src": "images/screenshots/starstock-play-20261030-05.webp",
-          "thumb": "images/screenshots/starstock-play-20261030-05-thumb.webp"
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYTIfIk6botDxYQKxPnyoxpIynKR1zpwj29R2pyj6UrghGQ91QzCOMo_bQAtqcpsgLgU3HpUeWIVbYmmXpC11rbTzBnOR4=w1000",
+          "width": 1080,
+          "height": 2160
+        }
+      ],
+      "en": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZdUvmfBseyu01f_mWleRp3RNxQF0kApD1HHdtumJZh0tbeVpEl3-O1eMXFTI64uTtg_eLLGsWnPfNMeDp6gCNnV2e-kA=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ5fYrLrMO0P7ZYWxrkfOgtVZy_lFyAlYPOr0P9glj6Enfs8kjPSp0FhV-HVG7KaRKGhoU-ZO7lvllNzT6agAnNUSyR-ts=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZRLoji03gJUrVrUDOEGF_S3b-E33QDOTiZos8ff_EWyspX3CeWg_7t5pClpR9cBGDzRM7YkZTwKgXQT7XTnNjzr80vLBQ=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha8pyn7ekAxIapefhKXUtinmZDeKG0wxQB7ItBC8mufmnuefva8N94WCQWg_afHTnVEMWimRYcDnFTQkgh9KpqrIKRmywM=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZvUCbeXDF5SnBi39WPY26V6JEdJXOucn8nuXerzZPa13-NzyLCVqSUIfbpXxec-MtpgRxjnXGe1mZksIq99oX737aovw=w1000",
+          "width": 1080,
+          "height": 2160
+        }
+      ],
+      "ja": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphafOd1t3NjqDM41fRmh95Uui-JpBXq5LKU7iasOHqdMpIojbEp8Y_10piL6cPvHS98qKwEqDcjRf4K7aV5Uq2imIc_M-Lw=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb-g9mUg5MPBsZE_T3iveEO8es6O5Mr3RbMxQ__gVL4wYlPDLlbjdZ-lhJraLvMQNVr1u4fCs4FYeKRURiZ6jZet6F8p8T8=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZJMSZfQhrgndEpUM23n7NAhJPBiwShgdtTTirjihjLHN7-8SLAjyseS2sRkVQk19R4pWzR7DJPI1czlD51S6QabZvQm0I=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbiJGiBC5xjnVhaxlRK7OpL6pZ37U2lMT-CwnPVm28jw7hfZ24iCHv7U5uM5FQ4gNIinRZRbZZ6yNfZET4Yyil5PuNVGzIy=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZIQorx6sWwK10MEquc25sFtTo-hD_yEULKFfKUTZN5jkkaCgj0OmnwIzxyqfyqQ8eVwVx-e_fZNGVuOGxSYrBFIJhJ0Csu=w1000",
+          "width": 1080,
+          "height": 2160
+        }
+      ],
+      "zh": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbLWbriHFXuhNrytB7819vuTTc1RxnDyjwp4Sh-FAhh5uB_-ZfN35A5UbM5Gy8C2c16JPHfDrhnRF6h4PqRir30p_bisTGP=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYtoQrp6VKTMAyLy4vzFqQZMK7feR-v_bqGBk1LlCxZ7inCw2id0XOLKbF4PHlvIYm9anmd4o7ZkrkdL6oWPkCPE6lmxg=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbxHZ_hl1sYaxzW7OcoyT7yFw8SMAo--MCfwq8V9_RtSTX_GA9tjJ4wOlzJUna3nX10CiL2i8i22rMhEn23lKaFJZlVLIf-=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphayjZFwux-6t2T6oNe_1aTD2_XmCKZp28uzhgTvsJB8NPxxUj2DOkTyJrXip49HWATnD6IDrRUKxom3oEJfU73daU0aFVQ=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYWhqBz_G05CDCVv76rMG-Dxh7qz5S_Nv3PJB3NDUlVWtRHCpKqrU_QhemVopRIj6PAkd-eTYAn4YFW-Td-wcEedq4VJMLZ=w1000",
+          "width": 1080,
+          "height": 2160
         }
       ],
       "ru": [
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/il_QySLRlH6fKAoGPOTL5_Ew3x-2bhqeiC6VsENM7w8rtZGI66EIJ922DluwrymT-YqSio16UQMkPzu0J6MdSQ=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaqrIKDH6MJCGjC70KStu3PLJFV0HMRdBF37UlSIXn5LIROR6vOGYcVG7XGPYM3Hjl7xCAzStBOhjpTO2larG1kavzNWylc=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/3P-s_Ezu2UHGu-7QSIz5swZDWhtk55VXIkRsb9BxqZ3orPsHbLMAZ1QDkoilglHLgbWEIlJrbJguqI3jodzRHVc=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZGyGIC8CsdFGnjVngUVE3cQje-BrGRUVHRq2lhf7gc5xau7JadvDR7dMDQUnuJnN2vlaea3ZOhsOSWiVdtvlRxBsnw5u7S=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/huLPm8JMbu0Bt4O6K8bZkvQqmhLyJxNrY-CjPugq3Qk_KxA5WPcQNwKAFbpsSZI8ft2Hzn0d5rr1DM2f1Arm=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaxshYj5Kc18df8_8Jf5Di7GB8Slsj8W_KItvcxQDOoffKQpjFx9xfaFLRox3P5WIxAbXW9MLGe_xQ-OqGIciA5GpTVEA=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/9i5sEYebCiH_xVzZFT1HLn-My3luD3bSulTPeWq5OP8CQKqj3pwdg-LkQV54OJW1qRRZ8eq9tM7PI8Z9eWqIc-k=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbGfeLX7EPIR8JCzJznnZ-N3NrP9xqWms79zb0m8bEoEa3HMZSgIGKjvD_lk3EWMHCjl7oEkJez7akMEq7IqjD9_MAGpA=w1000",
+          "width": 1080,
+          "height": 2160
         },
         {
-          "sourceUrl": "https://play-lh.googleusercontent.com/v6y1SH_rQ3cfuKv973nH7vxlkFBnWvOWwUfqSGwoksXUoOyjLivYTgfWzB0-bLTyTnbx5O0u2a7dtjj9Edun=w1000",
-          "width": 600,
-          "height": 1067
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYRnRf6glbLc1TFMvNpToUkSl6tZCd40q0erVkmqnrttcMwofT_TZE8zxadxAmqbP-xTmAAiq0XjV_jegCagzokCy51-Zv3=w1000",
+          "width": 1080,
+          "height": 2160
+        }
+      ],
+      "fil": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZePId_0pcvOoumkEw28XJQQ4qf72khKNvLbS95nWk_tw4MrTk9LByqc3gC30sj1f3au-BtKXF4X6KjLaf0DtPAthhK9w8v=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZgMW34ab5gYIoSIyv4UhWpFTceXq0pKM2__3b46YBnHHpNPzwhvO0MTOD_xF-YTg9bFhuVo1t6k-_vqdpneXmh8kjBqbZP=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbMxZzyx1l_oJCXVW67OEtHuQOx2oOO6KoXRbjHFXWtqXrqyojzMvOAjy6VLIa2JJqJ7sGsVXh750bzam5wb3240TkeQjY=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbXvBt69giWnpG0ifl6PEmKYYt2YsIfj_QVUJxBqLT0OB5mJXQGXGHYq8Xo2a3rQLW85WUhwKRKUCW8PMMQt8RMOfAcF7o=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYzg3eJaLSJGSvPaub47qvJAiQ8ii14qKwF58p3BWS3APfyCgCi73saW9pOYnWzRrPVOey4dpqAlaMBK5Do_FR9Ykmc6pHA=w1000",
+          "width": 1080,
+          "height": 2160
+        }
+      ],
+      "hi": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZHuJYjVWI41ZDpodvJ1SAY6MQNELOvUjKHlkC-FxOIonDmA15uNtRiZon_htZ4Wf_TBMWRnAIv3OOXXyOPQqeVimgVCozr=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ3uk21Q_QEV3fPZAa-I_sEdKsvnw4fEUIHeZpjgl0xcg1eAj2-Ptt_KBzlRT_jm6IEjaWKsa34n2S4sFFfQU1SKae6IA=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphb3UEmSRfPTRVvPKuKYX2XYB0ThnHRjYfwKO_gDrIiOdxlaYw35s293pTpLJvyvnkzUtnf8x3vA7YUbA1BqtgcF9M8jYeY=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphai56ZDlWJPtHLkIgxlesN7yaDD0Tyr3yAh4_yDW4VyyCLrTYHLV-bOeVPRxJ2X7GdeZ8zYUwVTMBelEFgmujVzDkOufCmG=w1000",
+          "width": 1080,
+          "height": 2160
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZgglU8O5HCUW-G3LItpF5XyjZKWUtb3l3CFmUMKvjltUtiF4hSIc5Q8-VCn3erV2lLies_14cASKj4iTKyjsNRNP3vAg=w1000",
+          "width": 1080,
+          "height": 2160
         }
       ]
     }

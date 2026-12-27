@@ -1911,6 +1911,26 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-27",
+          "version": "2.0.2",
+          "kind": "update",
+          "verified": true,
+          "notes": "항구 마을을 가꾸고 달력에서 절약 기록을 관리해 보세요. 월간 합계는 통화별로 볼 수 있어요. QR 엽서에는 금액과 메모가 표시되지 않아요. 기본 테마 4종은 무료이며 별빛 항구 테마 팩과 광고 제거는 선택 구매 후 설정에서 복원할 수 있어요.",
+          "translations": {
+            "en": "Build a harbor town, log savings on the calendar and see monthly totals by currency. Share a QR postcard without amounts or notes. Four themes are free. The Starlight Harbor pack and ad removal are optional purchases you can restore in Settings.",
+            "ja": "港町を育てながらカレンダーに節約を記録し、通貨別の月間合計を確認できます。金額やメモを含まないQR絵はがきをシェアしましょう。無料テーマは4色。星空の港のテーマパックと広告削除は任意で購入でき、設定から復元できます。",
+            "zh": "建设海港小镇，在日历上记录节省的金额，按币种查看月度汇总。分享不含金额和备注的二维码明信片。提供四款免费主题，可另购星光港湾主题包或移除广告，并在设置中恢复购买。",
+            "ru": "Стройте портовый город, отмечайте сбережения в календаре и смотрите итоги месяца по валютам. Делитесь QR-открыткой без сумм и заметок. Четыре темы бесплатны. Покупки звёздной темы и отключения рекламы можно восстановить в настройках.",
+            "fil": "Magtayo ng bayang pantalan, itala ang ipon sa kalendaryo at tingnan ang buwanang kabuuan sa bawat pera. Magbahagi ng QR postcard na walang halaga o tala. May apat na libreng tema. Maaaring bilhin ang Starlight Harbor at pag-alis ng mga ad. Ibalik ang mga binili sa Mga Setting.",
+            "hi": "बंदरगाह वाला शहर बनाएँ, कैलेंडर में बचत दर्ज करें और हर मुद्रा का मासिक कुल देखें। रकम और नोट के बिना क्यूआर पोस्टकार्ड साझा करें। चार थीम मुफ़्त हैं। स्टारलाइट हार्बर थीम पैक और विज्ञापन हटाने का विकल्प अलग से खरीद सकते हैं। खरीदारी सेटिंग में बहाल करें।",
+            "es": "El nuevo calendario y los informes mensuales te permiten consultar el ahorro por moneda. Envía una postal QR de tu puerto sin importes ni notas. El tema Puerto Estrellado y la eliminación de anuncios se pueden restaurar en Ajustes.",
+            "pt": "Organize as economias no calendário e consulte os totais mensais por moeda. Compartilhe o porto em um cartão com QR, sem valores ou anotações. Restaure o tema Porto Estrelado e a remoção de anúncios nos ajustes.",
+            "fr": "Retrouvez vos économies dans le calendrier et les totaux mensuels par devise. Envoyez une carte postale avec code QR sans montants ni notes. Le thème du port étoilé et la suppression des publicités se restaurent dans les réglages.",
+            "de": "Sieh deine Ersparnisse im Kalender und die Monatssummen nach Währung. Teile eine QR-Postkarte ohne Beträge oder Notizen. Das Sternenhafen-Design und die Werbefreiheit lassen sich in den Einstellungen wiederherstellen.",
+            "id": "Catat penghematan di kalender dan lihat total bulanan per mata uang. Kirim kartu pos QR tanpa nominal atau catatan. Tema Pelabuhan Bintang dan penghapusan iklan dapat dipulihkan di Pengaturan."
+          }
+        },
+        {
           "date": "2026-12-20",
           "kind": "update",
           "version": "1.0.6",
@@ -1930,9 +1950,9 @@
           }
         }
       ],
-      "name": "세이브시티: 절약하고 도시 키우기",
-      "summary": "안 쓴 돈을 기록하면 코인이 쌓이고, 그만큼 내 도시가 자라납니다.",
-      "icon": "https://play-lh.googleusercontent.com/HxFiMwNJ4oCrUhriXTIDep9IdIIe9R5fSuGW8yY1whHbYwa7o79NrSvT3dQyaGPxiYvi1eXyhXqh_r3HAcCa",
+      "name": "SaveCity 세이브시티 절약 마을",
+      "summary": "오늘 아낀 돈을 기록하고 코인으로 마을을 가꿔요. 수달 모리와 함께하는 절약 습관 게임.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZX0mfSaAUwJg4XImQu-CvUNgzq0J_bPn4b3ceto_Qwpf8AI6IJyqFM7JTbMNazIVhPXJ4F03NB8fqU3fvjEWPuZEwKEVt2",
       "url": "https://play.google.com/store/apps/details?id=com.kennethapp.savecity"
     },
     {
@@ -2128,6 +2148,26 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-27",
+          "version": "3.0.2",
+          "kind": "update",
+          "verified": true,
+          "notes": "매매 화면을 새롭게 바꿨어요. 사무실을 꾸미고 MOON-07에서 7일간 도전한 뒤 QR 결과 카드를 공유해 보세요. 기본 테마 4종은 무료예요. 달 기지 거래소 테마 팩과 광고 제거는 선택 구매할 수 있고 설정에서 복원할 수 있어요.",
+          "translations": {
+            "en": "Explore a redesigned market, decorate your office and take on the seven-day MOON-07 challenge. Share a result card with a QR code. Choose from four free themes, with an optional Moon Base Exchange pack and ad removal. Restore purchases in Settings.",
+            "ja": "取引画面を一新しました。オフィスを飾り、7日間の MOON-07 に挑戦して、QRコード付きの結果カードをシェアできます。無料テーマは4色。月面基地のテーマパックと広告削除は任意で購入でき、設定から復元できます。",
+            "zh": "交易界面焕然一新。装饰办公室，参加为期7天的 MOON-07 挑战，分享带二维码的成绩卡。提供四款免费主题，可另购月球基地交易所主题包或移除广告，并在设置中恢复购买。",
+            "ru": "Новый рынок, украшения для офиса и семидневное испытание MOON-07. Делитесь карточкой результата с QR-кодом. Доступны четыре бесплатные темы. Отдельно можно купить лунную тему и отключение рекламы. Восстановить покупки можно в настройках.",
+            "fil": "Subukan ang bagong pamilihan, ayusin ang opisina at sumali sa pitong araw na MOON-07. Ibahagi ang resulta gamit ang QR card. May apat na libreng tema. Puwedeng bilhin ang tema ng base sa buwan at pag-alis ng mga ad. Ibalik ang mga binili sa Mga Setting.",
+            "hi": "बाज़ार का नया रूप देखें, अपना दफ़्तर सजाएँ और सात दिन की MOON-07 चुनौती खेलें। क्यूआर कोड वाला नतीजा कार्ड साझा करें। चार थीम मुफ़्त हैं। मून बेस एक्सचेंज थीम पैक और विज्ञापन हटाने का विकल्प अलग से खरीद सकते हैं। खरीदारी सेटिंग में बहाल करें।",
+            "es": "Estrenamos pantalla de operaciones, objetos para la oficina y el reto de siete días MOON-07. Comparte tu resultado con un código QR. El paquete de la base lunar y la opción de quitar anuncios se pueden restaurar en Ajustes.",
+            "pt": "Reformulamos a tela de negociação. Decore o escritório, participe dos sete dias de MOON-07 e compartilhe seu resultado por QR. Restaure o tema da base lunar e a remoção de anúncios nos ajustes.",
+            "fr": "Découvrez la nouvelle interface de négociation, décorez le bureau et relevez le défi MOON-07 en sept jours. Partagez votre score par code QR. Le thème de la base lunaire et la suppression des publicités se restaurent dans les réglages.",
+            "de": "Die Handelsansicht wurde überarbeitet. Richte dein Büro ein, spiele sieben Tage lang MOON-07 und teile deine Ergebniskarte per QR-Code. Das Mondbasis-Design und die Werbefreiheit lassen sich in den Einstellungen wiederherstellen.",
+            "id": "Coba tampilan perdagangan baru, hias kantor, dan ikuti MOON-07 selama tujuh hari. Bagikan kartu hasil dengan kode QR. Tema pangkalan bulan dan penghapusan iklan dapat dipulihkan di Pengaturan."
+          }
+        },
+        {
           "date": "2026-12-21",
           "kind": "update",
           "version": "2.1.4",
@@ -2147,9 +2187,9 @@
           }
         }
       ],
-      "name": "Star Stock",
-      "summary": "가상 주식 거래와 IPO, 미션, 사무실 꾸미기를 즐기는 투자 시뮬레이션 게임",
-      "icon": "https://play-lh.googleusercontent.com/tK84rDXkP0inygBJJO_aMPcEniEuSijteAyq3yEsT6kTPH4QwuCDALALy15VJZL3nfVxhc203J3Duu65uROM2w",
+      "name": "Star Stock 스타스톡 모의투자",
+      "summary": "가상 시세를 읽고 매매해 보세요. 뉴스 퀴즈로 수집품을 모으고 나만의 사무실을 꾸며요.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZBmSizplWehtTxBdvaPi7OLd9QV7ABJraRMawPQnB2uWrkupacX_AJkaWPFYNzs-mv3fz5puWVvW-hF-x9c9lrXOMpkxg",
       "url": "https://play.google.com/store/apps/details?id=com.starstock.app"
     },
     {

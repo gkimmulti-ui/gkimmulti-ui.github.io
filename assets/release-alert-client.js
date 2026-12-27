@@ -1,7 +1,7 @@
 /* Public Web Push UI. The Worker controls availability. */
 (()=>{
 'use strict';
-const base='https://kenneth-release-alerts.gkimmulti.workers.dev';
+const base='https://kenneth-release-alerts.kenneth-app-omk.workers.dev';
 const translations={
 ko:['출시 알림 받기','알림 신청 취소','이 앱의 Google Play 공개 출시 알림을 한 번 받습니다. 브라우저 알림 허용이 필요하며 언제든 취소할 수 있습니다.','이 환경에서는 웹 알림을 사용할 수 없습니다.','알림 설정에 실패했습니다. 다시 시도해 주세요.','알림 신청 완료','알림 신청 취소 완료','Google Play 다운로드','App Store 다운로드'],
 en:['Notify me on release','Cancel alert','Receive one alert when this app is publicly available on Google Play. Browser notification permission is required; cancel anytime.','Web notifications are not supported in this environment.','Could not update your alert. Try again.','Alert subscribed','Alert canceled','Download on Google Play','Download on App Store'],
@@ -149,6 +149,12 @@ async function browserPush(){
    const ready=await Promise.race([navigator.serviceWorker.ready,new Promise((_,reject)=>{const timer=setTimeout(()=>reject(Error('worker')),10000);navigator.serviceWorker.ready.then(()=>clearTimeout(timer),()=>clearTimeout(timer));})]);
    if(ready.scope!==reg.scope)throw Error('worker');
    let subscription=await ready.pushManager.getSubscription();
+   // Renew an obsolete key only during an explicit subscription on this scope.
+   const priorKey=subscription?.options?.applicationServerKey;
+   if(priorKey&&b64(new Uint8Array(priorKey))!==config.publicKey){
+    if(!await subscription.unsubscribe())throw Error('renew');
+    subscription=null;
+   }
    if(!subscription)subscription=await ready.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:decode(config.publicKey)});
    return subscription;
   })().finally(()=>{pushSetup=null});

@@ -2361,6 +2361,40 @@
       "summary": "12별자리 점 잇기와 별이야기, 나만의 밤 꾸미기와 화면 속 동행",
       "icon": "https://play-lh.googleusercontent.com/FudvjWm5YcZx6IkULcCqOhqI3I02j25jumzJCUH0vHMSVyXnxQSDcOs8YCZRmV5peGJ08VW9qcgPeq7O9JNFJw",
       "url": "https://play.google.com/store/apps/details?id=com.kennethapp.zodimi"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.christmiles",
+      "slug": "christ-miles",
+      "firstSeen": "2026-12-27",
+      "history": [
+        {
+          "kind": "release",
+          "date": "2026-12-27",
+          "verified": true,
+          "version": "1.1.5",
+          "notes": "공식 고객센터 공지·문의 링크와 광고 개인정보 선택·연령 보호 기능을 추가했습니다. 헬스 커넥트 연동 시 광고를 표시하지 않습니다.",
+          "translations": {
+            "en": "Added links to official customer support notices and inquiries, advertising privacy choices and age safeguards. Ads are not displayed when Health Connect is linked.",
+            "ja": "公式サポートのお知らせ・お問い合わせリンク、広告のプライバシー設定、年齢保護機能を追加しました。ヘルスコネクト連携時は広告を表示しません。",
+            "zh": "新增官方客服公告和咨询链接、广告隐私选项及年龄保护功能。连接健康数据共享平台 Health Connect 时不显示广告。",
+            "ru": "Добавлены ссылки на объявления и обращения в официальную службу поддержки, настройки конфиденциальности рекламы и возрастные ограничения. При подключении Health Connect реклама не отображается.",
+            "fil": "Idinagdag ang mga link sa opisyal na abiso at suporta, mga pagpipilian sa privacy ng ad at proteksyon ayon sa edad. Walang ads kapag nakakonekta ang Health Connect.",
+            "hi": "आधिकारिक ग्राहक सहायता की सूचनाओं और पूछताछ के लिंक, विज्ञापन गोपनीयता विकल्प और आयु सुरक्षा जोड़ी गई। Health Connect लिंक होने पर विज्ञापन नहीं दिखाए जाते।",
+            "es": "Añadimos enlaces a avisos y consultas del soporte oficial, opciones de privacidad publicitaria y protección por edad. No se muestran anuncios al conectar Health Connect.",
+            "pt": "Adicionamos links para avisos e consultas do suporte oficial, opções de privacidade de anúncios e proteção por idade. Não há anúncios quando o Health Connect está vinculado.",
+            "fr": "Ajout de liens vers les annonces et demandes du support officiel, de choix de confidentialité publicitaire et de protections liées à l’âge. Aucune publicité lorsque Health Connect est connecté.",
+            "de": "Links zu offiziellen Support-Mitteilungen und Anfragen, Datenschutzoptionen für Werbung und Altersschutz wurden ergänzt. Bei verbundenem Health Connect wird keine Werbung angezeigt.",
+            "id": "Menambahkan tautan pengumuman dan pertanyaan dukungan resmi, pilihan privasi iklan, serta perlindungan usia. Iklan tidak ditampilkan ketika Health Connect ditautkan."
+          },
+          "storeMetadataUpdateDate": "2026-12-25",
+          "storeDate": "2026-12-25"
+        }
+      ],
+      "name": "Christ Miles: 예수님과 걷기",
+      "summary": "걸음을 기록하고 성경 이야기와 음성 묵상으로 순례의 시간을 가져보세요.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYk0SxBsfQxg33FFlECTEUUy6ExVIdfE0eFqHBW3zwAmi1MIAzWrNgJNvDDTE5MZ8j9qYBPkQE6CI0hXZB7PxSZDtUZpfRn",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.christmiles"
     }
   ]
 }

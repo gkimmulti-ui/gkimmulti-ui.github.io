@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "apps": [
     {
+      "slug": "christ-miles",
+      "name": "Christ Miles: 예수님과 걷기",
+      "nameEn": "Christ Miles: Walk with Jesus",
+      "androidPackageId": "com.kennethapp.christmiles",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.christmiles"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/christ-miles/"
+    },
+    {
       "slug": "bdayori",
       "name": "Bdayori 비데이오리 - 생일 알림",
       "nameEn": "Bdayori: Birthday Reminders",

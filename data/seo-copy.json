@@ -175,6 +175,10 @@
     "bdayori": [
       "Bdayori 비데이오리 | 생일 알림·축하 카드 앱",
       "생일을 기억하고, 사진 카드, 케이크, 음악으로 축하해 주세요."
+    ],
+    "christ-miles": [
+      "Christ Miles | 예수님과 함께 걷는 성경 순례",
+      "걸음을 기록하고 성경 이야기와 음성 묵상으로 순례의 시간을 가져보세요."
     ]
   },
   "en": {
@@ -353,6 +357,10 @@
     "bdayori": [
       "Bdayori | Birthday Reminders and Photo Cards",
       "Remember birthdays and celebrate with personal photo cards, cake and music."
+    ],
+    "christ-miles": [
+      "Christ Miles | Walk with Jesus",
+      "Record your steps and explore Bible stories with quiet spoken reflections."
     ]
   }
 }

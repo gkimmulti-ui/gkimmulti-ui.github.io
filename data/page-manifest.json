@@ -5,7 +5,15 @@
     "lang": "ko",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "03ac958bfd34fdb9d8379ca69cc134b4cf83ee241ba696cd2658a24e00afafae"
+    "sha256": "ca88bae0788cc116f1e08a86449ec0a47eabe467fbd52d92fc1d547502fd3529"
+  },
+  {
+    "url": "https://gkimmulti-ui.github.io/apps/christ-miles/",
+    "path": "apps/christ-miles/index.html",
+    "lang": "ko",
+    "app": "christ-miles",
+    "lastmod": "2026-12-27",
+    "sha256": "5e0fba85d54a85c04f7094c8dc037bb94376bc62a29dc42b912bf497a9088ef0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/bdayori/",
@@ -13,7 +21,7 @@
     "lang": "ko",
     "app": "bdayori",
     "lastmod": "2026-12-27",
-    "sha256": "bbb843cb98978759b42e1e535eca5385aad986ff605e181b254f10a1bb554086"
+    "sha256": "16db70b5657c6c1dc06d6948f6841714a78344b91473d94c6a4a3be1c7039b26"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/meowbini/",
@@ -21,7 +29,7 @@
     "lang": "ko",
     "app": "meowbini",
     "lastmod": "2026-12-27",
-    "sha256": "9b5bf1bd58655d1c0d47e6107c8b3b22138f41ad405e2a8e4144405f435b9634"
+    "sha256": "710b44d17c00521ea042af6859a6a492a64b2aba6a1b4258f6029dcb54c99bda"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/robipip/",
@@ -29,7 +37,7 @@
     "lang": "ko",
     "app": "robipip",
     "lastmod": "2026-12-27",
-    "sha256": "2f0fe388cc34f6e60dc46fc9fce25f00f6f1d57282123792efcafd5630bbd26d"
+    "sha256": "98894796b4aae06a0f69bab4f8369be8915b5cddb5c4c8d71a42487c19ab2be3"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/drakumi/",
@@ -37,7 +45,7 @@
     "lang": "ko",
     "app": "drakumi",
     "lastmod": "2026-12-27",
-    "sha256": "d410dc96af92dd011389114f72a1ebfb333b1a998b4daa78bf361907636cf62a"
+    "sha256": "f24ce2e184aee8eb66d4b2972352946c06b3f0adba93e0a48a3d07f777154b12"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/sylvomi/",
@@ -45,7 +53,7 @@
     "lang": "ko",
     "app": "sylvomi",
     "lastmod": "2026-12-27",
-    "sha256": "b400fe5a270dd709bb809aa0b329253d928931fe2c8702795f72a07ec9f4d69c"
+    "sha256": "efa8b942eb62328f957f5cc8ea8915681ec1a02c79511713e976a261394cfcbf"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/whalopip/",
@@ -53,7 +61,7 @@
     "lang": "ko",
     "app": "whalopip",
     "lastmod": "2026-12-27",
-    "sha256": "0bea01dc59bbb0cbb8aa87743a42d114ee9b155a7312ede5a60d9d2e613454d7"
+    "sha256": "5ac6f9a986c1ad5b59da0bbed6841945ee0eaca2ff74f6dfd2413813439e4369"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/zodimi/",
@@ -61,7 +69,7 @@
     "lang": "ko",
     "app": "zodimi",
     "lastmod": "2026-12-27",
-    "sha256": "65342c3224fcbfb5fb76c537f1f4ac472c00b1218aae436fcf5c6701b17dbb1c"
+    "sha256": "fea591cf6e995fc657db2e2dfd8cf01c730c2af017a1121d4434b38853570c4a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/halopip/",
@@ -69,7 +77,7 @@
     "lang": "ko",
     "app": "halopip",
     "lastmod": "2026-12-27",
-    "sha256": "d99f5ffc2a30a4c1144da8e753f16288d0028cf033494d46eb4b155dab4c7b35"
+    "sha256": "ac4eb3e801967294ba212841cb57d933f45372f05ba30a305601d96267c3e817"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/bracketbud/",
@@ -77,7 +85,7 @@
     "lang": "ko",
     "app": "bracketbud",
     "lastmod": "2026-12-27",
-    "sha256": "46d5a32534079b9e9fa2c123ed1e6337c6416a848779609841c429566c12c0fc"
+    "sha256": "59a557da1c27364a3014cca309a6ffbdd192128af78e48c8536ab3af4002a01d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/bagsum/",
@@ -85,7 +93,7 @@
     "lang": "ko",
     "app": "bagsum",
     "lastmod": "2026-12-27",
-    "sha256": "4781c7a3ce1a99074a66861655fda226c7a667328ab51ff6338d814d6c30be41"
+    "sha256": "ee345896781151c55ead2371b8ace2f610b01bd5b0248f0056ea1e0f3154cbc3"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/rowmio/",
@@ -93,7 +101,7 @@
     "lang": "ko",
     "app": "rowmio",
     "lastmod": "2026-12-27",
-    "sha256": "3699e34680574033c717eae32cef0ffdf195abd9f58712f0973797ddd47998c2"
+    "sha256": "aa86ae5749821c16d54c2cf8eadfcd8a637f15ad4dfe4aebeb70bba9aba7b81b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/pocketsanta/",
@@ -101,7 +109,7 @@
     "lang": "ko",
     "app": "pocketsanta",
     "lastmod": "2026-12-27",
-    "sha256": "90fb5705730c999e5001562284e447588cce8d58febb37e39da7739e54dd7d37"
+    "sha256": "6bc5bad28195b6fe54786b265b580dbc3f74495f273aad65e38b579479fd0b91"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/lumascape/",
@@ -109,7 +117,7 @@
     "lang": "ko",
     "app": "lumascape",
     "lastmod": "2026-12-27",
-    "sha256": "0ec16740b0c32bbdbf29e4bd75866ed06e9a6b983a97caeddc3ce0881051d1df"
+    "sha256": "3f68c310b08bcdd658a8d680753770131438753eb4c3c5ca451e418c104b1482"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/ttirang/",
@@ -117,7 +125,7 @@
     "lang": "ko",
     "app": "ttirang",
     "lastmod": "2026-12-27",
-    "sha256": "41783304c52bcb4b1c3bd6012cc690d6321de9b02904eef141b9d9f64901b614"
+    "sha256": "0ecb5fa865f52e85244e240dca467b2f7c6190f65c0f7304a231a5293a7702c9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/levelday/",
@@ -125,7 +133,7 @@
     "lang": "ko",
     "app": "levelday",
     "lastmod": "2026-12-27",
-    "sha256": "d6fadb297d485a4275f62e3c772814946262db9ed91a90df8d25dd48d9a1b76b"
+    "sha256": "ae9dd548d71606162a83eead89d49e70e130207348ca7c3909b73c8bc5e2b535"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/littleheroes/",
@@ -133,7 +141,7 @@
     "lang": "ko",
     "app": "littleheroes",
     "lastmod": "2026-12-27",
-    "sha256": "612c401b2fdd3d74d69395e1a5cc9e055eca5b384e245d472d7624747cd8ca44"
+    "sha256": "d95a09ee74e989efe67959af26b730aa32c4c3a3790e1e91216fb1d4012854f0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/nightmarket/",
@@ -141,7 +149,7 @@
     "lang": "ko",
     "app": "nightmarket",
     "lastmod": "2026-12-27",
-    "sha256": "deb1efa00d0154574cdebf163df3ad677cee91c63612077e0f92938bed0a4219"
+    "sha256": "dca60182c5306ed36c40c960e157eb5da4331bceba41a630f641b8f9178477d0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/pocketdino/",
@@ -149,7 +157,7 @@
     "lang": "ko",
     "app": "pocketdino",
     "lastmod": "2026-12-27",
-    "sha256": "cdddd3e80735ac23c0c93745e2d2674d01e208fdafeb2bfc4e386d3f89c99526"
+    "sha256": "2a89b730e857188d2492051e49aaaa482360a855b55283882e83431cf93335ad"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/pocketjesus/",
@@ -157,7 +165,7 @@
     "lang": "ko",
     "app": "pocketjesus",
     "lastmod": "2026-12-27",
-    "sha256": "73205aa87377485997a10b8e6dcf95cdb92352543027e6caba87f8337c5c671f"
+    "sha256": "03d832d4ce3c4be83b0c222e760fded02030893624844e821e2a528eb6c10f4f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/rateshift/",
@@ -165,7 +173,7 @@
     "lang": "ko",
     "app": "rateshift",
     "lastmod": "2026-12-27",
-    "sha256": "5b41bf905bc7a2fbd013a13621a7b24221ef213d1e262dec53ffd727cf27240f"
+    "sha256": "3df770bba157076ed800268ffb5077882b27b4dc5317acbc4c913a52d27177bb"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/savecity/",
@@ -173,7 +181,7 @@
     "lang": "ko",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "3f32b187e756304f999b47655ebe0de2d5fb2a5d366553a1d468bb21aecc5a2f"
+    "sha256": "298e173f39628f6f2d480c9ab4eea9a0c7d50df60bfca7c72e9a86c3313f6259"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/howlong/",
@@ -181,7 +189,7 @@
     "lang": "ko",
     "app": "howlong",
     "lastmod": "2026-12-27",
-    "sha256": "1f37aab030737afb9fb898e85203f3770a02610b62ea4af57de59a5cf1cfe0b1"
+    "sha256": "97a758cde5f23d444802a18d55b7a1f7c8fac1327652d20d834937be08f19c6a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/starstock/",
@@ -189,7 +197,7 @@
     "lang": "ko",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "5b8b5198fce4afd2b984a296e2028ac37da205a635fba6f04c2b1bf361217b04"
+    "sha256": "669f5fb9263797bc2107bf1d28f5ac2759d2b5b49a4515e1978741c34c386516"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/deepdig/",
@@ -197,7 +205,7 @@
     "lang": "ko",
     "app": "deepdig",
     "lastmod": "2026-12-27",
-    "sha256": "71d20601b06bc9e0c6a4f79a8765057d0eeac0ff73123c0af05f73c8f6a3b398"
+    "sha256": "320b5e174ea50fbce170999dfa1090b055df57fb2d4df74ca0348b9e0f13050f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/quizaura/",
@@ -205,7 +213,7 @@
     "lang": "ko",
     "app": "quizaura",
     "lastmod": "2026-12-27",
-    "sha256": "de03b70c939fc43ab33fec769460115bf8a2698a3f08684b9907ed7abed15c2e"
+    "sha256": "14bea464a8ce7940b787891901b432c51c1e34ae83f13b671b2297d5804cebd6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/snapclean/",
@@ -213,7 +221,7 @@
     "lang": "ko",
     "app": "snapclean",
     "lastmod": "2026-12-27",
-    "sha256": "7e7d17e39a900d6f24cfeaab194badff7d3fc1d32906893d7945c08357562c65"
+    "sha256": "6d7e84c1ef5690148bcc748cb63c6a811868115b7be0bee205107b43fdeaabb8"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/lumiday/",
@@ -221,7 +229,7 @@
     "lang": "ko",
     "app": "lumiday",
     "lastmod": "2026-12-27",
-    "sha256": "60cca168246ade90d10338a9d3ff0a51d0820feaf5a99688d0895113fb4754ae"
+    "sha256": "310316e4d181df47b72915c01c78ce898fcc9db340049936d087a1145a58cd6b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/maeum/",
@@ -229,7 +237,7 @@
     "lang": "ko",
     "app": "maeum",
     "lastmod": "2026-12-27",
-    "sha256": "fe7d5bc44066b0caf8ab65fc34775875dc2bd19e83c4dfcde13e142c9fca90ff"
+    "sha256": "90fe394ecda64bde386c72cf07c819d82a8d7a7e4244035fac41fdcf721f661f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/snaplog/",
@@ -237,7 +245,7 @@
     "lang": "ko",
     "app": "snaplog",
     "lastmod": "2026-12-27",
-    "sha256": "c5f0d716dd41a426372c21f3aead7cc019b3218176795661fd1496026903a892"
+    "sha256": "301b57cca32e3598b0cc47bc305cf4576035332d562a6cb82755d4bff3c6f34b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/lightwall/",
@@ -245,7 +253,7 @@
     "lang": "ko",
     "app": "lightwall",
     "lastmod": "2026-12-27",
-    "sha256": "fcb9250915c10933498ed44707bc1aaeb873a711fd2ed1557c63a0b0545bc783"
+    "sha256": "826e7aea74ecb6611bd7e6d5d1783a33008237c9865ce04c43da57a51830e571"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/holyground/",
@@ -253,7 +261,7 @@
     "lang": "ko",
     "app": "holyground",
     "lastmod": "2026-12-27",
-    "sha256": "813ada060746ee2ea38deb19665e1c287588808e0a13b3e6996363f93a89be0d"
+    "sha256": "af8baaa43617fafb5bfe191e7412608b71dfd9cbeb8c40791be125f9186a3e41"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/chaengkim/",
@@ -261,7 +269,7 @@
     "lang": "ko",
     "app": "chaengkim",
     "lastmod": "2026-12-27",
-    "sha256": "db4a646ed8562bffca5179b37bf19c5e3560d934f5cb37fa6342a0b018093125"
+    "sha256": "3f88ed6e7dca187cf86224af55fbd7ab36c99c6913a01f22c3cf22090e515b58"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/slimjoy/",
@@ -269,7 +277,7 @@
     "lang": "ko",
     "app": "slimjoy",
     "lastmod": "2026-12-27",
-    "sha256": "e2ffec224f1aed260395094338b750b0b05a94196669d7f315096500b6c7f33f"
+    "sha256": "9ed132370c6cd5f27d06638e609f40bcb5dd4b6ac04b5d454ba55702f337ec7e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/lightled/",
@@ -277,7 +285,7 @@
     "lang": "ko",
     "app": "lightled",
     "lastmod": "2026-12-27",
-    "sha256": "2c9424053613f981585642761d1c2f7ad2c36f2c9dc6b36cc2ec439a9fe19751"
+    "sha256": "3f0839d744800b386c9d6e0cbce43dc05f15f338098f8dc7240eceae179f3e6e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/lotto/",
@@ -285,7 +293,7 @@
     "lang": "ko",
     "app": "lotto",
     "lastmod": "2026-12-27",
-    "sha256": "f5b8390360195eeb5c5e70be3dd352e936ee81863f4fa49bb6ae03d61f4661e4"
+    "sha256": "a306cbd831034f95fb1420b7be1643a112ddcbd798bf1c700e8555806948009d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/kingdom/",
@@ -293,7 +301,7 @@
     "lang": "ko",
     "app": "kingdom",
     "lastmod": "2026-12-27",
-    "sha256": "6098a828bbbf356ccf7bcaf792863ef7fc82e2e5df7b25c441fa4fe6e14a3030"
+    "sha256": "86b3aef7ea41368cedfa6a79d832f2aa7eefa70ddd4a1a6897c5f4fa2a21b6e3"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/16mode/",
@@ -301,7 +309,7 @@
     "lang": "ko",
     "app": "16mode",
     "lastmod": "2026-12-27",
-    "sha256": "af109d005b320a723aa5a197e8a84d1663a3d551146a9706513a15e99c8a40e2"
+    "sha256": "d0a77719e475674badd159c1b8f84bd47ac81b4ae14e57eeda27a6791645cf4f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/dottomint/",
@@ -309,7 +317,7 @@
     "lang": "ko",
     "app": "dottomint",
     "lastmod": "2026-12-27",
-    "sha256": "df7cc224489c65b81623aae8918b5f3176a7f47c8b6ea8c630c812be5d9803bb"
+    "sha256": "1b65cfa15d869e8a4785f2ef0493565a1638ef90ea5430f3e7b372f965816d21"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/hushmio/",
@@ -317,7 +325,7 @@
     "lang": "ko",
     "app": "hushmio",
     "lastmod": "2026-12-27",
-    "sha256": "3bbbde68d3c4c3626e0687bbcfbadbe862141b94fe9957f44aea6be7bd9482e2"
+    "sha256": "e54073d2d4b4ed4bc18e3b775a600599897598f950231687e6402fcb91993c78"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/phrasepip/",
@@ -325,7 +333,7 @@
     "lang": "ko",
     "app": "phrasepip",
     "lastmod": "2026-12-27",
-    "sha256": "316dd6549036a8fc03adcff11008f4e843e05c62386e1f4ac124a6ec22d05f89"
+    "sha256": "b80c658a683492bfaed89679ef2e21aa4e03f0840bc8fd7b00b1e107418a87e4"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/roomnobi/",
@@ -333,7 +341,7 @@
     "lang": "ko",
     "app": "roomnobi",
     "lastmod": "2026-12-27",
-    "sha256": "20f2be6d1afd3899b815a6994361f50fac1afe9da72db02deec653236dd496ed"
+    "sha256": "4e5985383f44198e82cee75ac2743f85eabfe91e477b5021bd91ee48b2fe88b6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/morsepip/",
@@ -341,7 +349,7 @@
     "lang": "ko",
     "app": "morsepip",
     "lastmod": "2026-12-27",
-    "sha256": "816cd02d37b9230aa657514baffa7cf72f9e196adcef78dac9d7658037cd1114"
+    "sha256": "4676b9d3faa98506efd81b80b80871b59943ef46cae1d3222166bd906d6a0ed8"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/boopiri/",
@@ -349,7 +357,7 @@
     "lang": "ko",
     "app": "boopiri",
     "lastmod": "2026-12-27",
-    "sha256": "fb3035c837d8b98d76435dfbf9833454df2d20c7a9daa4ee844f1a3587753cf7"
+    "sha256": "3b454f2fd801dd7900e3e85c771a49e5ca21ffa7b5853bf2d59801d669e145c1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/",
@@ -357,7 +365,15 @@
     "lang": "en",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "b2af873ab0baf3ddce31b447e69eebad321779d16842e9e1def0474d7f19cf2f"
+    "sha256": "628a078fa41a94e73c77c8cdeccaca4dd805206d60b320e3e88d7316ed9381c7"
+  },
+  {
+    "url": "https://gkimmulti-ui.github.io/en/apps/christ-miles/",
+    "path": "en/apps/christ-miles/index.html",
+    "lang": "en",
+    "app": "christ-miles",
+    "lastmod": "2026-12-27",
+    "sha256": "f14a853ff85abdb054f4a7cb62ae51b42f5a8e34faa96a495443c920151a347c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/bdayori/",
@@ -365,7 +381,7 @@
     "lang": "en",
     "app": "bdayori",
     "lastmod": "2026-12-27",
-    "sha256": "cf1303a5fc79c764790dc894c3cdd7085cebafe7e17c5e1fc33701f025fe2e56"
+    "sha256": "e85f7ac3a8c7c1ade702a5677a3c20fa0223869d4d9c25a1332f6fbb1330e225"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/meowbini/",
@@ -373,7 +389,7 @@
     "lang": "en",
     "app": "meowbini",
     "lastmod": "2026-12-27",
-    "sha256": "d40a4616fa2b9668953a342a52da90b2b273301c0dc2c3feccac7eb6ca4f60ff"
+    "sha256": "387a49fe520e10b58ed2fcdc5e38ea05ab7f91ac08c268f4dd0db976cc13230d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/robipip/",
@@ -381,7 +397,7 @@
     "lang": "en",
     "app": "robipip",
     "lastmod": "2026-12-27",
-    "sha256": "0f43a58bf5ce7e1cbf7914ec17718e39a7948b2460d1ca8dc405e49dd8c126c6"
+    "sha256": "814f6b838670b6238af598b00a68f774d408a8f9848aa9f3aea39c844238e846"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/drakumi/",
@@ -389,7 +405,7 @@
     "lang": "en",
     "app": "drakumi",
     "lastmod": "2026-12-27",
-    "sha256": "bf346ab8b2be1fa03386f936524fb65bb5e7218684deb3d71cc38be04890eecb"
+    "sha256": "e9e15cf3e4e1b4e3f177c4a540c7a6f3ddbe6b097c9d910f62461f096d9da7e7"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/sylvomi/",
@@ -397,7 +413,7 @@
     "lang": "en",
     "app": "sylvomi",
     "lastmod": "2026-12-27",
-    "sha256": "d608ff2cf76387ea4d113d24d468ffe13a66cfc390fe18f6666b3eed0b66ad12"
+    "sha256": "0614afdb3780b909e9f7201b5a929da28befe2a97cab21b1a0b50f5ab2b69357"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/whalopip/",
@@ -405,7 +421,7 @@
     "lang": "en",
     "app": "whalopip",
     "lastmod": "2026-12-27",
-    "sha256": "354ad625e5acb4526abdf229e4b0cebfebd76f89ef35665e71dda73d0b237559"
+    "sha256": "a112b1613438091425e4d5ccbe86d6d80e09be5d96d5268abe5d5683eb29c0a0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/zodimi/",
@@ -413,7 +429,7 @@
     "lang": "en",
     "app": "zodimi",
     "lastmod": "2026-12-27",
-    "sha256": "95f4e4c967dc9514f693b5b0922d5a0b4e73fb4f4f6081493cae3844e270d70d"
+    "sha256": "11579d211bf877368402124ed2c22224ab8cb39e1e89bb7c3c6812f406a65930"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/halopip/",
@@ -421,7 +437,7 @@
     "lang": "en",
     "app": "halopip",
     "lastmod": "2026-12-27",
-    "sha256": "e7a27d65304db660a8abad125354d9d3d9bdc2e400f6dd1de14ce8e8dbfbaba7"
+    "sha256": "e53c8eeb460191d984899e82cc0d95401445d4bb286c0f698e93ad4a8ff72547"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/bracketbud/",
@@ -429,7 +445,7 @@
     "lang": "en",
     "app": "bracketbud",
     "lastmod": "2026-12-27",
-    "sha256": "6e056fe5ac7a58c79eb1dc67cceddfe87c00f2211caef1bb55c7695db0606e81"
+    "sha256": "651afae2901f13cf3b1564020d8af2bba1518a0c3b985d1d712245b409a2c72b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/bagsum/",
@@ -437,7 +453,7 @@
     "lang": "en",
     "app": "bagsum",
     "lastmod": "2026-12-27",
-    "sha256": "0f4c9016f7c1c53de3f894b37fa1cdf1bf19f81d9586b85e3fb589546a5572f6"
+    "sha256": "3f46a0bca0c3ebe41e441068fb980be136c7aede517696fdeebb37e4132dd28a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/rowmio/",
@@ -445,7 +461,7 @@
     "lang": "en",
     "app": "rowmio",
     "lastmod": "2026-12-27",
-    "sha256": "32a5f8903d10ae12a8632a710e69e814b6dc6786bb162a053072660045c11b9d"
+    "sha256": "d6b3e099eedd2e8ca6e2a7498bc67864bfa793af8e9f65744f542d68315d9040"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/pocketsanta/",
@@ -453,7 +469,7 @@
     "lang": "en",
     "app": "pocketsanta",
     "lastmod": "2026-12-27",
-    "sha256": "6e19a867732bd0dfd72ca0663fe74283be1273777c780301bb932141235af61b"
+    "sha256": "7340e83b36e97b4836326f6ef2515c48a4637106fa7e2321f293726808a735ce"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/lumascape/",
@@ -461,7 +477,7 @@
     "lang": "en",
     "app": "lumascape",
     "lastmod": "2026-12-27",
-    "sha256": "cf175fb477d5d30ba58a1007676c41897fc771164c3b53340b45a40493b43aea"
+    "sha256": "8818f4f710c1565b3a8fd221acefa8546ce5a6604adcc580a1607a3e472d07b3"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/ttirang/",
@@ -469,7 +485,7 @@
     "lang": "en",
     "app": "ttirang",
     "lastmod": "2026-12-27",
-    "sha256": "f1c9b24c0daa18129e5e54aa13e4215e206cab4e643edc6a535de9db0d88c266"
+    "sha256": "baccd50d9f6f8f60b32e79e7f2bc9ecf868d49d36937d199f777f6968e55f305"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/levelday/",
@@ -477,7 +493,7 @@
     "lang": "en",
     "app": "levelday",
     "lastmod": "2026-12-27",
-    "sha256": "d8184ad658bd5e59f2be612bcd7c9d6670c65cd74521dbbc6d3b8cb2d6ca5c66"
+    "sha256": "8d191a68dcd6b8f9aa4e757f369d6adc825d1ec1a5850cda5fbe31a1aae020c6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/littleheroes/",
@@ -485,7 +501,7 @@
     "lang": "en",
     "app": "littleheroes",
     "lastmod": "2026-12-27",
-    "sha256": "83ffba2948c7d60b75c2f9ed26fde579d95759ef75319574a39f4d2aa1efd86c"
+    "sha256": "6f9a43d17ca83596bbbcf3890460d9612f012cc9553101150f22e0ca67bff575"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/nightmarket/",
@@ -493,7 +509,7 @@
     "lang": "en",
     "app": "nightmarket",
     "lastmod": "2026-12-27",
-    "sha256": "1660e1980b893b1b65d38cc1837c094373066df63f0d41b2fcda5f9daf801cc4"
+    "sha256": "3befdae9e921860fb061f196198f6cd06b309fb94ffa3bea843a0be49143b4e9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/pocketdino/",
@@ -501,7 +517,7 @@
     "lang": "en",
     "app": "pocketdino",
     "lastmod": "2026-12-27",
-    "sha256": "923645d3c898fd9d3894ec2bf91325fd07a6c1175950b9053111bf89e6f94745"
+    "sha256": "ed436b43d97b0862736fbea7e188360a25e6a08a40fa05c8c0c2f3e12675c5eb"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/pocketjesus/",
@@ -509,7 +525,7 @@
     "lang": "en",
     "app": "pocketjesus",
     "lastmod": "2026-12-27",
-    "sha256": "88f763aede522697abb97a4bc83cd5f98d09924f8e130fe5051aac524a013d6b"
+    "sha256": "a0041725594286b649d96edf98aade80b7fc8acbdfed2246d252d2ba329ce3f3"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/rateshift/",
@@ -517,7 +533,7 @@
     "lang": "en",
     "app": "rateshift",
     "lastmod": "2026-12-27",
-    "sha256": "f5ce84596380c51564dd6c62268a9a09c96872d4834d10c8690c8c8da8ef4b82"
+    "sha256": "e87a6bbe777ce536cef3b1e42e9a3344c239142492a0f7b7fd4f2d7d93e0af9b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/savecity/",
@@ -525,7 +541,7 @@
     "lang": "en",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "b01824422312da58328065628995ce74bb90169d75d8a0817f4d6c562d761e67"
+    "sha256": "66eecfff25ab16b5a412769ca24741e42c5c48c72b8df141a0f08f28f7b10d12"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/howlong/",
@@ -533,7 +549,7 @@
     "lang": "en",
     "app": "howlong",
     "lastmod": "2026-12-27",
-    "sha256": "c1d59d65527cea908492b7df30ad069fca9c8dd1c52b6233090b4a4366dae7f3"
+    "sha256": "1a05bf6b2a70ad8a849b71dc91079e76e3fa6e1ad12cc2eaeb3027ac87ec5d04"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/starstock/",
@@ -541,7 +557,7 @@
     "lang": "en",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "da08057c3fe978a8b3d820cde4b01b0a20f67cf849d368c2ca260311b40cb8c0"
+    "sha256": "23e8697d5dea5fe7c934c8375f1e6ab37a50f49a1fde2e65950b5074a838e86b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/deepdig/",
@@ -549,7 +565,7 @@
     "lang": "en",
     "app": "deepdig",
     "lastmod": "2026-12-27",
-    "sha256": "059f7853e20d3cb93507fae5775dbe22fd3d33c2b95fb7a9823ab3ff0600d167"
+    "sha256": "04003dd15228a5945895e77b563ca444482f29cec0410cd24141ac7c027be894"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/quizaura/",
@@ -557,7 +573,7 @@
     "lang": "en",
     "app": "quizaura",
     "lastmod": "2026-12-27",
-    "sha256": "cfd93fa619913033c6e38ed6f72c96526d02fc28c78bb69ff259c644297ab0b0"
+    "sha256": "b63a5de7d72e327f4205e01afde54a15cceccf3f642b2aab4d5260ab2c4da3ea"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/snapclean/",
@@ -565,7 +581,7 @@
     "lang": "en",
     "app": "snapclean",
     "lastmod": "2026-12-27",
-    "sha256": "9aead7bc3361438ca53ca512adff83d480d3264591d7b6afc139e26d4d0d03a3"
+    "sha256": "e70cff1fc354f08823130d77d24ba8c62d21cb88e9ce06f378c60e301170035e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/lumiday/",
@@ -573,7 +589,7 @@
     "lang": "en",
     "app": "lumiday",
     "lastmod": "2026-12-27",
-    "sha256": "41a35321845ecece2b53b4c0fbfead1e996041e8cb1962fd54d7a61fc81752d3"
+    "sha256": "3521224d2a78bd02476dfa7ee3a5818d5c800bd17690603c0fc14b8f59416377"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/maeum/",
@@ -581,7 +597,7 @@
     "lang": "en",
     "app": "maeum",
     "lastmod": "2026-12-27",
-    "sha256": "abe878365ecb8b074343780011e3401e3335d6f5953cd14ff3d67787865b1c02"
+    "sha256": "444f9ea779757363f433de1da8c9545a92d66219b030556c8465ab54be0eade5"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/snaplog/",
@@ -589,7 +605,7 @@
     "lang": "en",
     "app": "snaplog",
     "lastmod": "2026-12-27",
-    "sha256": "aa5d5f056f33e2fb9f8aef2d264f16b86db22a724d91eed4bbc3444ee456a07a"
+    "sha256": "3d1dda7cca4e21f0a1dbf93a504f2a5c70c57ce3def381b74210c1855b3fb4e7"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/lightwall/",
@@ -597,7 +613,7 @@
     "lang": "en",
     "app": "lightwall",
     "lastmod": "2026-12-27",
-    "sha256": "f46b2a3d7d083cac1f5c9a27d7849fdbbbd6beebadffc5c6d1a8e741a8feb727"
+    "sha256": "f2eba8fe4b95d4f1209577fbae7ec0e009154f000940dc6290a9d1e2f26764c4"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/holyground/",
@@ -605,7 +621,7 @@
     "lang": "en",
     "app": "holyground",
     "lastmod": "2026-12-27",
-    "sha256": "29e259c5ec4982d974e9fb7f31e9d6a465955b9d9fb8a8fc3c236a198f2572a2"
+    "sha256": "6fd0e16cdbbdbfaf462e390c8e1d500c68c42edaa7c8339cdcc8503a1ef36697"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/chaengkim/",
@@ -613,7 +629,7 @@
     "lang": "en",
     "app": "chaengkim",
     "lastmod": "2026-12-27",
-    "sha256": "d34f96da98fc941e045d516f12c50b39588a6692d227614e1dd3e550a250d94a"
+    "sha256": "21c810a29b942b43dff03961e79a522d80be9321dffd5f291cf25fa519d5ee35"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/slimjoy/",
@@ -621,7 +637,7 @@
     "lang": "en",
     "app": "slimjoy",
     "lastmod": "2026-12-27",
-    "sha256": "f20b6fcdb8116356d9a5a3fa28eeddbfc33038f62bb215b28aab2e2e0c1db629"
+    "sha256": "c2dbc4ff393a6fc1b77c5bb4d7592b36e3387a5839c9dfcddfa2e1f335f5fabb"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/lightled/",
@@ -629,7 +645,7 @@
     "lang": "en",
     "app": "lightled",
     "lastmod": "2026-12-27",
-    "sha256": "e337c15d4a36c887ef5b6d16fb6b66b9db9c9548d5a1ffcf4d383b188d80c00d"
+    "sha256": "1f328f8b939a58a8341ab4378fae8524fd29230fd10d54749a11bc9a27c71cd2"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/lotto/",
@@ -637,7 +653,7 @@
     "lang": "en",
     "app": "lotto",
     "lastmod": "2026-12-27",
-    "sha256": "9b7916cd368589cf0280ff0e6cfba8252bef92a94b0f73c07e1266f74ce487aa"
+    "sha256": "525078bad4edc9e4fc908bb0aa3eb79be5d417ba61b57810c0fbcffcfb63c5b3"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/kingdom/",
@@ -645,7 +661,7 @@
     "lang": "en",
     "app": "kingdom",
     "lastmod": "2026-12-27",
-    "sha256": "8123442a61557cad3e0a1acd2daec86a421b257480687a7396cf3d15ced076cb"
+    "sha256": "6e4c6a2031eb2e26d376e3b10f82542dc4113cb466b01d7b58fdbf754777ad57"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/16mode/",
@@ -653,7 +669,7 @@
     "lang": "en",
     "app": "16mode",
     "lastmod": "2026-12-27",
-    "sha256": "579f8a1a3faff584138366fcd910ec44768baa4fd74ff513cdcb8d523218770b"
+    "sha256": "53f3407964bdbde0810a557f3bcdafacb792b9ba9b58f5c5c4f3106c545e1f3d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/dottomint/",
@@ -661,7 +677,7 @@
     "lang": "en",
     "app": "dottomint",
     "lastmod": "2026-12-27",
-    "sha256": "3dd5f7344488593ac744e131b902540e7384f728364afc41dbf816f144597c5e"
+    "sha256": "80d971dcdcc5b7d38edbeac7958c9dac286095297af29fdacb01f491703512ba"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/hushmio/",
@@ -669,7 +685,7 @@
     "lang": "en",
     "app": "hushmio",
     "lastmod": "2026-12-27",
-    "sha256": "8c3e01df383413916cc991c3378eb95b611d6b3469f10677256ef5e4bc577c48"
+    "sha256": "e0aaea8aec37766a5c4ec88a7b6e26ec38ef7ec52168affacf41f0849a7ac040"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/phrasepip/",
@@ -677,7 +693,7 @@
     "lang": "en",
     "app": "phrasepip",
     "lastmod": "2026-12-27",
-    "sha256": "136a5dbf274489dfa358d0002f7c59b7cdc1401ce82a13aa00a58d503bcf428c"
+    "sha256": "7061b4d340e6eb61e2153456a6b2780314987e8442b12f0620394f578b47e66d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/roomnobi/",
@@ -685,7 +701,7 @@
     "lang": "en",
     "app": "roomnobi",
     "lastmod": "2026-12-27",
-    "sha256": "43051c2e05baf9496c43d300e21f57e58ce3aa24b9ed76f38cf21846d0a50695"
+    "sha256": "cf22ef7d1f36dd99fc0e03863e9c95022ea10aad1625674600aef86719534ee0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/morsepip/",
@@ -693,7 +709,7 @@
     "lang": "en",
     "app": "morsepip",
     "lastmod": "2026-12-27",
-    "sha256": "7e8c3fafa3892a35e911dfd20463f97976cfa38ca5594c74d9b54b4fe132a5f0"
+    "sha256": "f0f304e6e7ba2a75071b43259ba898bbc186cc4420f60b0e1572c4db3b7c9137"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/boopiri/",
@@ -701,7 +717,7 @@
     "lang": "en",
     "app": "boopiri",
     "lastmod": "2026-12-27",
-    "sha256": "2f2d3f99e106fed8d6953ae6a392db3716aa5639713f18a270029b07fbc0bb0f"
+    "sha256": "c47d74b4e097cf57c1069ef2ec5b125385439dcc5f3afd4be298c189642104ca"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/",
@@ -709,7 +725,15 @@
     "lang": "ja",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "f6efcd451f23825fe2a14af4021e9ae70fe72708f2eb17215057796d1c21cc2c"
+    "sha256": "fe05d876fe52b26d591503a1312ae35820cb41b56aea436dfd395f54ff59ab9f"
+  },
+  {
+    "url": "https://gkimmulti-ui.github.io/ja/apps/christ-miles/",
+    "path": "ja/apps/christ-miles/index.html",
+    "lang": "ja",
+    "app": "christ-miles",
+    "lastmod": "2026-12-27",
+    "sha256": "cec8a7384428564ef8da6e5c8d834bb31620353702501d17333f92a22263be7a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/bdayori/",
@@ -717,7 +741,7 @@
     "lang": "ja",
     "app": "bdayori",
     "lastmod": "2026-12-27",
-    "sha256": "eb67be4831fe597f852a4065d5e7e402744af392ee15004e3aa5efbb08eca97d"
+    "sha256": "168cf7991e7bbf9d76555778261f3c35f2dd9bf7370b7a99e69b14a3671c9121"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/meowbini/",
@@ -725,7 +749,7 @@
     "lang": "ja",
     "app": "meowbini",
     "lastmod": "2026-12-27",
-    "sha256": "8647db330bc0622e16394cd43f6781832d7bbf5b869f78cee5283c237d97fc81"
+    "sha256": "d7e72120810b62b48bd2cdbc6106e3cbe6148f338a5c10f4100a5f7a4c48c669"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/robipip/",
@@ -733,7 +757,7 @@
     "lang": "ja",
     "app": "robipip",
     "lastmod": "2026-12-27",
-    "sha256": "dcb0c5b6e11815ed7d7b4c0fd12209900587506d8567224970684707dc43ebc2"
+    "sha256": "5a245b59fcffadd9e48050a3ffed6244f8e93a8ff95afc116d2f5b9e75f899a2"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/drakumi/",
@@ -741,7 +765,7 @@
     "lang": "ja",
     "app": "drakumi",
     "lastmod": "2026-12-27",
-    "sha256": "c7c607476ce4707594253ebb6d25e913e6e489a149f8792318d3ef4e41faf4c9"
+    "sha256": "6289b2ef8a47cd361108d251c4c8332255294b2f3dae73c4d647d9d7c78607c9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/sylvomi/",
@@ -749,7 +773,7 @@
     "lang": "ja",
     "app": "sylvomi",
     "lastmod": "2026-12-27",
-    "sha256": "5cbb8e79bee30dbc47bea9703727829c0e932d4b71b553950c552043eff59f92"
+    "sha256": "21efe1f91f690cad5a18f2a8c2285279f0adf6742a2b91c9a0087a876eca54e1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/whalopip/",
@@ -757,7 +781,7 @@
     "lang": "ja",
     "app": "whalopip",
     "lastmod": "2026-12-27",
-    "sha256": "5953a82d09b5c48f1c6806fff7eaf61f6cd5cc4f792427db43347f979826f886"
+    "sha256": "14b7212b3569d50522c085a2b0e2820b2877f8638b0c59b1ef73d5132dd72b28"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/zodimi/",
@@ -765,7 +789,7 @@
     "lang": "ja",
     "app": "zodimi",
     "lastmod": "2026-12-27",
-    "sha256": "ad4bfa2d6ae84e96968d633f9d0f075d1aebcdcaf2350ffbe8bf19ae84f47235"
+    "sha256": "fca974fb5e974f56a466d209c557b2bc558a311d405fa8c8388590d9ba92b3e0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/halopip/",
@@ -773,7 +797,7 @@
     "lang": "ja",
     "app": "halopip",
     "lastmod": "2026-12-27",
-    "sha256": "b262705b8ea136b4ae1522f9eefbef6ebbdbfe48cdafa3186c7adb2bf32ae685"
+    "sha256": "753d83b952562c9831423eadfb4787c6140678ad99350d53fd7c1d4986f5b8c1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/bracketbud/",
@@ -781,7 +805,7 @@
     "lang": "ja",
     "app": "bracketbud",
     "lastmod": "2026-12-27",
-    "sha256": "b74ad1f7a2c6b61044a0311a70e32a87a65ea500f7fbbd7fd6daee241bd6b6c3"
+    "sha256": "2c63c198f6233fcb67ca69a2d7478563e25715adca285d7a57194b3ba878613a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/bagsum/",
@@ -789,7 +813,7 @@
     "lang": "ja",
     "app": "bagsum",
     "lastmod": "2026-12-27",
-    "sha256": "76122ef107692118dd2b50c7d2b87cb1534c402b96faa516657403dfb6df082b"
+    "sha256": "b6349a2b718bdda3fe516def6a9c4a60397461f92b86bae9f8d93cd3c5b1398d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/rowmio/",
@@ -797,7 +821,7 @@
     "lang": "ja",
     "app": "rowmio",
     "lastmod": "2026-12-27",
-    "sha256": "08f00b45e1c3126f7ca824d066a34a1c02b1382e4ec923e5889546a9386d8540"
+    "sha256": "2bbba29ce85ef95a63428fa9379225b4eaa26adaefbba57858fe462c7090e78c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/pocketsanta/",
@@ -805,7 +829,7 @@
     "lang": "ja",
     "app": "pocketsanta",
     "lastmod": "2026-12-27",
-    "sha256": "0d6152708a165e29b831efbe62699956ef416ba871d90c2146d13568f4f19bad"
+    "sha256": "5e827d3babfa45181c6d3088ddacefc1dd84764d4c10801aceedfd00d951832a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/lumascape/",
@@ -813,7 +837,7 @@
     "lang": "ja",
     "app": "lumascape",
     "lastmod": "2026-12-27",
-    "sha256": "43c9cb424d25bdb6b5a3fea9ec0f6a410e4fe347d01290fdf28571cebe8794b6"
+    "sha256": "054af9a91525102530ba66f93d1f4f9033f6ea1031a8b8e3d784efc7359548ad"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/ttirang/",
@@ -821,7 +845,7 @@
     "lang": "ja",
     "app": "ttirang",
     "lastmod": "2026-12-27",
-    "sha256": "5c037a09a7d1388058897be3a85c46f5568bc86bd4e54ffb8e38b459c8a00a66"
+    "sha256": "7f4c864b74d9e10d26f62336c7c08bab3cd8ab822920e1d82a05ef32417c8873"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/levelday/",
@@ -829,7 +853,7 @@
     "lang": "ja",
     "app": "levelday",
     "lastmod": "2026-12-27",
-    "sha256": "945a36f90361fb7462df5e1dea0f9c7a84a211a1b543c5557d04432f4416755d"
+    "sha256": "035266a93ff2d352f1e2400f5b2a66f0dfc86edfc4e12a2c13c6a964712e78fb"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/littleheroes/",
@@ -837,7 +861,7 @@
     "lang": "ja",
     "app": "littleheroes",
     "lastmod": "2026-12-27",
-    "sha256": "a54204b4445233f18732e4ad1748bf9ed186486a86b8ff62cfcf589f6e7d0eee"
+    "sha256": "fbe1d7d37c7d89cc3c80083ad5d757d624f6bfbc47bda8f1aafb976adfe87c18"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/nightmarket/",
@@ -845,7 +869,7 @@
     "lang": "ja",
     "app": "nightmarket",
     "lastmod": "2026-12-27",
-    "sha256": "5dc13400c45da211a2f06e58d0cd2b2d1f39a1f4f1baf5ac7dcb6cd3b35c7e85"
+    "sha256": "2bffabddb44e7868f983e202eb0a8137be106f51fe6a0b27de5d225c9c409d0d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/pocketdino/",
@@ -853,7 +877,7 @@
     "lang": "ja",
     "app": "pocketdino",
     "lastmod": "2026-12-27",
-    "sha256": "8c1e38ade0c2686fcb2bc34ca6283f72851397932f7b5d1693341581ead56671"
+    "sha256": "69d927c7408d1c96c2c82fea74707f83682da91b2f9b163d67e92ad801fab9cd"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/pocketjesus/",
@@ -861,7 +885,7 @@
     "lang": "ja",
     "app": "pocketjesus",
     "lastmod": "2026-12-27",
-    "sha256": "aadef30388ac8536f40759db38df05379420939a18d656c207ce947bffa8ca5a"
+    "sha256": "9db1dd5fbe75061f0c45b51c2155c00aaa89d2dae7b34591fdfe9d391b5b74b7"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/rateshift/",
@@ -869,7 +893,7 @@
     "lang": "ja",
     "app": "rateshift",
     "lastmod": "2026-12-27",
-    "sha256": "5e90ad372f7a85e96917a4ecc2705be1481f3e921dc6363d6552709b118e53c4"
+    "sha256": "06ef50496d363fc89d0f31228f0283770106f1dbce8b5e88f25fdbcc6eca80d4"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/savecity/",
@@ -877,7 +901,7 @@
     "lang": "ja",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "554bab91824c83ddd7111bb36b0d0381b21d9fbf641c7b3938f3a3400f81fced"
+    "sha256": "80e66eca82d0bea47d93f3f2e11e58b77c1c56967daa34bae27010ee59be63aa"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/howlong/",
@@ -885,7 +909,7 @@
     "lang": "ja",
     "app": "howlong",
     "lastmod": "2026-12-27",
-    "sha256": "7ab25ea9629cbdcab26c750f74dbae4fc583be982ffcec943e9a53b69eb21184"
+    "sha256": "ae3a1c44eac231480deed5640907162662fc294b64a042b789eed8ef0372fdc2"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/starstock/",
@@ -893,7 +917,7 @@
     "lang": "ja",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "c54e5da22f334f5a1a879ec4e9ae850de130a7421fc3626f14ddf84b745cdb1a"
+    "sha256": "68db5088e873e23dedc14a8f86035dd0200eafbdcef2388e4151b1cce91cd779"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/deepdig/",
@@ -901,7 +925,7 @@
     "lang": "ja",
     "app": "deepdig",
     "lastmod": "2026-12-27",
-    "sha256": "40968190931082a9b3691f4932bb2e9c075bd861221f641eb0733397d13a2c13"
+    "sha256": "6211ad707bc96bb50751c91fed67d586da295be195b09c3936e452c7b7da5082"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/quizaura/",
@@ -909,7 +933,7 @@
     "lang": "ja",
     "app": "quizaura",
     "lastmod": "2026-12-27",
-    "sha256": "ce7087632fda442963e1ae422df4a8c40af15b8da3addd3c025039afa5f22660"
+    "sha256": "623786edaa9d15cc17e02ae9ab9dd5fcb0457c5ce31bc047ba328d85b3cfbb58"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/snapclean/",
@@ -917,7 +941,7 @@
     "lang": "ja",
     "app": "snapclean",
     "lastmod": "2026-12-27",
-    "sha256": "fd8c67015c27c8c9c34331976c362e3f1b6325e775ecb9be77fd61272cb9a633"
+    "sha256": "b7c307515fddcf10796404899abcf0eb88c47b87244487586fdc1c1549026053"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/lumiday/",
@@ -925,7 +949,7 @@
     "lang": "ja",
     "app": "lumiday",
     "lastmod": "2026-12-27",
-    "sha256": "84cf019a9b6f8def894ce6d3ddfd348b51231a12d58381cd48571c203fa7d281"
+    "sha256": "b32cc235017f0d14845258296b1af6b0c80a2cbc96ad22adc66b67e225bcc6fb"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/maeum/",
@@ -933,7 +957,7 @@
     "lang": "ja",
     "app": "maeum",
     "lastmod": "2026-12-27",
-    "sha256": "15c59e800b19a259c37566cc95f56ae670480da194c4717ec4c680812e17b9eb"
+    "sha256": "3c32356afcb3c31ab6be04a90b9c7b01820113ed6957f6bee379e25907af5b4b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/snaplog/",
@@ -941,7 +965,7 @@
     "lang": "ja",
     "app": "snaplog",
     "lastmod": "2026-12-27",
-    "sha256": "6530111d796121d9ec3edddbca8190d9d5a49b17ace5169b855334a8f7132f0a"
+    "sha256": "25d3dd969e8bac63350b6ee1be810851c5a22f9bf8de060bdb1999cc3411d3d4"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/lightwall/",
@@ -949,7 +973,7 @@
     "lang": "ja",
     "app": "lightwall",
     "lastmod": "2026-12-27",
-    "sha256": "905735df3f5093aea49ed80d4d609dbb24b5be6c1749716fcb71c48788e87310"
+    "sha256": "fecfc5681d7cecbf723d5d43053be5cdf5d3b9c48ff5ca3682e643c6c1336cd4"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/holyground/",
@@ -957,7 +981,7 @@
     "lang": "ja",
     "app": "holyground",
     "lastmod": "2026-12-27",
-    "sha256": "e7bc1b07a2856471a348633c1fe7d441c95694d4765a0838bf226daf1bb59c9c"
+    "sha256": "831fce1aae7910583a8e186d9b4b9eca2e3de1dbe65dda5f11352c66d55029b6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/chaengkim/",
@@ -965,7 +989,7 @@
     "lang": "ja",
     "app": "chaengkim",
     "lastmod": "2026-12-27",
-    "sha256": "7b6339aab8fca69e95dc3f72648bbc0b4c95e0a90ee16f138dff844f04b80175"
+    "sha256": "103a324ec2dfdda611138ad8f7fcd2e8afbf3e11d86d2e2a6cabd31c1d68cbf8"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/slimjoy/",
@@ -973,7 +997,7 @@
     "lang": "ja",
     "app": "slimjoy",
     "lastmod": "2026-12-27",
-    "sha256": "46f6e3b060ce516257eab6ef9357d4ef0b9b4b4eac4b43826c9a9c383fc4f15a"
+    "sha256": "a420e4d1d45ab1559819fb374c7131f5e1571b6698a25eb5485fb2dbcf4b5ca9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/lightled/",
@@ -981,7 +1005,7 @@
     "lang": "ja",
     "app": "lightled",
     "lastmod": "2026-12-27",
-    "sha256": "ea2c6f926b01efed9db212acb0a8bd89a66de22d97bdb51c3ff0a43326cd699f"
+    "sha256": "ff02b300ee93f0751b370a2e0596e7996cb244732504b3ee87d55407d10226a1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/lotto/",
@@ -989,7 +1013,7 @@
     "lang": "ja",
     "app": "lotto",
     "lastmod": "2026-12-27",
-    "sha256": "da47be2ccea2504fb74cd66aa746325273cfa93e22d386ae8bc56e0b72acd523"
+    "sha256": "4007f9ab2d45b9bc5005562b0165bc0438892e7872869ab46ac3cd1444bfca8d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/kingdom/",
@@ -997,7 +1021,7 @@
     "lang": "ja",
     "app": "kingdom",
     "lastmod": "2026-12-27",
-    "sha256": "eb8e9da568641229d49c406b764083fba57580b9553e8179fd038143ceef3bfe"
+    "sha256": "4794f54e7eea52e6e4ce11db617e45362d8d3ecc3adddf9d6aee51d744f9da5e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/16mode/",
@@ -1005,7 +1029,7 @@
     "lang": "ja",
     "app": "16mode",
     "lastmod": "2026-12-27",
-    "sha256": "be9f578932a86c49b27774155c61f65072fa2cfdcefb126baed00ae4198e00fd"
+    "sha256": "b90bfd4d61fe8d976c9a672548a112305d70d042f2c3b2501df3baab635ed9fc"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/dottomint/",
@@ -1013,7 +1037,7 @@
     "lang": "ja",
     "app": "dottomint",
     "lastmod": "2026-12-27",
-    "sha256": "f85d72080059a04a999d9a69f0e8100fb9c281d24a64a56f81b353670052c00c"
+    "sha256": "3810bbd14db9f9118573f3db0fdde54c182d447cab04c52f2ea10324fe63cada"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/hushmio/",
@@ -1021,7 +1045,7 @@
     "lang": "ja",
     "app": "hushmio",
     "lastmod": "2026-12-27",
-    "sha256": "05d03b7bfbe90cbf7890602c91ca63ecfb29dc916e425c7565ff467e4042940d"
+    "sha256": "4c95057d028e138114b589bfd0b36f6cdf68413c7d5a47d30f8762a6c438192f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/phrasepip/",
@@ -1029,7 +1053,7 @@
     "lang": "ja",
     "app": "phrasepip",
     "lastmod": "2026-12-27",
-    "sha256": "819c4bb3002c6d61fc9f3592a34c939478960ebd3c19bcaa47e5b3527179c093"
+    "sha256": "5a90f8f7d8e5c9caf632d26f37b2314506013017552c7290d367bf1d0dec85ba"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/roomnobi/",
@@ -1037,7 +1061,7 @@
     "lang": "ja",
     "app": "roomnobi",
     "lastmod": "2026-12-27",
-    "sha256": "76c349a154f515f0f8eb2ed312e8c9d7d52c300601724c09d7ab3e4f941da09f"
+    "sha256": "eef00f661b21f447ae8d44583d7c95fc82f0625a834595171ef4fc8b61938a31"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/morsepip/",
@@ -1045,7 +1069,7 @@
     "lang": "ja",
     "app": "morsepip",
     "lastmod": "2026-12-27",
-    "sha256": "50c5c86d6af5657d484bd4d1990dec473d6e4e8144c128e18bb43ed87f000e74"
+    "sha256": "1911849e12e89a1ff1503e71ef40a3da91d8a431f9e12030759d8b55671069a7"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/boopiri/",
@@ -1053,7 +1077,7 @@
     "lang": "ja",
     "app": "boopiri",
     "lastmod": "2026-12-27",
-    "sha256": "0d413bbfbea29ba041ea1a4e893609b2cafe784e0d89335a16cc94c27c4b3aee"
+    "sha256": "e4102548dd8f7a6f842d8e1d62ef414f6d763694c80b76fe6485f29609f43419"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/",
@@ -1061,7 +1085,15 @@
     "lang": "zh",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "04f643fb0f32973b035d71673c76367f76af99357e95c0d13f16eb43e5f8c019"
+    "sha256": "2333a557eb33c91b8c248fa0102f1fa21e8e62929aa7fc5b9a1eccf23c8b46a3"
+  },
+  {
+    "url": "https://gkimmulti-ui.github.io/zh/apps/christ-miles/",
+    "path": "zh/apps/christ-miles/index.html",
+    "lang": "zh",
+    "app": "christ-miles",
+    "lastmod": "2026-12-27",
+    "sha256": "69d15dffc7f9413b0b814b2ba422d11167eced8d025f4ecb7bd6affeff929f8f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/bdayori/",
@@ -1069,7 +1101,7 @@
     "lang": "zh",
     "app": "bdayori",
     "lastmod": "2026-12-27",
-    "sha256": "a3611d8cea0bf702ced1d264d6f6ced2057525c6389ad6a552e8a1e405b29b2c"
+    "sha256": "d15f722a3388e8fb9ff1943e3abbedf483da152a811dd25ed0a14b6bfac2065f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/meowbini/",
@@ -1077,7 +1109,7 @@
     "lang": "zh",
     "app": "meowbini",
     "lastmod": "2026-12-27",
-    "sha256": "7b986ff9f3f1e4a75bf4bf593b93e80e75efe7a1cab4aa8cc25f1879a2f769da"
+    "sha256": "fa42e5ec48ebfddc020a3671fd7670e8ee7fe7beee957e2e75dccc9e55d17f07"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/robipip/",
@@ -1085,7 +1117,7 @@
     "lang": "zh",
     "app": "robipip",
     "lastmod": "2026-12-27",
-    "sha256": "35fb8cf61c9c15db3f7cb8fb9b2007a65737c1a43f9dbbd516be6fca4511d511"
+    "sha256": "b0de88ead7e05b0acbab7fc40577f708c384a8d3efd3517487fd1566ef975800"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/drakumi/",
@@ -1093,7 +1125,7 @@
     "lang": "zh",
     "app": "drakumi",
     "lastmod": "2026-12-27",
-    "sha256": "dd0db999ff6d9e8d0a67a19dccb3cc1c0f5b73a158dfc95affce1e3f323f29be"
+    "sha256": "a4b26a619175e9ac5372639eb1645d5b4002563d51a48bbff1adfb86dffa8e1e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/sylvomi/",
@@ -1101,7 +1133,7 @@
     "lang": "zh",
     "app": "sylvomi",
     "lastmod": "2026-12-27",
-    "sha256": "66ea7a95c87c04bb4fff18225c07a999d683bad06e596ffe65dab207617cf333"
+    "sha256": "3f99d92be1d5cb942f50dd838f6eb3928ed3e3c5670f192d6c48c2abce17f6f5"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/whalopip/",
@@ -1109,7 +1141,7 @@
     "lang": "zh",
     "app": "whalopip",
     "lastmod": "2026-12-27",
-    "sha256": "8997e23b891682f46a592ccae7829461ca2d8127957030fd413f560c07d009f7"
+    "sha256": "047ecea855d95a5613da20cf5cc4d8080b4913f544180a8cb87cdb14224f5b91"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/zodimi/",
@@ -1117,7 +1149,7 @@
     "lang": "zh",
     "app": "zodimi",
     "lastmod": "2026-12-27",
-    "sha256": "cc6af67564089af1d54969ef89f4bfaf143bd0c0757a1c07fbf4eeb1c3a1058c"
+    "sha256": "3dab0609ea5db1ac60ac6a4ba7168f85d0f02e1f1d604d890c53ea283f6ae562"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/halopip/",
@@ -1125,7 +1157,7 @@
     "lang": "zh",
     "app": "halopip",
     "lastmod": "2026-12-27",
-    "sha256": "efd6e19dccf25d7e36b55e62483f4c01544298512080d20fafe7624759eb1d34"
+    "sha256": "2fb0722c44ebe25f8ec174bc7c8a273f7f83296d53374023d1df878c3e7e55e1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/bracketbud/",
@@ -1133,7 +1165,7 @@
     "lang": "zh",
     "app": "bracketbud",
     "lastmod": "2026-12-27",
-    "sha256": "57227e5001dc7b259f9c5e9aade84ff46c43a7f2591e2e8fef60709751464fe3"
+    "sha256": "410c9ff292e5d94e9ab9b0a277c63935fcc5c48402ab66ecff214d4220064f26"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/bagsum/",
@@ -1141,7 +1173,7 @@
     "lang": "zh",
     "app": "bagsum",
     "lastmod": "2026-12-27",
-    "sha256": "93cd1cd588739555dd8024afaa5db1677d91fbc18d2eb014bde035e7909d5ba6"
+    "sha256": "d5f883b8ace2ac4be607f6872b18b6311439e8d432342b5a7bd4a62e5914b59e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/rowmio/",
@@ -1149,7 +1181,7 @@
     "lang": "zh",
     "app": "rowmio",
     "lastmod": "2026-12-27",
-    "sha256": "288d95f7afe396b3c9e708ec01573327270b0503d29d7bada31e21a2ff2f2a48"
+    "sha256": "703a919312430df7ff9eb3be98af34d5f3209738531288a3bd1df905575b5e6a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/pocketsanta/",
@@ -1157,7 +1189,7 @@
     "lang": "zh",
     "app": "pocketsanta",
     "lastmod": "2026-12-27",
-    "sha256": "ccdf36a494060def75417946b28388e4a534cee1e697482fe1d8dd664d1dc351"
+    "sha256": "c597b044aeae1e8b3d13557c8c380f8c82d9b64ff0655c521d33f1f216ac4665"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/lumascape/",
@@ -1165,7 +1197,7 @@
     "lang": "zh",
     "app": "lumascape",
     "lastmod": "2026-12-27",
-    "sha256": "2e513728b17b229dc938a87d4b2d466dcb58b6ad4c66f08713c68cbce0e2ef58"
+    "sha256": "f579bf7f7612065cc9b0ff4310f5d0fa3a1e5972a550618a535e035cb9ff2ceb"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/ttirang/",
@@ -1173,7 +1205,7 @@
     "lang": "zh",
     "app": "ttirang",
     "lastmod": "2026-12-27",
-    "sha256": "3848bbb3c390667665d25ea3052c98f51ed6ed8150bedb13bc12d408088f3959"
+    "sha256": "2dc16f99b5f5f2ea381a650cef2d25f4f921e6bd6e60857ff95a3ef25c573ff9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/levelday/",
@@ -1181,7 +1213,7 @@
     "lang": "zh",
     "app": "levelday",
     "lastmod": "2026-12-27",
-    "sha256": "66cd8b0ffd8db195c677c8d3f9c827f9a1b02a8a10466f4831c656f0adead78c"
+    "sha256": "72234c2e6f08f95f7a2453ddcdf160e3953bf1c036fe33c89bc80e482a5f2698"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/littleheroes/",
@@ -1189,7 +1221,7 @@
     "lang": "zh",
     "app": "littleheroes",
     "lastmod": "2026-12-27",
-    "sha256": "f01cb1de33d66efbbb0ccbc2a81260d0026e60f73c479db2f05db2144892a4dc"
+    "sha256": "b7e5e0182258b074d60a130c6c12a1a5a5083e932fb06073a1b0a6ec4b15dfe0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/nightmarket/",
@@ -1197,7 +1229,7 @@
     "lang": "zh",
     "app": "nightmarket",
     "lastmod": "2026-12-27",
-    "sha256": "ec17613d17c657cb4a0157cbe6dff682652e4dfbe58e25998f00d9df9355dc69"
+    "sha256": "1c417f9059d13475c6236d37a5f269ab63ebe874e2876dc5e83989dd6bc8d934"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/pocketdino/",
@@ -1205,7 +1237,7 @@
     "lang": "zh",
     "app": "pocketdino",
     "lastmod": "2026-12-27",
-    "sha256": "946b889d6264844b3ee4de17979111e77574d5f6eb6b5945b37631718ee47743"
+    "sha256": "01b53d85b65f33150a94c392ef2762bd3109545febc0dffe1025b54391741462"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/pocketjesus/",
@@ -1213,7 +1245,7 @@
     "lang": "zh",
     "app": "pocketjesus",
     "lastmod": "2026-12-27",
-    "sha256": "d9b75b9360a8a70d2f70465e511f6f158adc0f92db5396e542d47f588a34fd2c"
+    "sha256": "f990c785c5386855a3a8e1fa26234c741e73fca6e73e863dc8d5b2cb85680116"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/rateshift/",
@@ -1221,7 +1253,7 @@
     "lang": "zh",
     "app": "rateshift",
     "lastmod": "2026-12-27",
-    "sha256": "0d954a47534cdcf6995f35d4be83e92f4c46942b82337824abad83ab0d64c4b1"
+    "sha256": "a0bc8b9775f6e5fdc702abb72946c7cd3a5c1ec3b0eea5f93384c6b7d5abe81b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/savecity/",
@@ -1229,7 +1261,7 @@
     "lang": "zh",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "91cb9d652e35e1841ffcf6a8a759bfee166e5c19333b140d4573800fd7349625"
+    "sha256": "934deeea41ee742246272339ba3c68aa6604d26e2ddc958d23366cac461eab89"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/howlong/",
@@ -1237,7 +1269,7 @@
     "lang": "zh",
     "app": "howlong",
     "lastmod": "2026-12-27",
-    "sha256": "ed92dbf3622a01ffe186566afa193e7c8637229528b2f8364c8f4e9e690da755"
+    "sha256": "b08186de73633dd32353a07db6217fefd6985b30346a91395ef84c430df7664a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/starstock/",
@@ -1245,7 +1277,7 @@
     "lang": "zh",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "f17a3b1b4ccc6ce1244d9dc07b723952fd7009eab8695f76952252e5ede67ce1"
+    "sha256": "faa4c56d2942b6b501a2d9e40eca32b0d060c38251784fdf32249bb068e8818b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/deepdig/",
@@ -1253,7 +1285,7 @@
     "lang": "zh",
     "app": "deepdig",
     "lastmod": "2026-12-27",
-    "sha256": "0b591c9c55698f46ee2cd2c0a1345e9c2085c4e96dc17a51f1f6b2278976a371"
+    "sha256": "90731e09bfea6b6c7aaca5c916083188361796680bab079d9937ea2f5c9621df"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/quizaura/",
@@ -1261,7 +1293,7 @@
     "lang": "zh",
     "app": "quizaura",
     "lastmod": "2026-12-27",
-    "sha256": "709647eeb82911f7bff20952a16cc106c3d376f445dcee66449993de065ab1d3"
+    "sha256": "62b8cd5103d63444976e68e57a33af13cc204c4d7e27a920a9cb14f20d81b52e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/snapclean/",
@@ -1269,7 +1301,7 @@
     "lang": "zh",
     "app": "snapclean",
     "lastmod": "2026-12-27",
-    "sha256": "8b174c538f648a8a0b20b7c3de648ee787f28dc3fa3d21feac394d280ad8954c"
+    "sha256": "4e458986ed38f8cfa8ec952baaa22fcdbb22ac9aea80ae132a9ceb38ea21b515"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/lumiday/",
@@ -1277,7 +1309,7 @@
     "lang": "zh",
     "app": "lumiday",
     "lastmod": "2026-12-27",
-    "sha256": "17ce8e794d5882e518d364a8d51555ce806976438df4670ff0cb22caca52cd0d"
+    "sha256": "cff6db2418f16fe7c6553b5dbd3aa6e81f32d1975e3116675c0b3453a3653b17"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/maeum/",
@@ -1285,7 +1317,7 @@
     "lang": "zh",
     "app": "maeum",
     "lastmod": "2026-12-27",
-    "sha256": "08ddce0123f167d150c3da35496eefdba9e6c0419fd3a4b30686cebc74d983f9"
+    "sha256": "a8aba59c10f73039147d97b877e00c6c3c30dfa9c3422761ff9d269fa193c12e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/snaplog/",
@@ -1293,7 +1325,7 @@
     "lang": "zh",
     "app": "snaplog",
     "lastmod": "2026-12-27",
-    "sha256": "a4b76ec774c3d54255f57d26a16399d7c70bb385c6bea5070afadace62154293"
+    "sha256": "0e092c0ba21fb6d6243d63a12bf9f0712f8568f3740b0f662ce1ebfbd3259b10"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/lightwall/",
@@ -1301,7 +1333,7 @@
     "lang": "zh",
     "app": "lightwall",
     "lastmod": "2026-12-27",
-    "sha256": "2b9e3d8f0afddfbd30b9e9dc5c3ca1f3a23cc35497c65758fa3de05968518deb"
+    "sha256": "697661185f606785865f319c88748370a7420adf2e9e4fbd6854fe94ba5edec7"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/holyground/",
@@ -1309,7 +1341,7 @@
     "lang": "zh",
     "app": "holyground",
     "lastmod": "2026-12-27",
-    "sha256": "dba2132891c1c55a359c9daad46b0810e7a848f246c156e06f205d5907f4856d"
+    "sha256": "68357fe96052b7837a12a832904e25914fe5db1497a6a30f012854da027f3c86"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/chaengkim/",
@@ -1317,7 +1349,7 @@
     "lang": "zh",
     "app": "chaengkim",
     "lastmod": "2026-12-27",
-    "sha256": "ca2506648d518d04bffbb1c88bea42aa0de2d7f49f17f1053aeb20ebf006992d"
+    "sha256": "6fc5889b70af848a56ecbbf597d0bad64964a229f898a66c15f430f4d400530a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/slimjoy/",
@@ -1325,7 +1357,7 @@
     "lang": "zh",
     "app": "slimjoy",
     "lastmod": "2026-12-27",
-    "sha256": "e308595665091cc1aafd675d0ff130286fc0de0f5a036752c48abefbd9a35d31"
+    "sha256": "beb5af2930ca53695e154310f4869719bd34571595b0bdee546a2e6598f19770"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/lightled/",
@@ -1333,7 +1365,7 @@
     "lang": "zh",
     "app": "lightled",
     "lastmod": "2026-12-27",
-    "sha256": "335eeb08def4421fa024d5565c86d807319d31b3989e72b540e62c365afcce98"
+    "sha256": "a86d5958dba025fed7bd925d5308d7e767669efcccc47b6687687700e8c2d497"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/lotto/",
@@ -1341,7 +1373,7 @@
     "lang": "zh",
     "app": "lotto",
     "lastmod": "2026-12-27",
-    "sha256": "b491db86bf19580e2671f333385e95da707d970f33462c2b7ab387192b9eb0d2"
+    "sha256": "c1d4a0cb5c888d31d9ca1ccfb71d2c0456232d13b36119a61999a9d40a8c7bd3"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/kingdom/",
@@ -1349,7 +1381,7 @@
     "lang": "zh",
     "app": "kingdom",
     "lastmod": "2026-12-27",
-    "sha256": "c72e2f44762811a447bfd44d64ac23b6736c87c6f928b66e268c5cb3bf0ab728"
+    "sha256": "e2edf9601a34cfe13a0cec690ae2bd3962fb10c474cf05d27642f18a3fcee174"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/16mode/",
@@ -1357,7 +1389,7 @@
     "lang": "zh",
     "app": "16mode",
     "lastmod": "2026-12-27",
-    "sha256": "45d2ad9840fe0f4698fb48c9caf98a2982c952ee615d71d5b61a5831793724c3"
+    "sha256": "3d79893d826e083b92f3f5628b61a505fba8d6f89dc6047ac22d09d25b38c734"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/dottomint/",
@@ -1365,7 +1397,7 @@
     "lang": "zh",
     "app": "dottomint",
     "lastmod": "2026-12-27",
-    "sha256": "2e450382296a90ecf03a013942a037d0d3a40b59c3a537ac602bd453ddbaa8b7"
+    "sha256": "7458b5a79798fa5f7cd24827f4c8ad7c2d6ba66b628fe7d0f7066ce200f936d4"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/hushmio/",
@@ -1373,7 +1405,7 @@
     "lang": "zh",
     "app": "hushmio",
     "lastmod": "2026-12-27",
-    "sha256": "b4dd4e10dcd3e9f4453980f06555fe4f7dfed3e3b70dc8d24e8715b5fe269e86"
+    "sha256": "f3bc6130e52d6519c9d3c0c2e48fc90f68b4778aa4042850352219c542269a79"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/phrasepip/",
@@ -1381,7 +1413,7 @@
     "lang": "zh",
     "app": "phrasepip",
     "lastmod": "2026-12-27",
-    "sha256": "0b79cfa4666a1fc02ec84b44ea88b641c9d3481161631cd8d93658f95e2b4564"
+    "sha256": "e03ab8ea6ca80616883c036a9efcd3fab811391710ff05dda60cabd2e582a7d4"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/roomnobi/",
@@ -1389,7 +1421,7 @@
     "lang": "zh",
     "app": "roomnobi",
     "lastmod": "2026-12-27",
-    "sha256": "6e753b17a87444749d0da33c856c3e20d1bc914befccc80fb27886b114dc893d"
+    "sha256": "e2ddd5f898cde88b00ef171d98388d75e69700455b9beeef2be9785a7ed7a1d6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/morsepip/",
@@ -1397,7 +1429,7 @@
     "lang": "zh",
     "app": "morsepip",
     "lastmod": "2026-12-27",
-    "sha256": "e5adefb7446a71f14015997b94de872c71f78e427cb8669a5670262e12e77140"
+    "sha256": "157fdce39754658c0ba081a444c8377ffe1be77e58b99b99eee92510bed85979"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/boopiri/",
@@ -1405,7 +1437,7 @@
     "lang": "zh",
     "app": "boopiri",
     "lastmod": "2026-12-27",
-    "sha256": "af9c79cb00a8ec6f920568bd8622ca801bae256883f58511d5f029ede984da7f"
+    "sha256": "02dfa180b6fc1f04f1fec52bb7e4f46df4de595d27054c17b1f1a6e310a82a5a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/",
@@ -1413,7 +1445,15 @@
     "lang": "ru",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "488e2fdfdcce7cf3150ffdbf51f37aff07c0b0bb930f3fff4019caf0a07e94b1"
+    "sha256": "d59c1382958d13510f7053b4b7c691a100a70d87d790a698644f6eaa9146db00"
+  },
+  {
+    "url": "https://gkimmulti-ui.github.io/ru/apps/christ-miles/",
+    "path": "ru/apps/christ-miles/index.html",
+    "lang": "ru",
+    "app": "christ-miles",
+    "lastmod": "2026-12-27",
+    "sha256": "a1d7180128a99963799f233a78440884bc1f305fb14cc97725e2d0ef70d29233"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/bdayori/",
@@ -1421,7 +1461,7 @@
     "lang": "ru",
     "app": "bdayori",
     "lastmod": "2026-12-27",
-    "sha256": "54eeabe82b23bf673a704583b669a732e25d43bad7dd225c38b4bcf35c65d66b"
+    "sha256": "7ce7125e7fe7571df3fab6c0c189d82c15e1676dfb12bcb3e64f0221988eeb71"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/meowbini/",
@@ -1429,7 +1469,7 @@
     "lang": "ru",
     "app": "meowbini",
     "lastmod": "2026-12-27",
-    "sha256": "62d59c33e660122cc76720d890be12e0fd8f7c87113116aa44095992a867f596"
+    "sha256": "16ea2808421785b362bdfd06e963a7a5a69f783f0cc7778a70b1593f12f6556e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/robipip/",
@@ -1437,7 +1477,7 @@
     "lang": "ru",
     "app": "robipip",
     "lastmod": "2026-12-27",
-    "sha256": "7782339156aa6140e54c24f12ae4356c88f257b03cb93c78272043147f2454ad"
+    "sha256": "d888b7d03a861af51290f102f77f4882418e9c77ebcc20a4a7de5c74526c5c3e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/drakumi/",
@@ -1445,7 +1485,7 @@
     "lang": "ru",
     "app": "drakumi",
     "lastmod": "2026-12-27",
-    "sha256": "0bb6a675f63e5b875849b73da285167055e65642a71d242459a3b933031454a7"
+    "sha256": "41e7741098cd0240585bbcb64a34651f6c216f85bd5c5bd88d20b0e2b93842b3"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/sylvomi/",
@@ -1453,7 +1493,7 @@
     "lang": "ru",
     "app": "sylvomi",
     "lastmod": "2026-12-27",
-    "sha256": "d52aad1607b6504bcc887646e39eccf8627230091d1461531b87a136b07fe19a"
+    "sha256": "7009969c9ef7136f8c4f6f7e8119242a7f9276f1dc269e54cc8226c4c4622dab"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/whalopip/",
@@ -1461,7 +1501,7 @@
     "lang": "ru",
     "app": "whalopip",
     "lastmod": "2026-12-27",
-    "sha256": "8e81d8a01edb7b9aa1c1acd16919258821b28e0e95e8c6497ee00467e68b2cad"
+    "sha256": "a584ce08316e64693f71dcfc3eaa1fc5c1eb7e4b8c966a0b6503f54620c8abe6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/zodimi/",
@@ -1469,7 +1509,7 @@
     "lang": "ru",
     "app": "zodimi",
     "lastmod": "2026-12-27",
-    "sha256": "ab9dc9fb5329540aa77a605e8912d68dd737a56e7b233900e3d46978a0489dd6"
+    "sha256": "0f83946f34e5956edc6568ea770f48aedf0e736a1938e24fb2c1bacaa5a4044f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/halopip/",
@@ -1477,7 +1517,7 @@
     "lang": "ru",
     "app": "halopip",
     "lastmod": "2026-12-27",
-    "sha256": "8d41cb106a3eb9a6dcda7063628134e0303dc3a8db248f07b001970c54dcf2f1"
+    "sha256": "9ed24899aea6abd255e61c012df8e214d0dec5369fcda109ea6881fb0abeec83"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/bracketbud/",
@@ -1485,7 +1525,7 @@
     "lang": "ru",
     "app": "bracketbud",
     "lastmod": "2026-12-27",
-    "sha256": "384792e8a85cc76c9e24a8c2102a22b3a2c5110008b4db9032840da42873b518"
+    "sha256": "46bdeee1649ad5e40b592ae57dd7431429223c3fa5f589618c9c914a0d774d2e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/bagsum/",
@@ -1493,7 +1533,7 @@
     "lang": "ru",
     "app": "bagsum",
     "lastmod": "2026-12-27",
-    "sha256": "a77b248176ff3fb1c7800784732aa589582b1703e1d65d076df3bba4c358e275"
+    "sha256": "67c8f9f85193ad6c62f10ec369e4f61da9103ff010ecf91b73e52d667e028bdd"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/rowmio/",
@@ -1501,7 +1541,7 @@
     "lang": "ru",
     "app": "rowmio",
     "lastmod": "2026-12-27",
-    "sha256": "2a6742beaca194e16dc02c3b419b2ff3440fbdd917b0f1fb0a9beb4cc1b838fc"
+    "sha256": "9462660cc15aec16fb172631b1957cae7852a8f2c73957771dcd9d25be969fcc"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/pocketsanta/",
@@ -1509,7 +1549,7 @@
     "lang": "ru",
     "app": "pocketsanta",
     "lastmod": "2026-12-27",
-    "sha256": "adee520abcf90e7804219001ed5e18ce3e320bae5feb5e8ac56128d24be6df3e"
+    "sha256": "c707be8a556d2ac8c7f50b4bbfaf83c05cc91a71768a1a4910cfcc0c3ae4b6d1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/lumascape/",
@@ -1517,7 +1557,7 @@
     "lang": "ru",
     "app": "lumascape",
     "lastmod": "2026-12-27",
-    "sha256": "75fbef5686fb46dbdc13cb15146ccce721421e77881f3c9bf5b14eeb44237d6b"
+    "sha256": "b3b057e980fec0ae70039d2c73fa6474fb38eb0a0d67271d65b1f09fd76e747a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/ttirang/",
@@ -1525,7 +1565,7 @@
     "lang": "ru",
     "app": "ttirang",
     "lastmod": "2026-12-27",
-    "sha256": "073255ed10f3de677afbd2a6dd426bbf76ad7c8f16e131e2ca2a35efe315f935"
+    "sha256": "30da893fcbcb6c39838236b90d50292ebeb2316967f317b944fef878cd5349ee"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/levelday/",
@@ -1533,7 +1573,7 @@
     "lang": "ru",
     "app": "levelday",
     "lastmod": "2026-12-27",
-    "sha256": "082c64a16d98f856f7c82b31d2921093185f9c662c5e26fa2077e27ca7827b1a"
+    "sha256": "ffe7826780ff6b3d964db6d88c80e36df151286e4bf15bdbe0a5497afa9999a0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/littleheroes/",
@@ -1541,7 +1581,7 @@
     "lang": "ru",
     "app": "littleheroes",
     "lastmod": "2026-12-27",
-    "sha256": "936cfce1de3badad443cf4de863b4516bbb8754849a244f3e5d4634a5e86c43e"
+    "sha256": "d1cb527766aee92bce338752a9dd5159cb35cf86eb1d04158392b3c63f887a79"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/nightmarket/",
@@ -1549,7 +1589,7 @@
     "lang": "ru",
     "app": "nightmarket",
     "lastmod": "2026-12-27",
-    "sha256": "f4a4b216c8482e43017ec5d2e66d9340587cb295e99fe7b604094f43485e8159"
+    "sha256": "b447e8e47ece82a9b648285160d8f5c088470cc8966c63e5b3ad1115f539e1b4"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/pocketdino/",
@@ -1557,7 +1597,7 @@
     "lang": "ru",
     "app": "pocketdino",
     "lastmod": "2026-12-27",
-    "sha256": "f43e9ab873792ff31ed414f730c92d81c8f63dc8bd2ecde4e84f3e688d02a72b"
+    "sha256": "80a0e8b8f16b92e72214f389cd347346a9fd6dc89bd0c3c80bdd75a918a441ca"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/pocketjesus/",
@@ -1565,7 +1605,7 @@
     "lang": "ru",
     "app": "pocketjesus",
     "lastmod": "2026-12-27",
-    "sha256": "d7da820219d6891ce9004fbee13c47ff3fc100f2775e7a3a674f1a29059703da"
+    "sha256": "03aa92ca416c1890ba44d4ce77a51ebb88d31f87c5ff279c9c31ccdfcff3b275"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/rateshift/",
@@ -1573,7 +1613,7 @@
     "lang": "ru",
     "app": "rateshift",
     "lastmod": "2026-12-27",
-    "sha256": "426b3ae598ade25c599b46599024a8f833506c7b049cf9b6634c8b672aff673f"
+    "sha256": "fa816d323bd0dd75256af5f79d37868a420a6d0f998ace894a59bea0d45df530"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/savecity/",
@@ -1581,7 +1621,7 @@
     "lang": "ru",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "c1a377c581d83f1de117334aedd4fd749535b918d31e5afc9e461732d39c69b6"
+    "sha256": "23e77af0b94474b249bb634a040b19f2ca1b0b41cf83ff29d3fac0238e08c361"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/howlong/",
@@ -1589,7 +1629,7 @@
     "lang": "ru",
     "app": "howlong",
     "lastmod": "2026-12-27",
-    "sha256": "5950eee49ae989ae66feaa337114810e04b487647f0f546abb668d8515f10b1a"
+    "sha256": "0619e1b2aa5672979e33b2a5d6b8fb0bbbc49813af626a72dc057ac04e621b20"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/starstock/",
@@ -1597,7 +1637,7 @@
     "lang": "ru",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "b33ee112012c9af76626b2edfd3a9da4bd97301f0241cadb7cc094052958cb92"
+    "sha256": "44077f0cef44f6ab18cd96df088f0cb10c2c0012a48cb3dcb7c67e68e8ac9ca0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/deepdig/",
@@ -1605,7 +1645,7 @@
     "lang": "ru",
     "app": "deepdig",
     "lastmod": "2026-12-27",
-    "sha256": "a893e7679da26e20b9b1387f73b273c5a7a6b896ec7c95d76f2cbedfa9679b7d"
+    "sha256": "4ebfa13d633845e38a7ee4c8862dd6b97d685d6c7e37b76ea37f1b6e8de6c2e5"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/quizaura/",
@@ -1613,7 +1653,7 @@
     "lang": "ru",
     "app": "quizaura",
     "lastmod": "2026-12-27",
-    "sha256": "b725323e0df9fa61c21d23fa1b9e465483096900f0b4b49228b8db237928ddc1"
+    "sha256": "b140ef669225accac16b90b97a30e51a69e439d440032458b95e32b7b64c526b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/snapclean/",
@@ -1621,7 +1661,7 @@
     "lang": "ru",
     "app": "snapclean",
     "lastmod": "2026-12-27",
-    "sha256": "ef9995237c3326c342f57a76a8c660be7a7a02f5db8301570642ae3906c93b86"
+    "sha256": "9510a8598171ae25a84ed68297aab468abef79fabb0d3827ccfdf85fe4a959f6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/lumiday/",
@@ -1629,7 +1669,7 @@
     "lang": "ru",
     "app": "lumiday",
     "lastmod": "2026-12-27",
-    "sha256": "e40f10ebd4bf2b44dc4e28a0c782885d0289f25cb5333d0ec9c91e26dbedef77"
+    "sha256": "574284233bd5f4f990fd9ff8ccd5532afecc025818798d30604d304878856446"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/maeum/",
@@ -1637,7 +1677,7 @@
     "lang": "ru",
     "app": "maeum",
     "lastmod": "2026-12-27",
-    "sha256": "ef5b0a922fc7f004f2fd8a1c0fe89ae8f6e2e5a2160a5e9beba36a8067a6ae35"
+    "sha256": "d0ff99fb4c5f56e54df64bb49b99ad988ef4b5b584e9929e912c75151e1e7857"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/snaplog/",
@@ -1645,7 +1685,7 @@
     "lang": "ru",
     "app": "snaplog",
     "lastmod": "2026-12-27",
-    "sha256": "d78263bb2b27b60a5a019d1c2b8c945019cd57caf1aa37b01e354473198475ad"
+    "sha256": "143ed479c39660c72720a257323c0e6d9236d74d84cb23f46d2e26ba80c1f154"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/lightwall/",
@@ -1653,7 +1693,7 @@
     "lang": "ru",
     "app": "lightwall",
     "lastmod": "2026-12-27",
-    "sha256": "10804c83cd95e1edac48105794f68e17d30e1fef86396e2fe9b511f84ccd72d0"
+    "sha256": "41ee253159083b2ac55bd40f37d70f2b6c97904c4570550e20a0244ea77e8912"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/holyground/",
@@ -1661,7 +1701,7 @@
     "lang": "ru",
     "app": "holyground",
     "lastmod": "2026-12-27",
-    "sha256": "31d0330c368e17f32d16acc4a603ea4cc5d3c1a96c5d50f4f39f11a9782e49c1"
+    "sha256": "8c8f17e1d190100d417bb93886a798340014169458d21aa37be3a294bca08b18"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/chaengkim/",
@@ -1669,7 +1709,7 @@
     "lang": "ru",
     "app": "chaengkim",
     "lastmod": "2026-12-27",
-    "sha256": "da71eb25e7b2fc272f015093529fa463cec44ffc03bbd06aadb73d8ad829eeab"
+    "sha256": "a5c11ba0880f3ea5a2dec4b41aaf99a3e114ec659e190d24d5401a34afcad730"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/slimjoy/",
@@ -1677,7 +1717,7 @@
     "lang": "ru",
     "app": "slimjoy",
     "lastmod": "2026-12-27",
-    "sha256": "fb1a631cd73c8d775d537ac6ea9c18bcb9f3dd5e1001213cd18f39827eaf571e"
+    "sha256": "82aa7a2db3a4787644dff9c31d9c46752be09fa7a1ffb672b1d2571d7fbca539"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/lightled/",
@@ -1685,7 +1725,7 @@
     "lang": "ru",
     "app": "lightled",
     "lastmod": "2026-12-27",
-    "sha256": "ac0d1422ece55ccd8c5236d0ca3ede07f0831cc21d5349bd3a21accbe16a5ca5"
+    "sha256": "231e9a553fedaae2a71633c7770e23ae6a744924be45e022458a1130a106b4e1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/lotto/",
@@ -1693,7 +1733,7 @@
     "lang": "ru",
     "app": "lotto",
     "lastmod": "2026-12-27",
-    "sha256": "531fe7323edd30c03a60f3c51aecc12cc057665e63206578b2feb8bd55a775f9"
+    "sha256": "425be10963a3d7a0ee7830ab884d6fd4a79a6e0ac904b172020edcf1e78efd5a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/kingdom/",
@@ -1701,7 +1741,7 @@
     "lang": "ru",
     "app": "kingdom",
     "lastmod": "2026-12-27",
-    "sha256": "bad66941c234d090b8be20112f9d86b538d55733d4b3e01f270bffedd04af404"
+    "sha256": "ef8cc4fff31896f36f44a6b9f415f3b8cbeac1d85a963a508b43aa4f84987a82"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/16mode/",
@@ -1709,7 +1749,7 @@
     "lang": "ru",
     "app": "16mode",
     "lastmod": "2026-12-27",
-    "sha256": "e8982191d46476e3f2220fea79c1dba676c19c5bd831fa76a8ad629745324595"
+    "sha256": "1e1eb8156b82281cd346da7a788798bdfc0ae3b2e261d59768c93ba77daf1041"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/dottomint/",
@@ -1717,7 +1757,7 @@
     "lang": "ru",
     "app": "dottomint",
     "lastmod": "2026-12-27",
-    "sha256": "8faf1f888de8aa2fcc826f7aba491a9d8b0c03e04048f7cc46c70ab8638dfda3"
+    "sha256": "ab65f399b2168a78fb904cd944ed34b2fc46fc1b22ba845dffc493e4d004b62a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/hushmio/",
@@ -1725,7 +1765,7 @@
     "lang": "ru",
     "app": "hushmio",
     "lastmod": "2026-12-27",
-    "sha256": "b9ea7ab9689dc9956d1c8814a43af94a16b978286e17f8d47626ceaa50423001"
+    "sha256": "d7c70bb544d985bb5b37d081a93daa34d6a10ee83875fee83dbb7dae6b9546e5"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/phrasepip/",
@@ -1733,7 +1773,7 @@
     "lang": "ru",
     "app": "phrasepip",
     "lastmod": "2026-12-27",
-    "sha256": "561b2f8bbf8e00a558da7754dab91e11122180c111dd718058046470fce6cc27"
+    "sha256": "496ef9b43ba0a96007893d9c3c0d6641cda53ff45fd1fc6fd477a353e80b1b64"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/roomnobi/",
@@ -1741,7 +1781,7 @@
     "lang": "ru",
     "app": "roomnobi",
     "lastmod": "2026-12-27",
-    "sha256": "84256e5f6c905fbba9eb64d7ef9cb02eff0264266aea750eb842835bad0e2ebd"
+    "sha256": "d5625405986f5c200a054d1e6bd785c60d59dc7ef04062e60a102e6d96ad322f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/morsepip/",
@@ -1749,7 +1789,7 @@
     "lang": "ru",
     "app": "morsepip",
     "lastmod": "2026-12-27",
-    "sha256": "6a03b194003df58f4d07f08cc0d1cb15f0bde2862419d674163fc6b34eafee7f"
+    "sha256": "caebc6fb0e947f4102ec5be2be7bb1bd483d3096c608c283a87b9f891b1c6af2"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/boopiri/",
@@ -1757,7 +1797,7 @@
     "lang": "ru",
     "app": "boopiri",
     "lastmod": "2026-12-27",
-    "sha256": "d2aeadb9c007c499358c3bf33f993755a9d9e4a4d42c708b2bb54fd60b16ee64"
+    "sha256": "cf25de6968c950b4c93988005d214aed87a70e7660fdbfe46cd5d9f511693976"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/",
@@ -1765,7 +1805,15 @@
     "lang": "fil",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "9f5305647370de0cb45bfa2bc368f8d0045643150337f23dfbb47b3e7126addd"
+    "sha256": "2533b059a2addbba1c021b3b2afed4486ab94450801923b795e1c891c67350ba"
+  },
+  {
+    "url": "https://gkimmulti-ui.github.io/fil/apps/christ-miles/",
+    "path": "fil/apps/christ-miles/index.html",
+    "lang": "fil",
+    "app": "christ-miles",
+    "lastmod": "2026-12-27",
+    "sha256": "db97c7494f48e00825845b2fab6fcb24bfc30c09fa8a8d0eaa6b9abc0116b4d3"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/bdayori/",
@@ -1773,7 +1821,7 @@
     "lang": "fil",
     "app": "bdayori",
     "lastmod": "2026-12-27",
-    "sha256": "a80b98f3c7c2faf866382367997d58f4c754570e2ea7940ce6efba04a36b1eb4"
+    "sha256": "d4181fd1e1cd1c92162c60a97440a85645d82fd7f8e7b7f03e68539d0745fff4"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/meowbini/",
@@ -1781,7 +1829,7 @@
     "lang": "fil",
     "app": "meowbini",
     "lastmod": "2026-12-27",
-    "sha256": "d4e62abb70db186325c13bcfdbbfec9e424ed8ee304e8fb60cc5da5050902e64"
+    "sha256": "28e6a5ea6b2e9d81d2a37be3f808eebf15d0a1197cdb9a6b3ede7b404aa36ea9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/robipip/",
@@ -1789,7 +1837,7 @@
     "lang": "fil",
     "app": "robipip",
     "lastmod": "2026-12-27",
-    "sha256": "1588e00449e316da3c697581d7492b13022ca2040fac0baaaba7e0c6d637115d"
+    "sha256": "78235d8fbd196d3c5e2e1879550fe5538c9f157ba428144809f33a7648ce6f5a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/drakumi/",
@@ -1797,7 +1845,7 @@
     "lang": "fil",
     "app": "drakumi",
     "lastmod": "2026-12-27",
-    "sha256": "419606a637e171d3949c80238f8540c75b00d304eb6b3b5c95e3867535783320"
+    "sha256": "2f39584acc321567dd32c5a0257598155e2598f8c32595a20c53c6d429b94855"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/sylvomi/",
@@ -1805,7 +1853,7 @@
     "lang": "fil",
     "app": "sylvomi",
     "lastmod": "2026-12-27",
-    "sha256": "3c4ef786a87d42d0a2f1512d4174e575a3d688ba499a4d0c3f4d392547d61aff"
+    "sha256": "3abb9370adf7f6a88f0ccfe8c54325f63dfa589ad5cb23dcb32423868319db41"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/whalopip/",
@@ -1813,7 +1861,7 @@
     "lang": "fil",
     "app": "whalopip",
     "lastmod": "2026-12-27",
-    "sha256": "90d8a6e6491650f7d2a9995059ddcb3c83c7824ee313d1e7ddb28b2b5fd00c14"
+    "sha256": "05efbe6a081024029a5e6fcbbb2ae4200d58c069ecba91c3d05cee27d96f09ad"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/zodimi/",
@@ -1821,7 +1869,7 @@
     "lang": "fil",
     "app": "zodimi",
     "lastmod": "2026-12-27",
-    "sha256": "71d9bd96ffc99512aa881d867f07b2e5f027130ac072f3cbc2d285b4a11989a1"
+    "sha256": "4a21b55260151dc06b7228009a0a5c24f3309e739fa2412a1f49a6a0c7365dac"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/halopip/",
@@ -1829,7 +1877,7 @@
     "lang": "fil",
     "app": "halopip",
     "lastmod": "2026-12-27",
-    "sha256": "1dee5e63163d4d36b514d9930ffd70b80804ffd4bc38601f9d982aac1496147f"
+    "sha256": "3f9ac67a020183e6846dfa8b37666d319fac1707822faeb2a1a05fcff7729adf"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/bracketbud/",
@@ -1837,7 +1885,7 @@
     "lang": "fil",
     "app": "bracketbud",
     "lastmod": "2026-12-27",
-    "sha256": "63914835a97b2238b507fde54c0204698e73d528b67398fa6e87bb550b514136"
+    "sha256": "1883ad9bf081c4737191857960b8ee3f0eae200cd915f102c131e5ce48f733cc"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/bagsum/",
@@ -1845,7 +1893,7 @@
     "lang": "fil",
     "app": "bagsum",
     "lastmod": "2026-12-27",
-    "sha256": "34b21418f0aae9f282fda4c1f6db60069f2c5567b66f9ca70393869a4616ae2b"
+    "sha256": "06aa4e840210a55c5b7839331532e3a0542dbec624d426a21c4e9e5a67ace0c2"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/rowmio/",
@@ -1853,7 +1901,7 @@
     "lang": "fil",
     "app": "rowmio",
     "lastmod": "2026-12-27",
-    "sha256": "381e615d580eeb1555e6e241e9fda80f774fa4d0d61d38003165bdc7f7eaddf6"
+    "sha256": "5a8705ca864a89209f402e123a3131aa84b6eb3da207e621aaf192be6837dd86"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/pocketsanta/",
@@ -1861,7 +1909,7 @@
     "lang": "fil",
     "app": "pocketsanta",
     "lastmod": "2026-12-27",
-    "sha256": "687eb5d82b83dc0d174d679aabd7aea7c4c8966485a0b38a7e4639a00e8e5674"
+    "sha256": "578420f0b0d366fc08bfdafab1e1a7f445d6b12e419d73221d2773cc3ccc88b0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/lumascape/",
@@ -1869,7 +1917,7 @@
     "lang": "fil",
     "app": "lumascape",
     "lastmod": "2026-12-27",
-    "sha256": "e7e7ba6609fb184f2f82c1ad396c513240901e05556eb16ec56ed0507733c86c"
+    "sha256": "45177718a1ae068e4a355d146b2de8460bc19cdceb9932e4b5238c80c04284a0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/ttirang/",
@@ -1877,7 +1925,7 @@
     "lang": "fil",
     "app": "ttirang",
     "lastmod": "2026-12-27",
-    "sha256": "8202b0b7559e54dff139b7b8a578c25a6e26b31b0dcd37a444702441df4bf648"
+    "sha256": "d2d5cc441c482bac3d5024b6a7a82f89d162aab861e2de8434d3f4b2ae235c8a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/levelday/",
@@ -1885,7 +1933,7 @@
     "lang": "fil",
     "app": "levelday",
     "lastmod": "2026-12-27",
-    "sha256": "fc672c651e356414fa49425035280471e5a086ca8d403ab18d65c1b8e605c616"
+    "sha256": "62836be52a94cec675e44ee2425ce2c810ce5d6494317e5987f2544bd78c5be1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/littleheroes/",
@@ -1893,7 +1941,7 @@
     "lang": "fil",
     "app": "littleheroes",
     "lastmod": "2026-12-27",
-    "sha256": "3a3525b97d4c99a3b8a885a275baff207ddb395c35744c3d7e40bf6122477e49"
+    "sha256": "8e337c99966d8f48d8718444603e877bcf3fe99115029f6bde9aa4deced1c943"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/nightmarket/",
@@ -1901,7 +1949,7 @@
     "lang": "fil",
     "app": "nightmarket",
     "lastmod": "2026-12-27",
-    "sha256": "92ff2dedc59725030042ebdfec23e8309f323f4174ecaa73c754433a658583b6"
+    "sha256": "f42e35394129cb27a670f9df2edce223aca17a1dcb6772e0439bf53cfb34a586"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/pocketdino/",
@@ -1909,7 +1957,7 @@
     "lang": "fil",
     "app": "pocketdino",
     "lastmod": "2026-12-27",
-    "sha256": "e7cf57dac8ff2b7511b8516d383780921e17c56e43ddd77070006557dab4cf25"
+    "sha256": "d75ba24d4d8cf0555f66ee4032add5a06a78988a2804b242744582fb8605970a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/pocketjesus/",
@@ -1917,7 +1965,7 @@
     "lang": "fil",
     "app": "pocketjesus",
     "lastmod": "2026-12-27",
-    "sha256": "44fead8ec3a6baaaa4279b3ad0e1c872d2085559996c5f6132c292ed07996873"
+    "sha256": "a807926b36017c41b0abbf97eddfffe41ffa8eecb16d1f346979c722284ac9da"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/rateshift/",
@@ -1925,7 +1973,7 @@
     "lang": "fil",
     "app": "rateshift",
     "lastmod": "2026-12-27",
-    "sha256": "5506f509d7bfc3a80cfff5ee594dbfb116b9c6b4092da07f215a0501ef623b38"
+    "sha256": "ab782bf0d1f2ec70ddd4e77982444cf811e8290282128b85aeebe944c46ec366"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/savecity/",
@@ -1933,7 +1981,7 @@
     "lang": "fil",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "ec8a12ec054256669f0300ac4b246fb18dfb5531634e541870dc464601d06da7"
+    "sha256": "043f8ccbc7592b22bb4af27f2593cd0e450fe712c58e0f56575c62f7fc3429d7"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/howlong/",
@@ -1941,7 +1989,7 @@
     "lang": "fil",
     "app": "howlong",
     "lastmod": "2026-12-27",
-    "sha256": "eb57e750b8a1edbf741e9195addd7b3b9fbbe0c3de0b27612b0172c0375b41ad"
+    "sha256": "1cad98425fcb48adb79ed8812aac32f01c215f30dd55cd3d9b80fffe03933fff"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/starstock/",
@@ -1949,7 +1997,7 @@
     "lang": "fil",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "ccadb62ed247f50feaa96ce08dbb353b6a3244fc4bec87e643de849283defc91"
+    "sha256": "5023f30e91b98ba867441e57ba38544d560623206d1c818c89d89a3f29ac254f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/deepdig/",
@@ -1957,7 +2005,7 @@
     "lang": "fil",
     "app": "deepdig",
     "lastmod": "2026-12-27",
-    "sha256": "c952a8839908dc2d50401d5881dff063bd5a356794b524ddc3ec5fff4835f169"
+    "sha256": "03acd99cc9a386065b722524563cab4035974b08e0f2178f44534341253c4de0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/quizaura/",
@@ -1965,7 +2013,7 @@
     "lang": "fil",
     "app": "quizaura",
     "lastmod": "2026-12-27",
-    "sha256": "37cecfb0cc0e684f2135fd4d82263388f0739d546312a293b1ffb8137e1884fd"
+    "sha256": "06ed7017f0e3e0d5201325ba95ec9668dbe2e61631d214d6b3f7123d4e5bb4f7"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/snapclean/",
@@ -1973,7 +2021,7 @@
     "lang": "fil",
     "app": "snapclean",
     "lastmod": "2026-12-27",
-    "sha256": "ec6155e8b9bee0d1a56b49e60f8a692946ad943cd5b47ca1777614d736ca0fe1"
+    "sha256": "e9d54634f58d62b48c389474244cb0ef00407d0fcccdde9f232644ae99fae20c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/lumiday/",
@@ -1981,7 +2029,7 @@
     "lang": "fil",
     "app": "lumiday",
     "lastmod": "2026-12-27",
-    "sha256": "5541b8d6a918cb0ed7f6acb15970bc05115d9029201d1dd1aaf054be1d5acd6a"
+    "sha256": "b49f1ffef661074ec40a98cd2db104132a1364736c86eda8edda54fe9c9045a0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/maeum/",
@@ -1989,7 +2037,7 @@
     "lang": "fil",
     "app": "maeum",
     "lastmod": "2026-12-27",
-    "sha256": "485a4831cb9d658653fe120fccc8992f9bc4b6f3774156cbd69e14de87eb4f4f"
+    "sha256": "b0ac5154b3c381c9500b22efec0ad11b3c08bef35d947ea184c2514cdc5193e2"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/snaplog/",
@@ -1997,7 +2045,7 @@
     "lang": "fil",
     "app": "snaplog",
     "lastmod": "2026-12-27",
-    "sha256": "b68b4f10fbe158c10015b80b24ec65c87bee5eed8fcf8f1856be2633fe8a42cb"
+    "sha256": "7aec803b25daac35aa14977f940ee5d014c6c34f7a7cd8dde5f8351433991396"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/lightwall/",
@@ -2005,7 +2053,7 @@
     "lang": "fil",
     "app": "lightwall",
     "lastmod": "2026-12-27",
-    "sha256": "7beee999021fd7a02f2ddced3052bfa4dd76cd978543d1347825454254005c64"
+    "sha256": "213c73aab5f7920eab3307a2ce66a71a66c744d2aec832d594fb6282a86829e9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/holyground/",
@@ -2013,7 +2061,7 @@
     "lang": "fil",
     "app": "holyground",
     "lastmod": "2026-12-27",
-    "sha256": "9eebc5d00e4a3d52da1f3b018557b7bd6a79b0648efb2b2173d3cbd1cc124d1b"
+    "sha256": "be3c86e2b4b37015985d2e4cc3aa66ec271eaaf51fd43017dd29db89f7befe6e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/chaengkim/",
@@ -2021,7 +2069,7 @@
     "lang": "fil",
     "app": "chaengkim",
     "lastmod": "2026-12-27",
-    "sha256": "e013c3dc1c6e961876527b50ba0d3c9ea93d2ad817afc2d26cedde31ab567e2e"
+    "sha256": "0d2e71353e0c7e420f8da8d4dbf956160bed810bd5e139cafe802123fa81e849"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/slimjoy/",
@@ -2029,7 +2077,7 @@
     "lang": "fil",
     "app": "slimjoy",
     "lastmod": "2026-12-27",
-    "sha256": "41f35d92963418add2c95633336830be75efba4538b3e6a627d262f19ee6e89f"
+    "sha256": "890a43c5c7fc5ef6eb5d20ff16920922cb45590b9e72a7fa6a2073f65e9337c4"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/lightled/",
@@ -2037,7 +2085,7 @@
     "lang": "fil",
     "app": "lightled",
     "lastmod": "2026-12-27",
-    "sha256": "8fb9a726174ec6c01b2d714ad2508340c9301a719cc9962a97e017d340be3ba9"
+    "sha256": "c9dd66907e13a6a3fcaed286e47cdb3ae91de740b47445452a8dd708f359790e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/lotto/",
@@ -2045,7 +2093,7 @@
     "lang": "fil",
     "app": "lotto",
     "lastmod": "2026-12-27",
-    "sha256": "aa0b68cffa4e9cbddbc0ffc69a8a51c881e6585fd42b8f2a7cbfed3cb99112bf"
+    "sha256": "364ce1cf8fa1232e50bb2c4e51fad636b6933aa6d88da459285fe4946d256e01"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/kingdom/",
@@ -2053,7 +2101,7 @@
     "lang": "fil",
     "app": "kingdom",
     "lastmod": "2026-12-27",
-    "sha256": "f184b0dd8576a3238abc8ebefce2c3b499c13b2742b824713240f2d69e77daa0"
+    "sha256": "8b0e0fdebabe86f185a463bb19fd70ea6ab126ed2d5243261400dc957298a18f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/16mode/",
@@ -2061,7 +2109,7 @@
     "lang": "fil",
     "app": "16mode",
     "lastmod": "2026-12-27",
-    "sha256": "225bd9b11995d59e686658c05a25cdfe36d46afd76f9ca366ff18ec691dfe502"
+    "sha256": "8f0ffcb9dbd0d4df9a72e47cad4ca97f5ff0c3ab37ea4c81f550d349d36d7c5b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/dottomint/",
@@ -2069,7 +2117,7 @@
     "lang": "fil",
     "app": "dottomint",
     "lastmod": "2026-12-27",
-    "sha256": "a5d0fe036a0ae4762a57ce1ee7003d71494f442f5f9022dfc3dd64fd3d8df80c"
+    "sha256": "ebe1f9b46938de0765ba49564a215646662ba33ea3e508ff6d86016d05ec7436"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/hushmio/",
@@ -2077,7 +2125,7 @@
     "lang": "fil",
     "app": "hushmio",
     "lastmod": "2026-12-27",
-    "sha256": "d990ddd8721ed33fd4b8bce50ce2ac410e826907c3fb005375ddd8a8a94c76ba"
+    "sha256": "6adc6462ada9d2318be83a03e1dbc9714a96bf27924a8447cf129dd1edf0582c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/phrasepip/",
@@ -2085,7 +2133,7 @@
     "lang": "fil",
     "app": "phrasepip",
     "lastmod": "2026-12-27",
-    "sha256": "5332b17a6ff15e290d39d4fedee2aa2ccc05da56c742f15fbfa3ac514e4442b6"
+    "sha256": "5eb79676daad33631f560adeb3d75ab270511d416176069ad2275e246fb3de74"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/roomnobi/",
@@ -2093,7 +2141,7 @@
     "lang": "fil",
     "app": "roomnobi",
     "lastmod": "2026-12-27",
-    "sha256": "bc4d7e958b4c4f152a396f450f18b1fe0ab16f61e1e394f8539aa3c8b79dc9f6"
+    "sha256": "dee5d1ea0e94868270eb5347c9fc7ac9aaab12cb3969d7ca220e324964f2d48f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/morsepip/",
@@ -2101,7 +2149,7 @@
     "lang": "fil",
     "app": "morsepip",
     "lastmod": "2026-12-27",
-    "sha256": "72f2000c3a3173c3700f055218c4991a951fa7a808068ecc7caeee8efe3e148a"
+    "sha256": "ddaee3d7d033dadf0f042601b15c8f21497aa1a655ff8327af9ad97bb82c2605"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/boopiri/",
@@ -2109,7 +2157,7 @@
     "lang": "fil",
     "app": "boopiri",
     "lastmod": "2026-12-27",
-    "sha256": "0f9cb0fddb25cb3647e93707e3d4198cdc3114336494f0dd48e2f9027f0c173f"
+    "sha256": "2068a7dfe860cbe8023a92f2e67e60739f70695283c64e5d0f5eb44c0f482d39"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/",
@@ -2117,7 +2165,15 @@
     "lang": "hi",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "75db775a8e90348f3658989c42a58b7c32ee937547f41e5282d4c149ae9caa1b"
+    "sha256": "d6c5cfad1b9db7a1bc86175a049dc5fb92ad0f1ca815408f1d00fb1e7957b21c"
+  },
+  {
+    "url": "https://gkimmulti-ui.github.io/hi/apps/christ-miles/",
+    "path": "hi/apps/christ-miles/index.html",
+    "lang": "hi",
+    "app": "christ-miles",
+    "lastmod": "2026-12-27",
+    "sha256": "aac4b543ce25f1db13befdcd86467105666c67130cede1f5acdf1f0155b0a17e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/bdayori/",
@@ -2125,7 +2181,7 @@
     "lang": "hi",
     "app": "bdayori",
     "lastmod": "2026-12-27",
-    "sha256": "358a04a48ad63e2572be8ba9e6f0b21290471fd033f935ebbac518ce558cabac"
+    "sha256": "dd6693e19e666e49d61626353d569c5918e1ce020362c158f261515819363fac"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/meowbini/",
@@ -2133,7 +2189,7 @@
     "lang": "hi",
     "app": "meowbini",
     "lastmod": "2026-12-27",
-    "sha256": "97561358aa4764b5c9ac274ed698bf27f6f5427a744f1bcf69a180f0e7ff9002"
+    "sha256": "d77e290b4e995e007067a874bdc95c017cd64b778b96bf386f43de5b199dfd1d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/robipip/",
@@ -2141,7 +2197,7 @@
     "lang": "hi",
     "app": "robipip",
     "lastmod": "2026-12-27",
-    "sha256": "fc97b8b29b316368a4236fed48cbc4a42ee1bbcd18b62b7858a7ceea0cb295bf"
+    "sha256": "d07409472dcc14142e2642878700f9ef02ceda6b93ea5d6edff7622bc5a718ef"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/drakumi/",
@@ -2149,7 +2205,7 @@
     "lang": "hi",
     "app": "drakumi",
     "lastmod": "2026-12-27",
-    "sha256": "8684f59001dfd5e2453ed099963eeea52108139e4f26696152310b611c8f4912"
+    "sha256": "ed94fd079176f4360f27bf702a94e29c57447a9ae2b956b863f2b504479e08c2"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/sylvomi/",
@@ -2157,7 +2213,7 @@
     "lang": "hi",
     "app": "sylvomi",
     "lastmod": "2026-12-27",
-    "sha256": "c035e1c28f77542c7b20f8522cfc72f6cc85f005601fed6bce46b6c32b7f204b"
+    "sha256": "5597306f081e691488e395dcdac59c210611e1a96f5bc3bb1bb2d3bb9fbd5427"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/whalopip/",
@@ -2165,7 +2221,7 @@
     "lang": "hi",
     "app": "whalopip",
     "lastmod": "2026-12-27",
-    "sha256": "04e201dcee52d4a1586d68f9f956d81c90416360325c73c84e4b89a829074c52"
+    "sha256": "30fd1a683b1aab74a7d7b6c62192cfb3394bf04c639643701231e4cbc47192fa"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/zodimi/",
@@ -2173,7 +2229,7 @@
     "lang": "hi",
     "app": "zodimi",
     "lastmod": "2026-12-27",
-    "sha256": "fefafefa5e18766b2109eaf3dfd0d938ceb0fd5a331e878cc1199605d3602d6d"
+    "sha256": "ef6581accbf1b7841ea6565e67cb8f9e7e683b5fcc10c51cbb2f84e5bc43fe2d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/halopip/",
@@ -2181,7 +2237,7 @@
     "lang": "hi",
     "app": "halopip",
     "lastmod": "2026-12-27",
-    "sha256": "9944b00fb142d58cc31e00804122cc0bb4895c667955c6704ff7776288e2b0a0"
+    "sha256": "a205883e48923e73134d7b85f6f7b16273a8dbb79e364d7e34d145f670da2a9e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/bracketbud/",
@@ -2189,7 +2245,7 @@
     "lang": "hi",
     "app": "bracketbud",
     "lastmod": "2026-12-27",
-    "sha256": "42cb0e797ccc0c1328fbe88a448cd76055f182ca923e843af738aa477a70efe0"
+    "sha256": "719536eb276f07e38f619d4be807e71766a4aec81a7c0014cb36f126d57918c7"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/bagsum/",
@@ -2197,7 +2253,7 @@
     "lang": "hi",
     "app": "bagsum",
     "lastmod": "2026-12-27",
-    "sha256": "e583755545e631b1a79c7a62a68b6e11c42f243cfc60641a49def768045063c7"
+    "sha256": "f4ce9e3450a5c520d103309e2970923a41910cf8be1c45fddd403313852d7132"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/rowmio/",
@@ -2205,7 +2261,7 @@
     "lang": "hi",
     "app": "rowmio",
     "lastmod": "2026-12-27",
-    "sha256": "ca6f4ccc6999318f2ed06572257c7b33bea55b8ca71cd2931a284e801f8a81cf"
+    "sha256": "bab966ec2f492a1abb14f3a0e6ed73f5635e320585667125984333b058e8fca6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/pocketsanta/",
@@ -2213,7 +2269,7 @@
     "lang": "hi",
     "app": "pocketsanta",
     "lastmod": "2026-12-27",
-    "sha256": "acca62341e4cafea52e170a1a80a5bf081b7499df0ca80e0fea4ae6407ca18bd"
+    "sha256": "3d812199aa752f17b8dd91986df25b820b3509738dda981337026bab387a5370"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/lumascape/",
@@ -2221,7 +2277,7 @@
     "lang": "hi",
     "app": "lumascape",
     "lastmod": "2026-12-27",
-    "sha256": "69b71df2025cb487cc76cdd66ac6c532900a778cc47ea7fd09b11ba87a91f4f2"
+    "sha256": "ec2eb06fc79f2cb75f4f4f7718005731ce69772c94fdfa7fa716247358df8326"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/ttirang/",
@@ -2229,7 +2285,7 @@
     "lang": "hi",
     "app": "ttirang",
     "lastmod": "2026-12-27",
-    "sha256": "a63132861e40ec2d190610d27fa57b6665a4f13035785995a5183bb0451fa289"
+    "sha256": "3d548339b5795bde71f5d9d007f5ddfe62384a509b5e814a5bd18364cfadc7b8"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/levelday/",
@@ -2237,7 +2293,7 @@
     "lang": "hi",
     "app": "levelday",
     "lastmod": "2026-12-27",
-    "sha256": "8bf5f0471998208c30b109655e671af3c1c39cc0c8b85567d3bd94a67a50f4bb"
+    "sha256": "5c0ab49d0074540da1dea51c5091250b8643fe00554bc2b51e79224072e9064f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/littleheroes/",
@@ -2245,7 +2301,7 @@
     "lang": "hi",
     "app": "littleheroes",
     "lastmod": "2026-12-27",
-    "sha256": "845cccaac5f0e58dd0872c2575b5f42b59a4af5add90f66fddf0889ed815d8e0"
+    "sha256": "b8d8404fd338e422dde89a00f32733a4603ec518d8ab237d347912841d144037"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/nightmarket/",
@@ -2253,7 +2309,7 @@
     "lang": "hi",
     "app": "nightmarket",
     "lastmod": "2026-12-27",
-    "sha256": "1f29e3bcd7ac61a570c3f001f3ab3b032433a5cf2e0649a1a2ea6138af87cb72"
+    "sha256": "dfe24490acdf03c42f008cf0fecb8c867986b3e5f3b2af83af6fe41e278df9e8"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/pocketdino/",
@@ -2261,7 +2317,7 @@
     "lang": "hi",
     "app": "pocketdino",
     "lastmod": "2026-12-27",
-    "sha256": "1fa163844a81a0803ae634d4dc08e22389f2f49e6628d052850fd964a439cafe"
+    "sha256": "fda215678ccfec40f605ebdd8e3e1fcbfe84e3b9c91f581ea6ee9ae691f9c8e3"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/pocketjesus/",
@@ -2269,7 +2325,7 @@
     "lang": "hi",
     "app": "pocketjesus",
     "lastmod": "2026-12-27",
-    "sha256": "0a1bbf68ee9c6dcb3304d174a7aa51d7ca4b6d47a0a1a85debfcb7863afc754a"
+    "sha256": "af855f4703b588b23a5ef642c477f5ffd6b4175590f2c6995e958d8216562a03"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/rateshift/",
@@ -2277,7 +2333,7 @@
     "lang": "hi",
     "app": "rateshift",
     "lastmod": "2026-12-27",
-    "sha256": "3de3905e032ce749d9b87f84c0750fbeaed0e90db93db79dba4686b1d27de47b"
+    "sha256": "727045ddf7d37ae51d47de78907859c62da133d8d8eb710510cdf94c61f4ce6d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/savecity/",
@@ -2285,7 +2341,7 @@
     "lang": "hi",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "71e571a4fe952d5e58891d1503aaa05fdb1ea68a751f3abc9d6e99a3739677c0"
+    "sha256": "38c51e75d040b17e4c969c0b0e691215dbc5e49f538c8278385affabee013ce2"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/howlong/",
@@ -2293,7 +2349,7 @@
     "lang": "hi",
     "app": "howlong",
     "lastmod": "2026-12-27",
-    "sha256": "940acee3e158abde32f91cffd2d3e4bc0cad999b7703a9cec50a2bd4bdebb915"
+    "sha256": "af8bfc2c269c0c8371c8ad19af3547830095d5dc2a39eb31b6abae20084022cb"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/starstock/",
@@ -2301,7 +2357,7 @@
     "lang": "hi",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "882c26c7b21dad3a3c1e3813b8d2aca7cf7bdf4b7ec60a00edf2482d7e3faba3"
+    "sha256": "371adfd41f64a78e1e01462fcad5a2c5b4a201232b411a5bc429e4fbd737877d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/deepdig/",
@@ -2309,7 +2365,7 @@
     "lang": "hi",
     "app": "deepdig",
     "lastmod": "2026-12-27",
-    "sha256": "a7f6cd0912350b4378ac5d11fa5cddfe7fa09e802afa008d55bfcb97fb936f59"
+    "sha256": "0819fd56936bcb71e636c5d873c8754fcaf5fc522a835c27070819413e886186"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/quizaura/",
@@ -2317,7 +2373,7 @@
     "lang": "hi",
     "app": "quizaura",
     "lastmod": "2026-12-27",
-    "sha256": "d4f96920cd363de57c595b0a8c1b1125201d5188f8007c5f7d734929b67e5d8c"
+    "sha256": "3606c506d1638d7df5fcf54e14f811f869344202b0d41b62be807d8883f35e46"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/snapclean/",
@@ -2325,7 +2381,7 @@
     "lang": "hi",
     "app": "snapclean",
     "lastmod": "2026-12-27",
-    "sha256": "fd559daa6c8e4a734fd8acabba2f82adf6a7cb7ec2f642c7f6cfe6d56574f9b4"
+    "sha256": "e6a2e30ad53d4c7efb84ff058f7fd0fa1b152c6f22f745d4db2ab72455fc6dff"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/lumiday/",
@@ -2333,7 +2389,7 @@
     "lang": "hi",
     "app": "lumiday",
     "lastmod": "2026-12-27",
-    "sha256": "bdf0e3e8198c7ec45f024025029974a450fa254d9825311108c673bcbfff5e1a"
+    "sha256": "dde70a2321a81382ed14398d55d7952788afc5dd9d416e2e751fd6d045caa8cf"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/maeum/",
@@ -2341,7 +2397,7 @@
     "lang": "hi",
     "app": "maeum",
     "lastmod": "2026-12-27",
-    "sha256": "53573c169c1e54246c56348af836f4add2d85cdf599741355eb5efb59f9d0fba"
+    "sha256": "55ee5cb7995b68e59be59072726044f08008e1a79c7d9ca8d07f2e20131d7b1e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/snaplog/",
@@ -2349,7 +2405,7 @@
     "lang": "hi",
     "app": "snaplog",
     "lastmod": "2026-12-27",
-    "sha256": "b25ac9d05b16c65f3cad0e8afa49a9f9ddc5578dcaafe3ef1378a4adef1380bb"
+    "sha256": "a6130eece828b399c43caca17110f1e58517dc445736f59840063f992f5286cf"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/lightwall/",
@@ -2357,7 +2413,7 @@
     "lang": "hi",
     "app": "lightwall",
     "lastmod": "2026-12-27",
-    "sha256": "d78671f7e9d1e652ad1d1ea0d688a8b56a1863be4f809affad060e31c89b39c7"
+    "sha256": "3a6b11fb5b7390af79a82987cf3a1494425b0017d42d0275f122e6435f0aec2e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/holyground/",
@@ -2365,7 +2421,7 @@
     "lang": "hi",
     "app": "holyground",
     "lastmod": "2026-12-27",
-    "sha256": "a9aad645b147ab7d7fa627abf4a3f31f1872d406fb5d56056b3a7a503f8383e9"
+    "sha256": "ef619c4a6f9b24642d56052a4fca9ac2bb88f30b3066a6d9f4218cc72ab803b9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/chaengkim/",
@@ -2373,7 +2429,7 @@
     "lang": "hi",
     "app": "chaengkim",
     "lastmod": "2026-12-27",
-    "sha256": "23ad8d373fae0ddc231c2b2e86cd6cb7394827cd0878c97b1efc8473ca746422"
+    "sha256": "afb8990d6ce0dadaf898e577f5d7129cbed65d8d43c199d929b66ada171302a7"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/slimjoy/",
@@ -2381,7 +2437,7 @@
     "lang": "hi",
     "app": "slimjoy",
     "lastmod": "2026-12-27",
-    "sha256": "4882f45fd94f6148810051e673dbc472752ad6d02c5d15a7c9a4a459a1015354"
+    "sha256": "bb0bf0bd82ff230a0ed706d0d79e43c9a6af540a7fdbc10b9df7f7c7b815252b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/lightled/",
@@ -2389,7 +2445,7 @@
     "lang": "hi",
     "app": "lightled",
     "lastmod": "2026-12-27",
-    "sha256": "578f6bb65690943e7090a28ccff49199024b131a9f0cd2ca648a01fb19b641c0"
+    "sha256": "ae14fa2e49a54a1c023a0b9c2971fe469031c86da0d4dd815ab92ff7b9b084c1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/lotto/",
@@ -2397,7 +2453,7 @@
     "lang": "hi",
     "app": "lotto",
     "lastmod": "2026-12-27",
-    "sha256": "abe04fce580d94ae92e55a0b6fd429c116d549921fa114a14459ada514d66f0a"
+    "sha256": "bd1654410c10ef0eb435657508f9561794b2f7ec6a8b249415dd97a7df5738e4"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/kingdom/",
@@ -2405,7 +2461,7 @@
     "lang": "hi",
     "app": "kingdom",
     "lastmod": "2026-12-27",
-    "sha256": "b8e67e0c0da16251d078a9997d202ecd9b4ad3678b759e9e8339eda6f613d6a5"
+    "sha256": "f2754aa8a5bb2a38861c3f8cbaecb450c1280afaf6230bf6d5aaa8fd3350d003"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/16mode/",
@@ -2413,7 +2469,7 @@
     "lang": "hi",
     "app": "16mode",
     "lastmod": "2026-12-27",
-    "sha256": "08386c6686099548181bdb26fdd05e70a8f4e974c5490ba76d445880f2c065e3"
+    "sha256": "eaf7b917d6172dca1c147095a7cc7bab8bc7e1c1d505acbd16b504b4882b1d9c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/dottomint/",
@@ -2421,7 +2477,7 @@
     "lang": "hi",
     "app": "dottomint",
     "lastmod": "2026-12-27",
-    "sha256": "07d86904ab431abdbabd2e5def56dbde7c59ddaf5ab87572d96d6c8afa302af7"
+    "sha256": "28b45018dd9c4970f12a88bc60ab4dac5ab68d28af8920a424af891222b75873"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/hushmio/",
@@ -2429,7 +2485,7 @@
     "lang": "hi",
     "app": "hushmio",
     "lastmod": "2026-12-27",
-    "sha256": "4208d6b1f2543ecb5a940b3b7a47ec590677aa5bb3b200c54dc0583b5afe980c"
+    "sha256": "15b756274ac336b3a1681826e3062f18416496b8b424e14b0029303ee1880721"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/phrasepip/",
@@ -2437,7 +2493,7 @@
     "lang": "hi",
     "app": "phrasepip",
     "lastmod": "2026-12-27",
-    "sha256": "4baa30ecf388eb5787506a421bd718bc3344464f0f141f391f6c911bf54586be"
+    "sha256": "62e414704eb6a09f9f378a793dd2a118aed5f194811c5dfe2dd75979887db26f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/roomnobi/",
@@ -2445,7 +2501,7 @@
     "lang": "hi",
     "app": "roomnobi",
     "lastmod": "2026-12-27",
-    "sha256": "9b068b2ae2b80eee9e53708b411c7a566a2cbd2ddcfe4353dd72d8e9ef93ac27"
+    "sha256": "855a28e2c35c6593dcb4c9a5fc0888e69312e472cf65f79c346c97dbf04f1147"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/morsepip/",
@@ -2453,7 +2509,7 @@
     "lang": "hi",
     "app": "morsepip",
     "lastmod": "2026-12-27",
-    "sha256": "bcfb0b17b07fe729814f8722deb0a6c3ef5b873c425e66ea41c3abb7be522f05"
+    "sha256": "86486ebdb6a814d175608eb3e731d9dbb15a6a577dd853b21a9e6fbf09b1a16c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/boopiri/",
@@ -2461,7 +2517,7 @@
     "lang": "hi",
     "app": "boopiri",
     "lastmod": "2026-12-27",
-    "sha256": "5957a6a99acc1047963a803591f136d86463978c90af12fef8f3e016b0b2392e"
+    "sha256": "6b6b690bdfd7ae11153fe3103e3a6a911e8efe3c537e923768385298943bd29f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/",
@@ -2469,7 +2525,15 @@
     "lang": "es",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "8b1099ed4a199c7586a6cf65db10d286cd630fce761045bb164e3648dcfacff6"
+    "sha256": "0da5df0e1bfb9c80c6f2cb405bf2fe67e982cefadf9a857ffb2fecf0ae5e013e"
+  },
+  {
+    "url": "https://gkimmulti-ui.github.io/es/apps/christ-miles/",
+    "path": "es/apps/christ-miles/index.html",
+    "lang": "es",
+    "app": "christ-miles",
+    "lastmod": "2026-12-27",
+    "sha256": "fd17e45431f5b54a5993a4c025b5a62cafd67e8aa703c7dc9b088b9828273cfa"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/bdayori/",
@@ -2477,7 +2541,7 @@
     "lang": "es",
     "app": "bdayori",
     "lastmod": "2026-12-27",
-    "sha256": "66dc0365c0ce6babbca3f21ef04fe48705fedf3b29d91ec9b3a2f5c00b7d33f1"
+    "sha256": "26cbcd1fb006ebebc00db02431595d6fe35590286bb13d535f1d541c0de57ca6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/meowbini/",
@@ -2485,7 +2549,7 @@
     "lang": "es",
     "app": "meowbini",
     "lastmod": "2026-12-27",
-    "sha256": "bdfa06a5112d4ed6349b1f3f920d1fca732be9c37fee491d9112fd4f7245e0cc"
+    "sha256": "1b1bdfec43c1e2b0d14d5d251fd99ffd2262b7fdf21ff3bdc7b15ddd5b295e4f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/robipip/",
@@ -2493,7 +2557,7 @@
     "lang": "es",
     "app": "robipip",
     "lastmod": "2026-12-27",
-    "sha256": "d1945dd942caeab915367ef5c890c7122091f6700aef9e96119c1911e3928922"
+    "sha256": "83a226781c4f150b682895da65bac8b1cc2092870e3f02c160ed2392d7a281d9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/drakumi/",
@@ -2501,7 +2565,7 @@
     "lang": "es",
     "app": "drakumi",
     "lastmod": "2026-12-27",
-    "sha256": "af7d7ea62a442a170af62f42ee5875afe557fdae431f339f8d1111d60257bc62"
+    "sha256": "2a7a4ea2484e88a25f0cfb14d4e1a1c2417c5bcda1be28416526eccca15fce6e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/sylvomi/",
@@ -2509,7 +2573,7 @@
     "lang": "es",
     "app": "sylvomi",
     "lastmod": "2026-12-27",
-    "sha256": "43e81ca7e93c2812c49b7472f643cc799eb7468ef98c699e5a9e1ee3620ef61c"
+    "sha256": "34bf09567660fbe744ede42fe26428e85990e3b52eac321c641b360772380a69"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/whalopip/",
@@ -2517,7 +2581,7 @@
     "lang": "es",
     "app": "whalopip",
     "lastmod": "2026-12-27",
-    "sha256": "b408a94a9c3e8ae13d84feab73f5b2e0f07d792986cf13c9ef6b8e8423f93bb5"
+    "sha256": "1dc89d7fd6c3f69b482df4e60deb3b29d6a5ac926b4b021217533b4cf2b1cdbd"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/zodimi/",
@@ -2525,7 +2589,7 @@
     "lang": "es",
     "app": "zodimi",
     "lastmod": "2026-12-27",
-    "sha256": "a53efbd5a287f48d96fa0baebbdc2a6441da46ef7ec9925e6f56e0064fc6b1e9"
+    "sha256": "598ac52e9181c0edc65ca3754ab9da3bf87454c4f2bd19525ecc7933ccdc8cbd"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/halopip/",
@@ -2533,7 +2597,7 @@
     "lang": "es",
     "app": "halopip",
     "lastmod": "2026-12-27",
-    "sha256": "a559d1fc159bfd095e3cc260f1651de5826c6d0214f67c6c1f5886d1382dc768"
+    "sha256": "0c05d89a237345769e2a11d068abde5e41c309107965e3a8a74e1d2277903840"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/bracketbud/",
@@ -2541,7 +2605,7 @@
     "lang": "es",
     "app": "bracketbud",
     "lastmod": "2026-12-27",
-    "sha256": "ab202bb8a9c6273d55c24c4d47e6cdac8dbfff886a4c5a93c532a6dfa1110f85"
+    "sha256": "43a17b825455e1a4a8b026806a61b34117ddab8115f20af94b6a196a3d6cafb9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/bagsum/",
@@ -2549,7 +2613,7 @@
     "lang": "es",
     "app": "bagsum",
     "lastmod": "2026-12-27",
-    "sha256": "bac015e86441e1ef8a6efe6829198bff18a6eff34ee633f9621636c1fb2c7a95"
+    "sha256": "4a4eb9e2e03ef0648cd9c9a977357365f68cd6f013476fb3323afcc87b86299c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/rowmio/",
@@ -2557,7 +2621,7 @@
     "lang": "es",
     "app": "rowmio",
     "lastmod": "2026-12-27",
-    "sha256": "0e1210c97b2fea34e7781d08da7f46755b9ba605f7338ef925e6938ec3da322b"
+    "sha256": "bbcc81d707f13c880708252f4ef956614ef02e519d69446af89feb57c3ad54bf"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/pocketsanta/",
@@ -2565,7 +2629,7 @@
     "lang": "es",
     "app": "pocketsanta",
     "lastmod": "2026-12-27",
-    "sha256": "e04c1dc551400f8fa24a858fccd1be498adb26c3efb50ed544755e52f9077d6a"
+    "sha256": "0aa0bddb4e5b1a891a6bacdf842a93ca31142b8604b08e9a21ad3103b09402ce"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/lumascape/",
@@ -2573,7 +2637,7 @@
     "lang": "es",
     "app": "lumascape",
     "lastmod": "2026-12-27",
-    "sha256": "d2bec5ddf8593ae479e844187f2b5468c2cf8ee27c4a77dd4e528c617a7f2713"
+    "sha256": "4103395c0712b77c8da5d24cb9f99128816370939cda709e023e885d69e3d71e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/ttirang/",
@@ -2581,7 +2645,7 @@
     "lang": "es",
     "app": "ttirang",
     "lastmod": "2026-12-27",
-    "sha256": "d472b6a7584e6005e3bbe6f520bbe0498cd3be1693626d9cc7b10df826c35e32"
+    "sha256": "1acbbdfc584cfa167ff4bf065bdcf4402885ea2734c3319109eeb7c35c903885"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/levelday/",
@@ -2589,7 +2653,7 @@
     "lang": "es",
     "app": "levelday",
     "lastmod": "2026-12-27",
-    "sha256": "99ea3beeb7716ee9d1a516a16d54ad568ce7d79a022f9d535f820cb4c62a61fe"
+    "sha256": "0be62d76d06af68fc29cfb3f95020f786806e663f0f18d67ab550b32f8d224b6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/littleheroes/",
@@ -2597,7 +2661,7 @@
     "lang": "es",
     "app": "littleheroes",
     "lastmod": "2026-12-27",
-    "sha256": "68c4e57f3f9316034f10de171f2b47409746e034ef5bda4bcab4918a73d40383"
+    "sha256": "afe4064c4e46297eee09652e7794cda91d0d99b1d207b21156fc21fa4e3b2ffe"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/nightmarket/",
@@ -2605,7 +2669,7 @@
     "lang": "es",
     "app": "nightmarket",
     "lastmod": "2026-12-27",
-    "sha256": "23e8fb058608d1b21419e616718335e9b31d81ff6e5f33fa681a51e56e925f31"
+    "sha256": "ad876993805a847b7af360c64fe363d2d165b189ca17e4f47c57ed39bce420c7"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/pocketdino/",
@@ -2613,7 +2677,7 @@
     "lang": "es",
     "app": "pocketdino",
     "lastmod": "2026-12-27",
-    "sha256": "a5c0b301e9c58cf00526f5e30c616f0ee80e9df82d4ec7a82191aec938487a64"
+    "sha256": "cad1f5628ee6aa08a71ca256d68eed003e0b29026a744c816842d697d7851d3f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/pocketjesus/",
@@ -2621,7 +2685,7 @@
     "lang": "es",
     "app": "pocketjesus",
     "lastmod": "2026-12-27",
-    "sha256": "5822364bf3df10e1876170134e156f4402957c0d0c48a5cb3198bec1dbd9d702"
+    "sha256": "23baec9c0e08be0a361bec3e9a63ebe693baeca2af0be729790ea9e945b4a3a3"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/rateshift/",
@@ -2629,7 +2693,7 @@
     "lang": "es",
     "app": "rateshift",
     "lastmod": "2026-12-27",
-    "sha256": "d57ca7fe9a8160334647e893bac8b1b45224b0c35f7a38340f0869bc35a7c906"
+    "sha256": "d328fc4ef72c9eb93c6ee258d7edf44513d48d1b6387f3d2e40da0fb097bb262"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/savecity/",
@@ -2637,7 +2701,7 @@
     "lang": "es",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "317cf8d2c7c2bb623617293a303b2943593658d630aec7a50ea986f28b50f266"
+    "sha256": "bfc4e3b406a0debc34f073a5ff7f7fe8fb5bb885dec26dc856af10ce4b599ba2"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/howlong/",
@@ -2645,7 +2709,7 @@
     "lang": "es",
     "app": "howlong",
     "lastmod": "2026-12-27",
-    "sha256": "be3f43a5f190b20159b9589403fb4aad7a962a106a4a1cf8abe1bce3de9ac0c5"
+    "sha256": "2733ae4291c38380d7fd8ee7d3dd3506685976fbac451986164804121f6aa15b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/starstock/",
@@ -2653,7 +2717,7 @@
     "lang": "es",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "83dec071c60e460345feeb4e1162ca8110c8f1ee0deb77d72266bf69f50d5834"
+    "sha256": "536a6e21068f297524ac060b26ab1d6588b4d1c52d1b7735854ea9b0134f21ee"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/deepdig/",
@@ -2661,7 +2725,7 @@
     "lang": "es",
     "app": "deepdig",
     "lastmod": "2026-12-27",
-    "sha256": "a38dc849eedf8bdf3425fdcfb5a5ed57a92fb5d7eacf3b72db18d19e66c6c638"
+    "sha256": "161773d3b30db9659df9f02e86ca659349b7d2325a8e0bd1918aa4f3af6dfd77"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/quizaura/",
@@ -2669,7 +2733,7 @@
     "lang": "es",
     "app": "quizaura",
     "lastmod": "2026-12-27",
-    "sha256": "dfcdb1f7c1eb9a011830a90997424565670063b5ac8440dfe93ddd2bca952698"
+    "sha256": "ed6079f6da3afe835e6afa589fd8707f9075044b1d27a54258cf532aea3fb17e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/snapclean/",
@@ -2677,7 +2741,7 @@
     "lang": "es",
     "app": "snapclean",
     "lastmod": "2026-12-27",
-    "sha256": "79f6dc67349bbecb5bd1a618bdda50b221cedcde74c4dabf4bae69b3cfe9cab1"
+    "sha256": "b3078fcc3015e81cfe0f4025efd15735d44c66ab796c180419366a8b6add9b2b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/lumiday/",
@@ -2685,7 +2749,7 @@
     "lang": "es",
     "app": "lumiday",
     "lastmod": "2026-12-27",
-    "sha256": "60ff5911fab4fcb65dfaabe70e8782cca731a85811a7d088af25df2ee3997c72"
+    "sha256": "bdcb64bd4dfb28c152af9b42f818641e646a4601747bd70837f0544e4b84a26e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/maeum/",
@@ -2693,7 +2757,7 @@
     "lang": "es",
     "app": "maeum",
     "lastmod": "2026-12-27",
-    "sha256": "65cdb0497a209412ca11d99d104bed54ddf679d041807e13e6145cf65d329a95"
+    "sha256": "5cdf2c1d7c4220b4078214906ef9f16eb01399383d274f79516d1d085f9eb4bf"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/snaplog/",
@@ -2701,7 +2765,7 @@
     "lang": "es",
     "app": "snaplog",
     "lastmod": "2026-12-27",
-    "sha256": "7a842d4290632a74806f319bc044685e3553e5a943429ce8fae75c193f92c533"
+    "sha256": "1fe1baf815bed87cef806de32acae067d40294070be9e7153d9c23641c74c61d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/lightwall/",
@@ -2709,7 +2773,7 @@
     "lang": "es",
     "app": "lightwall",
     "lastmod": "2026-12-27",
-    "sha256": "e579046d31bb379730d081860cd2a8c513aa432d8a05de8daeb07e6ac57b6b85"
+    "sha256": "681a9b2a36c632285031013375e842f2a7d59481b459d96fc003f1c7361c475c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/holyground/",
@@ -2717,7 +2781,7 @@
     "lang": "es",
     "app": "holyground",
     "lastmod": "2026-12-27",
-    "sha256": "3774687fdcb6dff9c4b854df3c964dc651f46f29083d270e8d6946a5b9e6dd0b"
+    "sha256": "9c2842b906de5498ae995e3ff7214535ff74e9f6ded748559c09f1188aa71a70"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/chaengkim/",
@@ -2725,7 +2789,7 @@
     "lang": "es",
     "app": "chaengkim",
     "lastmod": "2026-12-27",
-    "sha256": "c786bb84bcb33a79dd514c2043a045df45feb2c288c908e51c6022f4bae9cac5"
+    "sha256": "896ea82ad111da77f6515c24191fb9ca649ee58e741272daa0e259f36f73c4f7"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/slimjoy/",
@@ -2733,7 +2797,7 @@
     "lang": "es",
     "app": "slimjoy",
     "lastmod": "2026-12-27",
-    "sha256": "0120ddd4d2bcd7db5cb44d1da2b75ecbcbe4f7bf43d5778c8092535b45368894"
+    "sha256": "c7e79c36636d3715a945035dcdef986b5816b33711bf71d054963c3eebfca997"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/lightled/",
@@ -2741,7 +2805,7 @@
     "lang": "es",
     "app": "lightled",
     "lastmod": "2026-12-27",
-    "sha256": "303824b9dd8790cf63ec3cda12f0d38501c098971716556c82cb68123be08e1e"
+    "sha256": "ea170753c1824f449ea74cf58f0eed7c96d43f3762efd23ed3542d2677b6823f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/lotto/",
@@ -2749,7 +2813,7 @@
     "lang": "es",
     "app": "lotto",
     "lastmod": "2026-12-27",
-    "sha256": "b5b9e0c7fbc040584e5239aebc9a086abb0634f5570d35e87e5cfb76ab7c5b3b"
+    "sha256": "bfb479a127a75f3cb439bbd6dd9e0eb7cd5e50f1247c106cd08aab8576a1fd0f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/kingdom/",
@@ -2757,7 +2821,7 @@
     "lang": "es",
     "app": "kingdom",
     "lastmod": "2026-12-27",
-    "sha256": "0cc87bb74dbe916c75d56a0ad1ece6e93f662f8de8266b55af45c79c090d5aeb"
+    "sha256": "507ce564836334ed211eaece74ed0596cc95da41d4bbf4cb200fbdee544c1ccb"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/16mode/",
@@ -2765,7 +2829,7 @@
     "lang": "es",
     "app": "16mode",
     "lastmod": "2026-12-27",
-    "sha256": "71ff93b77a3d00267890ea9d8b8082c1f78be1133e61a69a8b9742aee69db7d8"
+    "sha256": "c6b2b505a6ad91d54042cbf46bed0bcb22ad3c4852407b74d1cccaa65d497a88"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/dottomint/",
@@ -2773,7 +2837,7 @@
     "lang": "es",
     "app": "dottomint",
     "lastmod": "2026-12-27",
-    "sha256": "15d8ff0a8deafa455d515b1d10e0d6c0dc6fb78b454c84dbceafb5c6360d4781"
+    "sha256": "62e53916590482c6dec8a6dd2d080e171e4f4dbb8fd2d3b970a770587dfe4a5a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/hushmio/",
@@ -2781,7 +2845,7 @@
     "lang": "es",
     "app": "hushmio",
     "lastmod": "2026-12-27",
-    "sha256": "44122ca18c94b108faa894a0e4c749aa7307b419b181797cae00769577d566a4"
+    "sha256": "990a402709799186ba3c3e63431f303b6804b87a7bfd12f9f80f25f8cb9222bf"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/phrasepip/",
@@ -2789,7 +2853,7 @@
     "lang": "es",
     "app": "phrasepip",
     "lastmod": "2026-12-27",
-    "sha256": "7c02fb52864ffe729052b156a1aab90c6c4c03470f57686b358f98c0cdd4a3b6"
+    "sha256": "36bbeb5a44fd6430615d4b257dd0e0f7650ba0df4fb3665b852d548d8b803d62"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/roomnobi/",
@@ -2797,7 +2861,7 @@
     "lang": "es",
     "app": "roomnobi",
     "lastmod": "2026-12-27",
-    "sha256": "b9379df5c750d661a5204b09e76b6c38f55f28fdb0484270d8a339073865ed80"
+    "sha256": "545e9aa4c2ec4f69f8badaab2de7a527b504efa54ef9553a65bd8aa318366361"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/morsepip/",
@@ -2805,7 +2869,7 @@
     "lang": "es",
     "app": "morsepip",
     "lastmod": "2026-12-27",
-    "sha256": "dfe2ca7aecd0cf8a762528f8eeb9027362101c211697b16ac05b5def79c31f83"
+    "sha256": "a24cd252cef0ff7b48121017f9b2d14dfc15127e5bda9d84b62e81c0ceb76018"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/boopiri/",
@@ -2813,7 +2877,7 @@
     "lang": "es",
     "app": "boopiri",
     "lastmod": "2026-12-27",
-    "sha256": "1d6bb10f5e26edd5e5d587a20b3a73a40fd36251940cf9acd4a57963dae9238d"
+    "sha256": "67d97a8b3e9f9712c4534a7bb52e18fd4358403614b06b8ea2b0048d3ddaa97a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/",
@@ -2821,7 +2885,15 @@
     "lang": "pt",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "eb090ad6496eb1757583d9e7290ba43228aac0a21941dff70e1d195f501d5f96"
+    "sha256": "2d0eefc417b64a6884e51926447cf8c7e04c1e00d9e5e70a9f37882d3bc26515"
+  },
+  {
+    "url": "https://gkimmulti-ui.github.io/pt/apps/christ-miles/",
+    "path": "pt/apps/christ-miles/index.html",
+    "lang": "pt",
+    "app": "christ-miles",
+    "lastmod": "2026-12-27",
+    "sha256": "21b82af6081d8e0f1e81feacf6ff6625975d440cb45196f55c85424a9f9cdd17"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/bdayori/",
@@ -2829,7 +2901,7 @@
     "lang": "pt",
     "app": "bdayori",
     "lastmod": "2026-12-27",
-    "sha256": "ec5b340b9d9c619b9d1ec7f5f982e07dc5d6511747cfa1df5149aafbe2620b36"
+    "sha256": "bea59e4a8d658dccb4a603af865328867a2af9e99b9977b4e10d1f4bbf289742"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/meowbini/",
@@ -2837,7 +2909,7 @@
     "lang": "pt",
     "app": "meowbini",
     "lastmod": "2026-12-27",
-    "sha256": "ae61bd2ab6bcac86aba1affcf53d8c00198b772e2f1d48ae71a687ea7d18a764"
+    "sha256": "673602e941ec4121a9feaeecbaba4d0d3fa8e10a624ccb54114b6e8fa2cd4bd1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/robipip/",
@@ -2845,7 +2917,7 @@
     "lang": "pt",
     "app": "robipip",
     "lastmod": "2026-12-27",
-    "sha256": "fdd92bb8c23a8efec11c3a597e3578bf0633ff1c77970ab1a6eb1948eea04ce3"
+    "sha256": "0090303d9a147bfb2fafb0e86fd359f47d40d5abd7390f0d5ca2ae5daf2cbdef"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/drakumi/",
@@ -2853,7 +2925,7 @@
     "lang": "pt",
     "app": "drakumi",
     "lastmod": "2026-12-27",
-    "sha256": "eeb18d703488ca96d9cdbfeb347ba68061b38c693d041654b880e5709dad4114"
+    "sha256": "b245a6387d96d1348788a0542db1fd13882d7c350e6971aad1cdfde712eee325"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/sylvomi/",
@@ -2861,7 +2933,7 @@
     "lang": "pt",
     "app": "sylvomi",
     "lastmod": "2026-12-27",
-    "sha256": "0f92092c87bd69c7a0315aa0c02e49f80b1a471ff5a022d4e14b3ac22bb777ee"
+    "sha256": "c53a4fa3fdbbb5f550883fc32639850ea27ebe7129c60f04bd6e7b60935ba120"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/whalopip/",
@@ -2869,7 +2941,7 @@
     "lang": "pt",
     "app": "whalopip",
     "lastmod": "2026-12-27",
-    "sha256": "e2cad495272f36186fdd36136efb038169a852eaed11a052850065634662a3ab"
+    "sha256": "1887f94def729031951930bcb0a051559bf64a6c1c9fc3eadceb17ba86353f4a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/zodimi/",
@@ -2877,7 +2949,7 @@
     "lang": "pt",
     "app": "zodimi",
     "lastmod": "2026-12-27",
-    "sha256": "7688902a7890fef9239062129f25a5840d5a121f585a9277a624dd0f1e19e021"
+    "sha256": "859877f692a38ac1ea39b3b1ce9a4a09e6bc86ac5695f3c5b474cc3612b1993d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/halopip/",
@@ -2885,7 +2957,7 @@
     "lang": "pt",
     "app": "halopip",
     "lastmod": "2026-12-27",
-    "sha256": "1630925bed873129b981e6f0a2f230d17f3b8b2a272080439ea28dbe96598791"
+    "sha256": "aebcef0fba811fe7c6d84a4aac1a9de3ecdec1652215daa3802a818f0b02024c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/bracketbud/",
@@ -2893,7 +2965,7 @@
     "lang": "pt",
     "app": "bracketbud",
     "lastmod": "2026-12-27",
-    "sha256": "2babebfb7bef62110c54b76bc70ed6db71d0f977463d9f133f6aca7af520550c"
+    "sha256": "29d882b22f623ee2031f6e86eba7a0f6eaa1134303067beadaf3e247f3820849"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/bagsum/",
@@ -2901,7 +2973,7 @@
     "lang": "pt",
     "app": "bagsum",
     "lastmod": "2026-12-27",
-    "sha256": "83c7d5f760a63d2c9e31475030de335a175441c9166980bd0a494897f44346bf"
+    "sha256": "b2d0cadf3571c0a4881c8046062e199642adfa2f40de074a9b775ddf5e1878e1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/rowmio/",
@@ -2909,7 +2981,7 @@
     "lang": "pt",
     "app": "rowmio",
     "lastmod": "2026-12-27",
-    "sha256": "4f68e1f658b6d42c9083eb15ca1903ef0ee660fd01e4a7600566ad94dc87fbe4"
+    "sha256": "a34196be5a3b9a6ce49010678cb658bffb8791e5231d58d12f68a4ae019f2366"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/pocketsanta/",
@@ -2917,7 +2989,7 @@
     "lang": "pt",
     "app": "pocketsanta",
     "lastmod": "2026-12-27",
-    "sha256": "91b77ceadc55b8a30e646702381c0bb9a09153943f6b91c98f4b267c04f1673a"
+    "sha256": "f24762f3cd3b3291c61f9d26da138009dce6ff07c6bd002a23aecc69d5216425"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/lumascape/",
@@ -2925,7 +2997,7 @@
     "lang": "pt",
     "app": "lumascape",
     "lastmod": "2026-12-27",
-    "sha256": "47f1d961e6e413c3b754c22df84fc064e46be6e118cb8a818e43e5b57b01d807"
+    "sha256": "11e988f139604f26f7a6f1b1d3e1f6a357664015591c0ec8c9377e0571ed37eb"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/ttirang/",
@@ -2933,7 +3005,7 @@
     "lang": "pt",
     "app": "ttirang",
     "lastmod": "2026-12-27",
-    "sha256": "9349867c69a3edc27fe977a2e5e3d9eef672552b04ae5116650f74209788b83f"
+    "sha256": "20337dad492690df351e5414f60119cd2d249d891ef4e10f9178f731ec91522a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/levelday/",
@@ -2941,7 +3013,7 @@
     "lang": "pt",
     "app": "levelday",
     "lastmod": "2026-12-27",
-    "sha256": "acb1a37ece61b57ab86b7f071243c4739325a485c16781c06cf5b2b54d7d1393"
+    "sha256": "fffc43d2f210c55af9540719b417885d1dcbe17963195ec5ceb9238312ddc7db"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/littleheroes/",
@@ -2949,7 +3021,7 @@
     "lang": "pt",
     "app": "littleheroes",
     "lastmod": "2026-12-27",
-    "sha256": "dbc2460b807e2e2c3efcf9e1229f302f426d42793fb905a7e7e81af457021669"
+    "sha256": "47985a39f3353dada878bc8bda7f649de9667ef3e08b4ec59f80d8840738de66"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/nightmarket/",
@@ -2957,7 +3029,7 @@
     "lang": "pt",
     "app": "nightmarket",
     "lastmod": "2026-12-27",
-    "sha256": "bf74e706274a51895d8eeded919ab239408d81addfd805f5ddd898fb6cabd06b"
+    "sha256": "03c4ead1bb8ee6d714f1b09dba60ef4235b531a2d7f0c9dfef2db91fb5a1da9d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/pocketdino/",
@@ -2965,7 +3037,7 @@
     "lang": "pt",
     "app": "pocketdino",
     "lastmod": "2026-12-27",
-    "sha256": "2c9431f1d0bff4db8107ba8ae8bda70c21b3d77b328ba65a1d3ae3c7e6323cfc"
+    "sha256": "a78a21c8dbde77207856d33c45534c826a0e339e13d3b880c49a636d450c1e04"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/pocketjesus/",
@@ -2973,7 +3045,7 @@
     "lang": "pt",
     "app": "pocketjesus",
     "lastmod": "2026-12-27",
-    "sha256": "9f4372290b97c8a7e97d33aefa9f385fe6f59fa71e176b774cbc288de87d529b"
+    "sha256": "600c3d93071eb73369b7ba8f2d986caefd98aef4bf5052c67e8a8751f90460be"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/rateshift/",
@@ -2981,7 +3053,7 @@
     "lang": "pt",
     "app": "rateshift",
     "lastmod": "2026-12-27",
-    "sha256": "2ca14e861abf84ab661ba9235efd25ab9ed69194c8117de26eaa816dd8b86a46"
+    "sha256": "092d17a81c33bbcfabc4fa8d474383686de36d7d6d58dbf93310edc2e678f986"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/savecity/",
@@ -2989,7 +3061,7 @@
     "lang": "pt",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "09b3911ab79b5766213f64a8f670b83025aa86b2a805b6567edc9b8ecbaf4b8f"
+    "sha256": "f5f355ab3f33e90844170388cc4a87f96f03d11ee1210c3276625cd1714f6d36"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/howlong/",
@@ -2997,7 +3069,7 @@
     "lang": "pt",
     "app": "howlong",
     "lastmod": "2026-12-27",
-    "sha256": "8c3a25b53fc37b92d47898b417a6cb116bfadcff510d4d3b8abb8fe9b21d008f"
+    "sha256": "6fe924eeff094d4a3e5eaa3e21518471db7159306fb08cb3ee580de206c8cd8a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/starstock/",
@@ -3005,7 +3077,7 @@
     "lang": "pt",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "7b9b597ddd813429571ba321c056e3e3452642a4024badfff33f819d37d6eba8"
+    "sha256": "c34885b6d49bbd9ef8c6c31802e1c0411fac5650050d8e2de6c22c79e25d907d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/deepdig/",
@@ -3013,7 +3085,7 @@
     "lang": "pt",
     "app": "deepdig",
     "lastmod": "2026-12-27",
-    "sha256": "43e88b477bf79a0f674fca312aeeb7d6b899678fe241ac6c0556711046ba2f16"
+    "sha256": "44efe2c33cc77eb4d3d4ee1a402930ac5f12f3a318c326cd056498f23286fb82"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/quizaura/",
@@ -3021,7 +3093,7 @@
     "lang": "pt",
     "app": "quizaura",
     "lastmod": "2026-12-27",
-    "sha256": "f141207c7565cb00ddc5d4a35e76ba0bc6b1b3f46582d6b1c4caeaba3ce2c393"
+    "sha256": "a27e98b11b9a7542f5886cdf24eb8bd8acac71f8061508c71ea58f4edf1dd919"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/snapclean/",
@@ -3029,7 +3101,7 @@
     "lang": "pt",
     "app": "snapclean",
     "lastmod": "2026-12-27",
-    "sha256": "445b8d367e4a1f489c119641235a597377469f435a4c11f3ac761599766300df"
+    "sha256": "23cdfcaa489dfa7af778a9f2fb1b46a8a321a4197812dfdde58d54bd6e1d7ff7"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/lumiday/",
@@ -3037,7 +3109,7 @@
     "lang": "pt",
     "app": "lumiday",
     "lastmod": "2026-12-27",
-    "sha256": "479128de05effff3948599cb03ac5e34e9df79cfbe084f587faa754cb88eb159"
+    "sha256": "c0a1f94699107ed7f079bb3a113e6f22f4dbee9bd05bf4c35cff49db4aa1884d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/maeum/",
@@ -3045,7 +3117,7 @@
     "lang": "pt",
     "app": "maeum",
     "lastmod": "2026-12-27",
-    "sha256": "372faa6079e44b69e75a59804158e96cfcfc4a231d2ab32a9b3a2b15b75fa97d"
+    "sha256": "38f8c4c6f38e68fd84cc4f935af74d9288f4815fbf6d2e885674337a4a5dd084"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/snaplog/",
@@ -3053,7 +3125,7 @@
     "lang": "pt",
     "app": "snaplog",
     "lastmod": "2026-12-27",
-    "sha256": "40d8e94f0c1078f05270e5345518858fc62679aad5f0ce0e93b3cee9b99a2111"
+    "sha256": "5588b3904e677d28f6d736876caf256bb2c8ddff33bcb19bb627dbd096717a0c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/lightwall/",
@@ -3061,7 +3133,7 @@
     "lang": "pt",
     "app": "lightwall",
     "lastmod": "2026-12-27",
-    "sha256": "e2abc9bae4fa549d47b3759c1b00cd72d62b20a7ecd54a784e81da3af0c965c7"
+    "sha256": "690db9aa4aaad8900e6acb7b83a10a849f110f945e4ce1f04ad8bd11f72c033c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/holyground/",
@@ -3069,7 +3141,7 @@
     "lang": "pt",
     "app": "holyground",
     "lastmod": "2026-12-27",
-    "sha256": "cdf0872f40ccf893e41a405f2af6d98869fafb144981b0632d11b9bde916cbc9"
+    "sha256": "7073e5e9ede4b9380036c315ca08ede59d616754634d275ee40bed3bcd71cc45"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/chaengkim/",
@@ -3077,7 +3149,7 @@
     "lang": "pt",
     "app": "chaengkim",
     "lastmod": "2026-12-27",
-    "sha256": "0190dd170f1e108ae18df6600cb24ace384c65872042fb34656fce26b90c15ed"
+    "sha256": "c9bb7409ae079c245b498242b180f6c59875202261d3fbbf0217e2f1ed907294"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/slimjoy/",
@@ -3085,7 +3157,7 @@
     "lang": "pt",
     "app": "slimjoy",
     "lastmod": "2026-12-27",
-    "sha256": "59241679d037b31cecc63527a0decfcc6ca76c1678e288a89d54ca1d3ca8e0de"
+    "sha256": "fa22dc17b71abadcfd3314a2ff5b9066472423889ed40a8952d84e8f54b2f1e4"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/lightled/",
@@ -3093,7 +3165,7 @@
     "lang": "pt",
     "app": "lightled",
     "lastmod": "2026-12-27",
-    "sha256": "72ae8d989311d019a082771d1dd7714860b4dcbac624b6bb8ed6385fbeba2a30"
+    "sha256": "003b0c855fd72593ff6a9f609e54dbcd6d8b38152b9394d5b2311c5342917f3c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/lotto/",
@@ -3101,7 +3173,7 @@
     "lang": "pt",
     "app": "lotto",
     "lastmod": "2026-12-27",
-    "sha256": "4fe3466ff2c446b5fd741e5deea03f59cc146c5183127cb25fd806498eed6329"
+    "sha256": "0b083c17ae19c447238b0d2d14cd519caf154618e66bfff31c9587c865023279"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/kingdom/",
@@ -3109,7 +3181,7 @@
     "lang": "pt",
     "app": "kingdom",
     "lastmod": "2026-12-27",
-    "sha256": "b3ae6e1ab75f2f597e2fa878a58ce0d0fba4234c2f1edb34b8e05b4eec342bf5"
+    "sha256": "5eba90146eb68dd9493f372d3914e2d7d398ebc6175a57eefb662e3c79349071"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/16mode/",
@@ -3117,7 +3189,7 @@
     "lang": "pt",
     "app": "16mode",
     "lastmod": "2026-12-27",
-    "sha256": "f2cb888e0e8dbe27685ff48df49995cc503257ae521f2d5f3873b6e3896b1ee1"
+    "sha256": "31fd7b489fae42b4cefd12152fed8532ad6930602b5cae6a7eb281469637ba46"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/dottomint/",
@@ -3125,7 +3197,7 @@
     "lang": "pt",
     "app": "dottomint",
     "lastmod": "2026-12-27",
-    "sha256": "1d258813d479da623104e20e7ed15df4412e617fa6bef123c36917fa2a5493d2"
+    "sha256": "a31c5dcf8b69cc09d128fd893ec52bd1cc5b25460387b246d75ed44f00e2a057"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/hushmio/",
@@ -3133,7 +3205,7 @@
     "lang": "pt",
     "app": "hushmio",
     "lastmod": "2026-12-27",
-    "sha256": "4d14543ac1e5859b94752c383fd5f6112b28201827fcf0ecdd2fcc4213c24664"
+    "sha256": "fc0050ed7bd547c8f0110557bda7a54cab22fbe9a15bb1ddb0d6f53b260e534d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/phrasepip/",
@@ -3141,7 +3213,7 @@
     "lang": "pt",
     "app": "phrasepip",
     "lastmod": "2026-12-27",
-    "sha256": "05a7ead41cd1e5fa45f7911a51099f2fad3f394546395d4fca406f6bbd132da8"
+    "sha256": "f5a9aacf65ca447ca2b609190099137e33e1cf24892d911a8829acc89866a3c8"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/roomnobi/",
@@ -3149,7 +3221,7 @@
     "lang": "pt",
     "app": "roomnobi",
     "lastmod": "2026-12-27",
-    "sha256": "9b8505dbb365409e6d908fb003d595261a5318f60f4e94d153c003a7c0d91b67"
+    "sha256": "fc9e636f3067e616341723c0601be235e1b163f9520d4267e8573cbe1cd26c01"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/morsepip/",
@@ -3157,7 +3229,7 @@
     "lang": "pt",
     "app": "morsepip",
     "lastmod": "2026-12-27",
-    "sha256": "d7f2bfda8f2f92b84f9bf6f287a2d8894aeed19f0fc8974024614251b8287ef1"
+    "sha256": "efe92ee810e6463f9fa7eaf4229f9919ed9ba20f171d736084da701abfef954b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/boopiri/",
@@ -3165,7 +3237,7 @@
     "lang": "pt",
     "app": "boopiri",
     "lastmod": "2026-12-27",
-    "sha256": "c4e6dfbbde1f163f77ebfcf4270795bc282f498cc2ef65f435181a3308b3226c"
+    "sha256": "a5ca7a5cae9e2d010382aa4568d1aecc9a7d272407658b8ea18fb4d1b5397d15"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/",
@@ -3173,7 +3245,15 @@
     "lang": "fr",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "7e61995231bb61682a0118104d7ce1e801d7316692a45e476b7d0908de764c09"
+    "sha256": "469154964f29108a1ee1b1c36694958e1232cf6d4b48bff4c72a74fcce9b3900"
+  },
+  {
+    "url": "https://gkimmulti-ui.github.io/fr/apps/christ-miles/",
+    "path": "fr/apps/christ-miles/index.html",
+    "lang": "fr",
+    "app": "christ-miles",
+    "lastmod": "2026-12-27",
+    "sha256": "c7745a54f83cedb83452961bfe7625f20f402f710094f124fce68f1688c93880"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/bdayori/",
@@ -3181,7 +3261,7 @@
     "lang": "fr",
     "app": "bdayori",
     "lastmod": "2026-12-27",
-    "sha256": "a73a1084e3ade4b38fe208ebf11cc14a54a287ea13155601ca4fa6b8a0257bc6"
+    "sha256": "a6da1ca76eaefcfffe35f62e73b8c26621693b029636a4bd0d62b376b1b8a862"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/meowbini/",
@@ -3189,7 +3269,7 @@
     "lang": "fr",
     "app": "meowbini",
     "lastmod": "2026-12-27",
-    "sha256": "002b452b056cd06b7c83e8b0d21cfa1a447a59e89b96f713b672810f1a195161"
+    "sha256": "b1af9dffbc97e6d3075c9cb2ede4b1d18a14185d34908c8e7794eedaea7e8600"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/robipip/",
@@ -3197,7 +3277,7 @@
     "lang": "fr",
     "app": "robipip",
     "lastmod": "2026-12-27",
-    "sha256": "1dc79e485b3a74c3faf08b5087bf73da6c78effcaea17b1afb5406120bb4c2f6"
+    "sha256": "34cf4bf89cb295d68e4f18084c3d8d8d23993ae6b8b867b6ac79338e3e841294"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/drakumi/",
@@ -3205,7 +3285,7 @@
     "lang": "fr",
     "app": "drakumi",
     "lastmod": "2026-12-27",
-    "sha256": "9b1553fc4f22f4b35ce12812a868ee5da1afd17fa75a24773ec0f674129c45ff"
+    "sha256": "2f7e293dc47f83512c413d295e7509da6963873170ef13095923b1e0321b6785"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/sylvomi/",
@@ -3213,7 +3293,7 @@
     "lang": "fr",
     "app": "sylvomi",
     "lastmod": "2026-12-27",
-    "sha256": "1f7db8343938b17ecfef06954732dd887d952446f6ae7a848a2313c70a2ecb51"
+    "sha256": "e06bc07fa8709764b4e8b16f6aa7c0998ad942fd8cd6d1db9d8466c2b560b429"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/whalopip/",
@@ -3221,7 +3301,7 @@
     "lang": "fr",
     "app": "whalopip",
     "lastmod": "2026-12-27",
-    "sha256": "93785fea277893803b745eae638528a605feaccba104fd54ff6559171b55cf47"
+    "sha256": "46325d0ea608f391797a3abe810b0038f7dea4cf77845b71b5258d636c18e730"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/zodimi/",
@@ -3229,7 +3309,7 @@
     "lang": "fr",
     "app": "zodimi",
     "lastmod": "2026-12-27",
-    "sha256": "61e65f8f4af34210bf9dedfc5f6bd6fc9b8d4b06eb7d743f357ca770b624c717"
+    "sha256": "03ee2b83ffeb85e827dda8f0367e4019faadb4c024460362b2c36444dd4e59a6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/halopip/",
@@ -3237,7 +3317,7 @@
     "lang": "fr",
     "app": "halopip",
     "lastmod": "2026-12-27",
-    "sha256": "31a3dc49bf70ac55aa534fc46460ae0b7c965690e5f6f76d14d39fb2798d43c2"
+    "sha256": "8562d012ee88456f1a7585a88f8304c2b80ed111229d97d3fb113e6409f7d91a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/bracketbud/",
@@ -3245,7 +3325,7 @@
     "lang": "fr",
     "app": "bracketbud",
     "lastmod": "2026-12-27",
-    "sha256": "7f44660580a81cb5587b18f8171e1887a9aae26683b4f2d11599477e0cbf2406"
+    "sha256": "fc44106a7ddaf6f33bcbb9f6afe734f75b87dede6a5d93cb959f3b5a7a1216e6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/bagsum/",
@@ -3253,7 +3333,7 @@
     "lang": "fr",
     "app": "bagsum",
     "lastmod": "2026-12-27",
-    "sha256": "c1743197a7b7ce2402c2e5d9551d1ced77c8b34e6c4703c4ad597a757da4e8e4"
+    "sha256": "45bd6cc3367a14b89961d51f6c647d2ec3035c0d71d4a27af95ae1e58964aa24"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/rowmio/",
@@ -3261,7 +3341,7 @@
     "lang": "fr",
     "app": "rowmio",
     "lastmod": "2026-12-27",
-    "sha256": "8c33f8132836b50f63d22f705b7ca431b84a02a3f17846b805e52c002b74f63a"
+    "sha256": "ba96f93f2c7f70e2c704d3a5036a4ec2dde39f26d312f0cb21302cbfae3234cc"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/pocketsanta/",
@@ -3269,7 +3349,7 @@
     "lang": "fr",
     "app": "pocketsanta",
     "lastmod": "2026-12-27",
-    "sha256": "c5620c4b505756e6392220784fd4db8a5ba77ba49c0bcf3577ddfb2bf3b9c697"
+    "sha256": "c9dd31558d295c18c16b28ae48cc2c4c8992e595672ed9627c4f7982c8929f37"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/lumascape/",
@@ -3277,7 +3357,7 @@
     "lang": "fr",
     "app": "lumascape",
     "lastmod": "2026-12-27",
-    "sha256": "4f999ea1e55e81b898dfbcb6a8670fd7511f02e1a41bd42e7588b2a0e4587027"
+    "sha256": "fe87b807ef3e4c56233656f793b2b0fb8671fa1d785eb28928cc7620baf00479"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/ttirang/",
@@ -3285,7 +3365,7 @@
     "lang": "fr",
     "app": "ttirang",
     "lastmod": "2026-12-27",
-    "sha256": "dd2d90af2e1c70b66f49778befcce0233119889baa7c7c29b73c1980382fd3e2"
+    "sha256": "80b41a4584d14b16776ff6894303093f2f0692edbc8596213b0ee77607c3f3ed"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/levelday/",
@@ -3293,7 +3373,7 @@
     "lang": "fr",
     "app": "levelday",
     "lastmod": "2026-12-27",
-    "sha256": "cfd3d4d66b9e18686216e522d7391dcb348e12f8e9319759e07721188125bed6"
+    "sha256": "939decaca96434c9945cfdf82a7cf366d6793dec4eb876faaad8e370ecff9d0a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/littleheroes/",
@@ -3301,7 +3381,7 @@
     "lang": "fr",
     "app": "littleheroes",
     "lastmod": "2026-12-27",
-    "sha256": "74fd61f3f6ee8f358f859e605e0aa518a5184e8a72282bbcfc8ffe0756a3fa43"
+    "sha256": "cf3f7f24a26b174ad7edff089ca0aae89c9471d42ff404f05de5522ca34a8d37"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/nightmarket/",
@@ -3309,7 +3389,7 @@
     "lang": "fr",
     "app": "nightmarket",
     "lastmod": "2026-12-27",
-    "sha256": "44d8f32acd583576b61c017ab2618aa519f16f753dc0cc52dcc6167029d1fdc3"
+    "sha256": "7014ae32530cb24a54dcfd27fa33bea991c2f12c5b5c98a2fb77fb2c0474a761"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/pocketdino/",
@@ -3317,7 +3397,7 @@
     "lang": "fr",
     "app": "pocketdino",
     "lastmod": "2026-12-27",
-    "sha256": "d8f7bb4529c7fdef736402ee5fafccc1bc4714eb03ca8b246907cc27bb03bd8c"
+    "sha256": "2d0539fb2f32d3e76a1550918fcc518c7f5de25ce1117d4006d2227db3aaeb6a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/pocketjesus/",
@@ -3325,7 +3405,7 @@
     "lang": "fr",
     "app": "pocketjesus",
     "lastmod": "2026-12-27",
-    "sha256": "56e5a3718d53e520dcc226cb6f5e158a9a95f142797ba383588e6d392a5aac08"
+    "sha256": "77d79cac39e2303364a7f16f628a08af52cd65460eb5ad7734fe343561075aa0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/rateshift/",
@@ -3333,7 +3413,7 @@
     "lang": "fr",
     "app": "rateshift",
     "lastmod": "2026-12-27",
-    "sha256": "e90613a29eea8ed17f01e33ed06482d99d1ec355736c92697f4555d71da25e6b"
+    "sha256": "846ee7e25466fe5fe24a342354f908b8ddc27cb62252a75fe9e21bacc18e7981"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/savecity/",
@@ -3341,7 +3421,7 @@
     "lang": "fr",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "d60db8fff24c6aa82b148d112f2ab0ea79bd8aef05a11ccddc1a35f98c0dc467"
+    "sha256": "5ad953b2b84c980cbcdffc45ff406af2e19842fed8a7d07a40720359fd30cfb1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/howlong/",
@@ -3349,7 +3429,7 @@
     "lang": "fr",
     "app": "howlong",
     "lastmod": "2026-12-27",
-    "sha256": "625df8269766ac27b9ef1ae270fbf7928e0e3ab2ac6bb2d8b0160e8d7cebd1b7"
+    "sha256": "7d9202add19f79447be18af823d72429f12694dfb4c3d87aad114af91dc14645"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/starstock/",
@@ -3357,7 +3437,7 @@
     "lang": "fr",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "956b3c1f4903632b9e7e3a78906c0651139316a2bfa5624d940025b58a1704c7"
+    "sha256": "4c9762b97caa0428f513964dc4d5692b150f311495afbe6cb6c07399c9a96fb1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/deepdig/",
@@ -3365,7 +3445,7 @@
     "lang": "fr",
     "app": "deepdig",
     "lastmod": "2026-12-27",
-    "sha256": "e8bdc129fbdde650850d598471a1e3c76cfa63a57e8f1bcb2576de0c93f4926a"
+    "sha256": "fbffdf4efe60756260d58c604dcfff57ae57f9ebab836b53253dda07a37a46a8"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/quizaura/",
@@ -3373,7 +3453,7 @@
     "lang": "fr",
     "app": "quizaura",
     "lastmod": "2026-12-27",
-    "sha256": "01ad5f4571685fd175a45b49d31659b9e903fa2182efb45d7b9c27801caee29e"
+    "sha256": "1a6ddc0283759f48aa512e29e0209b82df5b3c4650158c2c78f3a2fdce9f275d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/snapclean/",
@@ -3381,7 +3461,7 @@
     "lang": "fr",
     "app": "snapclean",
     "lastmod": "2026-12-27",
-    "sha256": "6714b89455e0671f090f00986cdd54fa35a1085ce9b54d6eb0105230f3b4e7c6"
+    "sha256": "2fbfff33706ce9781d8ea9a764de3e562c42bdd31af1ccc33ee73026a8a9913a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/lumiday/",
@@ -3389,7 +3469,7 @@
     "lang": "fr",
     "app": "lumiday",
     "lastmod": "2026-12-27",
-    "sha256": "4bd82d3eb46e14a184e07b633e1fc510a1c9fdf20ab235bd0d002ff3a5bcbf99"
+    "sha256": "e62d6dfa1967930c7a0b45dd876713bcb73b1f88d2f64784fa1f1e104856a605"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/maeum/",
@@ -3397,7 +3477,7 @@
     "lang": "fr",
     "app": "maeum",
     "lastmod": "2026-12-27",
-    "sha256": "4f2b1d80e67c24d7aa2d4d61b2d0fc304839391d4c73840d37c6e4f06c123dd9"
+    "sha256": "cfd08d23ebfd46de7a301ffc6cac57999cd473caf0a9265ad6cd222465219b51"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/snaplog/",
@@ -3405,7 +3485,7 @@
     "lang": "fr",
     "app": "snaplog",
     "lastmod": "2026-12-27",
-    "sha256": "4194de8edfd8164c74da9a325ae8f184f91f48882c5333fcc69efb57befa693a"
+    "sha256": "5ff26c600a21a80e3e83f04472675d7df647bf397dde5439712e87be6dd282a6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/lightwall/",
@@ -3413,7 +3493,7 @@
     "lang": "fr",
     "app": "lightwall",
     "lastmod": "2026-12-27",
-    "sha256": "e145e86ba63299e0dd74d1fd57bd1fe395cc8d1eec13494b54aa9ed3973f2209"
+    "sha256": "55f234ba45d24bc33abeaa92e9b16210cc5adec740f0922fed3da5bb7706c1af"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/holyground/",
@@ -3421,7 +3501,7 @@
     "lang": "fr",
     "app": "holyground",
     "lastmod": "2026-12-27",
-    "sha256": "533aca6508b82ae9c62690c7fef576240de6bd40b6473bc4bc964e374f09cf00"
+    "sha256": "8b9df193eda53ebf8c9121ca7c24db92520ff3aee8a352ce91e8f12f174356c6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/chaengkim/",
@@ -3429,7 +3509,7 @@
     "lang": "fr",
     "app": "chaengkim",
     "lastmod": "2026-12-27",
-    "sha256": "cb82f13c6a511774820ae69e71b37f08b886e0041ff7db002fd053961e908fe6"
+    "sha256": "fd106ed8d5f6b16e1d913506b3973a2c4a03d40cb7546c93373bc6524316fff7"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/slimjoy/",
@@ -3437,7 +3517,7 @@
     "lang": "fr",
     "app": "slimjoy",
     "lastmod": "2026-12-27",
-    "sha256": "8989501baa7e84fbfd55b75678a3a47617cf407920c11e71139600b37fce89a7"
+    "sha256": "3f6a80f0d399276ed5c69983afbc7ad83b58286cf0afac11991ca2a79bf42954"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/lightled/",
@@ -3445,7 +3525,7 @@
     "lang": "fr",
     "app": "lightled",
     "lastmod": "2026-12-27",
-    "sha256": "2e98ed0caa625cd3bd0f542f55a5238dd8755ee19a7149618de3e0b28b5a5f24"
+    "sha256": "b986c53457dce4fb9e120a4d66ee9c18ed3d29049d6cf27de5dcce66471fde37"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/lotto/",
@@ -3453,7 +3533,7 @@
     "lang": "fr",
     "app": "lotto",
     "lastmod": "2026-12-27",
-    "sha256": "0950275c65e8464a85d25c9037f1b1944e2981dcd80aed03a48a6b3bcff9ce55"
+    "sha256": "7c175a6dc69e00583a820f3086975e14ba89b1a23dfc42d2304191d81e0984c0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/kingdom/",
@@ -3461,7 +3541,7 @@
     "lang": "fr",
     "app": "kingdom",
     "lastmod": "2026-12-27",
-    "sha256": "fd2faac1bb002b433a231ee4cc090f104adfe7f18f72a75864f0e9eaf5e00388"
+    "sha256": "6733dffde87f0633646d9953283ed309830d7662d32ed07d6d08c13a4a637a0e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/16mode/",
@@ -3469,7 +3549,7 @@
     "lang": "fr",
     "app": "16mode",
     "lastmod": "2026-12-27",
-    "sha256": "9b1da7cacd5698064e2efbc98e1c3b5fd537806b06ca01e27581c0448b365f7e"
+    "sha256": "3828fc46dcd5d78f8ffcf98faa5efb36e6327ec3128d89ceafe57d9eb6cd90f9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/dottomint/",
@@ -3477,7 +3557,7 @@
     "lang": "fr",
     "app": "dottomint",
     "lastmod": "2026-12-27",
-    "sha256": "978e2c2f013aaaf87a2b54b750c15b46e248b9f54b96e51c7ea4599875d14476"
+    "sha256": "24d4f85b600f755872acd6e011d5ede7dca78b9d28ac71ca3bec8c1059e146aa"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/hushmio/",
@@ -3485,7 +3565,7 @@
     "lang": "fr",
     "app": "hushmio",
     "lastmod": "2026-12-27",
-    "sha256": "6ad45b505e314f9ae78b7391d528017a6cc9a08fcc5284e99dabe86740dfbc3a"
+    "sha256": "014de27cc87fa1859d00dfa44eb11a4c96e92dcef13297cb8aa2833656d2311b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/phrasepip/",
@@ -3493,7 +3573,7 @@
     "lang": "fr",
     "app": "phrasepip",
     "lastmod": "2026-12-27",
-    "sha256": "f14d89342e61b7051a21ff22c2ee78ce6b99f827ce1b429d03977999ccdeae76"
+    "sha256": "c03f1d71d014af91051d86c3870b8d8d17b88e9744e725b3bf441f16f2c22f3f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/roomnobi/",
@@ -3501,7 +3581,7 @@
     "lang": "fr",
     "app": "roomnobi",
     "lastmod": "2026-12-27",
-    "sha256": "2ef188ad2911efe75fb4a8bd20103f21eba12abc383aeb298ebf52bc9d1974f4"
+    "sha256": "e78a67c346ec1c48ba8b6ffeb0113c316c2eae4b315b7fc5ffb4d986192d34b8"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/morsepip/",
@@ -3509,7 +3589,7 @@
     "lang": "fr",
     "app": "morsepip",
     "lastmod": "2026-12-27",
-    "sha256": "ae58fd0a57ef2b396af9c958cb4c57b723647351f44425a16839ee7e2609321b"
+    "sha256": "95f1011580234be8739e86d05b9ca9f6bb7c72d6b915ecc59fd3bea77ec23de6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/boopiri/",
@@ -3517,7 +3597,7 @@
     "lang": "fr",
     "app": "boopiri",
     "lastmod": "2026-12-27",
-    "sha256": "955f8e6b787392bb9a15468f5aa0ced03b9d27f2f07e2e83bb553909b59f16ad"
+    "sha256": "70e04641c3dab8d16af1186de21323c3ad36456f4cfdc335733e7b97e91be02e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/",
@@ -3525,7 +3605,15 @@
     "lang": "de",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "63094c91e50d5c6f970026ef28e2fd62821741dd707b1bc7e4a9a60ed69ef322"
+    "sha256": "3fd809d98646a03fcbd3a107834ec7bde4eb7cb4eafdd45f87e5a83403fb6fa1"
+  },
+  {
+    "url": "https://gkimmulti-ui.github.io/de/apps/christ-miles/",
+    "path": "de/apps/christ-miles/index.html",
+    "lang": "de",
+    "app": "christ-miles",
+    "lastmod": "2026-12-27",
+    "sha256": "64726defb325815799093f4c5196cf280b4057ab517ecffe0f701f7891ff5782"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/bdayori/",
@@ -3533,7 +3621,7 @@
     "lang": "de",
     "app": "bdayori",
     "lastmod": "2026-12-27",
-    "sha256": "9fbbd0481b04107b2f73c4862ae7e229fcd750c9e13845560ee112edbc8466fd"
+    "sha256": "a54611e8da882d035f00669be1a78b9c182a66397ae879ac8f8b8ecabba9f499"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/meowbini/",
@@ -3541,7 +3629,7 @@
     "lang": "de",
     "app": "meowbini",
     "lastmod": "2026-12-27",
-    "sha256": "7a55ecb8fccfc4dd6dee0e360a339c3812fb4cbb8d870f2951686da52c511161"
+    "sha256": "a18ed9769458193d4d9e7f40b0c39697f5360f80bfc0df50c2d613e7e962b8d4"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/robipip/",
@@ -3549,7 +3637,7 @@
     "lang": "de",
     "app": "robipip",
     "lastmod": "2026-12-27",
-    "sha256": "6a05c6f7542b751d1d6fb879eecca368714e83b5b5b5d4d50d6bc429315c5900"
+    "sha256": "31e13eae7caae8c8e903878183628879f469ead68eccbc3b8744234bb7eac818"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/drakumi/",
@@ -3557,7 +3645,7 @@
     "lang": "de",
     "app": "drakumi",
     "lastmod": "2026-12-27",
-    "sha256": "224305f160dc3107390d325013b8395e1e351cc67a612d8aac90defd5900c063"
+    "sha256": "e96dd195278cea850da348263dae031ec2ad29af101459c8fc84af34868bec86"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/sylvomi/",
@@ -3565,7 +3653,7 @@
     "lang": "de",
     "app": "sylvomi",
     "lastmod": "2026-12-27",
-    "sha256": "53e3fbde350949a9c0d02abb54d6acfa3aceb03daf627794ef0d09bdba20b04d"
+    "sha256": "724ef406155984f98449c5d0c9851663e3235dd49b85e462556cda1dcce107cd"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/whalopip/",
@@ -3573,7 +3661,7 @@
     "lang": "de",
     "app": "whalopip",
     "lastmod": "2026-12-27",
-    "sha256": "4c72a438b99dda192a0438260a6ddb720264947c943dc2c02472f2cdeea2f2c0"
+    "sha256": "7f31205cc5ee1e351a840df83f6a849d1d6e71acc272bd59af76d31e0107963b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/zodimi/",
@@ -3581,7 +3669,7 @@
     "lang": "de",
     "app": "zodimi",
     "lastmod": "2026-12-27",
-    "sha256": "84b6201da13d6b36a2229666073156427062e81633784ffc3571fd19abc9774e"
+    "sha256": "a8bc3ae5de3ee633bc009a5f26244a4cbeb8c26dd2f6ab8ab8d6e74cd88f165e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/halopip/",
@@ -3589,7 +3677,7 @@
     "lang": "de",
     "app": "halopip",
     "lastmod": "2026-12-27",
-    "sha256": "8b01f1354a39d3ac7b57da548845a8f7b60cb147acb517c8efdca9adb5fd15a7"
+    "sha256": "e77fa580ed16a33ff32e83130ff4955f579f58c78eb05c227127f7e99c0f8410"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/bracketbud/",
@@ -3597,7 +3685,7 @@
     "lang": "de",
     "app": "bracketbud",
     "lastmod": "2026-12-27",
-    "sha256": "bf7c21c6494c28c36a33b85aac24d31522b636294ee9d1b9e1beef709c8777bd"
+    "sha256": "6251837e75d6f29fbdbad00e738ce718e39a249607547a0bb2ef8d3686ad3b57"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/bagsum/",
@@ -3605,7 +3693,7 @@
     "lang": "de",
     "app": "bagsum",
     "lastmod": "2026-12-27",
-    "sha256": "694840d8589bf6ff40390f5342fe7fcc591baa3ff83eb2da6545f1134cb7724e"
+    "sha256": "721f23ca1c4a95a9f230c17914a58d869c3422413aaed9dbb54952892545406d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/rowmio/",
@@ -3613,7 +3701,7 @@
     "lang": "de",
     "app": "rowmio",
     "lastmod": "2026-12-27",
-    "sha256": "dbc5aafda52c1319fcd7af42a9335712f71ab9eb2113ad87479cdb7a5434da57"
+    "sha256": "1b2474730e06220756e937feb85e7f912d94f9f56e1a82dfc069ca1c27782682"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/pocketsanta/",
@@ -3621,7 +3709,7 @@
     "lang": "de",
     "app": "pocketsanta",
     "lastmod": "2026-12-27",
-    "sha256": "ddb6b626b8ca503cedaa48fc37d42a6136862e2345b6c087d1a340c8eafc4f1e"
+    "sha256": "95d4d09148cd08406b2d0e51c17c443c8705205907ea01cdfc34fb6e26d276fc"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/lumascape/",
@@ -3629,7 +3717,7 @@
     "lang": "de",
     "app": "lumascape",
     "lastmod": "2026-12-27",
-    "sha256": "1ad834a5e4a3f24911c25596856d66a65cbb9bcc5c164d89aabbd225e8c72503"
+    "sha256": "bc386db70c45ff8cb5ac14f3ef0176084c129ba4e8da9d4ac8db07d364eb88ae"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/ttirang/",
@@ -3637,7 +3725,7 @@
     "lang": "de",
     "app": "ttirang",
     "lastmod": "2026-12-27",
-    "sha256": "2573c3a857686a774d6632e373d2390ba7cbc948e635fe3a8f85bc3b7b4e704b"
+    "sha256": "417b2ca7e57caeb4d2963d2f2bad6a3af5cf029ff9713d7a75e8ef1dc8d7f2d6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/levelday/",
@@ -3645,7 +3733,7 @@
     "lang": "de",
     "app": "levelday",
     "lastmod": "2026-12-27",
-    "sha256": "fe0f53a041acead4a1dc5d626283c5e195d2288e0e806ff2cc177a3137c0c186"
+    "sha256": "5582d1c9fdd4eed6197839b8307277a2a8e18544d54754d7ebf56f480ee1c831"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/littleheroes/",
@@ -3653,7 +3741,7 @@
     "lang": "de",
     "app": "littleheroes",
     "lastmod": "2026-12-27",
-    "sha256": "ac226e89227a8e9965fd9299e101e11fac20734886fb610e5dc272fb16e99e6a"
+    "sha256": "2c6e07a451968114f1fa1c1c66bb3db8f6cdd00a187c129d87cea1829aa7a117"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/nightmarket/",
@@ -3661,7 +3749,7 @@
     "lang": "de",
     "app": "nightmarket",
     "lastmod": "2026-12-27",
-    "sha256": "58a9991aa84af327569fa12aaa372bce24305d77cac957a65efd1623b0d18da7"
+    "sha256": "42fb345175f6f11dcd6f71bfc8c6c8a0349d746f7e0ae27da330c11c88177f60"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/pocketdino/",
@@ -3669,7 +3757,7 @@
     "lang": "de",
     "app": "pocketdino",
     "lastmod": "2026-12-27",
-    "sha256": "fb41b3f89f7e868380518bb6cd86dbd09cb647ede5d5af29604da70ea594ec46"
+    "sha256": "4fefaa90a086526142d34f0357cae95fa8cf50fa884ef2d8519053cb54449faa"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/pocketjesus/",
@@ -3677,7 +3765,7 @@
     "lang": "de",
     "app": "pocketjesus",
     "lastmod": "2026-12-27",
-    "sha256": "4e5eb5943f67556e92fc193c077b0025ee526b2c5dd5a0dc5020d0a3af8e260c"
+    "sha256": "ff0b165cafaa00a5f596b231fe97bef1c1ce7bd87c2d46ef458c4b99fcf42d54"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/rateshift/",
@@ -3685,7 +3773,7 @@
     "lang": "de",
     "app": "rateshift",
     "lastmod": "2026-12-27",
-    "sha256": "54b9eeaff7d4b7180e242c72af0edd66e492425e3153e2f642e5a6854fae890a"
+    "sha256": "3684cb9bc7ab0c6bc038acaa945836169fda426f5eae2ba6a0fd4fbd141dce63"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/savecity/",
@@ -3693,7 +3781,7 @@
     "lang": "de",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "544513aa83e5ce5cb480b1eba604d357d7fc516124174b11ff894d52bf1e55d6"
+    "sha256": "746c2154c4e71bd772d516f2499f6691dba0ecba266984388ea28536967cdeaa"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/howlong/",
@@ -3701,7 +3789,7 @@
     "lang": "de",
     "app": "howlong",
     "lastmod": "2026-12-27",
-    "sha256": "fc20a5509eaee835e087d977cdfd2cc8bc4ae974173a3f9d19b1132057b4b480"
+    "sha256": "55b7f21b5a4f51683ad2e320a58579bfb45077fadbd1ba8ebb540508e8992f2d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/starstock/",
@@ -3709,7 +3797,7 @@
     "lang": "de",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "bbc9dba91f4958c9f77c9e2f9b648ae00ffc426fe16ae50969df9154b6d09922"
+    "sha256": "7bb7176c98b272e5d88e8856dbc2c019cea906cf2e6eec0e2c06c06c1c6b1165"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/deepdig/",
@@ -3717,7 +3805,7 @@
     "lang": "de",
     "app": "deepdig",
     "lastmod": "2026-12-27",
-    "sha256": "309b9c583924794773853e9c5326bc571dea7a58dfc35c31cea9424b15d7df2e"
+    "sha256": "213773641f3b92535ea67faa0252231ffdca7c4c1777d8c281255a88f656d5eb"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/quizaura/",
@@ -3725,7 +3813,7 @@
     "lang": "de",
     "app": "quizaura",
     "lastmod": "2026-12-27",
-    "sha256": "8077ea1b87c07529962da3ca9a9f52414c624877cc9a53ed0f92ea224dd469b9"
+    "sha256": "c95d132df498d0b72ec9fa24f2f6594fdfdc932cea77ee8b3c14984e36b29d92"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/snapclean/",
@@ -3733,7 +3821,7 @@
     "lang": "de",
     "app": "snapclean",
     "lastmod": "2026-12-27",
-    "sha256": "bff900502408db47d3572f57592f0da2bb0be104889687e095c5c14ad0416e06"
+    "sha256": "3530c4a06e7cf0c81396e5e545500b9019e052ff787280dd84df13a2df34aae0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/lumiday/",
@@ -3741,7 +3829,7 @@
     "lang": "de",
     "app": "lumiday",
     "lastmod": "2026-12-27",
-    "sha256": "06f41d6cf4b9f680cc66bc70f90b0f037c253dbce22d28d36b60d56e1a89fed1"
+    "sha256": "3e280019a626d8e8348f0e5fd8b2298dcc223561d3edcd0c0cb84864078e5f40"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/maeum/",
@@ -3749,7 +3837,7 @@
     "lang": "de",
     "app": "maeum",
     "lastmod": "2026-12-27",
-    "sha256": "a692ccf0eaf2fd25a1fa0e1c2640577b63886fbc4fa0666365fa2443876fd8f8"
+    "sha256": "29b543139623f468aacb933a15a75cf2eb5860e09518d1a58461d32bcbb9f62b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/snaplog/",
@@ -3757,7 +3845,7 @@
     "lang": "de",
     "app": "snaplog",
     "lastmod": "2026-12-27",
-    "sha256": "c5bddc9f456e605f168ed72b3ab62cec5f0e73fff5c9e7dfff6597416b594703"
+    "sha256": "042d99f82af1e2f05acea0620bd4bdc3e5650ae830ca4c8d850bdbd7dcd0defe"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/lightwall/",
@@ -3765,7 +3853,7 @@
     "lang": "de",
     "app": "lightwall",
     "lastmod": "2026-12-27",
-    "sha256": "9b66b7307dde4f95ce0dc04c1ac89b8a5d810c8ebecbbfb3ce433fd2b4d72221"
+    "sha256": "4627014e32959341d761b7b3bc4d0165b2bcccde731d2514a957ba66216cdc01"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/holyground/",
@@ -3773,7 +3861,7 @@
     "lang": "de",
     "app": "holyground",
     "lastmod": "2026-12-27",
-    "sha256": "87d1485fa277fa410b3c80f889a35eee366380a83c111abc5e59c67030a09fc2"
+    "sha256": "9fe6749c040853d751b63cab388fb7f32d574576da446c814c40dbb985043a0f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/chaengkim/",
@@ -3781,7 +3869,7 @@
     "lang": "de",
     "app": "chaengkim",
     "lastmod": "2026-12-27",
-    "sha256": "9bc0f011cc790aad1e5f5d2508304d96ac8f236f612cb0d47310e4fdebde6bda"
+    "sha256": "3abef891f2a047106ef50c7851665efe255f6a0025c42fbf4402daec3cf3e484"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/slimjoy/",
@@ -3789,7 +3877,7 @@
     "lang": "de",
     "app": "slimjoy",
     "lastmod": "2026-12-27",
-    "sha256": "0b280fb9495d7914a2deda60854836166e8fa65daca5aea48c0510e2d6222ddb"
+    "sha256": "f15c7a713850684ee3e6da046b7135d0f913b9687bfa6bb6f5a586e613a1ad46"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/lightled/",
@@ -3797,7 +3885,7 @@
     "lang": "de",
     "app": "lightled",
     "lastmod": "2026-12-27",
-    "sha256": "b2c010a6ddb1f85868c3f3df416d0228fb973b377a9514f80e7a7691f51ef3a2"
+    "sha256": "913e68a63d1b4348ca9d0adcefdcc71e19511eb5403a51f9ae139599509347df"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/lotto/",
@@ -3805,7 +3893,7 @@
     "lang": "de",
     "app": "lotto",
     "lastmod": "2026-12-27",
-    "sha256": "841ee82b2f6a65c360ed9438e230bd3cd5740a83f790a918d8b60e856aba4927"
+    "sha256": "79c9bf91febf2024bba18bb529011385633844b1e37cc95689839381576f2577"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/kingdom/",
@@ -3813,7 +3901,7 @@
     "lang": "de",
     "app": "kingdom",
     "lastmod": "2026-12-27",
-    "sha256": "4903000e37f03f5a696b11d0541f5afb893e427b5e62b4b3e3e1438ebd7a1e4a"
+    "sha256": "8252e6b98a875e7a3d9051f8ea0c0121da9024b79feffa8488dad9c5991dc00c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/16mode/",
@@ -3821,7 +3909,7 @@
     "lang": "de",
     "app": "16mode",
     "lastmod": "2026-12-27",
-    "sha256": "ad50d697eb420df0a734a5f0e813f1886e6adbc7592281d16a1acaf4df0a0113"
+    "sha256": "69a59f9ecbb5cab20cf5b08cd24307419852c94a0e088406e315d5b2bb2ccd28"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/dottomint/",
@@ -3829,7 +3917,7 @@
     "lang": "de",
     "app": "dottomint",
     "lastmod": "2026-12-27",
-    "sha256": "ffb47e29144c4fe8a0963d56123af0ab90bf415a86112074a1d50447ad60f778"
+    "sha256": "7f72fe16fa560bb313c5c32fbaa0e50b67c905521173bcafc9e5019224f7a4d3"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/hushmio/",
@@ -3837,7 +3925,7 @@
     "lang": "de",
     "app": "hushmio",
     "lastmod": "2026-12-27",
-    "sha256": "1ac6a20cd3f588d0fc5c3456b34810c8ae2ee23bf033ec17ed62ded9918ce770"
+    "sha256": "2e100a8b1c31ee95b4380f6b016cdee472283b145e7415c69ce4d5878c177204"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/phrasepip/",
@@ -3845,7 +3933,7 @@
     "lang": "de",
     "app": "phrasepip",
     "lastmod": "2026-12-27",
-    "sha256": "4d666083d00b1b2aca71e390e235f447a4f001cc5f1c0e6a110ee52e8fa9e4ab"
+    "sha256": "d93ed27125f288a262ad86a088c767f3974a25be9c5cd4e14665d6baacec9653"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/roomnobi/",
@@ -3853,7 +3941,7 @@
     "lang": "de",
     "app": "roomnobi",
     "lastmod": "2026-12-27",
-    "sha256": "0eb65f58e58d979f93032f83d7a5e4cf2719f9b50dab47c54b185ebaa6cad715"
+    "sha256": "d1314a3170c742e856dfca34112eee1640d215c5dfcf1703aaf36013a11a2159"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/morsepip/",
@@ -3861,7 +3949,7 @@
     "lang": "de",
     "app": "morsepip",
     "lastmod": "2026-12-27",
-    "sha256": "7633b5a2c3f3fa1fa74b89a1366efac5ea526069cfb2a795a9dc2306567e1276"
+    "sha256": "97ef4445e1db534d14f9b33e0a9c6d6e7a86e50a44583ef0c1aff57e8069ff6d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/boopiri/",
@@ -3869,7 +3957,7 @@
     "lang": "de",
     "app": "boopiri",
     "lastmod": "2026-12-27",
-    "sha256": "9cd496fe508a747bf366fe005300519d36c0c7fc0b574c83f398603e6d16a26c"
+    "sha256": "4c652831b670b4add403881ded744ab4b83c474b672570ea46ae0df577583e3f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/",
@@ -3877,7 +3965,15 @@
     "lang": "id",
     "app": null,
     "lastmod": "2026-12-27",
-    "sha256": "3fb52aa27f5db70349ad89a129025cec40b755b71b2c6b9c95f6964aeb34df97"
+    "sha256": "12ffa08ca12067831d15eb26bf54d260bc6685519cc4081cfd887b72a856182c"
+  },
+  {
+    "url": "https://gkimmulti-ui.github.io/id/apps/christ-miles/",
+    "path": "id/apps/christ-miles/index.html",
+    "lang": "id",
+    "app": "christ-miles",
+    "lastmod": "2026-12-27",
+    "sha256": "e552e291b9804344a4f1045b225b306f8695b5606bbf35affb175a2a08ecb7a8"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/bdayori/",
@@ -3885,7 +3981,7 @@
     "lang": "id",
     "app": "bdayori",
     "lastmod": "2026-12-27",
-    "sha256": "42fa5e925679ba5367e95a41264be1f97e1e2a699449c11a829c3c2e878b94f3"
+    "sha256": "5e1f964bb57a96c1c17d760cab885ba8387b3783ba70d9cab6d53978ccf66007"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/meowbini/",
@@ -3893,7 +3989,7 @@
     "lang": "id",
     "app": "meowbini",
     "lastmod": "2026-12-27",
-    "sha256": "90b456f53f6c45f671f9064b3b8cd071209d08c6b9d3d58b334c1145affb7204"
+    "sha256": "eaa87b86204143d0fc0426154457eb52136971db542b5ae8ea2962eef207f90a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/robipip/",
@@ -3901,7 +3997,7 @@
     "lang": "id",
     "app": "robipip",
     "lastmod": "2026-12-27",
-    "sha256": "83b9e8beda065adf7133e0339c3e6b9b639343b5f225e257b162f0885a6548e1"
+    "sha256": "00ac67a491928e002380b0e7cc4c38348dd37647d2d0e75c5e7d8bec586be9f5"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/drakumi/",
@@ -3909,7 +4005,7 @@
     "lang": "id",
     "app": "drakumi",
     "lastmod": "2026-12-27",
-    "sha256": "2a92c72b93fbf4328c5626bd47fc7cb8e4d591e24dfdb178bfe30f17e87e7573"
+    "sha256": "c9979ecec360bc7b890376268d88dbf5c91ad73de9d6b6697707cc604000181e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/sylvomi/",
@@ -3917,7 +4013,7 @@
     "lang": "id",
     "app": "sylvomi",
     "lastmod": "2026-12-27",
-    "sha256": "d4de058c2a4e7464571d0f583d3b886ed79c96831e9d83f27c6e2ce2ae6faed8"
+    "sha256": "8eb008103b9b6fe8c937f26abd3164d87a3f8711e395f89636f5d0d0405dedc9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/whalopip/",
@@ -3925,7 +4021,7 @@
     "lang": "id",
     "app": "whalopip",
     "lastmod": "2026-12-27",
-    "sha256": "91466a48faa981d85b8fc7a1eee4d0afcd5824ab49f1bb5391f240e08b42dbd2"
+    "sha256": "590c873f029152ca5462974b5d94cdf8f7a0e5be889a8cf7dd0c688b7ca42db8"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/zodimi/",
@@ -3933,7 +4029,7 @@
     "lang": "id",
     "app": "zodimi",
     "lastmod": "2026-12-27",
-    "sha256": "091478c8f2b1e3410f46b90b61c7dcd952ad65419f0bec6a91c7991858d6cec8"
+    "sha256": "53a61eea0d24a84dd53bdf4ab839fb10e778a69d4d5b9019601d077493a43ef5"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/halopip/",
@@ -3941,7 +4037,7 @@
     "lang": "id",
     "app": "halopip",
     "lastmod": "2026-12-27",
-    "sha256": "7a590d372c9b0fef335092ab942d238c3c012daedeb4c6fe43171a5bb7bd4d54"
+    "sha256": "59e0bbf47bb92b1973fc89e08ca1991ee78224e1fc9f556da90fc094fbcdece5"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/bracketbud/",
@@ -3949,7 +4045,7 @@
     "lang": "id",
     "app": "bracketbud",
     "lastmod": "2026-12-27",
-    "sha256": "b1e135e86d0d66759f3fcc6b3cb773054c05f9382122641e35aa138ed2120de7"
+    "sha256": "30afaca88d746fd716c6945745aee049d0097ccea854e8d7b742792afb435c04"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/bagsum/",
@@ -3957,7 +4053,7 @@
     "lang": "id",
     "app": "bagsum",
     "lastmod": "2026-12-27",
-    "sha256": "5308e8ffb3acf42198279b47cdfc93fb19dec9bced123a51c12324d204349169"
+    "sha256": "be8c1294ede6f5a1d48c452c7bd98236ab684f85ed8c5bf4f433b7a89a0fe3bc"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/rowmio/",
@@ -3965,7 +4061,7 @@
     "lang": "id",
     "app": "rowmio",
     "lastmod": "2026-12-27",
-    "sha256": "ce6c0dd9011e70f61173e0f883c9eb8855b5bf4c2e8fa4e0fb623e0902dc0add"
+    "sha256": "2555a98511746a82167a37099cad02b4edf0d72247b1efaa0d613d2d6fcc3dac"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/pocketsanta/",
@@ -3973,7 +4069,7 @@
     "lang": "id",
     "app": "pocketsanta",
     "lastmod": "2026-12-27",
-    "sha256": "3d1ea393a6a2d018e30fe98c481efaaa9421a76d60430113eb156ca1da64b7ab"
+    "sha256": "66dbe5c20e43b58d3aac24f273aff62c334b6387070b30ebdab7e620f452deb4"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/lumascape/",
@@ -3981,7 +4077,7 @@
     "lang": "id",
     "app": "lumascape",
     "lastmod": "2026-12-27",
-    "sha256": "2c70b3697e82d2c04e5f5c45cc3053da78f86149a50d43a32faf4d9368d90bdd"
+    "sha256": "9c622d8b6b58cebe3dfbfa207b0063138d7730c3ac6656764132aca8548ec7a2"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/ttirang/",
@@ -3989,7 +4085,7 @@
     "lang": "id",
     "app": "ttirang",
     "lastmod": "2026-12-27",
-    "sha256": "6ac23b42ed8fc811a5cce2c5b9a59d7ebfc3ac82b25f57d8af8033a83e5d3dd3"
+    "sha256": "9bdc7ea0bb5fd7491117c3e5008f7e2c3fb5fdf95166506af096c1a0533e122b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/levelday/",
@@ -3997,7 +4093,7 @@
     "lang": "id",
     "app": "levelday",
     "lastmod": "2026-12-27",
-    "sha256": "9bebe592cd900f3a006ced9b4b386358ec898ed0007755e5b0356e580c40db0d"
+    "sha256": "170cdcf83fd1a6f59f6378289554be2b7d6adc2cf747620dd1778648280db7e5"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/littleheroes/",
@@ -4005,7 +4101,7 @@
     "lang": "id",
     "app": "littleheroes",
     "lastmod": "2026-12-27",
-    "sha256": "afb4392c381499250fe4bf1d75e47b8a5222553653356eb459e0cf08d1c64ca6"
+    "sha256": "3b2e1700cb6ad71fd68c8cd16205899abe327dc092fd925dceeffec4bd0e4b88"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/nightmarket/",
@@ -4013,7 +4109,7 @@
     "lang": "id",
     "app": "nightmarket",
     "lastmod": "2026-12-27",
-    "sha256": "92f0c2e5422aac5627437d87535f9c28a3723f179ae265c50b195f0e2148fd42"
+    "sha256": "93baefcbbb2f70ac4b70fd636e2b4f7aaf2e7c4c0a00b1be54f649e5d8bbf4a1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/pocketdino/",
@@ -4021,7 +4117,7 @@
     "lang": "id",
     "app": "pocketdino",
     "lastmod": "2026-12-27",
-    "sha256": "bb339dcd0a5aedffb65a022b21c52f9270a356624aee867f1f0e1c1de7b96c73"
+    "sha256": "2de2c080e619b0f782b9d73e2d106e58e2b1c84f7ab7ab294e5c36922454ad58"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/pocketjesus/",
@@ -4029,7 +4125,7 @@
     "lang": "id",
     "app": "pocketjesus",
     "lastmod": "2026-12-27",
-    "sha256": "4b113120c422ef67ff224979af9ba94a8c26324057b191ddd2405e74e30088b4"
+    "sha256": "d27edcacbbd6f254741bd989b85587d1a04fd762124d9ed0f9db012935cb91d1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/rateshift/",
@@ -4037,7 +4133,7 @@
     "lang": "id",
     "app": "rateshift",
     "lastmod": "2026-12-27",
-    "sha256": "6de9c3225fb91d9176a8745aef5abc704eda9c59b0d6bf902ca4f3a4cf92bee5"
+    "sha256": "a71a735e7aafa3f14c73579c7735a5dadcecdf4cc7fabd5213a25a65ae09544f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/savecity/",
@@ -4045,7 +4141,7 @@
     "lang": "id",
     "app": "savecity",
     "lastmod": "2026-12-27",
-    "sha256": "83c4deb8e79c34a30fd5bff27b0ac5697317d062ceefa11ea72b15c838da755f"
+    "sha256": "939e04635d9cbd11a08dc36ee0f72c6d6740321f848668be32d95fe78e34ecf1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/howlong/",
@@ -4053,7 +4149,7 @@
     "lang": "id",
     "app": "howlong",
     "lastmod": "2026-12-27",
-    "sha256": "70e138f3e315ee043872313652032ebc347e6b785a25da04209850e2b4bae675"
+    "sha256": "b2e2f0f1afbcce5b038d0d0c2d65c3b30ece215c52639b06c753b2df7f2fba80"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/starstock/",
@@ -4061,7 +4157,7 @@
     "lang": "id",
     "app": "starstock",
     "lastmod": "2026-12-27",
-    "sha256": "985bd4f1f1c2d3714d1205b698f2252b2adfae7a774bb3c0f95e0cfb3ac73708"
+    "sha256": "67dd017a7b768a952d5ef782d8136619df13c2f1bc28e5eb9ff861a43599d4e0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/deepdig/",
@@ -4069,7 +4165,7 @@
     "lang": "id",
     "app": "deepdig",
     "lastmod": "2026-12-27",
-    "sha256": "71009e59ed77f8e43f746ded29a31640adc0945651f11877481eea4cdde60032"
+    "sha256": "e18534acffb1e8cc9248056cbe6586de822e081f01965c069861139c691f8f32"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/quizaura/",
@@ -4077,7 +4173,7 @@
     "lang": "id",
     "app": "quizaura",
     "lastmod": "2026-12-27",
-    "sha256": "35ede52dfcfe3e9f54f607bcfef337601309fc9f0867322481f2d26ee39023e8"
+    "sha256": "7d415d7ae600886a61969c8c9596df2fe0b6e225ebf4d99d46c30f57d4c41ef6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/snapclean/",
@@ -4085,7 +4181,7 @@
     "lang": "id",
     "app": "snapclean",
     "lastmod": "2026-12-27",
-    "sha256": "cc734e883798a6d9fa057914cea9ebc4aa22ca28d5b7454e8b9ea9efb678e426"
+    "sha256": "f43a7b16414bb9e1eec27a0125aa4d50ccf460386c5f1dab3e46f10edc8b5bc9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/lumiday/",
@@ -4093,7 +4189,7 @@
     "lang": "id",
     "app": "lumiday",
     "lastmod": "2026-12-27",
-    "sha256": "8c1c5be28c0173b62fa2778c67ab0678de188097d07446ea4468ad0c6d85ad89"
+    "sha256": "c16c720588386844d9c588653cdad43aae7fd759370ff384b558f41e7fb35f56"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/maeum/",
@@ -4101,7 +4197,7 @@
     "lang": "id",
     "app": "maeum",
     "lastmod": "2026-12-27",
-    "sha256": "36d68634ccdee05fc424bbe7789167dedd13cc65fef4f15f91110774d48ebc03"
+    "sha256": "4e98325daac908836a1dd708bad232495451215892758e3cd3dd4df061040493"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/snaplog/",
@@ -4109,7 +4205,7 @@
     "lang": "id",
     "app": "snaplog",
     "lastmod": "2026-12-27",
-    "sha256": "98e4b4984cc5aebcf51e46c3f7a98794448e7eb179a03bc646b4bdf82fd626ec"
+    "sha256": "3913be1c5761d64dbd3fafc6a48f2cece2484ef0e191d1cbea5d6475db040f41"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/lightwall/",
@@ -4117,7 +4213,7 @@
     "lang": "id",
     "app": "lightwall",
     "lastmod": "2026-12-27",
-    "sha256": "2eade184b0ff05d3d2b7ae1883f2d5af90febb85daef46aadb604d4aca363403"
+    "sha256": "2826411cccea301ae62c43cf116456ab873f5924237bcff3961176eb226201d1"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/holyground/",
@@ -4125,7 +4221,7 @@
     "lang": "id",
     "app": "holyground",
     "lastmod": "2026-12-27",
-    "sha256": "caf7f2426c300d9b0a6b9aac005f3c8ffc45bcda7984ff580c490f19beb8a49b"
+    "sha256": "6c953be00929e8393f3c8f99776dbdf49385e01f0f453ce395dc4c78d6cc3533"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/chaengkim/",
@@ -4133,7 +4229,7 @@
     "lang": "id",
     "app": "chaengkim",
     "lastmod": "2026-12-27",
-    "sha256": "0ac44559c682aa6945cddf7677d6ae0871b3f011dfad5507f7439aebf62cde8e"
+    "sha256": "7d0805dbd43971d543869e05d95369e22e6354458c2d7a8f25a8a8c88c4615c8"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/slimjoy/",
@@ -4141,7 +4237,7 @@
     "lang": "id",
     "app": "slimjoy",
     "lastmod": "2026-12-27",
-    "sha256": "ee47179ca7da0dbf0fac234594b7e7ebdc1f735ad3c8a97fc2aba5b0d27f62ed"
+    "sha256": "40560d899367c696cce6a988c08062d2012ca96526a47e83bbb4008f58f79615"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/lightled/",
@@ -4149,7 +4245,7 @@
     "lang": "id",
     "app": "lightled",
     "lastmod": "2026-12-27",
-    "sha256": "ae7c332f9be24c2027b94f7dd2a7b79291efd8515a226d18579a0312a13d45e9"
+    "sha256": "517056a066226ad935c25f569a46b2006ec1877fa77f3ca323506dbc34b5a61b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/lotto/",
@@ -4157,7 +4253,7 @@
     "lang": "id",
     "app": "lotto",
     "lastmod": "2026-12-27",
-    "sha256": "09cce9403ce9db813e1d1c48666858aad9e5791be759f8cc593508afa6ff51f3"
+    "sha256": "ed7b89a7b8ba1cfb4fe2a5f5fd0d7e61f7bd419777675991763bef44c274325c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/kingdom/",
@@ -4165,7 +4261,7 @@
     "lang": "id",
     "app": "kingdom",
     "lastmod": "2026-12-27",
-    "sha256": "ddc0ad2c022d6d2b736ed8bd8113302038c4413bb2c7765d11689da17478828e"
+    "sha256": "d00b0720f47236dfd568321e1e3777c910bfa21fc2b6369289951a9aca8a4eee"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/16mode/",
@@ -4173,7 +4269,7 @@
     "lang": "id",
     "app": "16mode",
     "lastmod": "2026-12-27",
-    "sha256": "6bdb9e6f55a92cb2430f102498260a17fdb8f331fe2eb1a6f4b497c87babe443"
+    "sha256": "59e12b80fff8bd91a542e7681e9bd12a8bfb1284ae1f82901352b8f5f730be6f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/dottomint/",
@@ -4181,7 +4277,7 @@
     "lang": "id",
     "app": "dottomint",
     "lastmod": "2026-12-27",
-    "sha256": "0ab8ee035c5390fd34db78c2869a4e40d5e7177aba03da743e4661e3a373aee6"
+    "sha256": "6e773d18bd31347bd09f0d3f465b0d0ec4028b0e1660fce758758429425d38e0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/hushmio/",
@@ -4189,7 +4285,7 @@
     "lang": "id",
     "app": "hushmio",
     "lastmod": "2026-12-27",
-    "sha256": "0d92e3f44e834608b4f84364055e1a63d8ace78532b8060834c9f5b2f58a0416"
+    "sha256": "6257b0826d37e95ff3685039ba7c6a4c990e8670926fd4cd020af9f4ac7efce3"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/phrasepip/",
@@ -4197,7 +4293,7 @@
     "lang": "id",
     "app": "phrasepip",
     "lastmod": "2026-12-27",
-    "sha256": "99507f68d2b3975dfc4dc9f8d56276c1b04a7c858f22629f620fa8adbed5abd5"
+    "sha256": "61cbc0c8fb211b6fd399dc8bb3d6fa283a98ed84fb384e31a87a9a646e79c722"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/roomnobi/",
@@ -4205,7 +4301,7 @@
     "lang": "id",
     "app": "roomnobi",
     "lastmod": "2026-12-27",
-    "sha256": "4ec989b9bc5df048f5790393471605dad050baa2ce4418dcaaaf7af4e15e41c2"
+    "sha256": "3d6387e9748bd658ad8422a33e26144e08390350c9d35a37c9239fd0ef42c6ee"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/morsepip/",
@@ -4213,7 +4309,7 @@
     "lang": "id",
     "app": "morsepip",
     "lastmod": "2026-12-27",
-    "sha256": "40381d647eb043746ad856aa24d0d7908787247049a79a4a9a89f29008474e07"
+    "sha256": "d5b618185d916a0513166c8f33101e5b4df862dc7227509c4de8e7fe256cd997"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/boopiri/",
@@ -4221,6 +4317,6 @@
     "lang": "id",
     "app": "boopiri",
     "lastmod": "2026-12-27",
-    "sha256": "f772dc2d03e420aea87b0efdd0d9714d80f35377232e829c2f4e24951e260ef3"
+    "sha256": "d655e1f86c6098e2705c5d53d2defa485f36bd78acc82a61e290a59233232a4a"
   }
 ]

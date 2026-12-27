@@ -29,7 +29,7 @@ const alertCopy={ko:['출시 알림 받기','선택한 플랫폼 정식 출시 �
 const stateKey='kenneth.release.alerts.v1';
 const pending=new Set();
 const serialize=fn=>navigator.locks?.request?navigator.locks.request('kenneth-release-alert-change',fn):fn();
-let config=null,releases=[{app:"bdayori",platform:"android",store_url:"https://play.google.com/store/apps/details?id=com.kennethapp.bdayori"}],availabilityKnown=false,configFailed=false,pushSetup=null;
+let config=null,releases=[{app:"christ-miles",platform:"android",store_url:"https://play.google.com/store/apps/details?id=com.kennethapp.christmiles"},{app:"bdayori",platform:"android",store_url:"https://play.google.com/store/apps/details?id=com.kennethapp.bdayori"}],availabilityKnown=false,configFailed=false,pushSetup=null;
 let statusMessage=null;
 const read=()=>{
  try{
@@ -119,13 +119,14 @@ function render(){
   btn.setAttribute('aria-describedby','note');
  });
  // Keep cancellation available on the original subscribing browser after delisting.
- const released=document.querySelector('[data-released-app="bdayori"][data-release-platform="play"]');
- if(released){
+ for(const releasedApp of ["bdayori","christ-miles"]){
+ const released=document.querySelector('[data-released-app="'+releasedApp+'"][data-release-platform="play"]');
+ if(!released)continue;
   for(const platform of ['android','ios']){
-   const key='bdayori:'+platform;
+   const key=releasedApp+':'+platform;
    let button=released.querySelector('[data-cancel-platform="'+platform+'"]');
    if(!v.apps.includes(key)){button?.remove();continue;}
-   if(!button){button=document.createElement('button');button.type='button';button.dataset.cancelPlatform=platform;button.className='interest-open';button.addEventListener('click',()=>{if(current().apps.includes(key))toggle('bdayori',platform)});released.append(button)}
+   if(!button){button=document.createElement('button');button.type='button';button.dataset.cancelPlatform=platform;button.className='interest-open';button.addEventListener('click',()=>{if(current().apps.includes(key))toggle(releasedApp,platform)});released.append(button)}
    button.textContent=(platform==='ios'?'iPhone':'Android')+' · '+t[1];button.disabled=pending.has(key);
   }
  }
@@ -157,7 +158,7 @@ async function browserPush(){
 async function toggle(app,platform){
  const key=app+':'+platform;
  const initial=current();
- if(app==='bdayori'&&!initial.apps.includes(key))return;
+ if(['bdayori','christ-miles'].includes(app)&&!initial.apps.includes(key))return;
  if(pending.has(key)||(!initial.apps.includes(key)&&(!enabled()||releases.some(r=>r.app===app&&r.platform===platform))))return;
  pending.add(key);statusMessage=null;render();
  try{

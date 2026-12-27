@@ -3614,6 +3614,90 @@
       "language": "id",
       "country": "id",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.bdayori&hl=id&gl=ID"
+    },
+    {
+      "slug": "christ-miles",
+      "locale": "ko",
+      "language": "ko",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.christmiles&hl=ko&gl=KR"
+    },
+    {
+      "slug": "christ-miles",
+      "locale": "en",
+      "language": "en",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.christmiles&hl=en&gl=KR"
+    },
+    {
+      "slug": "christ-miles",
+      "locale": "ja",
+      "language": "ja",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.christmiles&hl=ja&gl=KR"
+    },
+    {
+      "slug": "christ-miles",
+      "locale": "zh",
+      "language": "zh-CN",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.christmiles&hl=zh-CN&gl=KR"
+    },
+    {
+      "slug": "christ-miles",
+      "locale": "ru",
+      "language": "ru",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.christmiles&hl=ru&gl=KR"
+    },
+    {
+      "slug": "christ-miles",
+      "locale": "fil",
+      "language": "fil",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.christmiles&hl=fil&gl=KR"
+    },
+    {
+      "slug": "christ-miles",
+      "locale": "hi",
+      "language": "hi",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.christmiles&hl=hi&gl=KR"
+    },
+    {
+      "slug": "christ-miles",
+      "locale": "es",
+      "language": "es",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.christmiles&hl=es&gl=KR"
+    },
+    {
+      "slug": "christ-miles",
+      "locale": "pt",
+      "language": "pt-BR",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.christmiles&hl=pt-BR&gl=KR"
+    },
+    {
+      "slug": "christ-miles",
+      "locale": "fr",
+      "language": "fr",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.christmiles&hl=fr&gl=KR"
+    },
+    {
+      "slug": "christ-miles",
+      "locale": "de",
+      "language": "de",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.christmiles&hl=de&gl=KR"
+    },
+    {
+      "slug": "christ-miles",
+      "locale": "id",
+      "language": "id",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.christmiles&hl=id&gl=KR"
     }
   ],
   "groups": [
@@ -7583,6 +7667,102 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphYz3pDMrNmIud_kH4R1Hb7BetKyr0WlHBpKcN3XOyC2wvwGkVIXT2wRj56nQtALx7gS_gjQhVTar7I__eavWCTV7cNvAws",
         "https://play-lh.googleusercontent.com/pcsb/AEecphbtYiJx2fW4_R_SfHNfbU1zqh9YDcq2eZdW_jh2KEwmT6bsT4-3CjMBdWS3eDpyV5lNzO3Lj8f_cX-evZTMSgoKVBAxqPk",
         "https://play-lh.googleusercontent.com/pcsb/AEecphbpVx_N58jh64ZLRbrfAcrqFBeZS95EY8yFEZqez76fCv896d-L3kJXjPjkQ6fTS3Z9ZYU5toYIVucjCBsQr3ceWHXzZgg"
+      ]
+    },
+    {
+      "slug": "christ-miles",
+      "requestedLocales": [
+        "ko"
+      ],
+      "verifiedLocale": "ko",
+      "method": "official-storefront-20261227",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZto3Bu-XjQhu6nYe3qQTzqbdUOf7cq1Cyw_j3o5QbHp3jCENTf5qbGe4iGUg0Idy2PWrdvsDIIKjkr9GPzvgGgC56Yx5A",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ04mlvEJq7uQflqnJzvSs6RFJopKrivCn-YPVCPz0Tl42XCCoKSiZaLUVqlqzSP4YuJXIIehUIo2zpmF2VAogm8Kwg4ew",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha_ft133XwpsyQjt5O4QlNYqq2ex0bhxo4abLUR9xrGxYHBPYbrOXMeWFPKxXZsDwEoEgFWjw4SPGPzGwlRV2_oHzKCAsrQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYOhvVfumLbt80ubmsTdPzWN6-LallUFHKB1gjskIxiXisJyLGwlBccgbEeZ26q04wZmyn-0Ma2f3_le98-cPTO79oKLZ0",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYzUDiMIHQlLzkYtdsz2CvYlzffLNy5XDTr80M0eWfzP-HpgCs1TqZLxj8Q1KviXP_CnbM7crANMwqOltzgzxYR-O-RsB4"
+      ]
+    },
+    {
+      "slug": "christ-miles",
+      "requestedLocales": [
+        "en",
+        "hi",
+        "es",
+        "pt",
+        "fr",
+        "de",
+        "id"
+      ],
+      "verifiedLocale": "en",
+      "method": "official-storefront-20261227",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbH8rYnGHvDdaqDvW_fMQtA9BFk2orNs8Bn61XTzg20bDq5ISI_1z8d81Vjp1SS0xxzQuGBS6ZkoczxIv6_R035SRaPwzic",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbyIsfs9NabfjabN7eA3OaM_UFrik2mlKU7Tzi_L5uUufIBigOre94BsOm5K1oHbPhga2Ew4TvKAUkEdcAh0qphM893knI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZBFMdomMBPgcz49eerDKFOaidyPgwuKAnKSPWE-AT2aMr0y_EcQelSXnr40WVll4Y5kmPjyhVjM1MCXB8KIxP2VKk8YGY",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbJE-ja7YYaFbUYmaGe_zrX-wi-qNtd3GpNt1h4zTO4J6BAtHiN6ZnEcX0fNWj1jPYAFOY1QYtEyNZa4CEsBwaKHpGP_A",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphadE88CEOkw6RIGHy6Tgfo1zezVlpssVtJASXUfhWq6TDhIsuPlxf8AKjuXrOQfNovmDXAQ_5cropZXjTxKQ0GvI7hkTA"
+      ]
+    },
+    {
+      "slug": "christ-miles",
+      "requestedLocales": [
+        "ja"
+      ],
+      "verifiedLocale": "ja",
+      "method": "official-storefront-20261227",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbXQvSVJNL4oYF8tvM44qYoDq68paEhgb_mwAel1FtO3In7MS7mfuBK19Xqz_3rZh3TCqg8JdA--7wAqnrBMDw1ro70Xw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaamOyIOeQ2L78eCmtl3481zWYfG0eSuYnd3TW-96Z6Wc5vBwnG4QZ1NMlN-jwS6xIRrNjeVpBwRPKeGrTgs5QlY7suDPI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaKMBof5fxLI0B7Dg7yh2vv5_4QtPa6nUwIUEbR66v6ihhgviXk6dVQCWo0GNtBKx0WCJEaNb33gBUfQqvT_8JhWxrreIQ-",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYkBRhZhtNi59Kb_1WCjfDvH0u4BUSZ-Q0i6g2wca7acluLxWyUAJ6K6B-zzOh89-wSv50qHmTE_LZuNZzkBOQg2OQOjA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaVMCI8D5T9n_Ett01cOJ0jBtYxyULrA13u8pKd6ETydZsZme1a7yfNpYkayIuyEg2xX1yt52iwW3BahHZ4qvCW5v_dlA"
+      ]
+    },
+    {
+      "slug": "christ-miles",
+      "requestedLocales": [
+        "zh"
+      ],
+      "verifiedLocale": "zh",
+      "method": "official-storefront-20261227",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha9ckmjCKIpE7V2m4hq345l9YyzsXg0IGdjyJJ9aphFmlxtNuVe1VoFcxUXz-xOux1Re_-uu1kC3PTQzRS8bb5GfjoOGg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ_79dH_Elg4IwfItsUjDP4_OUHT504ghdC-uxUHRCRBolfPbAkYMWXR4XM6_bSIl-VVvdVqIDvk2GWcqXfuAYbXKDSvKI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYfYb2LZg_hB6ZELUIJh3etAWPekUNcOKxSlF1P7XjYwWlBX5AGjwcvg8WRTxpd8LFJzr22uT3mWfynTa-CF2f3booMxK0",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYL6MetwptbY53IuYKo4IjJZ8aLnkZVGSl4f966_1huSyhk7vRX16t6J_dTZrkDB4Bbg0zcPjuubyNHXnwoT35GMplcDoM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYXj4QP8o6g9K0ptd2Op6YohMNYpE7vuKcZ4jOXYY8e-yB11y6X0h3-hqkgDgYhvg4rBd7WLmubw0WrMkbTl28NX1vHM4M"
+      ]
+    },
+    {
+      "slug": "christ-miles",
+      "requestedLocales": [
+        "ru"
+      ],
+      "verifiedLocale": "ru",
+      "method": "official-storefront-20261227",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha9RHN1tNuJcC4CwA2nPknaoY0o5mQKGT9RjQeHzvut971o-CBdEsoH9lBPjhNfJZT4R0RxwFMHRIsG6ewd5l4EAbYUJkI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha0QlT_G6_S-b4MAb0OM0F66J2aq2lFJFKkQxLo9qdzuQtXZ8P7JVCmj2O1vX21LcERJdIn3V9YZQm8l_Pbzjorl1iubg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbFgWIrof5FQl8QSxqnh0p_im77L8tqDSyPA0EWyWQ7eSfUGHfkYWsUGKGol5LguPpUIv54Pmfdg1dH74nnu1HOE73ZpsU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbAzMsJxu_oLnThe50-aFfeA18j-Vx0pDO7fzrkpg0bxdt5uBjoh6SZ7pFQ-Zn7A5KExdF4KdTRweRaIT9eIZJSD9Pp01Q",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZA1BsSJHKYm82z84C-UXYhGSIZdc4AxLN9_abJWhAmtflXLQCpWSDa2AgK0vtFQmmR2RqbANJDmvWmFrQEfGQrB4q7qA"
+      ]
+    },
+    {
+      "slug": "christ-miles",
+      "requestedLocales": [
+        "fil"
+      ],
+      "verifiedLocale": "fil",
+      "method": "official-storefront-20261227",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZaEk_wZ3-n6_aq2MiUXqP_UGY_SUvp2UM1k6Ck46LYuHPj21480bX3Wi7lFf8oZNb_4yQKENm-AJveUYEYCe2ZmI7jdA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaYvKpmyT0MY3KeSJLZo93D7LrljBI0TKKqneMgTcSMmGbc0wA98eU8AQxqcZgfCf-KRHbF1QipBbVowwVhCCWcelhYBFQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaCrultdV1q2S7Xqr7ru7Kts13N5EjNFCgRKPRU3163QjL_IYbHLm8y265HklXO17aCBlflG9Bfc2GEXNB7Irtb3L5Nn8PB",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZHdGS6PGtnr3aqcqTBTyOYxZChds1y7pTZ8kmc3Xkj211eJcBtqTUTE2g7g4ucyKhK4YDuEHafs4HtYg7SemJXT6ANGK8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZAgGoQU3q1M-eoGyWhNzq6kDKRmqtEkfFDZ4G6V9PiFnpG6f5XWKnpV2VLWnKfUjpjFDO37_Xs19vlnunammprSVxxnVFa"
       ]
     }
   ]

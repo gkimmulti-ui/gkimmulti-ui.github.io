@@ -1,5 +1,393 @@
 [
   {
+    "slug": "christ-miles",
+    "name": {
+      "ko": "Christ Miles: 예수님과 걷기",
+      "en": "Christ Miles: Walk with Jesus",
+      "ja": "Christ Miles: イエスと歩く",
+      "zh": "Christ Miles：与耶稣同行",
+      "ru": "Christ Miles: путь с Иисусом",
+      "fil": "Christ Miles: Lakad kay Jesus",
+      "hi": "Christ Miles: Walk with Jesus",
+      "es": "Christ Miles: Walk with Jesus",
+      "pt": "Christ Miles: Walk with Jesus",
+      "fr": "Christ Miles: Walk with Jesus",
+      "de": "Christ Miles: Walk with Jesus",
+      "id": "Christ Miles: Walk with Jesus"
+    },
+    "group": "faith",
+    "tone": "sand",
+    "category": {
+      "ko": "신앙·영감",
+      "en": "Faith & inspiration",
+      "ja": "信仰・ひらめき",
+      "zh": "信仰与启发",
+      "ru": "Вера и вдохновение",
+      "fil": "Pananampalataya",
+      "hi": "आस्था और प्रेरणा",
+      "es": "Fe e inspiración",
+      "pt": "Fé e inspiração",
+      "fr": "Foi et inspiration",
+      "de": "Glaube und Inspiration",
+      "id": "Iman dan inspirasi"
+    },
+    "headline": {
+      "ko": "Christ Miles: 예수님과 걷기",
+      "en": "Christ Miles: Walk with Jesus",
+      "ja": "Christ Miles: イエスと歩く",
+      "zh": "Christ Miles：与耶稣同行",
+      "ru": "Christ Miles: путь с Иисусом",
+      "fil": "Christ Miles: Lakad kay Jesus",
+      "hi": "Christ Miles: Walk with Jesus",
+      "es": "Christ Miles: Walk with Jesus",
+      "pt": "Christ Miles: Walk with Jesus",
+      "fr": "Christ Miles: Walk with Jesus",
+      "de": "Christ Miles: Walk with Jesus",
+      "id": "Christ Miles: Walk with Jesus"
+    },
+    "desc": {
+      "ko": "걸음을 기록하고 성경 이야기와 음성 묵상으로 순례의 시간을 가져보세요.",
+      "en": "Record your steps and explore Bible stories with quiet spoken reflections.",
+      "ja": "日々の歩数を記録し、聖書の物語と音声の黙想で静かな巡礼の時間を。",
+      "zh": "记录日常步数，阅读圣经故事，用语音默想开启安静的虚拟朝圣之旅。",
+      "ru": "Шаги, библейские истории и озвученные размышления для вашего пути.",
+      "fil": "Itala ang mga hakbang at magnilay sa mga kuwento ng Bibliya at gabay na tinig.",
+      "hi": "अपने कदमों को रिकॉर्ड करें और शांत स्वर में मनन करते हुए बाइबिल की कहानियों का अन्वेषण करें।",
+      "es": "Registra tus pasos y explora historias bíblicas con reflexiones en voz baja.",
+      "pt": "Registre seus passos e explore histórias bíblicas com reflexões silenciosas em voz alta.",
+      "fr": "Consignez vos pas et explorez les récits bibliques par des réflexions à voix basse.",
+      "de": "Halten Sie Ihre Schritte fest und erkunden Sie biblische Geschichten mit leisen, gesprochenen Reflexionen.",
+      "id": "Rekam langkah Anda dan jelajahi kisah-kisah Alkitab dengan renungan lisan yang tenang."
+    },
+    "tags": {
+      "ko": [],
+      "en": [],
+      "ja": [],
+      "zh": [],
+      "ru": [],
+      "fil": [],
+      "hi": [],
+      "es": [],
+      "pt": [],
+      "fr": [],
+      "de": [],
+      "id": []
+    },
+    "playUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.christmiles",
+    "appStoreUrl": null,
+    "icon": "images/christ-miles-icon.png",
+    "screenshots": [
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZto3Bu-XjQhu6nYe3qQTzqbdUOf7cq1Cyw_j3o5QbHp3jCENTf5qbGe4iGUg0Idy2PWrdvsDIIKjkr9GPzvgGgC56Yx5A=w1000",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/christ-miles-play-20261227-ko-1.png",
+        "thumb": "images/screenshots/christ-miles-play-20261227-ko-1.png",
+        "platform": "Google Play"
+      },
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ04mlvEJq7uQflqnJzvSs6RFJopKrivCn-YPVCPz0Tl42XCCoKSiZaLUVqlqzSP4YuJXIIehUIo2zpmF2VAogm8Kwg4ew=w1000",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/christ-miles-play-20261227-ko-2.png",
+        "thumb": "images/screenshots/christ-miles-play-20261227-ko-2.png",
+        "platform": "Google Play"
+      },
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha_ft133XwpsyQjt5O4QlNYqq2ex0bhxo4abLUR9xrGxYHBPYbrOXMeWFPKxXZsDwEoEgFWjw4SPGPzGwlRV2_oHzKCAsrQ=w1000",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/christ-miles-play-20261227-ko-3.png",
+        "thumb": "images/screenshots/christ-miles-play-20261227-ko-3.png",
+        "platform": "Google Play"
+      },
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYOhvVfumLbt80ubmsTdPzWN6-LallUFHKB1gjskIxiXisJyLGwlBccgbEeZ26q04wZmyn-0Ma2f3_le98-cPTO79oKLZ0=w1000",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/christ-miles-play-20261227-ko-4.png",
+        "thumb": "images/screenshots/christ-miles-play-20261227-ko-4.png",
+        "platform": "Google Play"
+      },
+      {
+        "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYzUDiMIHQlLzkYtdsz2CvYlzffLNy5XDTr80M0eWfzP-HpgCs1TqZLxj8Q1KviXP_CnbM7crANMwqOltzgzxYR-O-RsB4=w1000",
+        "width": 1000,
+        "height": 1778,
+        "src": "images/screenshots/christ-miles-play-20261227-ko-5.png",
+        "thumb": "images/screenshots/christ-miles-play-20261227-ko-5.png",
+        "platform": "Google Play"
+      }
+    ],
+    "playDescription": {
+      "ko": "Christ Miles는 일상의 걸음을 성경 이야기와 연결하는 Android 가상 순례 앱입니다. 서두르지 않고 자신의 속도로 걸으며 잠시 마음을 돌아보세요.\n\n• 신체 활동 권한을 허용하면 기기의 걸음 센서로 걸음을 기록합니다.\n• 보폭으로 추정한 거리를 가상 여정에 1:1로 반영합니다. 30 km는 묵상용 목표이며 역사적 경로의 실측 길이가 아닙니다.\n• 베다니와 예루살렘 입성부터 엠마오와 승천까지 10개 이야기의 출처와 묵상을 읽어보세요.\n• 한국어·영어로 작성한 묵상을 기기 음성 엔진으로 들을 수 있습니다.\n• 걸음 목표의 메달을 모으고 일별 기록을 확인하며, 선택 사항인 오늘의 기도 일기를 기기에 암호화해 보관하세요.\n• 선택적으로 홈 화면 동반자 또는 라이브 배경화면을 사용하고, 캐릭터 크기·위치·표시 여부·격려 말풍선을 조절하세요.\n\n호환 센서와 허용된 신체 활동 권한이 필요하며 화면이 꺼진 상태에서는 기기·배터리·운영체제에 따라 일부 걸음이 누락되거나 기록이 늦어질 수 있습니다. 홈 화면 동반자는 추가 권한이 필요하고 잠금화면에서는 숨기도록 설계되었으며 기기별 동작은 다를 수 있습니다. 라이브 배경화면을 직접 적용하면 기존 배경이 바뀝니다. 일부 설정과 이야기·낭독은 한국어 또는 영어로 제공됩니다. 현재 비공개 테스트 빌드에는 인앱결제가 없으며 테스트 광고가 사용됩니다. 의료기기, 정밀 거리 측정기 또는 신앙 평가 서비스가 아닙니다.\n\nKenneth App\n\nhttps://gkimmulti-ui.github.io/christ-miles/",
+      "en": "Bring a moment of reflection to your daily walk. Christ Miles is an Android virtual pilgrimage app connecting recorded steps with stories from the life of Jesus.\n\n• Choose to allow activity recognition and record steps using your device’s step sensor.\n• Estimated distance, calculated from stride length, advances the virtual journey at a 1:1 ratio. The 30 km route is a reflection goal, not a measured ancient route.\n• Explore ten referenced stories, from Bethany and Jerusalem to Emmaus and the ascension.\n• Listen to original Korean or English reflections using your device’s text-to-speech engine.\n• Collect walking milestones, review daily records, and optionally keep a locally encrypted prayer journal.\n• Choose an optional home-screen companion or live wallpaper and adjust the character’s size, position, visibility and encouragement bubbles.\n\nA compatible sensor and activity permission are required. Steps may be delayed or missed, particularly with the screen off, depending on the device, battery and operating system. The optional home companion needs additional permissions and is designed to hide on the lock screen; behavior varies by device. Applying the live wallpaper replaces your background. Some settings, stories and spoken reflections remain in Korean or English. This closed-test build uses test ads and contains no in-app purchases. This is not a medical device, precision distance meter or measure of faith.\n\nKenneth App\n\nhttps://gkimmulti-ui.github.io/christ-miles/",
+      "ja": "Christ Milesは、毎日の歩みとイエスの生涯の物語をつなぐAndroid向けのバーチャル巡礼アプリです。自分のペースで歩き、心を落ち着ける時間をつくりましょう。\n\n• 身体活動へのアクセスを許可すると、端末の歩数センサーで歩数を記録します。\n• 歩幅から推定した距離を仮想の旅に1対1で反映します。30 kmは黙想のための目標であり、古代の道の実測距離ではありません。\n• ベタニアとエルサレムからエマオ、昇天まで、出典付きの10の物語をたどれます。\n• 韓国語・英語のオリジナル黙想文を端末の読み上げ機能で聞けます。\n• 歩行の目標達成メダルを集め、日ごとの記録を確認し、任意の祈りの日記を端末内で暗号化して保存できます。\n• 任意でホーム画面の仲間やライブ壁紙を使い、キャラクターの大きさ、位置、表示、励ましの吹き出しを調整できます。\n\n対応するセンサーと身体活動の許可が必要です。画面が消えているときなど、端末・バッテリー・OSによって歩数が遅れたり欠落したりする場合があります。任意のホーム画面の仲間には追加許可が必要で、ロック画面では非表示になる設計ですが、端末によって動作が異なります。ライブ壁紙を適用すると背景が変わります。一部の設定や物語・読み上げは韓国語または英語です。この非公開テスト版にはアプリ内購入がなく、テスト広告が表示されます。医療機器、精密距離計、信仰を評価するサービスではありません。\n\nKenneth App\n\nhttps://gkimmulti-ui.github.io/christ-miles/",
+      "zh": "Christ Miles 是一款 Android 虚拟朝圣应用，将日常步行与耶稣生平的故事连接起来。按照自己的节奏，留一点时间安静思考。\n\n• 自愿授予身体活动权限后，使用设备计步传感器记录步数。\n• 按步幅估算的距离以 1:1 推进虚拟旅程。30 公里是默想目标，并非古代路线的实测长度。\n• 从伯大尼与耶路撒冷到以马忤斯和升天，浏览十个带有经文出处的故事。\n• 使用设备语音引擎收听韩语或英语原创默想。\n• 收集步行里程勋章，查看每日记录，并可选择将祷告日记加密保存在设备上。\n• 可选择使用主屏幕伙伴或动态壁纸，并调整角色大小、位置、显示状态和鼓励气泡。\n\n需要兼容的传感器和身体活动权限。设备、电池和操作系统可能导致步数延迟或遗漏，尤其在息屏时。可选的主屏幕伙伴需要额外权限，设计为在锁屏时隐藏，但不同设备的表现可能不同。应用动态壁纸会替换现有背景。部分设置、故事和朗读仍为韩语或英语。此封闭测试版本使用测试广告，不含应用内购买。本应用不是医疗器械、精密测距工具或信仰评估服务。\n\nKenneth App\n\nhttps://gkimmulti-ui.github.io/christ-miles/",
+      "ru": "Christ Miles — виртуальное паломничество для Android, соединяющее повседневную ходьбу с историями о жизни Иисуса. Идите в своём темпе и находите время для спокойного размышления.\n\n• С вашего разрешения приложение записывает шаги с датчика устройства.\n• Расстояние оценивается по длине шага и переносится в виртуальный путь в соотношении 1:1. Цель 30 км не является измерением древнего маршрута.\n• Десять историй с указанием библейских отрывков: от Вифании и Иерусалима до Эммауса и вознесения.\n• Авторские размышления на корейском и английском озвучиваются системным синтезатором речи.\n• Собирайте медали за этапы пути, просматривайте ежедневные записи и при желании храните зашифрованный дневник молитв на устройстве.\n• По желанию включайте персонажа на главном экране или живые обои и регулируйте размер, положение, видимость и подсказки персонажа.\n\nНужны совместимый датчик и разрешение на физическую активность. Шаги могут учитываться с задержкой или пропускаться, особенно при выключенном экране; это зависит от устройства, батареи и ОС. Необязательный персонаж на главном экране требует дополнительных разрешений и должен скрываться на экране блокировки, но поведение зависит от устройства. Живые обои заменяют текущий фон. Часть настроек, историй и озвучивания доступна на корейском или английском. В этой версии закрытого тестирования есть тестовая реклама, но нет встроенных покупок. Это не медицинский прибор, точный измеритель расстояния или оценка веры.\n\nKenneth App\n\nhttps://gkimmulti-ui.github.io/christ-miles/",
+      "fil": "Ang Christ Miles ay isang Android app para sa virtual na paglalakbay na nag-uugnay sa araw-araw na paglakad at mga kuwento ng buhay ni Jesus. Maglakad sa sarili mong bilis at maglaan ng tahimik na sandali.\n\n• Kapag pinayagan mo ang activity recognition, ginagamit ang step sensor ng telepono para itala ang mga hakbang.\n• Ang tinatayang distansiya batay sa haba ng hakbang ay umuusad sa virtual na ruta nang 1:1. Ang 30 km ay layunin sa pagninilay, hindi sinukat na sinaunang ruta.\n• Basahin ang sampung kuwentong may sangguniang talata, mula Betania at Jerusalem hanggang Emaus at pag-akyat sa langit.\n• Pakinggan ang orihinal na pagninilay sa Korean o English gamit ang text-to-speech ng telepono.\n• Mangolekta ng medalya, tingnan ang tala bawat araw at opsyonal na mag-save ng naka-encrypt na prayer journal sa telepono.\n• Opsyonal ang karakter sa home screen o live wallpaper; baguhin ang laki, puwesto, pagpapakita at mensahe ng karakter.\n\nKailangan ang angkop na sensor at pahintulot sa physical activity. Maaaring may pagkaantala o hindi mabilang na hakbang, lalo na kapag patay ang screen, depende sa telepono, baterya at OS. Kailangan ng karagdagang pahintulot para sa opsyonal na karakter sa home screen; idinisenyo itong magtago sa lock screen ngunit nag-iiba ang kilos ayon sa device. Papalitan ng live wallpaper ang kasalukuyang background. May mga setting, kuwento at pagbasa na Korean o English pa rin. Test ads ang gamit ng closed-test build at wala itong in-app purchases. Hindi ito kagamitang medikal, eksaktong panukat o pagsusukat ng pananampalataya.\n\nKenneth App\n\nhttps://gkimmulti-ui.github.io/christ-miles/",
+      "hi": "अपनी दैनिक सैर में चिंतन का एक क्षण जोड़ें। क्राइस्ट माइल्स एक एंड्रॉइड वर्चुअल तीर्थयात्रा ऐप है जो आपके द्वारा दर्ज किए गए कदमों को यीशु के जीवन की कहानियों से जोड़ता है।\n\n• गतिविधि पहचान की अनुमति दें और अपने डिवाइस के स्टेप सेंसर का उपयोग करके कदम रिकॉर्ड करें।\n\n• कदमों की लंबाई से अनुमानित दूरी, वर्चुअल यात्रा को 1:1 अनुपात में आगे बढ़ाती है। 30 किमी का मार्ग चिंतन का लक्ष्य है, कोई मापा गया प्राचीन मार्ग नहीं।\n\n• बेथानी और यरूशलेम से लेकर एम्माउस और स्वर्गारोहण तक, दस संदर्भित कहानियों का अन्वेषण करें।\n\n• अपने डिवाइस के टेक्स्ट-टू-स्पीच इंजन का उपयोग करके मूल कोरियाई या अंग्रेजी चिंतन सुनें।\n\n• चलने के पड़ावों को इकट्ठा करें, दैनिक रिकॉर्ड की समीक्षा करें और चाहें तो स्थानीय रूप से एन्क्रिप्टेड प्रार्थना डायरी रखें।\n\n• एक वैकल्पिक होम-स्क्रीन साथी या लाइव वॉलपेपर चुनें और पात्र के आकार, स्थिति, दृश्यता और प्रोत्साहन बबल को समायोजित करें।\n\nएक संगत सेंसर और गतिविधि अनुमति आवश्यक है। स्क्रीन बंद होने पर, डिवाइस, बैटरी और ऑपरेटिंग सिस्टम के आधार पर, चरण विलंबित या छूट सकते हैं। वैकल्पिक होम कंपेनियन को अतिरिक्त अनुमतियों की आवश्यकता होती है और इसे लॉक स्क्रीन पर छिपाने के लिए डिज़ाइन किया गया है; इसका व्यवहार डिवाइस के अनुसार भिन्न होता है। लाइव वॉलपेपर लगाने से आपका बैकग्राउंड बदल जाता है। कुछ सेटिंग्स, कहानियां और मौखिक विचार कोरियाई या अंग्रेजी में ही रहते हैं। इस क्लोज्ड-टेस्ट बिल्ड में परीक्षण विज्ञापन शामिल हैं और इसमें कोई इन-ऐप खरीदारी नहीं है। यह कोई चिकित्सा उपकरण, सटीक दूरी मापने वाला यंत्र या आस्था का मापक नहीं है।\n\nकेनेथ ऐप\n\nhttps://gkimmulti-ui.github.io/christ-miles/",
+      "es": "Añade un momento de reflexión a tu paseo diario. Christ Miles es una aplicación de peregrinación virtual para Android que conecta tus pasos registrados con historias de la vida de Jesús.\n\n• Permite el reconocimiento de actividad y registra tus pasos con el sensor de pasos de tu dispositivo.\n\n• La distancia estimada, calculada a partir de la longitud de la zancada, avanza en el viaje virtual en una proporción de 1:1. La ruta de 30 km es un objetivo de reflexión, no una ruta antigua medida.\n\n• Explora diez historias de referencia, desde Betania y Jerusalén hasta Emaús y la ascensión.\n\n• Escucha reflexiones originales en coreano o inglés con la función de conversión de texto a voz de tu dispositivo.\n\n• Registra tus logros en la caminata, revisa tus registros diarios y, opcionalmente, lleva un diario de oración encriptado localmente.\n\n• Elige un personaje para la pantalla de inicio o un fondo de pantalla animado y ajusta su tamaño, posición, visibilidad y mensajes de ánimo.\n\nSe requiere un sensor compatible y permiso de actividad. Los pasos pueden retrasarse o no registrarse, especialmente con la pantalla apagada, dependiendo del dispositivo, la batería y el sistema operativo. La aplicación complementaria opcional requiere permisos adicionales y está diseñada para ocultarse en la pantalla de bloqueo; su comportamiento varía según el dispositivo. Al aplicar el fondo de pantalla animado, este reemplaza el fondo de pantalla. Algunas configuraciones, historias y reflexiones habladas permanecen en coreano o inglés. Esta versión de prueba cerrada utiliza anuncios de prueba y no contiene compras dentro de la aplicación. No se trata de un dispositivo médico, un medidor de distancia de precisión ni una medida de fe.\n\nKenneth App\n\nhttps://gkimmulti-ui.github.io/christ-miles/",
+      "pt": "Adicione um momento de reflexão à sua caminhada diária. Christ Miles é um aplicativo de peregrinação virtual para Android que conecta passos registrados com histórias da vida de Jesus.\n\n• Escolha permitir o reconhecimento de atividade e registre seus passos usando o sensor de passos do seu dispositivo.\n\n• A distância estimada, calculada a partir do comprimento da passada, avança a jornada virtual em uma proporção de 1:1. O percurso de 30 km é uma meta de reflexão, não uma rota antiga medida.\n\n• Explore dez histórias referenciadas, de Betânia e Jerusalém a Emaús e a ascensão.\n\n• Ouça reflexões originais em coreano ou inglês usando o recurso de texto para fala do seu dispositivo.\n\n• Colecione marcos de caminhada, revise registros diários e, opcionalmente, mantenha um diário de orações criptografado localmente.\n\n• Escolha um companheiro de tela inicial ou papel de parede animado opcional e ajuste o tamanho, a posição, a visibilidade e as mensagens de incentivo do personagem.\n\nUm sensor compatível e a permissão de atividade são necessários. Os passos podem ser atrasados ​​ou perdidos, principalmente com a tela desligada, dependendo do dispositivo, da bateria e do sistema operacional. O aplicativo complementar opcional requer permissões adicionais e foi projetado para ficar oculto na tela de bloqueio; o comportamento varia de acordo com o dispositivo. Aplicar o papel de parede animado substitui o seu plano de fundo. Algumas configurações, histórias e reflexões faladas permanecem em coreano ou inglês. Esta versão de teste fechada utiliza anúncios de teste e não contém compras no aplicativo. Este não é um dispositivo médico, um medidor de distância de precisão ou uma medida de fé.\n\nKenneth App\n\nhttps://gkimmulti-ui.github.io/christ-miles/",
+      "fr": "Intégrez un moment de réflexion à votre marche quotidienne. Christ Miles est une application de pèlerinage virtuel pour Android qui relie vos pas enregistrés à des récits de la vie de Jésus.\n\n• Autorisez la reconnaissance d'activité et l'enregistrement de vos pas grâce au capteur de votre appareil.\n\n• La distance estimée, calculée à partir de la longueur de votre foulée, fait progresser le parcours virtuel à l'échelle 1:1. Le parcours de 30 km est un objectif de réflexion, et non une reconstitution historique d'un itinéraire précis.\n\n• Explorez dix récits, de Béthanie et Jérusalem à Emmaüs et l'Ascension.\n\n• Écoutez des réflexions originales en coréen ou en anglais grâce à la synthèse vocale de votre appareil.\n\n• Enregistrez vos étapes de marche, consultez vos enregistrements quotidiens et tenez, si vous le souhaitez, un journal de prière chiffré localement.\n\n• Choisissez une icône pour votre écran d'accueil ou un fond d'écran animé (en option) et personnalisez la taille, la position, la visibilité et les bulles d'encouragement du personnage.\n\nUn capteur compatible et l'autorisation d'accès à l'activité sont requis. Le comptage des pas peut être retardé ou manqué, notamment lorsque l'écran est éteint, en fonction de l'appareil, de la batterie et du système d'exploitation. L'application compagnon optionnelle nécessite des autorisations supplémentaires et est conçue pour rester invisible sur l'écran de verrouillage ; son comportement varie selon l'appareil. L'application du fond d'écran animé remplace votre arrière-plan. Certains paramètres, récits et réflexions vocales restent en coréen ou en anglais. Cette version de test fermée utilise des publicités de test et ne contient aucun achat intégré. Ceci n'est ni un dispositif médical, ni un télémètre de précision, ni un instrument de mesure de la foi.\n\nKenneth App\n\nhttps://gkimmulti-ui.github.io/christ-miles/",
+      "de": "Gönnen Sie sich einen Moment der Besinnung auf Ihrem täglichen Spaziergang. Christ Miles ist eine virtuelle Pilgerreise-App für Android, die aufgezeichnete Schritte mit Geschichten aus dem Leben Jesu verbindet.\n\n• Aktivieren Sie die Aktivitätserkennung und die Schrittzählung mithilfe des Schrittsensors Ihres Geräts.\n\n• Die geschätzte Distanz, berechnet anhand der Schrittlänge, passt die virtuelle Reise im Verhältnis 1:1 an. Die 30 km lange Route ist ein Ziel der Besinnung, keine exakt vermessene historische Route.\n\n• Entdecken Sie zehn Geschichten, von Bethanien und Jerusalem über Emmaus bis zur Himmelfahrt.\n\n• Hören Sie sich die Originaltexte auf Koreanisch oder Englisch mithilfe der Sprachausgabe Ihres Geräts an.\n\n• Sammeln Sie Meilensteine ​​Ihrer Wanderung, überprüfen Sie Ihre täglichen Aufzeichnungen und führen Sie optional ein lokal verschlüsseltes Gebetstagebuch.\n\n• Wählen Sie optional ein Hintergrundbild für Ihren Startbildschirm oder ein Live-Wallpaper und passen Sie Größe, Position, Sichtbarkeit und Motivationsblasen der Figur an.\n\nEin kompatibler Sensor und die entsprechende Aktivitätsberechtigung sind erforderlich. Je nach Gerät, Akku und Betriebssystem können Schritte verzögert oder nicht gezählt werden, insbesondere bei ausgeschaltetem Bildschirm. Die optionale Begleit-App benötigt zusätzliche Berechtigungen und ist so konzipiert, dass sie auf dem Sperrbildschirm ausgeblendet wird; das Verhalten kann je nach Gerät variieren. Das Anwenden des Live-Hintergrundbilds ersetzt Ihren Hintergrund. Einige Einstellungen, Geschichten und gesprochene Reflexionen sind weiterhin auf Koreanisch oder Englisch verfügbar. Diese geschlossene Testversion enthält Testanzeigen und keine In-App-Käufe. Dies ist kein medizinisches Gerät, kein Präzisions-Entfernungsmesser und kein Glaubensinstrument.\n\nKenneth App\n\nhttps://gkimmulti-ui.github.io/christ-miles/",
+      "id": "Hadirkan momen refleksi dalam perjalanan harian Anda. Christ Miles adalah aplikasi ziarah virtual Android yang menghubungkan langkah yang direkam dengan kisah-kisah dari kehidupan Yesus.\n\n• Pilih untuk mengizinkan pengenalan aktivitas dan rekam langkah menggunakan sensor langkah perangkat Anda.\n\n• Perkiraan jarak, yang dihitung dari panjang langkah, memajukan perjalanan virtual dengan rasio 1:1. Rute 30 km adalah tujuan refleksi, bukan rute kuno yang terukur.\n\n• Jelajahi sepuluh kisah yang dirujuk, dari Betania dan Yerusalem hingga Emaus dan kenaikan Yesus.\n\n• Dengarkan refleksi asli dalam bahasa Korea atau Inggris menggunakan mesin text-to-speech perangkat Anda.\n\n• Kumpulkan tonggak berjalan kaki, tinjau catatan harian, dan secara opsional simpan jurnal doa yang dienkripsi secara lokal.\n\n• Pilih pendamping layar beranda atau wallpaper hidup opsional dan sesuaikan ukuran, posisi, visibilitas, dan gelembung penyemangat karakter.\n\nSensor yang kompatibel dan izin aktivitas diperlukan. Langkah-langkah mungkin tertunda atau terlewat, terutama saat layar mati, tergantung pada perangkat, baterai, dan sistem operasi. Pendamping rumah opsional memerlukan izin tambahan dan dirancang untuk disembunyikan di layar kunci; perilakunya bervariasi tergantung perangkat. Menerapkan wallpaper hidup akan mengganti latar belakang Anda. Beberapa pengaturan, cerita, dan refleksi lisan tetap dalam bahasa Korea atau Inggris. Versi uji tertutup ini menggunakan iklan uji dan tidak mengandung pembelian dalam aplikasi. Ini bukan perangkat medis, pengukur jarak presisi, atau alat ukur iman.\n\nKenneth App\n\nhttps://gkimmulti-ui.github.io/christ-miles/"
+    },
+    "localizedScreenshots": {
+      "ko": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZto3Bu-XjQhu6nYe3qQTzqbdUOf7cq1Cyw_j3o5QbHp3jCENTf5qbGe4iGUg0Idy2PWrdvsDIIKjkr9GPzvgGgC56Yx5A=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-ko-1.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-ko-1.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ04mlvEJq7uQflqnJzvSs6RFJopKrivCn-YPVCPz0Tl42XCCoKSiZaLUVqlqzSP4YuJXIIehUIo2zpmF2VAogm8Kwg4ew=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-ko-2.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-ko-2.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha_ft133XwpsyQjt5O4QlNYqq2ex0bhxo4abLUR9xrGxYHBPYbrOXMeWFPKxXZsDwEoEgFWjw4SPGPzGwlRV2_oHzKCAsrQ=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-ko-3.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-ko-3.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYOhvVfumLbt80ubmsTdPzWN6-LallUFHKB1gjskIxiXisJyLGwlBccgbEeZ26q04wZmyn-0Ma2f3_le98-cPTO79oKLZ0=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-ko-4.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-ko-4.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYzUDiMIHQlLzkYtdsz2CvYlzffLNy5XDTr80M0eWfzP-HpgCs1TqZLxj8Q1KviXP_CnbM7crANMwqOltzgzxYR-O-RsB4=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-ko-5.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-ko-5.png",
+          "platform": "Google Play"
+        }
+      ],
+      "en": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbH8rYnGHvDdaqDvW_fMQtA9BFk2orNs8Bn61XTzg20bDq5ISI_1z8d81Vjp1SS0xxzQuGBS6ZkoczxIv6_R035SRaPwzic=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-en-1.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-en-1.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbyIsfs9NabfjabN7eA3OaM_UFrik2mlKU7Tzi_L5uUufIBigOre94BsOm5K1oHbPhga2Ew4TvKAUkEdcAh0qphM893knI=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-en-2.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-en-2.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZBFMdomMBPgcz49eerDKFOaidyPgwuKAnKSPWE-AT2aMr0y_EcQelSXnr40WVll4Y5kmPjyhVjM1MCXB8KIxP2VKk8YGY=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-en-3.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-en-3.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbJE-ja7YYaFbUYmaGe_zrX-wi-qNtd3GpNt1h4zTO4J6BAtHiN6ZnEcX0fNWj1jPYAFOY1QYtEyNZa4CEsBwaKHpGP_A=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-en-4.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-en-4.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphadE88CEOkw6RIGHy6Tgfo1zezVlpssVtJASXUfhWq6TDhIsuPlxf8AKjuXrOQfNovmDXAQ_5cropZXjTxKQ0GvI7hkTA=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-en-5.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-en-5.png",
+          "platform": "Google Play"
+        }
+      ],
+      "ja": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbXQvSVJNL4oYF8tvM44qYoDq68paEhgb_mwAel1FtO3In7MS7mfuBK19Xqz_3rZh3TCqg8JdA--7wAqnrBMDw1ro70Xw=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-ja-1.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-ja-1.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaamOyIOeQ2L78eCmtl3481zWYfG0eSuYnd3TW-96Z6Wc5vBwnG4QZ1NMlN-jwS6xIRrNjeVpBwRPKeGrTgs5QlY7suDPI=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-ja-2.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-ja-2.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaKMBof5fxLI0B7Dg7yh2vv5_4QtPa6nUwIUEbR66v6ihhgviXk6dVQCWo0GNtBKx0WCJEaNb33gBUfQqvT_8JhWxrreIQ-=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-ja-3.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-ja-3.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYkBRhZhtNi59Kb_1WCjfDvH0u4BUSZ-Q0i6g2wca7acluLxWyUAJ6K6B-zzOh89-wSv50qHmTE_LZuNZzkBOQg2OQOjA=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-ja-4.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-ja-4.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaVMCI8D5T9n_Ett01cOJ0jBtYxyULrA13u8pKd6ETydZsZme1a7yfNpYkayIuyEg2xX1yt52iwW3BahHZ4qvCW5v_dlA=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-ja-5.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-ja-5.png",
+          "platform": "Google Play"
+        }
+      ],
+      "zh": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha9ckmjCKIpE7V2m4hq345l9YyzsXg0IGdjyJJ9aphFmlxtNuVe1VoFcxUXz-xOux1Re_-uu1kC3PTQzRS8bb5GfjoOGg=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-zh-1.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-zh-1.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ_79dH_Elg4IwfItsUjDP4_OUHT504ghdC-uxUHRCRBolfPbAkYMWXR4XM6_bSIl-VVvdVqIDvk2GWcqXfuAYbXKDSvKI=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-zh-2.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-zh-2.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYfYb2LZg_hB6ZELUIJh3etAWPekUNcOKxSlF1P7XjYwWlBX5AGjwcvg8WRTxpd8LFJzr22uT3mWfynTa-CF2f3booMxK0=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-zh-3.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-zh-3.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYL6MetwptbY53IuYKo4IjJZ8aLnkZVGSl4f966_1huSyhk7vRX16t6J_dTZrkDB4Bbg0zcPjuubyNHXnwoT35GMplcDoM=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-zh-4.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-zh-4.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYXj4QP8o6g9K0ptd2Op6YohMNYpE7vuKcZ4jOXYY8e-yB11y6X0h3-hqkgDgYhvg4rBd7WLmubw0WrMkbTl28NX1vHM4M=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-zh-5.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-zh-5.png",
+          "platform": "Google Play"
+        }
+      ],
+      "ru": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha9RHN1tNuJcC4CwA2nPknaoY0o5mQKGT9RjQeHzvut971o-CBdEsoH9lBPjhNfJZT4R0RxwFMHRIsG6ewd5l4EAbYUJkI=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-ru-1.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-ru-1.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha0QlT_G6_S-b4MAb0OM0F66J2aq2lFJFKkQxLo9qdzuQtXZ8P7JVCmj2O1vX21LcERJdIn3V9YZQm8l_Pbzjorl1iubg=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-ru-2.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-ru-2.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbFgWIrof5FQl8QSxqnh0p_im77L8tqDSyPA0EWyWQ7eSfUGHfkYWsUGKGol5LguPpUIv54Pmfdg1dH74nnu1HOE73ZpsU=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-ru-3.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-ru-3.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbAzMsJxu_oLnThe50-aFfeA18j-Vx0pDO7fzrkpg0bxdt5uBjoh6SZ7pFQ-Zn7A5KExdF4KdTRweRaIT9eIZJSD9Pp01Q=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-ru-4.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-ru-4.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZA1BsSJHKYm82z84C-UXYhGSIZdc4AxLN9_abJWhAmtflXLQCpWSDa2AgK0vtFQmmR2RqbANJDmvWmFrQEfGQrB4q7qA=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-ru-5.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-ru-5.png",
+          "platform": "Google Play"
+        }
+      ],
+      "fil": [
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZaEk_wZ3-n6_aq2MiUXqP_UGY_SUvp2UM1k6Ck46LYuHPj21480bX3Wi7lFf8oZNb_4yQKENm-AJveUYEYCe2ZmI7jdA=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-fil-1.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-fil-1.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaYvKpmyT0MY3KeSJLZo93D7LrljBI0TKKqneMgTcSMmGbc0wA98eU8AQxqcZgfCf-KRHbF1QipBbVowwVhCCWcelhYBFQ=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-fil-2.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-fil-2.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphaCrultdV1q2S7Xqr7ru7Kts13N5EjNFCgRKPRU3163QjL_IYbHLm8y265HklXO17aCBlflG9Bfc2GEXNB7Irtb3L5Nn8PB=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-fil-3.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-fil-3.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZHdGS6PGtnr3aqcqTBTyOYxZChds1y7pTZ8kmc3Xkj211eJcBtqTUTE2g7g4ucyKhK4YDuEHafs4HtYg7SemJXT6ANGK8=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-fil-4.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-fil-4.png",
+          "platform": "Google Play"
+        },
+        {
+          "sourceUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZAgGoQU3q1M-eoGyWhNzq6kDKRmqtEkfFDZ4G6V9PiFnpG6f5XWKnpV2VLWnKfUjpjFDO37_Xs19vlnunammprSVxxnVFa=w1000",
+          "width": 1000,
+          "height": 1778,
+          "src": "images/screenshots/christ-miles-play-20261227-fil-5.png",
+          "thumb": "images/screenshots/christ-miles-play-20261227-fil-5.png",
+          "platform": "Google Play"
+        }
+      ]
+    }
+  },
+  {
     "slug": "bdayori",
     "name": {
       "ko": "Bdayori 비데이오리 - 생일 알림",

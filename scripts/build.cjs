@@ -143,6 +143,7 @@ function installLinks(app,lang){
 
 function legalLinks(app,lang){
  const links={
+  'christ-miles':['christ-miles/','christ-miles/'],
   bdayori:['bdayori/privacy.html','bdayori/terms.html'],
   boopiri:['boopiri-legal.html','boopiri-legal.html'],
   meowbini:['meowbini-legal.html','meowbini-legal.html'],
@@ -183,6 +184,7 @@ function legalLinks(app,lang){
    if(['nightmarket','pocketdino','pocketjesus','pocketsanta','ttirang'].includes(app.slug)){
      language=['ko','en','ja','es','fr','de','id'].includes(lang)?lang:lang==='zh'?'zh-Hans':lang==='pt'?'pt-BR':'en';
    }
+   if(app.slug==='christ-miles'){language=(lang==='fil'?'tl':canonical.includes(lang)?lang:'en')+(i===0?'-privacy':'-terms');}
    if(app.slug==='bdayori'){language=['ko','en','ja','es','hi','id','ru','fil'].includes(lang)?lang:lang==='zh'?'zh-Hans':lang==='pt'?'pt-BR':'en';}
    if(file.startsWith('lightled-')&&language==='fil')language='tl';
    if(file==='snapclean.html')language+='-top';

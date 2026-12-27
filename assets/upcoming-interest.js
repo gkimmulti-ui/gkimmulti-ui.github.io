@@ -1,61 +1,6 @@
 /* Upcoming app previews; consented release alerts are managed by release-alert-client.js. */
 (()=>{'use strict';
-const appData={
-  "christ-miles": {
-    "icon": "/upcoming/media/christ-miles-icon.png",
-    "test": "https://play.google.com/apps/testing/com.kennethapp.christmiles",
-    "titles": [
-      "Christ Miles: 예수님과 걷기",
-      "Christ Miles: Walk with Jesus",
-      "Christ Miles: イエスと歩く",
-      "Christ Miles：与耶稣同行",
-      "Christ Miles: путь с Иисусом",
-      "Christ Miles: Lakad kay Jesus"
-    ],
-    "shorts": [
-      "걸음을 기록하고 성경 이야기와 음성 묵상으로 순례의 시간을 가져보세요.",
-      "Record your steps and explore Bible stories with quiet spoken reflections.",
-      "日々の歩数を記録し、聖書の物語と音声の黙想で静かな巡礼の時間を。",
-      "记录日常步数，阅读圣经故事，用语音默想开启安静的虚拟朝圣之旅。",
-      "Шаги, библейские истории и озвученные размышления для вашего пути.",
-      "Itala ang mga hakbang at magnilay sa mga kuwento ng Bibliya at gabay na tinig."
-    ],
-    "screens": [
-      [
-        "/christ-miles/store/promo/ko/1-home.png",
-        "/christ-miles/store/promo/ko/2-journey.png"
-      ],
-      [
-        "/christ-miles/store/promo/en/1-home.png",
-        "/christ-miles/store/promo/en/2-journey.png"
-      ],
-      [
-        "/christ-miles/store/promo/ja/1-home.png",
-        "/christ-miles/store/promo/ja/2-journey.png"
-      ],
-      [
-        "/christ-miles/store/promo/zh/1-home.png",
-        "/christ-miles/store/promo/zh/2-journey.png"
-      ],
-      [
-        "/christ-miles/store/promo/ru/1-home.png",
-        "/christ-miles/store/promo/ru/2-journey.png"
-      ],
-      [
-        "/christ-miles/store/promo/tl/1-home.png",
-        "/christ-miles/store/promo/tl/2-journey.png"
-      ]
-    ],
-    "fallback": [
-      false,
-      false,
-      false,
-      false,
-      false,
-      false
-    ]
-  }
-};
+const appData={};
 Object.assign(appData,{
   "wearsays": {
     "icon": "/upcoming/media/wearsays-icon.png",

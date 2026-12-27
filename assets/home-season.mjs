@@ -1,7 +1,7 @@
 import {renderLandscape,watchClock} from './hero-calendar.mjs?v=region1';
 import {ic} from './seasonal.mjs?v=24d';
 import {copy} from './season-copy.mjs';
-import {storeName,events,merge,load,validate,storeAnswer,recent,withStores,releaseNote,localMidnight,preserveHistory,latestTwoDays} from './store-feed.mjs?v=news-20261227-locales';
+import {storeName,events,merge,load,validate,storeAnswer,recent,withStores,releaseNote,localMidnight,preserveHistory,latestTwoDays,featuredNews} from './store-feed.mjs?v=news-20261227-release-priority';
 export function start(){
  const {apps}=KENNETH_DATA,lang=document.documentElement.dataset.locale||'ko',ko=lang==='ko';
  const t=(copy[lang]||copy.en).split('|');
@@ -68,7 +68,7 @@ export function start(){
   const twoDays={ko:'최근 이틀',en:'Latest 2 days',ja:'直近2日',zh:'最近两天',ru:'Последние 2 дня',fil:'Huling 2 araw',hi:'पिछले 2 दिन',es:'Últimos 2 días',pt:'Últimos 2 dias',fr:'2 derniers jours',de:'Letzte 2 Tage',id:'2 hari terakhir'}[lang]||'Latest 2 days';
   el('#news .head h2').innerHTML=escape(t[19])+` <span class="badge update" title="${escape(recent.at(-1)?.date||'')} – ${escape(recent[0]?.date||'')}">${escape(twoDays)} · ${recent.length}</span>`;
   el('#all-news').innerHTML=escape(t[expanded?21:20])+` (${entries.length})`+ic(expanded?'up':'right',16);el('#all-news').setAttribute('aria-expanded',expanded);
-  el('#entries').innerHTML=entries.slice(0,expanded?entries.length:3).map(e=>{
+  el('#entries').innerHTML=(expanded?entries:featuredNews(entries)).map(e=>{
    const o=e.listing,a=app(o.slug);if(!a)return '';
    const note=escape(releaseNote(e,lang,a));
    return `<details data-event-app="${escape(o.slug)}" data-event-version="${escape(e.version)}" data-event-date="${escape(e.date)}"><summary class="news">${pic(a)}<span class="name">${name(a)} ${flag(e.kind)}</span><span class="summary">${note}</span><span class="date">${e.verified?(ko?'공개 확인 ':'First seen '):''}${e.date.replaceAll('-','.')}</span><span class="more">${ic('right')}</span></summary><div class="log-entry"><b>${storeName(o)} ${escape(e.version)}</b><p>${note}</p><a href="#app-${a.slug}">${name(a)} ↗</a>　<a href="${escape(o.url)}">${storeName(o)} ↗</a></div></details>`

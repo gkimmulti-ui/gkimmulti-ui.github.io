@@ -38,7 +38,7 @@ export async function load(name){
  const day=dayAt(new Date()),key=location.origin+'/data/'+name+'.json';
  let cache,old;
  try{
-  cache=await caches.open('kenneth-public-catalog-v3');old=await cache.match(key);
+  cache=await caches.open('kenneth-public-catalog-v4');old=await cache.match(key);
   const storedAt=Number(old?.headers.get('X-Fetched-At'));
   const fresh=name!=='store-history'||(storedAt>0&&Date.now()-storedAt<300000);
   if(old?.headers.get('X-Local-Day')===day&&fresh)return await old.clone().json();
@@ -80,7 +80,20 @@ export function latestTwoDays(entries){
  return entries.filter(e=>e.date===newest||e.date===previous);
 }
 export function events(feed){
- return feed.listings.flatMap(o=>o.history.map(e=>({...e,listing:o}))).sort((a,b)=>b.date.localeCompare(a.date)||b.version.localeCompare(a.version,'en',{numeric:true}));
+ return feed.listings.flatMap(o=>o.history.map(e=>({...e,listing:o}))).sort((a,b)=>{
+  const byDate=b.date.localeCompare(a.date);if(byDate)return byDate;
+  const byKind=Number(b.kind==='release')-Number(a.kind==='release');if(byKind)return byKind;
+  const ta=Date.parse(a.publishedAt),tb=Date.parse(b.publishedAt);
+  if(Number.isFinite(ta)&&Number.isFinite(tb)&&ta!==tb)return tb-ta;
+  if(Number.isFinite(ta)!==Number.isFinite(tb))return Number(Number.isFinite(tb))-Number(Number.isFinite(ta));
+  const byApp=a.listing.slug.localeCompare(b.listing.slug)||a.listing.store.localeCompare(b.listing.store);
+  return byApp||String(b.version||'').localeCompare(String(a.version||''),'en',{numeric:true});
+ });
+}
+export function featuredNews(entries,limit=3){
+ const recent=latestTwoDays(entries);
+ const releases=recent.filter(e=>e.kind==='release');
+ return [...releases,...entries.filter(e=>!releases.includes(e))].slice(0,limit);
 }
 // Promote pending apps only after a trusted storefront returns a matching public ID.
 export function withStores(catalog,feed){

@@ -1,4 +1,4 @@
-import {load,validate,events,imageURL,storeName,releaseNote,localMidnight} from './store-feed.mjs?v=news-20261227-locales';
+import {load,validate,events,imageURL,storeName,releaseNote,localMidnight} from './store-feed.mjs?v=news-20261227-release-priority';
 async function refresh(){
  const lang=document.documentElement.dataset.locale||'ko',slug=document.body.dataset.app;
  const [feed,p,i]=await Promise.all([load('store-history').then(validate),load('store-media/'+lang),load('store-media/ios')]);

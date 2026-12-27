@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   const data = typeof module !== 'undefined' && module.exports ? {
-    apps: require('../data/apps.json'), translations: require('../data/translations.json'), hero: require('../data/hero.json')
+    apps: require('../data/apps.json'), translations: require('../data/translations.json'), hero: require('../data/hero.json'), releases: require('../data/store-history.json').listings.flatMap(o=>o.history.filter(e=>e.kind==='release').map(e=>({slug:o.slug,store:o.store,date:e.date,publishedAt:e.publishedAt})))
   } : KENNETH_DATA;
   const languages = Object.keys(data.translations);
   const groups = ['all', 'life', 'photo', 'design', 'learning', 'tools', 'play', 'faith'];
@@ -29,7 +29,18 @@
       const shot = available.filter(shot => shot.platform === choice.platform)[choice.index] ?? available[0];
       return {app, shot};
     });
-    return [...featured, ...data.apps.filter(app => !data.hero.some(choice => choice.slug === app.slug)).map(app => ({app, shot:shotsFor(app,lang)[0]}))].filter(item=>item.app&&item.shot);
+    const original=[...featured,...data.apps.filter(app=>!data.hero.some(choice=>choice.slug===app.slug)).map(app=>({app,shot:shotsFor(app,lang)[0]}))].filter(item=>item.app&&item.shot);
+    const releases=[...(data.releases||[])].sort((a,b)=>b.date.localeCompare(a.date)||(Date.parse(b.publishedAt)||0)-(Date.parse(a.publishedAt)||0)||a.slug.localeCompare(b.slug));
+    const newest=releases[0]?.date;
+    const cutoff=newest&&new Date(Date.parse(newest+'T00:00:00Z')-86400000).toISOString().slice(0,10);
+    const promoted=[],seen=new Set();
+    for(const release of releases.filter(r=>r.date>=cutoff)){
+      const app=data.apps.find(a=>a.slug===release.slug);
+      const shot=app&&shotsFor(app,lang).find(s=>s.platform===(release.store==='play'?'Google Play':'App Store'));
+      if(app&&shot&&!seen.has(app.slug)){promoted.push({app,shot});seen.add(app.slug);}
+    }
+    // Keep every prior featured screenshot, including additional slides for a promoted app.
+    return [...promoted,...original.filter(item=>!promoted.some(p=>p.app.slug===item.app.slug&&p.shot.src===item.shot.src))];
   }
   function heroSlides(lang) {
     return heroEntries(lang).map(({app,shot},index) => {
@@ -230,4 +241,4 @@
   }
 })();
 /* Persistent homepage assistant; guarded to keep Node build renderer unchanged. */
-if(typeof window!=='undefined' && document.querySelector('#app-grid')) import('/assets/home-season.mjs?v=ui-20261227-locales').then(m=>m.start()).catch(console.warn);
+if(typeof window!=='undefined' && document.querySelector('#app-grid')) import('/assets/home-season.mjs?v=ui-20261227-release-priority').then(m=>m.start()).catch(console.warn);

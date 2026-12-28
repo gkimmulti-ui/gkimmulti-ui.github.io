@@ -357,6 +357,19 @@
       "firstSeen": "2026-12-27",
       "history": [
         {
+          "date": "2026-12-28",
+          "kind": "update",
+          "version": "1.1.7",
+          "notes": "함께 걸을 순례 동행을 50종 중에서 선택할 수 있습니다.\n지원 지역에서는 설정에서 광고 제거 또는 Christ Miles Pro를 한 번 구매하고 복원할 수 있습니다. Pro에는 광고 제거, 순례 풍경 10종, 낭독 설정, 위젯 스타일, 30일 통계, 완주 인증서와 CSV 내보내기가 포함됩니다. 두 상품은 중복 구매할 수 없습니다.",
+          "translations": {
+            "en": "Choose from 50 companions for your pilgrimage.\nWhere available, you can make or restore a one-time purchase in Settings. Choose Remove Ads or Christ Miles Pro. Pro includes ad removal, 10 scenes, narration controls, widget styles, 30-day stats, completion certificates and CSV export. Choose only one option.",
+            "ja": "巡礼の旅を共にする仲間を50種類から選べるようになりました。\n対象地域では、設定から「広告非表示」または「Christ Miles Pro」を買い切りで購入・復元できます。Proには広告非表示に加え、10種類の風景、朗読設定、ウィジェットのスタイル、30日間の統計、完歩証、CSV出力が含まれます。購入できるのはどちらか一方です。",
+            "zh": "现在可以从 50 位朝圣伙伴中选择一位同行。\n在支持的地区，可在设置中一次性购买或恢复“移除广告”或 Christ Miles Pro。Pro 包含移除广告、10 种风景、朗读设置、小组件样式、30 天统计、完步证书和 CSV 导出。两种商品只能选择其一。",
+            "ru": "Выбирайте одного из 50 спутников для паломничества.\nВ поддерживаемых регионах в настройках можно совершить или восстановить разовую покупку. Выберите отключение рекламы или Christ Miles Pro. В Pro входят отключение рекламы, 10 пейзажей, настройки озвучивания, стили виджета, статистика за 30 дней, сертификаты и экспорт в CSV. Доступна покупка только одного варианта.",
+            "fil": "Pumili sa 50 kasama sa iyong paglalakbay.\nSa mga sinusuportahang rehiyon, maaari kang bumili nang isang beses o mag-restore ng binili sa Mga Setting. Pumili ng Pag-alis ng mga ad o Christ Miles Pro. Kasama sa Pro ang pag-alis ng mga ad, 10 tanawin, mga kontrol sa pagbasa, mga estilo ng widget, 30 araw na istatistika, mga sertipiko at pag-export sa CSV. Isa lang ang maaaring bilhin."
+          }
+        },
+        {
           "kind": "release",
           "date": "2026-12-27",
           "publishedAt": "2026-12-27T13:14:00+09:00",
@@ -1354,8 +1367,8 @@
         }
       ],
       "name": "부조금관리 by 마음장부",
-      "summary": "마음장의 축의금(결혼식, 돌잔치), 조의금(장례식), 그 외 경조사 부조금을 수동으로 관리하는 앱입니다.\n\n누군가에게 축의금, 준 조의금... 기억하기 시작했습니까?\n마음장은 모든 것을 부조금 기록을 한곳에 모으고 정리하고, 언제든지 쉽게 받을 수 있게 해줍니다.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/54/37/86543795-6b02-5ec0-ecda-8d69cba97871/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+      "summary": "지난번 결혼식에 얼마를 전했는지, 우리 가족의 경조사에 누가 함께해 주셨는지 궁금할 때 마음장부에서 찾아보세요. 회원가입 없이 iPhone과 iPad에서 주고받은 부조금을 기록할 수 있습니다.\n\n주고받은 마음을 한곳에\n• 결혼식 축의금, 장례식 조의금, 돌잔치 등 경조사별로 주고받은 금액을 정리",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/32/8b/cc328b5d-119a-999c-8275-2145b4f973c7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
       "url": "https://apps.apple.com/kr/app/id6787304594"
     },
     {
@@ -1563,6 +1576,54 @@
       "summary": "귀여운 도트 야시장에서 요리하고 손님을 맞이하며 나만의 가게를 키워요",
       "icon": "https://play-lh.googleusercontent.com/HkVbCEiTO35n5h_G-vM5hKM7pvBeiIFZQpmyD20s7lr3MGxNh1I0Sq90ASam9m1jBJnVTQjKWzdeuWWz9z7YefU",
       "url": "https://play.google.com/store/apps/details?id=com.kennethapp.bustlingnightmarket"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.pausepip",
+      "slug": "pausepip",
+      "firstSeen": "2026-12-28",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "kind": "update",
+          "version": "1.0.6",
+          "notes": "1·3·5분 휴식 코스는 기기의 제외 설정과 최근 기록을 반영합니다. 화면을 벗어나면 코스가 일시정지됩니다.\n설정에 광고 개인정보 선택 안내를 추가했습니다.",
+          "translations": {
+            "en": "One-, three- and five-minute breaks use local exclusions and recent activity. Leaving the screen pauses the session.\nAdded information about ad privacy choices in Settings.",
+            "ja": "1・3・5 分の休憩には端末内の除外設定と最近の履歴を反映し、画面を離れると一時停止します。\n設定に広告のプライバシーに関する案内を追加しました。",
+            "zh": "1、3 或 5 分钟的休息课程会参考本地排除设置和近期记录。离开页面时课程会暂停。\n在设置中增加了广告隐私选项说明。",
+            "ru": "Перерывы на 1, 3 и 5 минут учитывают исключения и недавние записи на устройстве. При уходе с экрана сеанс приостанавливается.\nВ настройках появилась информация о конфиденциальности рекламы.",
+            "fil": "Isinasaalang-alang ng 1, 3 at 5 minutong pahinga ang mga ibinukod at kamakailang tala sa device. Pansamantalang titigil ang sesyon kapag umalis sa screen.\nNagdagdag ng impormasyon sa Mga Setting tungkol sa privacy ng mga ad."
+          }
+        },
+        {
+          "kind": "release",
+          "date": "2026-12-28",
+          "publishedAt": "2026-12-28T01:21:00+09:00",
+          "verified": true,
+          "version": "1.0.5",
+          "notes": "32가지 짧은 휴식 활동 중 선택하고 순서와 시간을 설정하세요. 집중 타이머를 이어서 사용하고, 회의 중 알림을 잠시 멈추며, 주간 요약을 확인할 수 있습니다.",
+          "translations": {
+            "en": "Choose from 32 short breaks and set their order and duration. Resume a focus timer, pause reminders during meetings and review your weekly summary.",
+            "ja": "32種類の短い休憩から選び、順番と時間を設定できます。集中タイマーを再開し、会議中のリマインダーを一時停止し、週間サマリーを確認しましょう。",
+            "zh": "从32种短暂休息活动中选择，并设置顺序和时长。恢复专注计时器，在会议期间暂停提醒，查看每周总结。",
+            "ru": "Выберите из 32 коротких перерывов и установите их порядок и длительность. Возобновляйте таймер концентрации, приостанавливайте напоминания на время встреч и просматривайте недельную сводку.",
+            "fil": "Pumili mula sa 32 maiikling pahinga at itakda ang pagkakasunod-sunod at tagal ng mga ito. Ipagpatuloy ang focus timer, ihinto muna ang mga paalala habang may pulong at tingnan ang lingguhang buod.",
+            "hi": "32 छोटे विश्रामों में से चुनें और उनका क्रम तथा अवधि तय करें। फ़ोकस टाइमर फिर से शुरू करें, बैठकों के दौरान रिमाइंडर रोकें और साप्ताहिक सारांश देखें।",
+            "es": "Elige entre 32 pausas breves y configura su orden y duración. Reanuda un temporizador de concentración, pausa los recordatorios durante las reuniones y revisa tu resumen semanal.",
+            "pt": "Escolha entre 32 pausas curtas e defina a ordem e a duração. Retome um temporizador de foco, pause os lembretes durante reuniões e confira seu resumo semanal.",
+            "fr": "Choisissez parmi 32 pauses courtes et définissez leur ordre et leur durée. Reprenez un minuteur de concentration, suspendez les rappels pendant vos réunions et consultez votre bilan hebdomadaire.",
+            "de": "Wähle aus 32 kurzen Pausen und lege Reihenfolge und Dauer fest. Setze einen Fokus-Timer fort, pausiere Erinnerungen während Besprechungen und sieh dir deine Wochenübersicht an.",
+            "id": "Pilih dari 32 istirahat singkat dan atur urutan serta durasinya. Lanjutkan timer fokus, jeda pengingat saat rapat, dan lihat ringkasan mingguan."
+          },
+          "storeMetadataUpdateDate": "2026-12-28",
+          "storeDate": "2026-12-28"
+        }
+      ],
+      "name": "PausePip: 스트레칭·휴식",
+      "summary": "짧은 스트레칭, 물 마시기, 눈 휴식과 자세 알림으로 나만의 쉬는 습관",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphamRofGKaUQLcGjSuBbRwWr4v31m6virIck7t3lIIfRZbF6N9jgikX5s4kkPTk2e8CSnnmQugIXqIJViENeE-nJmixmHwoP",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.pausepip"
     },
     {
       "store": "play",
@@ -1809,6 +1870,54 @@
       "summary": "크리스마스 친구 1~4명과 함께 산책해요. 100레벨에서 50종 친구를 만나세요.",
       "icon": "https://play-lh.googleusercontent.com/N8tQhxLxglnbTInHPI93WJQoEsHiTS75P3LOh_AjGiSi-PMubQBvojt-12FUgWx-Hk2nxkvo5tuNYsIvmId5sw",
       "url": "https://play.google.com/store/apps/details?id=com.kennethapp.pocketsanta"
+    },
+    {
+      "store": "play",
+      "id": "com.kennethapp.questmio",
+      "slug": "questmio",
+      "firstSeen": "2026-12-28",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "kind": "update",
+          "version": "1.0.6",
+          "notes": "검색어와 즐겨찾기, 소요 시간, 최근에 수행한 미션을 기준으로 기기에서 오늘의 미션을 찾을 수 있습니다.\n설정에 광고 개인정보 선택 안내를 추가했습니다.",
+          "translations": {
+            "en": "Search and filter daily missions on your device using favorites, time and recent activity.\nAdded information about ad privacy choices in Settings.",
+            "ja": "検索、お気に入り、所要時間、最近の履歴を使い、端末内で今日のミッションを探せます。\n設定に広告のプライバシーに関する案内を追加しました。",
+            "zh": "可在设备上按关键词、收藏、耗时和近期记录筛选今日任务。\n在设置中增加了广告隐私选项说明。",
+            "ru": "Поиск заданий на устройстве учитывает избранное, время и недавние задания.\nВ настройках появилась информация о конфиденциальности рекламы.",
+            "fil": "Maghanap ng misyon sa device gamit ang mga paborito, oras at mga nakaraang misyon.\nNagdagdag ng impormasyon sa Mga Setting tungkol sa privacy ng mga ad."
+          }
+        },
+        {
+          "kind": "release",
+          "date": "2026-12-28",
+          "publishedAt": "2026-12-28T01:20:00+09:00",
+          "verified": true,
+          "version": "1.0.5",
+          "notes": "하루 미션을 선택하거나 직접 작성하세요. 7일 챌린지에 도전하고 별로 미오의 방을 꾸미며 월간 활동을 확인할 수 있습니다. 위젯에서 미션을 완료하거나 바꿀 수도 있습니다.",
+          "translations": {
+            "en": "Choose a daily mission or write your own. Take on a seven-day challenge, decorate Mio’s room with stars and check your monthly activity. You can finish or swap a mission from the widget.",
+            "ja": "毎日のミッションを選ぶか、自分で作成しましょう。7日間のチャレンジに取り組み、星でミオの部屋を飾り、月間の活動を確認できます。ウィジェットからミッションを完了したり変更したりできます。",
+            "zh": "选择每日任务或自行编写任务。参与七天挑战，用星星装饰米奥的房间，查看每月活动。还可以通过小组件完成或更换任务。",
+            "ru": "Выберите ежедневное задание или напишите своё. Пройдите семидневное испытание, украшайте комнату Мио звёздами и отслеживайте активность за месяц. Выполнять или менять задания можно прямо из виджета.",
+            "fil": "Pumili ng araw-araw na misyon o gumawa ng sarili. Subukan ang pitong araw na hamon, palamutian ng mga bituin ang kuwarto ni Mio at tingnan ang buwanang aktibidad. Maaari mong tapusin o palitan ang misyon mula sa widget.",
+            "hi": "दैनिक मिशन चुनें या अपना खुद का लिखें। सात दिन की चुनौती लें, तारों से मियो का कमरा सजाएँ और अपनी मासिक गतिविधि देखें। विजेट से मिशन पूरा या बदल भी सकते हैं।",
+            "es": "Elige una misión diaria o escribe la tuya. Afronta un reto de siete días, decora la habitación de Mio con estrellas y consulta tu actividad mensual. Puedes completar o cambiar una misión desde el widget.",
+            "pt": "Escolha uma missão diária ou escreva a sua. Encare um desafio de sete dias, decore o quarto de Mio com estrelas e confira sua atividade mensal. Você pode concluir ou trocar uma missão pelo widget.",
+            "fr": "Choisissez une mission quotidienne ou créez la vôtre. Relevez un défi de sept jours, décorez la chambre de Mio avec des étoiles et consultez votre activité mensuelle. Vous pouvez terminer ou remplacer une mission depuis le widget.",
+            "de": "Wähle eine Tagesmission oder erstelle deine eigene. Stelle dich einer Sieben-Tage-Challenge, dekoriere Mios Zimmer mit Sternen und prüfe deine monatliche Aktivität. Du kannst Missionen direkt im Widget abschließen oder wechseln.",
+            "id": "Pilih misi harian atau tulis misi sendiri. Ikuti tantangan tujuh hari, hiasi kamar Mio dengan bintang, dan lihat aktivitas bulananmu. Kamu dapat menyelesaikan atau mengganti misi dari widget."
+          },
+          "storeMetadataUpdateDate": "2026-12-28",
+          "storeDate": "2026-12-28"
+        }
+      ],
+      "name": "QuestMio: 하루 미션",
+      "summary": "매일 작은 미션을 선택하고 기록하며 나만의 캐릭터와 컬렉션을 모아요",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYXnjdoXg0lEUriRRUVWwZI5mOC3JrTiKocHmlkC0J6LXF8iJivYjcRVXYkjFlUInZ8gfcvLvnM9jbp6hMdCVhYg0rmmflE",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.questmio"
     },
     {
       "store": "play",
@@ -2436,6 +2545,54 @@
     },
     {
       "store": "play",
+      "id": "com.kennethapp.wearsays",
+      "slug": "wearsays",
+      "firstSeen": "2026-12-28",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "kind": "update",
+          "version": "1.0.6",
+          "notes": "외출할 시간과 예상 강수량을 비교해 1·2·3시간 외출에 맞는 구간을 기기에서 추천합니다.\n설정에 광고 개인정보 선택 안내를 추가했습니다.",
+          "translations": {
+            "en": "The app compares forecast rainfall and your plans on your device to suggest windows for one-, two- or three-hour outings.\nAdded information about ad privacy choices in Settings.",
+            "ja": "外出予定と予想降水量を端末内で比較し、1・2・3 時間の外出に適した時間帯を提案します。\n設定に広告のプライバシーに関する案内を追加しました。",
+            "zh": "应用在设备上比较出行计划和预报降水量，为 1、2 或 3 小时的出行推荐时段。\n在设置中增加了广告隐私选项说明。",
+            "ru": "Приложение сопоставляет на устройстве планы и прогноз осадков и предлагает время для прогулки на один, два или три часа.\nВ настройках появилась информация о конфиденциальности рекламы.",
+            "fil": "Inihahambing sa device ang plano at inaasahang ulan para magmungkahi ng oras ng paglabas nang isa, dalawa o tatlong oras.\nNagdagdag ng impormasyon sa Mga Setting tungkol sa privacy ng mga ad."
+          }
+        },
+        {
+          "kind": "release",
+          "date": "2026-12-28",
+          "publishedAt": "2026-12-28T01:26:00+09:00",
+          "verified": true,
+          "version": "1.0.5",
+          "notes": "출발 및 귀가 시간에 맞춰 옷차림을 계획하세요. 가족 구성원별 체감 온도 선호도를 설정하고 옷차림 일지를 작성하며 최대 7일간의 여행 짐을 준비할 수 있습니다.",
+          "translations": {
+            "en": "Plan what to wear for your departure and return times. Set comfort preferences for each family member, keep an outfit journal and pack for up to seven days.",
+            "ja": "出発時刻と帰宅時刻に合わせて服装を計画しましょう。家族一人ひとりの体感温度の好みを設定し、服装の日記をつけ、最大7日分の荷造りができます。",
+            "zh": "根据出门和返回时间规划穿搭。为每位家庭成员设置舒适度偏好、记录穿搭日记，并准备最多七天的行李。",
+            "ru": "Планируйте одежду с учётом времени выхода и возвращения. Настройте предпочтения по температурному комфорту для каждого члена семьи, ведите дневник образов и собирайте вещи на срок до семи дней.",
+            "fil": "Planuhin ang isusuot para sa oras ng pag-alis at pag-uwi. Itakda ang kagustuhan sa ginhawa ng bawat miyembro ng pamilya, magtala ng mga kasuotan at maghanda ng mga gamit para sa hanggang pitong araw.",
+            "hi": "निकलने और लौटने के समय के अनुसार कपड़ों की योजना बनाएँ। परिवार के हर सदस्य की आराम संबंधी पसंद तय करें, पहनावे की डायरी रखें और अधिकतम सात दिनों के लिए सामान तैयार करें।",
+            "es": "Planifica qué ponerte según tus horas de salida y regreso. Configura las preferencias de comodidad de cada miembro de la familia, lleva un diario de vestimenta y prepara el equipaje para hasta siete días.",
+            "pt": "Planeje o que vestir de acordo com os horários de saída e retorno. Defina as preferências de conforto de cada membro da família, mantenha um diário de roupas e prepare a mala para até sete dias.",
+            "fr": "Prévoyez votre tenue selon vos heures de départ et de retour. Définissez les préférences de confort de chaque membre de la famille, tenez un journal de tenues et préparez vos bagages pour sept jours maximum.",
+            "de": "Plane deine Kleidung passend zu deiner Abfahrts- und Rückkehrzeit. Lege die Komfortvorlieben jedes Familienmitglieds fest, führe ein Outfit-Tagebuch und packe für bis zu sieben Tage.",
+            "id": "Rencanakan pakaian sesuai waktu berangkat dan pulang. Atur preferensi kenyamanan setiap anggota keluarga, catat pakaian dalam jurnal, dan siapkan barang bawaan hingga tujuh hari."
+          },
+          "storeMetadataUpdateDate": "2026-12-28",
+          "storeDate": "2026-12-28"
+        }
+      ],
+      "name": "Wear Says: 날씨·옷차림",
+      "summary": "오늘 날씨에 맞는 옷과 준비물, 가족 캐릭터의 다정한 한마디",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbbMZZT2EyQo4G8Jo1YAP9f9cC4_5R6KpYr92I731K1PzHt73F779YdPnI_LjV7od69CtZEgwCtAYeYZl5YT3KfwhnzYaA",
+      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.wearsays"
+    },
+    {
+      "store": "play",
       "id": "com.kennethapp.whalopip",
       "slug": "whalopip",
       "firstSeen": "2026-12-24",
@@ -2549,111 +2706,6 @@
       "summary": "12별자리 점 잇기와 별이야기, 나만의 밤 꾸미기와 화면 속 동행",
       "icon": "https://play-lh.googleusercontent.com/FudvjWm5YcZx6IkULcCqOhqI3I02j25jumzJCUH0vHMSVyXnxQSDcOs8YCZRmV5peGJ08VW9qcgPeq7O9JNFJw",
       "url": "https://play.google.com/store/apps/details?id=com.kennethapp.zodimi"
-    },
-    {
-      "store": "play",
-      "id": "com.kennethapp.wearsays",
-      "slug": "wearsays",
-      "firstSeen": "2026-12-28",
-      "history": [
-        {
-          "kind": "release",
-          "date": "2026-12-28",
-          "publishedAt": "2026-12-28T01:26:00+09:00",
-          "verified": true,
-          "version": "1.0.5",
-          "notes": "출발 및 귀가 시간에 맞춰 옷차림을 계획하세요. 가족 구성원별 체감 온도 선호도를 설정하고 옷차림 일지를 작성하며 최대 7일간의 여행 짐을 준비할 수 있습니다.",
-          "translations": {
-            "en": "Plan what to wear for your departure and return times. Set comfort preferences for each family member, keep an outfit journal and pack for up to seven days.",
-            "ja": "出発時刻と帰宅時刻に合わせて服装を計画しましょう。家族一人ひとりの体感温度の好みを設定し、服装の日記をつけ、最大7日分の荷造りができます。",
-            "zh": "根据出门和返回时间规划穿搭。为每位家庭成员设置舒适度偏好、记录穿搭日记，并准备最多七天的行李。",
-            "ru": "Планируйте одежду с учётом времени выхода и возвращения. Настройте предпочтения по температурному комфорту для каждого члена семьи, ведите дневник образов и собирайте вещи на срок до семи дней.",
-            "fil": "Planuhin ang isusuot para sa oras ng pag-alis at pag-uwi. Itakda ang kagustuhan sa ginhawa ng bawat miyembro ng pamilya, magtala ng mga kasuotan at maghanda ng mga gamit para sa hanggang pitong araw.",
-            "hi": "निकलने और लौटने के समय के अनुसार कपड़ों की योजना बनाएँ। परिवार के हर सदस्य की आराम संबंधी पसंद तय करें, पहनावे की डायरी रखें और अधिकतम सात दिनों के लिए सामान तैयार करें।",
-            "es": "Planifica qué ponerte según tus horas de salida y regreso. Configura las preferencias de comodidad de cada miembro de la familia, lleva un diario de vestimenta y prepara el equipaje para hasta siete días.",
-            "pt": "Planeje o que vestir de acordo com os horários de saída e retorno. Defina as preferências de conforto de cada membro da família, mantenha um diário de roupas e prepare a mala para até sete dias.",
-            "fr": "Prévoyez votre tenue selon vos heures de départ et de retour. Définissez les préférences de confort de chaque membre de la famille, tenez un journal de tenues et préparez vos bagages pour sept jours maximum.",
-            "de": "Plane deine Kleidung passend zu deiner Abfahrts- und Rückkehrzeit. Lege die Komfortvorlieben jedes Familienmitglieds fest, führe ein Outfit-Tagebuch und packe für bis zu sieben Tage.",
-            "id": "Rencanakan pakaian sesuai waktu berangkat dan pulang. Atur preferensi kenyamanan setiap anggota keluarga, catat pakaian dalam jurnal, dan siapkan barang bawaan hingga tujuh hari."
-          },
-          "storeMetadataUpdateDate": "2026-12-28",
-          "storeDate": "2026-12-28"
-        }
-      ],
-      "name": "Wear Says: 날씨·옷차림",
-      "summary": "출발 및 귀가 시간에 맞춰 옷차림을 계획하세요. 가족 구성원별 체감 온도 선호도를 설정하고 옷차림 일지를 작성하며 최대 7일간의 여행 짐을 준비할 수 있습니다.",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbbMZZT2EyQo4G8Jo1YAP9f9cC4_5R6KpYr92I731K1PzHt73F779YdPnI_LjV7od69CtZEgwCtAYeYZl5YT3KfwhnzYaA",
-      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.wearsays"
-    },
-    {
-      "store": "play",
-      "id": "com.kennethapp.pausepip",
-      "slug": "pausepip",
-      "firstSeen": "2026-12-28",
-      "history": [
-        {
-          "kind": "release",
-          "date": "2026-12-28",
-          "publishedAt": "2026-12-28T01:21:00+09:00",
-          "verified": true,
-          "version": "1.0.5",
-          "notes": "32가지 짧은 휴식 활동 중 선택하고 순서와 시간을 설정하세요. 집중 타이머를 이어서 사용하고, 회의 중 알림을 잠시 멈추며, 주간 요약을 확인할 수 있습니다.",
-          "translations": {
-            "en": "Choose from 32 short breaks and set their order and duration. Resume a focus timer, pause reminders during meetings and review your weekly summary.",
-            "ja": "32種類の短い休憩から選び、順番と時間を設定できます。集中タイマーを再開し、会議中のリマインダーを一時停止し、週間サマリーを確認しましょう。",
-            "zh": "从32种短暂休息活动中选择，并设置顺序和时长。恢复专注计时器，在会议期间暂停提醒，查看每周总结。",
-            "ru": "Выберите из 32 коротких перерывов и установите их порядок и длительность. Возобновляйте таймер концентрации, приостанавливайте напоминания на время встреч и просматривайте недельную сводку.",
-            "fil": "Pumili mula sa 32 maiikling pahinga at itakda ang pagkakasunod-sunod at tagal ng mga ito. Ipagpatuloy ang focus timer, ihinto muna ang mga paalala habang may pulong at tingnan ang lingguhang buod.",
-            "hi": "32 छोटे विश्रामों में से चुनें और उनका क्रम तथा अवधि तय करें। फ़ोकस टाइमर फिर से शुरू करें, बैठकों के दौरान रिमाइंडर रोकें और साप्ताहिक सारांश देखें।",
-            "es": "Elige entre 32 pausas breves y configura su orden y duración. Reanuda un temporizador de concentración, pausa los recordatorios durante las reuniones y revisa tu resumen semanal.",
-            "pt": "Escolha entre 32 pausas curtas e defina a ordem e a duração. Retome um temporizador de foco, pause os lembretes durante reuniões e confira seu resumo semanal.",
-            "fr": "Choisissez parmi 32 pauses courtes et définissez leur ordre et leur durée. Reprenez un minuteur de concentration, suspendez les rappels pendant vos réunions et consultez votre bilan hebdomadaire.",
-            "de": "Wähle aus 32 kurzen Pausen und lege Reihenfolge und Dauer fest. Setze einen Fokus-Timer fort, pausiere Erinnerungen während Besprechungen und sieh dir deine Wochenübersicht an.",
-            "id": "Pilih dari 32 istirahat singkat dan atur urutan serta durasinya. Lanjutkan timer fokus, jeda pengingat saat rapat, dan lihat ringkasan mingguan."
-          },
-          "storeMetadataUpdateDate": "2026-12-28",
-          "storeDate": "2026-12-28"
-        }
-      ],
-      "name": "PausePip: 스트레칭·휴식",
-      "summary": "32가지 짧은 휴식 활동 중 선택하고 순서와 시간을 설정하세요. 집중 타이머를 이어서 사용하고, 회의 중 알림을 잠시 멈추며, 주간 요약을 확인할 수 있습니다.",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphamRofGKaUQLcGjSuBbRwWr4v31m6virIck7t3lIIfRZbF6N9jgikX5s4kkPTk2e8CSnnmQugIXqIJViENeE-nJmixmHwoP",
-      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.pausepip"
-    },
-    {
-      "store": "play",
-      "id": "com.kennethapp.questmio",
-      "slug": "questmio",
-      "firstSeen": "2026-12-28",
-      "history": [
-        {
-          "kind": "release",
-          "date": "2026-12-28",
-          "publishedAt": "2026-12-28T01:20:00+09:00",
-          "verified": true,
-          "version": "1.0.5",
-          "notes": "하루 미션을 선택하거나 직접 작성하세요. 7일 챌린지에 도전하고 별로 미오의 방을 꾸미며 월간 활동을 확인할 수 있습니다. 위젯에서 미션을 완료하거나 바꿀 수도 있습니다.",
-          "translations": {
-            "en": "Choose a daily mission or write your own. Take on a seven-day challenge, decorate Mio’s room with stars and check your monthly activity. You can finish or swap a mission from the widget.",
-            "ja": "毎日のミッションを選ぶか、自分で作成しましょう。7日間のチャレンジに取り組み、星でミオの部屋を飾り、月間の活動を確認できます。ウィジェットからミッションを完了したり変更したりできます。",
-            "zh": "选择每日任务或自行编写任务。参与七天挑战，用星星装饰米奥的房间，查看每月活动。还可以通过小组件完成或更换任务。",
-            "ru": "Выберите ежедневное задание или напишите своё. Пройдите семидневное испытание, украшайте комнату Мио звёздами и отслеживайте активность за месяц. Выполнять или менять задания можно прямо из виджета.",
-            "fil": "Pumili ng araw-araw na misyon o gumawa ng sarili. Subukan ang pitong araw na hamon, palamutian ng mga bituin ang kuwarto ni Mio at tingnan ang buwanang aktibidad. Maaari mong tapusin o palitan ang misyon mula sa widget.",
-            "hi": "दैनिक मिशन चुनें या अपना खुद का लिखें। सात दिन की चुनौती लें, तारों से मियो का कमरा सजाएँ और अपनी मासिक गतिविधि देखें। विजेट से मिशन पूरा या बदल भी सकते हैं।",
-            "es": "Elige una misión diaria o escribe la tuya. Afronta un reto de siete días, decora la habitación de Mio con estrellas y consulta tu actividad mensual. Puedes completar o cambiar una misión desde el widget.",
-            "pt": "Escolha uma missão diária ou escreva a sua. Encare um desafio de sete dias, decore o quarto de Mio com estrelas e confira sua atividade mensal. Você pode concluir ou trocar uma missão pelo widget.",
-            "fr": "Choisissez une mission quotidienne ou créez la vôtre. Relevez un défi de sept jours, décorez la chambre de Mio avec des étoiles et consultez votre activité mensuelle. Vous pouvez terminer ou remplacer une mission depuis le widget.",
-            "de": "Wähle eine Tagesmission oder erstelle deine eigene. Stelle dich einer Sieben-Tage-Challenge, dekoriere Mios Zimmer mit Sternen und prüfe deine monatliche Aktivität. Du kannst Missionen direkt im Widget abschließen oder wechseln.",
-            "id": "Pilih misi harian atau tulis misi sendiri. Ikuti tantangan tujuh hari, hiasi kamar Mio dengan bintang, dan lihat aktivitas bulananmu. Kamu dapat menyelesaikan atau mengganti misi dari widget."
-          },
-          "storeMetadataUpdateDate": "2026-12-28",
-          "storeDate": "2026-12-28"
-        }
-      ],
-      "name": "QuestMio: 하루 미션",
-      "summary": "하루 미션을 선택하거나 직접 작성하세요. 7일 챌린지에 도전하고 별로 미오의 방을 꾸미며 월간 활동을 확인할 수 있습니다. 위젯에서 미션을 완료하거나 바꿀 수도 있습니다.",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYXnjdoXg0lEUriRRUVWwZI5mOC3JrTiKocHmlkC0J6LXF8iJivYjcRVXYkjFlUInZ8gfcvLvnM9jbp6hMdCVhYg0rmmflE",
-      "url": "https://play.google.com/store/apps/details?id=com.kennethapp.questmio"
     }
   ]
 }

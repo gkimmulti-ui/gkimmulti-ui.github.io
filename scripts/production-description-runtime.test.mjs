@@ -5,7 +5,8 @@ test('runtime storefront refresh applies the same scoped correction as the stati
   const read=p=>JSON.parse(fs.readFileSync(new URL('../'+p,import.meta.url),'utf8'));
   const feed=read('data/store-history.json');const row=feed.listings.find(o=>o.slug==='christ-miles'&&o.store==='play');
   for(const [l,phrase] of Object.entries(obsolete)){
-   const a=read('data/apps.json');const raw=read('data/store-media/'+l+'.json');const m=raw[row.id];assert.ok(m.description.includes(phrase));
+   const a=read('data/apps.json');const raw=read('data/store-media/'+l+'.json');const m=raw[row.id];assert.ok(!m.description.includes(phrase));
+   assert.equal(publishedDescription('christ-miles',l,m.description+' '+phrase).trim(),m.description.trim());
    let selected=a.find(x=>x.slug==='christ-miles');const expected=build.publishedDescription('christ-miles',l,m.description);
    assert.equal(publishedDescription('christ-miles',l,m.description),expected);
    merge(a,{listings:[row]},l,raw,null);

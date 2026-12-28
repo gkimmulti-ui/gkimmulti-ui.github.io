@@ -1,4 +1,6 @@
-// Site presentation only; original storefront imports remain unchanged.
+// The six configured Play descriptions were published on 2026-12-28 at 16:09 KST.
+// The 12 site inputs are synchronized. Keep the exact-sentence filter for stale cached
+// storefront data; it is an idempotent compatibility safeguard, not an active override.
 export const obsolete=Object.freeze({
   "ko": "현재 비공개 테스트 빌드에는 인앱결제가 없으며 테스트 광고가 사용됩니다.",
   "en": "This closed-test build uses test ads and contains no in-app purchases.",

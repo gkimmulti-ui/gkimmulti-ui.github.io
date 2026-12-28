@@ -2,6 +2,60 @@
   "schemaVersion": 1,
   "apps": [
     {
+      "slug": "wearsays",
+      "name": "Wear Says: 날씨·옷차림",
+      "nameEn": "Wear Says: Weather & Outfit",
+      "androidPackageId": "com.kennethapp.wearsays",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.wearsays"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/wearsays/"
+    },
+    {
+      "slug": "pausepip",
+      "name": "PausePip: 스트레칭·휴식",
+      "nameEn": "PausePip: Stretch & Breaks",
+      "androidPackageId": "com.kennethapp.pausepip",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.pausepip"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/pausepip/"
+    },
+    {
+      "slug": "questmio",
+      "name": "QuestMio: 하루 미션",
+      "nameEn": "QuestMio: Daily Missions",
+      "androidPackageId": "com.kennethapp.questmio",
+      "appStoreId": null,
+      "stores": {
+        "googlePlay": {
+          "status": "listed",
+          "url": "https://play.google.com/store/apps/details?id=com.kennethapp.questmio"
+        },
+        "appStore": {
+          "status": "not_listed",
+          "url": null
+        }
+      },
+      "detailUrl": "https://gkimmulti-ui.github.io/apps/questmio/"
+    },
+    {
       "slug": "christ-miles",
       "name": "Christ Miles: 예수님과 걷기",
       "nameEn": "Christ Miles: Walk with Jesus",

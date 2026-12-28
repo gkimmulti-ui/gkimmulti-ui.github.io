@@ -16,6 +16,9 @@ const apps=data.filter(a=>publicRows.has(a.slug)).map(a=>{
 });
 const upcoming=fs.readFileSync(path.join(root,'upcoming/index.html'),'utf8');
 const upcomingRows=[
+["pairbrief","closed","PairBrief","구역별 작업 전후 사진을 정리해 PDF 또는 JPG 보고서로 공유하세요.","Pair before and after photos by area and share a PDF or JPG report.","作業前後の写真を場所別に整理してPDFやJPGで共有。","按区域整理施工前后照片并共享 PDF 或 JPG 报告。","Сопоставляйте фотографии до и после по зонам и делитесь отчётом PDF или JPG.","Ipares ang mga larawan bago at pagkatapos ayon sa lugar at ibahagi ang PDF o JPG."],
+["norisnightmart","closed","노리의 새벽편의점","새벽 3시의 엉뚱한 주문을 풀고, 노리와 밤새 편의점을 운영하세요.","Solve quirky 3 a.m. orders and run a night mart with Nori.","午前3時の変わった注文に応え、ノリと夜のコンビニを運営。","解决凌晨三点的奇特订单，与诺里一起经营便利店。","Выполняйте необычные заказы в три часа ночи и управляйте магазином вместе с Нори.","Tuparin ang kakaibang mga order sa alas-tres ng madaling araw at patakbuhin ang tindahan kasama si Nori."],
+["veilraid","closed","VeilRaid","던전에서 얻은 철로 성벽을 세우고, 비밀기지에 숨긴 기병으로 역습하세요.","Mine iron, build a fortress and send hidden cavalry on a counterattack.","ダンジョンで鉄を集めて城壁を築き、隠した騎兵で反撃。","开采铁矿、修建堡垒，并派出隐藏骑兵反击。","Добывайте железо, стройте крепость и контратакуйте скрытой конницей.","Magmina ng bakal, magtayo ng kuta, at gumanti gamit ang nakatagong kabalyerya."],
  ['bdayori','closed','Bdayori','생일 알림과 사진 카드, 케이크, 음악','Birthday reminders, photo cards, cake and music','誕生日リマインダー、写真カード、ケーキ、音楽','生日提醒、照片贺卡、蛋糕和音乐','Напоминания о днях рождения, фотокарточки, торт и музыка','Mga paalala sa kaarawan, photo card, cake at musika'],
  ['christ-miles','closed','Christ Miles','걸음 기록, 성경 이야기와 음성 묵상','Step records, Bible stories and spoken reflection','歩数記録、聖書の物語と音声の黙想','步数记录、圣经故事和语音默想','Запись шагов, библейские истории и озвученные размышления','Mga hakbang, kuwento ng Bibliya at pagninilay'],
  ['boopiri','pending','Boopiri','귀여운 유령 친구들과 숨바꼭질','Hide-and-seek with ghost companions','おばけの仲間とかくれんぼ','与幽灵伙伴玩捉迷藏','Прятки с друзьями-привидениями','Taguan kasama ang mga kaibigang multo'],
@@ -25,7 +28,7 @@ const upcomingRows=[
 ];
 for(const [slug,status,name,...descs] of upcomingRows){
  if(publicRows.has(slug)||!upcoming.includes('class="coming-card" data-app="'+slug+'"'))continue;
- apps.push({slug,name:pick({ko:name,en:name},100),description:pick(Object.fromEntries(locales.slice(0,6).map((l,i)=>[l,descs[i]])),360),group:slug==='christ-miles'?'faith':'life',category:{},tag:{},status,detail:base+'/upcoming/'+slug+'/',play:null,apple:null});
+ apps.push({slug,name:pick({ko:name,en:name},100),description:pick(Object.fromEntries(locales.slice(0,6).map((l,i)=>[l,descs[i]])),360),group:slug==='christ-miles'?'faith':slug==='pairbrief'?'tools':['norisnightmart','veilraid'].includes(slug)?'play':'life',category:{},tag:{},status,detail:base+'/upcoming/'+slug+'/',play:null,apple:null});
 }
 const recent=JSON.parse(fs.readFileSync(path.join(root,'data/upcoming-release-history.json'),'utf8')).filter(r=>publicRows.has(r.slug));
 fs.writeFileSync(path.join(root,'data/chat-catalog.json'),JSON.stringify({schema:1,apps,recent})+'\n');

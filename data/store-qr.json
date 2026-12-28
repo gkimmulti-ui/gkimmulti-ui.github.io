@@ -298,5 +298,23 @@
     "store": "play",
     "url": "https://play.google.com/store/apps/details?id=com.kennethapp.boopiri",
     "image": "assets/store-qr/boopiri-play.png"
+  },
+  {
+    "app": "wearsays",
+    "store": "play",
+    "url": "https://play.google.com/store/apps/details?id=com.kennethapp.wearsays",
+    "image": "assets/store-qr/wearsays-play.png"
+  },
+  {
+    "app": "pausepip",
+    "store": "play",
+    "url": "https://play.google.com/store/apps/details?id=com.kennethapp.pausepip",
+    "image": "assets/store-qr/pausepip-play.png"
+  },
+  {
+    "app": "questmio",
+    "store": "play",
+    "url": "https://play.google.com/store/apps/details?id=com.kennethapp.questmio",
+    "image": "assets/store-qr/questmio-play.png"
   }
 ]

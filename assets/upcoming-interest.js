@@ -2,79 +2,79 @@
 (()=>{'use strict';
 const appData={};
 Object.assign(appData,{
-  "wearsays": {
-    "icon": "/upcoming/media/wearsays-icon.png",
+  "pairbrief": {
+    "icon": "/upcoming/media/pairbrief-icon.png",
     "test": null,
     "previewOnly": true,
     "titles": [
-      "Wear Says: 날씨·옷차림",
-      "Wear Says: Weather & Outfit",
-      "Wear Says: 天気と服装",
-      "Wear Says：天气穿搭",
-      "Wear Says: Погода и одежда",
-      "Wear Says: Weather at Damit"
+      "PairBrief",
+      "PairBrief",
+      "PairBrief",
+      "PairBrief",
+      "PairBrief",
+      "PairBrief"
     ],
     "shorts": [
-      "오늘 날씨에 맞는 옷과 준비물, 가족 캐릭터의 다정한 한마디",
-      "Weather-based outfit and gear suggestions with a friendly family character.",
-      "天気に合った服装・持ち物と、家族キャラクターからの優しい一言。",
-      "根据天气推荐服装和随身用品，听听家人角色的暖心提醒。",
-      "Советы по одежде и вещам по погоде от доброго семейного персонажа.",
-      "Mga mungkahi sa damit at gamit ayon sa panahon mula sa karakter ng pamilya."
+      "구역별 작업 전후 사진을 정리해 PDF 또는 JPG 보고서로 공유하세요.",
+      "Pair before and after photos by area and share a PDF or JPG report.",
+      "作業前後の写真を場所別に整理してPDFやJPGで共有。",
+      "按区域整理施工前后照片并共享 PDF 或 JPG 报告。",
+      "Сопоставляйте фотографии до и после по зонам и делитесь отчётом PDF или JPG.",
+      "Ipares ang mga larawan bago at pagkatapos ayon sa lugar at ibahagi ang PDF o JPG."
     ],
     "screens": [
-      "/upcoming/media/wearsays/ko/01.png",
-      "/upcoming/media/wearsays/ko/02.png"
+      "/upcoming/media/pairbrief-preview-1.png",
+      "/upcoming/media/pairbrief-preview-2.png"
     ]
   },
-  "pausepip": {
-    "icon": "/upcoming/media/pausepip-icon.png",
+  "norisnightmart": {
+    "icon": "/upcoming/media/norisnightmart-icon.png",
     "test": null,
     "previewOnly": true,
     "titles": [
-      "PausePip: 스트레칭·휴식",
-      "PausePip: Stretch & Breaks",
-      "PausePip: ストレッチ・休憩",
-      "PausePip：拉伸与休息",
-      "PausePip: Растяжка и перерывы",
-      "PausePip: Stretch at Pahinga"
+      "노리의 새벽편의점",
+      "Nori’s Night Mart",
+      "ノリの深夜コンビニ",
+      "诺里的深夜便利店",
+      "Ночной магазин Нори",
+      "Nori’s Night Mart"
     ],
     "shorts": [
-      "짧은 스트레칭, 물 마시기, 눈 휴식과 자세 알림으로 나만의 쉬는 습관",
-      "Gentle stretch, water, eye-rest and posture reminders for everyday breaks.",
-      "軽いストレッチ、水分補給、目の休憩、姿勢の通知で毎日の休憩習慣。",
-      "轻柔拉伸、饮水、眼睛休息及姿势提醒，培养日常休息习惯。",
-      "Мягкие напоминания о растяжке, воде, отдыхе глаз и осанке в течение дня.",
-      "Banayad na stretch, tubig, pahinga ng mata at postura para sa araw-araw."
+      "새벽 3시의 엉뚱한 주문을 풀고, 노리와 밤새 편의점을 운영하세요.",
+      "Solve quirky 3 a.m. orders and run a night mart with Nori.",
+      "午前3時の変わった注文に応え、ノリと夜のコンビニを運営。",
+      "解决凌晨三点的奇特订单，与诺里一起经营便利店。",
+      "Выполняйте необычные заказы в три часа ночи и управляйте магазином вместе с Нори.",
+      "Tuparin ang kakaibang mga order sa alas-tres ng madaling araw at patakbuhin ang tindahan kasama si Nori."
     ],
     "screens": [
-      "/upcoming/media/pausepip/ko/01.png",
-      "/upcoming/media/pausepip/ko/02.png"
+      "/upcoming/media/norisnightmart-preview-1.png",
+      "/upcoming/media/norisnightmart-preview-2.png"
     ]
   },
-  "questmio": {
-    "icon": "/upcoming/media/questmio-icon.png",
+  "veilraid": {
+    "icon": "/upcoming/media/veilraid-icon.png",
     "test": null,
     "previewOnly": true,
     "titles": [
-      "QuestMio: 하루 미션",
-      "QuestMio: Daily Missions",
-      "QuestMio: 毎日ミッション",
-      "QuestMio：每日小任务",
-      "QuestMio: Задания дня",
-      "QuestMio: Daily Missions"
+      "VeilRaid",
+      "VeilRaid",
+      "VeilRaid",
+      "VeilRaid",
+      "VeilRaid",
+      "VeilRaid"
     ],
     "shorts": [
-      "매일 작은 미션을 선택하고 기록하며 나만의 캐릭터와 컬렉션을 모아요",
-      "Choose a small daily mission, reflect and collect character rewards.",
-      "小さな日替わりミッションを選び、振り返りとキャラクター収集を楽しもう。",
-      "选择每日小任务，记录感想并收集角色奖励。",
-      "Выбирайте небольшие задания дня, записывайте мысли и собирайте персонажей.",
-      "Pumili ng munting daily mission, mag-reflect at mangolekta ng character reward."
+      "던전에서 얻은 철로 성벽을 세우고, 비밀기지에 숨긴 기병으로 역습하세요.",
+      "Mine iron, build a fortress and send hidden cavalry on a counterattack.",
+      "ダンジョンで鉄を集めて城壁を築き、隠した騎兵で反撃。",
+      "开采铁矿、修建堡垒，并派出隐藏骑兵反击。",
+      "Добывайте железо, стройте крепость и контратакуйте скрытой конницей.",
+      "Magmina ng bakal, magtayo ng kuta, at gumanti gamit ang nakatagong kabalyerya."
     ],
     "screens": [
-      "/upcoming/media/questmio/ko/01.png",
-      "/upcoming/media/questmio/ko/02.png"
+      "/upcoming/media/veilraid-preview-1.png",
+      "/upcoming/media/veilraid-preview-2.png"
     ]
   }
 });

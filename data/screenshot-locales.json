@@ -3698,6 +3698,258 @@
       "language": "id",
       "country": "kr",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.christmiles&hl=id&gl=KR"
+    },
+    {
+      "slug": "wearsays",
+      "locale": "ko",
+      "language": "ko",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.wearsays&hl=ko&gl=KR"
+    },
+    {
+      "slug": "wearsays",
+      "locale": "en",
+      "language": "en",
+      "country": "us",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.wearsays&hl=en&gl=US"
+    },
+    {
+      "slug": "wearsays",
+      "locale": "ja",
+      "language": "ja",
+      "country": "jp",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.wearsays&hl=ja&gl=JP"
+    },
+    {
+      "slug": "wearsays",
+      "locale": "zh",
+      "language": "zh-CN",
+      "country": "tw",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.wearsays&hl=zh-CN&gl=TW"
+    },
+    {
+      "slug": "wearsays",
+      "locale": "ru",
+      "language": "ru",
+      "country": "ru",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.wearsays&hl=ru&gl=RU"
+    },
+    {
+      "slug": "wearsays",
+      "locale": "fil",
+      "language": "fil",
+      "country": "ph",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.wearsays&hl=fil&gl=PH"
+    },
+    {
+      "slug": "wearsays",
+      "locale": "hi",
+      "language": "hi",
+      "country": "in",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.wearsays&hl=hi&gl=IN"
+    },
+    {
+      "slug": "wearsays",
+      "locale": "es",
+      "language": "es",
+      "country": "es",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.wearsays&hl=es&gl=ES"
+    },
+    {
+      "slug": "wearsays",
+      "locale": "pt",
+      "language": "pt-BR",
+      "country": "br",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.wearsays&hl=pt-BR&gl=BR"
+    },
+    {
+      "slug": "wearsays",
+      "locale": "fr",
+      "language": "fr",
+      "country": "fr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.wearsays&hl=fr&gl=FR"
+    },
+    {
+      "slug": "wearsays",
+      "locale": "de",
+      "language": "de",
+      "country": "de",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.wearsays&hl=de&gl=DE"
+    },
+    {
+      "slug": "wearsays",
+      "locale": "id",
+      "language": "id",
+      "country": "id",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.wearsays&hl=id&gl=ID"
+    },
+    {
+      "slug": "pausepip",
+      "locale": "ko",
+      "language": "ko",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.pausepip&hl=ko&gl=KR"
+    },
+    {
+      "slug": "pausepip",
+      "locale": "en",
+      "language": "en",
+      "country": "us",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.pausepip&hl=en&gl=US"
+    },
+    {
+      "slug": "pausepip",
+      "locale": "ja",
+      "language": "ja",
+      "country": "jp",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.pausepip&hl=ja&gl=JP"
+    },
+    {
+      "slug": "pausepip",
+      "locale": "zh",
+      "language": "zh-CN",
+      "country": "tw",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.pausepip&hl=zh-CN&gl=TW"
+    },
+    {
+      "slug": "pausepip",
+      "locale": "ru",
+      "language": "ru",
+      "country": "ru",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.pausepip&hl=ru&gl=RU"
+    },
+    {
+      "slug": "pausepip",
+      "locale": "fil",
+      "language": "fil",
+      "country": "ph",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.pausepip&hl=fil&gl=PH"
+    },
+    {
+      "slug": "pausepip",
+      "locale": "hi",
+      "language": "hi",
+      "country": "in",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.pausepip&hl=hi&gl=IN"
+    },
+    {
+      "slug": "pausepip",
+      "locale": "es",
+      "language": "es",
+      "country": "es",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.pausepip&hl=es&gl=ES"
+    },
+    {
+      "slug": "pausepip",
+      "locale": "pt",
+      "language": "pt-BR",
+      "country": "br",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.pausepip&hl=pt-BR&gl=BR"
+    },
+    {
+      "slug": "pausepip",
+      "locale": "fr",
+      "language": "fr",
+      "country": "fr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.pausepip&hl=fr&gl=FR"
+    },
+    {
+      "slug": "pausepip",
+      "locale": "de",
+      "language": "de",
+      "country": "de",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.pausepip&hl=de&gl=DE"
+    },
+    {
+      "slug": "pausepip",
+      "locale": "id",
+      "language": "id",
+      "country": "id",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.pausepip&hl=id&gl=ID"
+    },
+    {
+      "slug": "questmio",
+      "locale": "ko",
+      "language": "ko",
+      "country": "kr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.questmio&hl=ko&gl=KR"
+    },
+    {
+      "slug": "questmio",
+      "locale": "en",
+      "language": "en",
+      "country": "us",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.questmio&hl=en&gl=US"
+    },
+    {
+      "slug": "questmio",
+      "locale": "ja",
+      "language": "ja",
+      "country": "jp",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.questmio&hl=ja&gl=JP"
+    },
+    {
+      "slug": "questmio",
+      "locale": "zh",
+      "language": "zh-CN",
+      "country": "tw",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.questmio&hl=zh-CN&gl=TW"
+    },
+    {
+      "slug": "questmio",
+      "locale": "ru",
+      "language": "ru",
+      "country": "ru",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.questmio&hl=ru&gl=RU"
+    },
+    {
+      "slug": "questmio",
+      "locale": "fil",
+      "language": "fil",
+      "country": "ph",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.questmio&hl=fil&gl=PH"
+    },
+    {
+      "slug": "questmio",
+      "locale": "hi",
+      "language": "hi",
+      "country": "in",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.questmio&hl=hi&gl=IN"
+    },
+    {
+      "slug": "questmio",
+      "locale": "es",
+      "language": "es",
+      "country": "es",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.questmio&hl=es&gl=ES"
+    },
+    {
+      "slug": "questmio",
+      "locale": "pt",
+      "language": "pt-BR",
+      "country": "br",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.questmio&hl=pt-BR&gl=BR"
+    },
+    {
+      "slug": "questmio",
+      "locale": "fr",
+      "language": "fr",
+      "country": "fr",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.questmio&hl=fr&gl=FR"
+    },
+    {
+      "slug": "questmio",
+      "locale": "de",
+      "language": "de",
+      "country": "de",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.questmio&hl=de&gl=DE"
+    },
+    {
+      "slug": "questmio",
+      "locale": "id",
+      "language": "id",
+      "country": "id",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.kennethapp.questmio&hl=id&gl=ID"
     }
   ],
   "groups": [
@@ -7802,6 +8054,294 @@
         "https://play-lh.googleusercontent.com/pcsb/AEecphaCrultdV1q2S7Xqr7ru7Kts13N5EjNFCgRKPRU3163QjL_IYbHLm8y265HklXO17aCBlflG9Bfc2GEXNB7Irtb3L5Nn8PB",
         "https://play-lh.googleusercontent.com/pcsb/AEecphZHdGS6PGtnr3aqcqTBTyOYxZChds1y7pTZ8kmc3Xkj211eJcBtqTUTE2g7g4ucyKhK4YDuEHafs4HtYg7SemJXT6ANGK8",
         "https://play-lh.googleusercontent.com/pcsb/AEecphZAgGoQU3q1M-eoGyWhNzq6kDKRmqtEkfFDZ4G6V9PiFnpG6f5XWKnpV2VLWnKfUjpjFDO37_Xs19vlnunammprSVxxnVFa"
+      ]
+    },
+    {
+      "slug": "wearsays",
+      "requestedLocales": [
+        "ko"
+      ],
+      "verifiedLocale": "ko",
+      "method": "official storefront locale, publisher+package verified; unique localized gallery source; identical English fallback for additional locales",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaKvAaBhgFhwVjH1o-YP1YWEZ93NCOupy0KabZjzZLnYgOrXozBOte-aEwuwnvSMafho6OJYfPcLPJvZ3vnC4ODxquPKxxL",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbtthhylMm4PsEACNiFkZZDfNjpxW5yOJ2PYZEobTFR737LoI98vnySeoIcgFAabrDcbj4ZUH06HlkebdZqgr1MrT2HPg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYk2ID4h0noZrexSQ66VajSisNIPgBMbkp4y_9pwj5jga8_TeZgkZgusWbyL2lFuGoReXnbA9hPyOicw4YqpK0oIL_lQQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbtFKtNL33KWl_g1hwP0NKliZXXEM4DXDoMfGolu6CPAiu7gHIK1wvpCwnTfVpcqrkO6XnnjywjB8Y2kPTJjY2gdpcAA-U",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbTSnpuoaak2TR7yeuy4d1oQaT-weW6W1PuG0qhvC_DWUwc0U1ByruKzzY_PxpJl7mln9dnq8LRMuwfR5Y8smhK6trzEw"
+      ]
+    },
+    {
+      "slug": "wearsays",
+      "requestedLocales": [
+        "en",
+        "hi",
+        "es",
+        "pt",
+        "fr",
+        "de",
+        "id"
+      ],
+      "verifiedLocale": "en",
+      "method": "official storefront locale, publisher+package verified; unique localized gallery source; identical English fallback for additional locales",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbgbbZDgEqJOIQVqMcCEECT0VTjugjQRPC6SyAqPBZO2DP4-gNPgFXXmVnbOwSPfGJiUlCM6nzmUamvI8bpqLOJXY4REAg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZmf92O1NZPQmqI7q1OLEifeLPZklDAFO0rHLBSMPw-Y30jMrB3BLflQt69zG6YGzxXFdhldMshMiU8zW3qvOQ84B0Ody8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ4GwNpqL0b611RN3L4i39K2sqAsjahqSR40svUEESroa8LmNqgcVoDFtgdraFBmXPyzgFs__5cLOPfVg-1OyviEQmTEPZl",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYXFl3GRpFE0KfMvUFobZUk0RVmHTtdDHxvqUYxQhqdGq8Qf4glgUwzM7LggPXOyPo1shSVYl5zZNcciUIqaHG8Fj6Qw2E",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZByRYG6sHleL2O6YeILuLco8_DeNT_JPgO1fg0N8m0w8pO4fNnqGaVDuXtOtgLPopAR5Xe-Bp72ryT-H0rq6AGJ3VP0JDH"
+      ]
+    },
+    {
+      "slug": "wearsays",
+      "requestedLocales": [
+        "ja"
+      ],
+      "verifiedLocale": "ja",
+      "method": "official storefront locale, publisher+package verified; unique localized gallery source; identical English fallback for additional locales",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphba3TFdiqiEU0hspXfiWk3Ob9uO_OG5m_nD-M6fSf0Rwetk4Y-s--DlTDf6IoXxUE5enTq21rus6LmCRU5_qGJTyT2sqSo",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaTAuRfQXqoiouAwvKTuDQKyrxyT7McXEO_sUEIZ9saxHU66xO8omWw2DhMdDFPyFxYTMTu7-wNvRlZvx_h_aWTRxspYYA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYV7tsjyarWJ80iuYvU08xn20uG5hauPMd_1gIGVlLx22tw-LHtQnAhQDaZA34WxCtINzjbmBphibp8xiMmXFsL1_YYhg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbFiakPY_xmDdxW85grphBViTOanpGsjaSCsw9Dp7XoTLtAKbttdO55wW7mAift9k8vYwYiL8s6RyKOeXJJdAlSyODcVxU",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZkV1behER0nDMceKR_XSPyrbQ13upmwpmRRaLzlM--nvbpa4aP3foD92mbtMFoAkqLFytJH2eRImnMnFO0EEef8eDvw6U"
+      ]
+    },
+    {
+      "slug": "wearsays",
+      "requestedLocales": [
+        "zh"
+      ],
+      "verifiedLocale": "zh",
+      "method": "official storefront locale, publisher+package verified; unique localized gallery source; identical English fallback for additional locales",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZRfyWIY_2VpOW-Xo1qRtMtUiIpvKIlZLshZQ2pdkFifImJRs9dcbF-Z-rLW84TY69b7YSu4kURwV4GvfJwuEhCO6GtUuI",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphapWtXZj8s2KCj-nxhrP3DB_ol8Fe7T1IkMoTT7HeaQ8FaNCGoL3_IjPcPj4P7XB51huF37B6aP2hb84Q2d1vKVeKBCnjqk",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphazVBwju3xKBxZl7pCegzxXoWCBXl_xsx3_pCcoSsAW4SFyWYyfn31MONi2CzNIVQ1fIuTwM51ZO6G5qTHLz4gYByECJLM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaWLWddX6Oz3hrMha4M5F0Q2xtbC-P9RxWGfQKtZBO9-wU4yX8OiDzmwbJZp69a7qamCrPGcl0LH4cJDvybTTyc6URt1KID",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha8FPhKs-Nv_nMBZEYuWlGzpo8RGN7C-J_F3u5FvnkUqe-PmS6LJC4MkDBM2qkzY433cIXTaHbHxUY6diEzFyORuVDY7wA"
+      ]
+    },
+    {
+      "slug": "wearsays",
+      "requestedLocales": [
+        "ru"
+      ],
+      "verifiedLocale": "ru",
+      "method": "official storefront locale, publisher+package verified; unique localized gallery source; identical English fallback for additional locales",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphauWS0ZnKALi7UyIDn0wecB7bfzD7_sFNie2SeX8LuTlUgxyVtcjGrt0EJq2JtKSmJH1Cdeoi9rZ2Fr0mQA4R7R5Vvh1A",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYlMttzUP-XQ4trDiBEkHiazQUbaReIDC4u9LPi0ZjbmHYXkR6iBMlZV9fiNAx9qzEfbUYhLzNtVaxqjon29ABRWbzNAUE",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYzT3Tm57PKX_ttgWI3q1_LghwE92XO5oi587rmTOOgmmIE31aIjBjCMw6Js9WkLUr43VZIs1ndQCPhUyNAJiITy8Ovhw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha55Dntr8U7e_RfeEUbW8PWmDMuk2SA6DVEQ4y07lGVi9c81tfdQAv-n3u65MqK4lVayWMx2z4u4oKyfyKqxC9Ar0JMYQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYEK7NkiGzYvNBN4TodG35Es4uGFBv0KH6fkml488GAIScsfh_epZ-Fg1L0XsGhqTFcY-mjjfKkcdn5DkUJr4gbENKDUn2A"
+      ]
+    },
+    {
+      "slug": "wearsays",
+      "requestedLocales": [
+        "fil"
+      ],
+      "verifiedLocale": "fil",
+      "method": "official storefront locale, publisher+package verified; unique localized gallery source; identical English fallback for additional locales",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbfcnDVTasW8Gw8Xwys1ZCyB_SWh4tdiKoFgk2uhAVMadtJvAJmuMtXoZckDFEZAoa3QLPMDwHoltm5vmhvntwSA6nw3pg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZaJ0X1cqePJvc-pSjqKgjb7he8Mi1m9EL8KaC6uHYYcnvGQb_dlI3jY_Y3i133dCxuIvwF5G8mJIR8R_9VHZ3DPUhE978",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphasPtMTAivVwyIgzIH-52tR-gnOuK77kRZMD1Bcz8RAg4URwHL5B0GrY5gQ7B6JIaEb1eKcTiJiuEWIMNdBUfN5ZcS_Cyg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaSEYHm089Hmh3TkM95Y9af_Xx7l2A88uTSXVSZqWpLm7Egc2KGs6bXYnRvAdQyycA5wITdyg_kK3U5jNa-jfu1ZO9qI6A",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYPBOyAGP2KpsPk0HD8qe6pgEWLvbob8mN85ZYRCbSgW3KrgV3McO_Yu3iFUuSa_l_wkHgqv65VHDjcEBhpoVCSpZXzhdc"
+      ]
+    },
+    {
+      "slug": "pausepip",
+      "requestedLocales": [
+        "ko"
+      ],
+      "verifiedLocale": "ko",
+      "method": "official storefront locale, publisher+package verified; unique localized gallery source; identical English fallback for additional locales",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZNJAbQ20KT4Zzw6DwKTVzHVp4eKj06WxjvQuYl8tN0cVUgRYUa1KvW9OnbGE3Y33Cb99n21w09Fur1_pKVoWZm-95Cb98",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ6GglRohISStvk5-JW8RxikVhwxMDmADzOW39xUpJm9fQSlCNrd13eteaMKVnZjXhF41GiniJClKg-jPDYGO_NHWTAzck",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaoMExwhZtvzrnLBxiUU6cSNPcrj3m3keUtA36GE8H0tEQfIvWeD3H4CWYNF3zoT6GHYCEedFDW44gkjWLpyVHNTZis0G8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphayzAR1d0SssjdTT7b4jmLgzIkWEh88vK8UuV-KoG-YwgDUwp2OPwpTaDjS8LDjMSpbz-cvRIkXEWVM5xq3E3k9ZHaWL3w",
+        "https://play-lh.googleusercontent.com/pcsb/AEecpha4EwmctRNcSWdkIBOT6jBDs-hkG9mL-YNc3h8wCjvaLA9Ptgq1Oa9SJt_mnRForlVNCBShwx_2hYPtNt1bJNRvpLbcBGA"
+      ]
+    },
+    {
+      "slug": "pausepip",
+      "requestedLocales": [
+        "en",
+        "hi",
+        "es",
+        "pt",
+        "fr",
+        "de",
+        "id"
+      ],
+      "verifiedLocale": "en",
+      "method": "official storefront locale, publisher+package verified; unique localized gallery source; identical English fallback for additional locales",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphanpcAoxO2VgF3MtcBgJ7WYktum3w1kYjAdO09tykJj5NeAY3msubzJHdtMnSr0oJYbClS1KbiPpuJJxn3PtrwMMFvhcw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ5GW-D1LvDBajUHLb3YCr5N8D5BYhKveJwHomIu71Ju8lWbTgSSypajwCNTxZqoLM4FOIHuJbfyN0MvGd1Qx7ruP5p1z9-",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZVeVsvhXHHdiQCKfSZSKruoEbxOsY5U5HLsM4JsuM92yQ7nxjL8YKTqbEanaW7OB2sRYHAIE6R5aep5qHLxMMHazTDr60",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZWya1fGNVWw6-dNr0j1vtpDqzajlPSqyQ-i1rrrHoHgxfrUBU_Ze5g6J1QNQjmR5bANSiFI7srEzvJHNXZxfcLxBVJ5cg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY7Rf398l0humO-u_DIkczpn_8WUGkyN1gQ6ZQaQS7Zny-cEKwzn-6RSRzsRsyPKiyT_VaRmVbkP8EL27CtlzP-SGPy55A"
+      ]
+    },
+    {
+      "slug": "pausepip",
+      "requestedLocales": [
+        "ja"
+      ],
+      "verifiedLocale": "ja",
+      "method": "official storefront locale, publisher+package verified; unique localized gallery source; identical English fallback for additional locales",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaeUgIl1IO9fOCYhvGd9V9SDElFqSTJwGzHKJe0aS1IcDEUI0xkuOF7vYioSkAFOvvl2SbZ5UcOL1mSpA0KErNfgUBgVUg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbDW3xI9V0TxvRFFVUVrXa_JO2yfNsgZzpsT5U9liCyggVTlKTuPwXgzHztJTT0oeyj7T5GdWEtLehbjuO3IHuYfK8ZEC4t",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYkYHYFkvXIigCE8qtnRX1FaxNtECMiqVXaW1BEAC_Guacb8Tyq9dyJs_DHVQofMYdF4PsM46pu2OL2kAqEjT81Ui8Tcfk",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaDR25J6vFvKFjYQuYZgoARX_mw3WntZfh2Ylh7ZBOsX4J6Mu9AdLMLg5DqTr0HZAnKW55sxYhFifglahk8LgPQaMG_XPxy",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYvOGgmxmoZh1VuqL8aNMLERT5YI-SDpBFBPTwAmyJgNyydlAl281o7CBVA4Zr0lqcVCzB0k6SzvVzD2SdnkWT3DQQIgA"
+      ]
+    },
+    {
+      "slug": "pausepip",
+      "requestedLocales": [
+        "zh"
+      ],
+      "verifiedLocale": "zh",
+      "method": "official storefront locale, publisher+package verified; unique localized gallery source; identical English fallback for additional locales",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYM_7tCBDhANcMniQ0alVwenfcD73PMXOEBaQsswHPb6wovnYqGFnbtzFgiUrbb_2nxZiX8OmjiEMJzcLjBaiEuuck8FQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ68_iyNuMusaFIWrwPlNIsefNyrfaFXB3vefSpm9QyCpKShctIa5OqIpMMA8LHiaYIq2gqrKx_WW9V5v4SqvXmhmj98CKd",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZJYtBt6Fn3Ry-5_oOmbY0icVs2_zWF5SJxQw6XaklBuPPxBDKQHVssNkjoDy_csMbuvlCAzDBkvmrVXQ1oU6aKrOqs3A",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZkXcbLYyarbNUSPhqmJwBKeDfk5uK06wkkAnou5fDxXsOXPyWIpStRXH-2hqW5slRt7q1O-jJOwVksIIu-hQ5wYii-CVw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbW3d2rTgIIdkhRy_ejp5IM3-1MsW0ergf8_LIiOyveranaJXT1JCpWo40n8MiFP8bEi5GBJd5dlM-UPQBNYMO-4DGDQH0"
+      ]
+    },
+    {
+      "slug": "pausepip",
+      "requestedLocales": [
+        "ru"
+      ],
+      "verifiedLocale": "ru",
+      "method": "official storefront locale, publisher+package verified; unique localized gallery source; identical English fallback for additional locales",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphblzaWbs_jwL-7Jxo4ztSuswKGhqVVN_fLfipE8l4mfsFEKKIYBbwLupMy_efdx8IRUB_0VKRqhoSyK4oM8FrnoDN6FXt8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ46sYSZ5imEnAiUEOj0dXCipYRYjnmIFdbAnEE3DUX-ksyKFIv2pJSE7l0O31aQiwqed4exZx96in4dAOvsDHBGL6shA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYXdgJ0yaUomGHm0LHv9CGnYRPMyZf1_yUjjBA2LtzXXgcO7iljg6zFv3gcOiUlad-hy4owkqFmedi5Y1jONpPLEO2K7Q",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYbaNiQmTM8c3uqRbPxfay-PhpmfQyIdvKcKLjbwrNvukbE_WOI1PAhpCME0vkr5RwDpZcrumlxIjUoqSsSOUkSMektuw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZB-Y0uHM9_tcbFHn692qfREdxvY2xYbZDVVwWIFIA6nAanXDxuplMx1OmWpCCHGVDJzco3umIGaOSAcxEqV1dkcRQsy492"
+      ]
+    },
+    {
+      "slug": "pausepip",
+      "requestedLocales": [
+        "fil"
+      ],
+      "verifiedLocale": "fil",
+      "method": "official storefront locale, publisher+package verified; unique localized gallery source; identical English fallback for additional locales",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaMnFRbT55x87LkDieqdZ5zA3EpQjd80oIFJHxTAJNKn2MRiU12nsF9mFvlvsQwnvnZ9FDG_acA7ZS_NXfJPLqBwgEVBew",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb7jV0wv9dSxB1ETnuqcr885t7S1sjMTHX1GhfvjQGh5UKlCaJZ4faoM-0FTmLWYiuCghHSNQ6zbsGIhc0JQr1ATKCuc7qo",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaJkC0MJZ1TZaPhD-G8UD219apMYf7MuBqJoSmieS5CJ8mzXYSqi-YkfwIaLuQRb6r0SpbuoW2xtIyjjmY7j7x3oatz5V8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaomp-SUww5eILsdQSXIgXef3MKuTpZXOBI_M_nYvipXCdF06-thHZhLb_ba86EfEVjFCFDIyIldbKADN4NOiBydgBagA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY4IKV_fjistBetLi2vw7_8melQYol-yPz7cItmrklLkSbZVR8X6VY0V2kWZjeuLSx5WhCDDj54JOmqCaaQczOuJ2mISuo"
+      ]
+    },
+    {
+      "slug": "questmio",
+      "requestedLocales": [
+        "ko"
+      ],
+      "verifiedLocale": "ko",
+      "method": "official storefront locale, publisher+package verified; unique localized gallery source; identical English fallback for additional locales",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaNr1mUkBt4dkxS-7K0glUwskwuZg65LmLPdOj7vp-DljytEz5Kg6fNgdiQIcLZ021nmHw4cj2g70JmomHIMLZAew8GIA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaZi8UHycdYLcwChOnVjyE5IMM_Sm0Z0pNMYTP3m-dOZRKJ3tAU7s3-Bybo5_bO5nxN5BF22LI3Y_mOQ7yW5whd3sLCBEc",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZOnh5EbtCyGEwsDZKJ6IGNmKyz6p0oIRMGC36WbENlCoxUt10dePnRhGaRVxwW2Onw9jgRu0g1_2Uk-X5sIgE2asGu6Pk",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZoiNUtWaNteExjCkl_HAmyYO1FMiS461OVjiAQowg3b_CUyzt3F-4UT2D_C2ZsxRDyy8BwPD3gS8lIwF9zFUvIvP-WYA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb0ywWJtQAPWqi0GcIXhWgE3r3Ikre6I0DetisTebqe5rNmAShmKaJiJ9hnbYuaKbw2G3F5TJ_jZvcMfTA00S5BWLw7y9U"
+      ]
+    },
+    {
+      "slug": "questmio",
+      "requestedLocales": [
+        "en",
+        "hi",
+        "es",
+        "pt",
+        "fr",
+        "de",
+        "id"
+      ],
+      "verifiedLocale": "en",
+      "method": "official storefront locale, publisher+package verified; unique localized gallery source; identical English fallback for additional locales",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZtZnKNaaGXUk8Iqa_JVIQyYY7ev5RZgWCAVd0RLCqPSHrILcEEphyo8Eh4C40d5fwP-H7QK8aYqhRkJ5KqvBsKJslbaVI8",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbv-WGCPwp2k-TFzV0Wel8vdlaXTeZN3i9vsJz9RKZLD6nkzblnRCONHiPoIFH5AqysiJ6tWw8AIS33VoznN9tcVvUOEopy",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaJZfGE7na1RQwAmcfJBZdrnq60KQpFOeXSpSYNQPrzodXpF-JYwIk2TXO1KaG09Tg2v2IU0iMZvfpOC1FatL9SqXYCmUM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaxCniNgtngjU7B-5Iz1EBtemWxsqPsjWA8GxIX_1kGLMLzVvvwPHw-IM3CzdJfqDxZkRmWYJXq4ldcpqSJaRYCfqoW5lg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaf-fMZLhCPkAKjGAIFPvRSQmUQZTijHCGrJwnZ7AjWNaeD1Y9oBUSUD-BNuJTJivcZj6fwzRFxDFq_viezu6XB95TvVA"
+      ]
+    },
+    {
+      "slug": "questmio",
+      "requestedLocales": [
+        "ja"
+      ],
+      "verifiedLocale": "ja",
+      "method": "official storefront locale, publisher+package verified; unique localized gallery source; identical English fallback for additional locales",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ2tx1FHdwSGiXSB3ip4VcXyZv4K72IWtyvq-i-8q8NRL5h8e3oMv47lZgGTh9Xmu9VlvqIBZPGmbaeuwQTzIx4UCBb_mM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbbYSlpl-pOMP_u0cT8OYPw5Ajez4TBzd31oZ3U__xRGuqDwc_qrtrQRVl5rBJIOc2b3fsu7LVwFPQ6eSiD5iGPBLOrFWkg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphY6n_RfPHX9t46TfY01pzHXHjQf2rNoZ99klRDHDqmJzprUStHTfaKvHAt5JnFR2jG9NCW1D8wpz0J_OVPaaamILGRk8w",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZFgdeufz3CS8ZQe0mHdjN9VHJFP_iB444UTf1pZKk_2v7pViXOHS6y7ltMT2tZmzJTVJ6oGgBcaX56-IqfmetUfhqUGbw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYoUzLofaTLoazaUucy3ssrXA64cxBHZSIaqIZhRQgUUjfhIOe8vHiuHAGbvZoAY3c0TFZSZwxFn2BTFh917Z8oUH6fNMU"
+      ]
+    },
+    {
+      "slug": "questmio",
+      "requestedLocales": [
+        "zh"
+      ],
+      "verifiedLocale": "zh",
+      "method": "official storefront locale, publisher+package verified; unique localized gallery source; identical English fallback for additional locales",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaOKdLqOOXr-xGnR-BL4njFXfGUXxigI1DTxXiOITAlapiR61Wi6YbEt1hGIS7BO9r0MUgzOq3rlw7WS3IniM-Xqfz3uWRn",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYyqT0Y7Weg6FM4yIyTDNdl_rIGvWHNgTNIMnGZkrzjK01UohMQTfkm8iDV3LYPz_PHxgqfyT0BFpiYcvYb_aKkiwnYssM",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphbe-o8LgPYSK-yBd7ZtRSGyoOWN39pxItnuck4M-6Bqfr2U-HQLz4HoHl_ZxWCLUV4u0Tkg-KNuGDygFdGOxtiqvL9ktg",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb5bHr0tSsHivzrD1b4CbAftR4xFl7XWMyMb6Uavt61bpzk51L7LeQjPskgJl1Pv0C1B15LOpVdLd5hb9UF8yU5uryF-g",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZUAuODeS5tvhmyvWzG65OhgqHS1M5CNNusgrk-tBiQSPYey_0DbPpWzyZxbOmG0fWIExRnm2UiPfWp5bj4IaDDYdTaTBGO"
+      ]
+    },
+    {
+      "slug": "questmio",
+      "requestedLocales": [
+        "ru"
+      ],
+      "verifiedLocale": "ru",
+      "method": "official storefront locale, publisher+package verified; unique localized gallery source; identical English fallback for additional locales",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYje_PgYDLoQEBg9weeryzlqCJBjvpmDQ5MEghX3y31dWfsqVB5pUtrpHiFkPRuI-OhcR0jdkmssEvojp9x38aFW_DLmgo",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphYSrXVPsk5CZIst5r_9wXNvdga3GZ71K4qQeB7YTjXAzqzgD3knuKl-JSLM7OPIlrcPcVvfaAEn7pda6EtN0nG_KlyaYCPw",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaKdjVeBg2wRtHG2gBjzAylY6Ov-kJyrbwZy5OWv7FxEGLX8O8az4VPQr3KV2crwuJhYODzDIVW9k65k604HDYKtCuijlpQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaKAyqAoH4d9YBth2r5cG67odDL_qmwnZFUWP5RfYMn9IvVUmrRsheXsFQFvg722t9aIrOK75occWhVaEZEvPvtJiv8-qsB",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZlsLManE0aN9urw67OTcHJxezhB_YlNl4Admfvtvr3KwjTky0MWPN3zla3QcS9SNYcFh9qiv4Vc2NZ78WjBVNZocVe9Fo"
+      ]
+    },
+    {
+      "slug": "questmio",
+      "requestedLocales": [
+        "fil"
+      ],
+      "verifiedLocale": "fil",
+      "method": "official storefront locale, publisher+package verified; unique localized gallery source; identical English fallback for additional locales",
+      "sourceImages": [
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb6ubX-9Lk7_2PWGRRd0p-mMv22QoO1BOVjtBL6ruUP1_V-bMBEziWqfpIJOPtq44OZu1NaT-W-PKP4581GzUS5PLRN0g",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphZ4O0tH0FTXOmHZvBwZxqRA68x8kTfpVnOLGhPFkAEdSW6GIcKOLxeZqUQJQJsEt56jtUXUdzPLKvTmx-ZoK-wvj_L4XQ",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphb4FU2j5nSqw5LVjS3FYxhIlKVg63qHrlr7tvJEZaH6Szt6stGB0C3HrGjyuzQQR6mgR_L7IdBZzaYBKW6X9STcYjnGQA",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphaXcE_pm4ew2Y5JqFG-GtCIQ9V6ePEmYFUT4ZdJNLAxtTxQJnXzP-ef29NRRWQbcJeNh_ytXbDA0RIkVkQEIrjg2DS_vGos",
+        "https://play-lh.googleusercontent.com/pcsb/AEecphawWP9CKNIPjnnvlwnJUmgEz-esGaHfLDyMgJtfDGyR6gwvOUP_BUroYn3le4tsLmxzh53104uiwYCwZfFcri_wtyw33w"
       ]
     }
   ]

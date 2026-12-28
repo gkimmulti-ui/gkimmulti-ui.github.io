@@ -10,7 +10,7 @@ test('visitor midnight refreshes once across tabs resuming and a quarter boundar
  let now=new Date(2027,2,31,23,59,59).getTime(),next,count=0;
  class LocalClock extends Date{constructor(...args){super(...(args.length?args:[now]))}}
  const context={Date:LocalClock,window:listeners,document:listeners,clearTimeout(){},setTimeout(fn,ms){next={fn,ms}}};
- vm.runInNewContext(read('assets/store-feed.mjs').replace(/^export /gm,''),context);
+ vm.runInNewContext(read('assets/store-feed.mjs').replace(/^import .*$/gm,'').replace(/^export \{.*\};$/gm,'').replace(/^export /gm,''),context);
  context.localMidnight(()=>count++);
  assert(next.ms>=1000&&next.ms<1500);
  now+=next.ms;next.fn();handlers.visibilitychange();handlers.pageshow();
@@ -260,3 +260,5 @@ test('regional artwork respects local dates, fixed choices, default shuffle and 
  assert.equal(renderLandscape(root,new Date(2027,11,26),3,false,'en'),'');
  assert.equal(root.dataset.holiday,undefined);assert.equal(style['--crop-height'],undefined);
 });
+
+

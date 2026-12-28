@@ -9,7 +9,7 @@ module.exports = apps=>{
   for(const l of languages){
    const m=require('../data/store-media/'+l+'.json')[id];
    if(!m)continue;
-   a.playDescription[l]=m.description;
+   a.playDescription[l]=require('./production-description.cjs').publishedDescription(a.slug,l,m.description);
    const actual=m.verifiedLocale||l;
    if(languages.includes(actual))a.localizedScreenshots[actual]=m.shots;
   }

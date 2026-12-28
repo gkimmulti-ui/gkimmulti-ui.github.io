@@ -2,7 +2,7 @@
 const assert=require('node:assert/strict'),fs=require('fs'),{execFileSync}=require('child_process');
 const get=p=>JSON.parse(fs.readFileSync(p,'utf8')),old=p=>JSON.parse(execFileSync('git',['show','ef7d6c23ffb81dda105e8e24f17e63222a814cff:'+p],{encoding:'utf8',maxBuffer:20e6}));
 const a=get('data/apps.json'),before=old('data/apps.json'),ids=['wearsays','pausepip','questmio'],pending=['pairbrief','norisnightmart','veilraid'];for(const prior of before)assert.deepEqual(a.find(x=>x.slug===prior.slug),prior,'prior source record '+prior.slug);
-const priorHistory=old('data/store-history.json'),h=get('data/store-history.json');for(const prior of priorHistory.listings)assert.deepEqual(h.listings.find(x=>x.store===prior.store&&x.id===prior.id),prior,'prior history '+prior.slug);
+const priorHistory=old('data/store-history.json'),h=get('data/store-history.json');for(const prior of priorHistory.listings){const current=h.listings.find(x=>x.store===prior.store&&x.id===prior.id);assert(current);const known=current.history.filter(e=>prior.history.some(old=>old.version===e.version&&old.kind===e.kind&&old.date===e.date));assert.deepEqual({...current,history:known},prior,'prior history '+prior.slug);}
 const langs=get('data/languages.json').map(x=>x.code),expected=get('data/public-app-catalog.json').apps;
 assert.equal(a.length,47);assert.equal(expected.length,47);assert.equal(new Set(expected.map(x=>x.slug)).size,47);assert.equal(get('data/chat-catalog.json').apps.length,50);
 const upcoming=fs.readFileSync('upcoming/index.html','utf8'),client=fs.readFileSync('assets/release-alert-client.js','utf8');

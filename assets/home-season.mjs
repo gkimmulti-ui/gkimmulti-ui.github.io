@@ -1,7 +1,7 @@
 import {renderLandscape,watchClock} from './hero-calendar.mjs?v=region1';
 import {ic} from './seasonal.mjs?v=24d';
 import {copy} from './season-copy.mjs';
-import {storeName,events,merge,load,validate,storeAnswer,recent,withStores,releaseNote,localMidnight,preserveHistory,latestTwoDays,featuredNews} from './store-feed.mjs?v=news-20261228-production-copy';
+import {storeName,events,merge,load,validate,storeAnswer,recent,withStores,releaseNote,localMidnight,preserveHistory,latestTwoDays,featuredNews} from './store-feed.mjs?v=news-20261228-production-copy-maeum';
 export function start(){
  const {apps}=KENNETH_DATA,lang=document.documentElement.dataset.locale||'ko',ko=lang==='ko';
  const t=(copy[lang]||copy.en).split('|');

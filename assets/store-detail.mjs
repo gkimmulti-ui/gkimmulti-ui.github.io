@@ -1,4 +1,4 @@
-import {load,validate,events,imageURL,storeName,releaseNote,localMidnight,publishedDescription} from './store-feed.mjs?v=news-20261228-production-copy';
+import {load,validate,events,imageURL,storeName,releaseNote,localMidnight,publishedDescription} from './store-feed.mjs?v=news-20261228-production-copy-maeum';
 async function refresh(){
  const lang=document.documentElement.dataset.locale||'ko',slug=document.body.dataset.app;
  const [feed,p,i]=await Promise.all([load('store-history').then(validate),load('store-media/'+lang),load('store-media/ios')]);

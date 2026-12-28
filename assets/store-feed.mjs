@@ -95,7 +95,11 @@ export function events(feed){
 export function featuredNews(entries,limit=3){
  const recent=latestTwoDays(entries);
  const releases=recent.filter(e=>e.kind==='release');
- return [...releases,...entries.filter(e=>!releases.includes(e))].slice(0,limit);
+ const featured=[...releases,...entries.filter(e=>!releases.includes(e))].slice(0,limit);
+ // Keep first launches prominent, but don't hide a verified same-day update when every featured slot is a launch.
+ const newestUpdate=recent.find(e=>e.kind==='update'&&e.date===recent[0]?.date&&Number.isFinite(Date.parse(e.publishedAt)));
+ if(limit===3&&featured.length===limit&&featured.every(e=>e.kind==='release')&&newestUpdate&&!featured.includes(newestUpdate))featured.push(newestUpdate);
+ return featured;
 }
 // Promote pending apps only after a trusted storefront returns a matching public ID.
 export function withStores(catalog,feed){

@@ -26,6 +26,8 @@ const records=history.map(({slug,releasedOn,dateLabel,platform='play',screenshot
 }).sort((a,b)=>b.releasedOn.localeCompare(a.releasedOn)||a.slug.localeCompare(b.slug)||a.platform.localeCompare(b.platform));
 const asset=s=>s.startsWith('https://')?s:'/'+s;
 function releaseShots(record,lang){
+ // New Android-only releases have verified locale galleries; use their exact locale or explicit EN fallback.
+ if(record.app.androidOnly&&record.platform==='play')return shotsFor(record.app,lang).filter(s=>s.platform===record.store).map(s=>asset(s.thumb||s.src));
  if(record.screenshots.length)return record.screenshots.map(asset);
  const candidates=record.platform==='appstore'?(record.app.screenshots||[]):shotsFor(record.app,lang);
  return candidates.filter(shot=>shot.platform===record.store).map(shot=>asset(shot.thumb||shot.src));

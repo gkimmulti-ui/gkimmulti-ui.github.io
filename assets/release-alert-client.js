@@ -86,7 +86,9 @@ function renderModal(t,i,v){
  const a=alertCopy[document.documentElement.lang]||alertCopy.en;
  document.getElementById('interest-alert-heading').textContent=a[0];
  document.getElementById('interest-alert-disclosure').textContent=a[1];
- document.getElementById('interest-alert-ios-guide').textContent=a[2];
+ const iosGuide=document.getElementById('interest-alert-ios-guide');
+ iosGuide.textContent=a[2];
+ iosGuide.hidden=['pairbrief','norisnightmart','veilraid'].includes(app);
  const privacy=document.getElementById('interest-alert-privacy');privacy.textContent=a[3];privacy.href='/upcoming/alert-privacy.html#'+encodeURIComponent(document.documentElement.lang);
  const msg=document.getElementById('interest-alert-status');
  msg.textContent=statusMessage?(statusMessage[0]==='info'?i:t)[statusMessage[1]]:configFailed?i[2]:availabilityKnown&&config?.enabled!==true?i[0]:availabilityKnown&&!supported()?t[3]:'';

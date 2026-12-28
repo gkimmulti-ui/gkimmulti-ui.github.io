@@ -11,7 +11,7 @@ const sources=require('../data/store-sources.json');
 const {site}=require('../data/search-config.json');
 const seoCopy=require('../data/seo-copy.json');
 const searchIntents=require('../data/search-intents.json');
-const {card,filters,escape,heroEntries,heroSlides,homePath,appPath,shotsFor,asset}=require('../assets/home.js');
+const {card,filters,escape,heroEntries,heroSlides,homePath,appPath,shotsFor,screenshotLocale,asset}=require('../assets/home.js');
 const languageConfig=require('../data/languages.json');
 const extraLanguages=require('../data/extra-languages.json');
 const languages=languageConfig.map(l=>l.code);
@@ -106,7 +106,10 @@ function releaseAnnouncement(lang){
   const {app,store,storeUrl,platform}=record;
   const name=escape(local(app.name,lang));
   const shot=releaseShots(record,lang)[0];
-  return `<div class="release-announcement-card" style="display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap" data-release-app="${app.slug}" data-release-platform="${platform}"><a href="${appPath(app,lang)}">${shot?`<img src="${escape(shot)}" alt="" width="28" height="48" loading="lazy" referrerpolicy="no-referrer">`:`<img src="/${app.icon}" alt="" width="26" height="26" loading="lazy">`}${name}</a><a href="${escape(storeUrl)}" target="_blank" rel="noopener noreferrer">${store} ↗</a></div>`;
+  const screenshotLanguage=app.androidOnly?screenshotLocale(app,lang):null;
+  const languageAttr=screenshotLanguage?' data-screenshot-locale="'+screenshotLanguage+'"':'';
+  const screenshotLabel=screenshotLanguage&&screenshotLanguage!==lang?' <small class="release-image-language" aria-label="'+escape(t('gallery.fallbackEnglish',lang))+'">EN</small>':'';
+  return `<div class="release-announcement-card" style="display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap" data-release-app="${app.slug}" data-release-platform="${platform}"${languageAttr}><a href="${appPath(app,lang)}">${shot?`<img src="${escape(shot)}" alt="" width="28" height="48" loading="lazy" referrerpolicy="no-referrer">`:`<img src="/${app.icon}" alt="" width="26" height="26" loading="lazy">`}${name}${screenshotLabel}</a><a href="${escape(storeUrl)}" target="_blank" rel="noopener noreferrer">${store} ↗</a></div>`;
  }).join('');
  return `<aside class="release-announcement" id="latest-releases" aria-label="${escape(heading)}"><div class="release-announcement-heading"><strong>${escape(heading)}</strong><time datetime="${date}">${date}</time><a href="/upcoming/?lang=${lang}#released">${escape(historyLabel)} ↗</a></div><div class="release-announcement-apps">${cards}</div></aside>`;
 }

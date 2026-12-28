@@ -241,4 +241,4 @@
   }
 })();
 /* Persistent homepage assistant; guarded to keep Node build renderer unchanged. */
-if(typeof window!=='undefined' && document.querySelector('#app-grid')) import('/assets/home-season.mjs?v=ui-20261227-release-priority').then(m=>m.start()).catch(console.warn);
+if(typeof window!=='undefined' && document.querySelector('#app-grid')) import('/assets/home-season.mjs?v=ui-20261228-production-copy').then(m=>m.start()).catch(console.warn);

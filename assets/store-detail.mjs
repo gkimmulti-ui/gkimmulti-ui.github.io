@@ -1,4 +1,4 @@
-import {load,validate,events,imageURL,storeName,releaseNote,localMidnight} from './store-feed.mjs?v=news-20261227-release-priority';
+import {load,validate,events,imageURL,storeName,releaseNote,localMidnight,publishedDescription} from './store-feed.mjs?v=news-20261228-production-copy';
 async function refresh(){
  const lang=document.documentElement.dataset.locale||'ko',slug=document.body.dataset.app;
  const [feed,p,i]=await Promise.all([load('store-history').then(validate),load('store-media/'+lang),load('store-media/ios')]);
@@ -16,7 +16,7 @@ async function refresh(){
    const label=document.createElement('summary');label.textContent=source;
    desc.append(label,document.createElement('p'));log.before(desc);
   }
-  desc.querySelector('p').textContent=m.description;
+  desc.querySelector('p').textContent=apple?m.description:publishedDescription(slug,lang,m.description);
   if(!document.querySelector('.store-options a[href*="'+(apple?'apps.apple.com':'play.google.com')+'"]')){
    const link=document.createElement('a');link.href=o.url;link.className='app-detail-link';link.textContent=source+' ↗';
    document.querySelector('.app-downloads').prepend(link);

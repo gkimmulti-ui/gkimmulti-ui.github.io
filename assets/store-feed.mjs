@@ -1,3 +1,5 @@
+import {publishedDescription,obsolete} from './production-description.mjs?v=20261228-christ-miles';
+export {publishedDescription,obsolete};
 // Storefront content is untrusted. Keep the URL allowlist shared with the Worker.
 export const imageURL=s=>typeof s==='string'&&/^https:\/\/(?:play-lh\.googleusercontent\.com|is\d+-ssl\.mzstatic\.com)\/[\w./=+-]+$/.test(s);
 export const storeName=o=>o.store==='ios'?'App Store':'Google Play';
@@ -132,7 +134,7 @@ export function merge(apps,feed,lang,play,apple){
   const media=(ios?apple:play)?.[o.id];
   if(media?.shots?.length&&media.shots.every(s=>imageURL(s.sourceUrl)&&Number.isInteger(s.width)&&Number.isInteger(s.height))){
    if(ios){a.iosShots=media.shots;a.iosDescription=media.description}
-   else{const actual=media.verifiedLocale||lang;if(actual===lang||actual==='en')a.localizedScreenshots[actual]=media.shots;a.playDescription[lang]=media.description}
+   else{const actual=media.verifiedLocale||lang;if(actual===lang||actual==='en')a.localizedScreenshots[actual]=media.shots;a.playDescription[lang]=publishedDescription(a.slug,lang,media.description)}
   }
   a.updates=(a.updates||[]).filter(x=>x.store!==o.store).concat(o.history.map(e=>({...e,store:o.store}))).sort((a,b)=>b.date.localeCompare(a.date));
  }

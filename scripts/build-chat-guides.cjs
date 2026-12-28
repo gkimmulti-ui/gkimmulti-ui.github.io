@@ -23,5 +23,59 @@ const apps={};for(const a of source){const usage={},limits={},version={};
 // Light Wall legacy published copy included obsolete custom-lock controls. Use only verified current Android system wallpaper and manual iOS behavior.
 apps.lightwall.usage={"ko":["앱 안에서 성전 사진과 말씀을 살펴보세요.","Android에서는 앱의 공식 잠금화면 배경 설정을 이용하세요.","iPhone에서는 시스템 설정에서 잠금화면 배경을 직접 선택해야 합니다."],"en":["Explore temple photos and inspirational messages in the app.","On Android, use the app's official lock-screen wallpaper settings.","On iPhone, choose a lock-screen wallpaper manually in the system settings."],"ja":["アプリ内で神殿写真とメッセージを確認してください。","Androidではアプリの公式ロック画面壁紙設定を利用してください。","iPhoneではシステム設定でロック画面の壁紙を手動で選択してください。"],"zh":["在应用内查看圣殿照片和启发性文字。","Android 上使用应用的官方锁屏壁纸设置。","iPhone 上需要在系统设置内手动选择锁屏壁纸。"],"ru":["Просматривайте фотографии храмов и духовные тексты в приложении.","На Android используйте настройки официальных обоев экрана блокировки в приложении.","На iPhone выбирайте обои экрана блокировки вручную в системных настройках."],"fil":["Tingnan ang mga larawan ng templo at mga mensahe sa app.","Sa Android, gamitin ang opisyal na lock-screen wallpaper settings ng app.","Sa iPhone, piliin nang manu-mano ang lock-screen wallpaper sa system settings."]};
 apps.lightwall.limits={"ko":["Android 잠금화면 배경 변경 시점은 기기·운영체제·백그라운드 실행 조건에 따라 다를 수 있습니다. 앱은 시스템 잠금 인증을 대체하지 않습니다.","iPhone에서는 앱이 잠금화면 배경을 자동 변경하지 않습니다."],"en":["Android wallpaper update timing depends on the device, OS and background restrictions. The app does not replace system lock authentication.","The app does not change the iPhone lock-screen wallpaper automatically."],"ja":["Androidの壁紙変更時期は端末、OS、バックグラウンドの制限によって異なります。システムのロック認証は置き換えません。","iPhoneではアプリがロック画面の壁紙を自動変更しません。"],"zh":["Android 壁纸更换时机受设备、系统和后台限制影响；应用不会替代系统锁屏身份验证。","应用不会自动更换 iPhone 锁屏壁纸。"],"ru":["Время смены обоев Android зависит от устройства, ОС и ограничений фоновой работы. Приложение не заменяет системную разблокировку.","На iPhone приложение не меняет обои экрана блокировки автоматически."],"fil":["Nakadepende sa device, OS at background restrictions ang oras ng pagbabago ng Android wallpaper. Hindi pinapalitan ng app ang system lock authentication.","Hindi awtomatikong binabago ng app ang iPhone lock-screen wallpaper."]};
+// MBTI 16MODE: reviewed Android production guide; do not generalize local records to all data or to iOS.
+apps['16mode'].usage={
+  "ko": [
+    "Android에서는 16가지 모드 캐릭터를 만나고, 100개 퀘스트 중 하나를 선택해 집중 타이머를 사용할 수 있습니다.",
+    "완료한 뒤 메모를 적고 성장 기록을 돌아보거나 앱 링크가 포함된 카드를 공유할 수 있습니다."
+  ],
+  "en": [
+    "On Android, meet 16 mode characters, choose from 100 quests and use a focus timer.",
+    "After completing a quest, record a reflection, review progress and share a card with the app link."
+  ],
+  "ja": [
+    "Androidでは16のモードのキャラクターに出会い、100のクエストから一つを選んで集中タイマーを使えます。",
+    "完了後に感想を記録し、成長を振り返ったり、アプリのリンク付きカードを共有したりできます。"
+  ],
+  "zh": [
+    "在 Android 上认识 16 种模式的角色，从 100 个任务中选择一个并使用专注计时器。",
+    "完成后记录感想、回顾成长，也可以分享带应用链接的卡片。"
+  ],
+  "ru": [
+    "В Android познакомьтесь с персонажами 16 режимов, выберите одно из 100 заданий и запустите таймер концентрации.",
+    "После выполнения запишите впечатления, просмотрите прогресс или поделитесь карточкой со ссылкой на приложение."
+  ],
+  "fil": [
+    "Sa Android, kilalanin ang mga karakter ng 16 na mode, pumili sa 100 misyon at gamitin ang focus timer.",
+    "Pagkatapos, itala ang karanasan, balikan ang progreso o magbahagi ng kard na may link ng app."
+  ]
+};
+apps['16mode'].limits={
+  "ko": [
+    "Android 앱의 기록은 기기에 보관하며 암호화 백업을 선택할 수 있습니다. 이는 모든 데이터가 서버로 전송되지 않는다는 뜻은 아닙니다.",
+    "광고 및 고객지원 관련 데이터는 각 플랫폼의 최신 개인정보처리방침과 스토어 정보에서 확인하세요. 이 앱은 전문 심리 진단을 제공하지 않습니다."
+  ],
+  "en": [
+    "Android records stay on the device, with an encrypted backup option. This statement applies to records.",
+    "For advertising and support data, consult the current privacy policy and store listing for your platform. The app does not provide a clinical assessment."
+  ],
+  "ja": [
+    "Androidの記録は端末に保存され、暗号化バックアップを選べます。これは記録に関する説明です。",
+    "広告やサポートに関するデータは、各プラットフォームの最新のプライバシーポリシーとストア情報をご確認ください。専門的な診断は行いません。"
+  ],
+  "zh": [
+    "Android 版记录保存在设备上，可选择加密备份。这只说明记录的保存方式。",
+    "广告及客户支持相关数据请参阅相应平台的最新隐私政策和商店信息。本应用不提供专业心理诊断。"
+  ],
+  "ru": [
+    "Записи Android хранятся на устройстве; доступна зашифрованная резервная копия. Это относится именно к записям.",
+    "Сведения о данных для рекламы и поддержки см. в актуальной политике конфиденциальности и магазине вашей платформы. Приложение не проводит диагностику."
+  ],
+  "fil": [
+    "Ang mga tala sa Android ay nasa device at may opsyon para sa naka-encrypt na backup. Tumutukoy ito sa mga tala lamang.",
+    "Para sa data na nauugnay sa ads at suporta, tingnan ang kasalukuyang privacy policy at store listing ng iyong platform. Hindi ito nagbibigay ng klinikal na pagsusuri."
+  ]
+};
+
 fs.writeFileSync(path.join(root,'data/chat-guides.json'),JSON.stringify({schema:1,apps})+'\n');
 console.log('Official guide excerpts: '+Object.keys(apps).length+' app records; locales '+locales.join(', '));

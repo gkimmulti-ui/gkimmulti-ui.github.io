@@ -4,8 +4,8 @@
     "path": "index.html",
     "lang": "ko",
     "app": null,
-    "lastmod": "2026-12-29",
-    "sha256": "c911f73bd64b7cd6edd8ef30b77e4f7b23b5193559541ef946b6ec0edb220bf0"
+    "lastmod": "2026-12-30",
+    "sha256": "51f73fbb3d481907569574410f7b241ea7ddc6600809dcc8b0cabd4bd23faed0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/wearsays/",
@@ -308,8 +308,8 @@
     "path": "apps/lightled/index.html",
     "lang": "ko",
     "app": "lightled",
-    "lastmod": "2026-12-29",
-    "sha256": "104e8093380ecba25c024a31ebf37c95180b57b81593026fd5acb3cc1fe3a6d3"
+    "lastmod": "2026-12-30",
+    "sha256": "c081e1fc5ff2934a7e56e7ea641efe746bea09165592604e19e38a674d056442"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/lotto/",
@@ -332,8 +332,8 @@
     "path": "apps/16mode/index.html",
     "lang": "ko",
     "app": "16mode",
-    "lastmod": "2026-12-29",
-    "sha256": "93f57a70a9c11d00efb26457883d660320b1f731f78cdf0c4713944508fcaa54"
+    "lastmod": "2026-12-30",
+    "sha256": "3da5635226160939faaefa3156a0cd477b8cd5935ea104d4f9b78e9cceb5a99a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/apps/dottomint/",
@@ -388,8 +388,8 @@
     "path": "en/index.html",
     "lang": "en",
     "app": null,
-    "lastmod": "2026-12-29",
-    "sha256": "b1bd0032e90de401f86f48fb82a8bb7a6da575cf9d3b17a47b85376843f40319"
+    "lastmod": "2026-12-30",
+    "sha256": "01751c8b089195427cbda7bf29d329b9420490e58f26a7b52989624e621e3eef"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/wearsays/",
@@ -692,8 +692,8 @@
     "path": "en/apps/lightled/index.html",
     "lang": "en",
     "app": "lightled",
-    "lastmod": "2026-12-29",
-    "sha256": "d8933c0bdd524ee74658256ac3b7447dd123df56ee49d3162a3547672abf9d52"
+    "lastmod": "2026-12-30",
+    "sha256": "104704249b9d568e61c7a052c686a9737c1d79b541e9722bbf1536174e2deeef"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/lotto/",
@@ -716,8 +716,8 @@
     "path": "en/apps/16mode/index.html",
     "lang": "en",
     "app": "16mode",
-    "lastmod": "2026-12-29",
-    "sha256": "35f0a8fa2a424ed5a0d76835bccdba88c7b1ccf7fd91a36945a697de6b6475dc"
+    "lastmod": "2026-12-30",
+    "sha256": "285b72414db2d14796bd300b1de010794d814f8e822a70c3d2e9f8de1d8a0c6b"
   },
   {
     "url": "https://gkimmulti-ui.github.io/en/apps/dottomint/",
@@ -772,8 +772,8 @@
     "path": "ja/index.html",
     "lang": "ja",
     "app": null,
-    "lastmod": "2026-12-29",
-    "sha256": "104bc8fe5ae61e39434a43e487863db2df0809a3ae80d01a723916fa5aeb22b7"
+    "lastmod": "2026-12-30",
+    "sha256": "9aff2c993b565f6fd9d03723497f0458eb3220e518485b683a8a3d7a323612ba"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/wearsays/",
@@ -1076,8 +1076,8 @@
     "path": "ja/apps/lightled/index.html",
     "lang": "ja",
     "app": "lightled",
-    "lastmod": "2026-12-29",
-    "sha256": "1d173a4b64aa8e05fbbda13ecb0b7f11985b9a372611ac05eb44be2b0598b09f"
+    "lastmod": "2026-12-30",
+    "sha256": "83abd1b71c30187f3614ff3f6f622bb66f76286f956043331863ddc5af17eaae"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/lotto/",
@@ -1100,8 +1100,8 @@
     "path": "ja/apps/16mode/index.html",
     "lang": "ja",
     "app": "16mode",
-    "lastmod": "2026-12-29",
-    "sha256": "5b43e95dec4f16e303fc05f9d081fcee8d625a5f19b1314289705a763cfffb71"
+    "lastmod": "2026-12-30",
+    "sha256": "224fe675f7ca82e8fe6251c7f82f5e9cc90a0e30975da0d924fd020d4249042a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ja/apps/dottomint/",
@@ -1156,8 +1156,8 @@
     "path": "zh/index.html",
     "lang": "zh",
     "app": null,
-    "lastmod": "2026-12-29",
-    "sha256": "ce6eea711973fba83eb8e798cdbb7b2b2817cb18b7d651a1893c49ce9e2852e0"
+    "lastmod": "2026-12-30",
+    "sha256": "bfa82416486ca95714627e1101819f902155a45368f23ea700c3e9b7ee21ec0e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/wearsays/",
@@ -1460,8 +1460,8 @@
     "path": "zh/apps/lightled/index.html",
     "lang": "zh",
     "app": "lightled",
-    "lastmod": "2026-12-29",
-    "sha256": "919e891b1ceb86c7b39516a535ca89f733b2aa5cdf399d3149c00a8999ebda16"
+    "lastmod": "2026-12-30",
+    "sha256": "4276bb7adbfe4911f781e96bee27dd4b4dfa5d57c0af01bae2d1dca586c22031"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/lotto/",
@@ -1484,8 +1484,8 @@
     "path": "zh/apps/16mode/index.html",
     "lang": "zh",
     "app": "16mode",
-    "lastmod": "2026-12-29",
-    "sha256": "7abd58639bedcde6d7fb3f5f7e97c67fe3210bb9facbe800f62404bd46e58071"
+    "lastmod": "2026-12-30",
+    "sha256": "252566b869b88e4bb7cfca45259d344fbcbad88a08729943d3d0c075d5218069"
   },
   {
     "url": "https://gkimmulti-ui.github.io/zh/apps/dottomint/",
@@ -1540,8 +1540,8 @@
     "path": "ru/index.html",
     "lang": "ru",
     "app": null,
-    "lastmod": "2026-12-29",
-    "sha256": "95e4cd91e21dd1c7646c676646b3a720304b9805bffb6320106182a5050a5e04"
+    "lastmod": "2026-12-30",
+    "sha256": "194e1851bbf72f700d5698a3369b69a2f5676971ea39adfffdb5227c8d912c2f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/wearsays/",
@@ -1844,8 +1844,8 @@
     "path": "ru/apps/lightled/index.html",
     "lang": "ru",
     "app": "lightled",
-    "lastmod": "2026-12-29",
-    "sha256": "064bf4dc57c890f4585be85a104208566c81b932fe9f516208910a8eddf8ddca"
+    "lastmod": "2026-12-30",
+    "sha256": "09824cb7315bddb13f57ec0850015b9fdf2001bbcbbfdfbb34d3c689e2b78ff3"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/lotto/",
@@ -1868,8 +1868,8 @@
     "path": "ru/apps/16mode/index.html",
     "lang": "ru",
     "app": "16mode",
-    "lastmod": "2026-12-29",
-    "sha256": "c6a18a9ace70590cb8ac7894d47711c6ca2237777a2aed1e83a942001e0e5fd8"
+    "lastmod": "2026-12-30",
+    "sha256": "769b65b7b816a4a73e43060ae6fd70811d296350f7511ec19f54bf1edee9a27d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/ru/apps/dottomint/",
@@ -1924,8 +1924,8 @@
     "path": "fil/index.html",
     "lang": "fil",
     "app": null,
-    "lastmod": "2026-12-29",
-    "sha256": "7172e00c0f139a4d9fa505b11d81e7a7a5f2c35c296fcac6c7b597de366e45bb"
+    "lastmod": "2026-12-30",
+    "sha256": "091b1a67a50e35c850d67689c279bcb1e3d122e49ee929be0ac32011610637c0"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/wearsays/",
@@ -2228,8 +2228,8 @@
     "path": "fil/apps/lightled/index.html",
     "lang": "fil",
     "app": "lightled",
-    "lastmod": "2026-12-29",
-    "sha256": "e491e60e5a366833a273d7341ec82a0c76385497e243e78407348053feb393ce"
+    "lastmod": "2026-12-30",
+    "sha256": "ec3ad9657da6a20a00181f1e76f39f021148c8e24577ae320d5963a9dd98746e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/lotto/",
@@ -2252,8 +2252,8 @@
     "path": "fil/apps/16mode/index.html",
     "lang": "fil",
     "app": "16mode",
-    "lastmod": "2026-12-29",
-    "sha256": "6ae85bec1757fd836ffef0b486204264cd12b55c6d2f493931d1c470972035e0"
+    "lastmod": "2026-12-30",
+    "sha256": "4fdc73fa25ea0c12c739baa1f8c8fbf5102a178de8602ac865403e48fcda399d"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fil/apps/dottomint/",
@@ -2308,8 +2308,8 @@
     "path": "hi/index.html",
     "lang": "hi",
     "app": null,
-    "lastmod": "2026-12-29",
-    "sha256": "05cd6ca7d49c25f9daed8d92c37c461ebaa7e5e6cd265ad089a5a7e9941dcfb3"
+    "lastmod": "2026-12-30",
+    "sha256": "47b7e0dd56daff7168c9ebd068ec2d334e9ca7624e65105a411503979dc8587a"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/wearsays/",
@@ -2612,8 +2612,8 @@
     "path": "hi/apps/lightled/index.html",
     "lang": "hi",
     "app": "lightled",
-    "lastmod": "2026-12-29",
-    "sha256": "5ce60bccc60f195bccd692b2ab57fc4b30f0cbae5384cd8bf3d7c5be3352c926"
+    "lastmod": "2026-12-30",
+    "sha256": "80985bab6f02fcddce357111800b2c720118b08f505ae13e8d1f8c2682511ba6"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/lotto/",
@@ -2636,8 +2636,8 @@
     "path": "hi/apps/16mode/index.html",
     "lang": "hi",
     "app": "16mode",
-    "lastmod": "2026-12-29",
-    "sha256": "61374f04ced204a6787a72b45b05eb628a669db094ccb588a5dd3e66236adc2e"
+    "lastmod": "2026-12-30",
+    "sha256": "83276e08e68d041284f9f589f866db6e80c7b7e0608b160bcf1f937871d5a50e"
   },
   {
     "url": "https://gkimmulti-ui.github.io/hi/apps/dottomint/",
@@ -2692,8 +2692,8 @@
     "path": "es/index.html",
     "lang": "es",
     "app": null,
-    "lastmod": "2026-12-29",
-    "sha256": "6c920d189d926da036453bf41c95c3ace86c4c2cefa706d40f37f6fce208b458"
+    "lastmod": "2026-12-30",
+    "sha256": "add2ba97ed270370844a93b3f62280f07b804d6b0dc47622911c3815dca413d2"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/wearsays/",
@@ -2996,8 +2996,8 @@
     "path": "es/apps/lightled/index.html",
     "lang": "es",
     "app": "lightled",
-    "lastmod": "2026-12-29",
-    "sha256": "2b4cd0079e45f10a9838acf1891034c04231e8bea957ac5d4b0516f65ad26f26"
+    "lastmod": "2026-12-30",
+    "sha256": "c2fd4e504da5fa435094cda7ef70c225a7353ea84aabda3d96c8c2684773c376"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/lotto/",
@@ -3020,8 +3020,8 @@
     "path": "es/apps/16mode/index.html",
     "lang": "es",
     "app": "16mode",
-    "lastmod": "2026-12-29",
-    "sha256": "3185700c47dd2cc351ab1bced1b51c4bf77eda8fa6b8b130cef0eda29ba1c6c3"
+    "lastmod": "2026-12-30",
+    "sha256": "3ddade49146286044220d02619617c41417197ba8b26db5f9ecb2d028ce463da"
   },
   {
     "url": "https://gkimmulti-ui.github.io/es/apps/dottomint/",
@@ -3076,8 +3076,8 @@
     "path": "pt/index.html",
     "lang": "pt",
     "app": null,
-    "lastmod": "2026-12-29",
-    "sha256": "7e7c3bb68d6c5ff2dfc7f13ff9f08c4b47650b8f9bd2f2769ff7ba80c1d368ca"
+    "lastmod": "2026-12-30",
+    "sha256": "87814b4efd46c0f444ca824c34ab008f8f5f4c15a10d47bba1408a40237acdee"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/wearsays/",
@@ -3380,8 +3380,8 @@
     "path": "pt/apps/lightled/index.html",
     "lang": "pt",
     "app": "lightled",
-    "lastmod": "2026-12-29",
-    "sha256": "c0904f33c94af1d68e974220b6d8216ba0bfc7f30872ca573223e2cea10ad7a7"
+    "lastmod": "2026-12-30",
+    "sha256": "cc930fdac92ff0163d9c2f449df04908a2bd30fe03dcddd52682ed6178fc84fe"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/lotto/",
@@ -3404,8 +3404,8 @@
     "path": "pt/apps/16mode/index.html",
     "lang": "pt",
     "app": "16mode",
-    "lastmod": "2026-12-29",
-    "sha256": "b60047e8120796379a8ca23462ceefe87a4225db47bc1bee011282ff8438c8c0"
+    "lastmod": "2026-12-30",
+    "sha256": "490d26e9ea10052350c6f42aad997d6197434df6a6c043553cf302efce6c45df"
   },
   {
     "url": "https://gkimmulti-ui.github.io/pt/apps/dottomint/",
@@ -3460,8 +3460,8 @@
     "path": "fr/index.html",
     "lang": "fr",
     "app": null,
-    "lastmod": "2026-12-29",
-    "sha256": "0aa3805fee98037711d1da91590f444e2dd32379b918889b5e7df4f91f84cd54"
+    "lastmod": "2026-12-30",
+    "sha256": "9ade39a2bc1deb361477720575df0a340583e9bd1b8066a8ed152f12499db354"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/wearsays/",
@@ -3764,8 +3764,8 @@
     "path": "fr/apps/lightled/index.html",
     "lang": "fr",
     "app": "lightled",
-    "lastmod": "2026-12-29",
-    "sha256": "a88ff78f0b5cc61c2cb3dc608e720aad1d4ae20a97c5000a2a4197bea7368a4c"
+    "lastmod": "2026-12-30",
+    "sha256": "9fd1a2a9534ddd842051deb01a1847393da3c8fa6b7aefa522f913965bb06c5c"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/lotto/",
@@ -3788,8 +3788,8 @@
     "path": "fr/apps/16mode/index.html",
     "lang": "fr",
     "app": "16mode",
-    "lastmod": "2026-12-29",
-    "sha256": "96088d15669d201f3a66db12cc01b24a05e813a4eec9f7290e4f4ac55e405542"
+    "lastmod": "2026-12-30",
+    "sha256": "da7ad47b8d5d324a107c98565abcdd1fa65476cf4455a89c630c45c7006998a9"
   },
   {
     "url": "https://gkimmulti-ui.github.io/fr/apps/dottomint/",
@@ -3844,8 +3844,8 @@
     "path": "de/index.html",
     "lang": "de",
     "app": null,
-    "lastmod": "2026-12-29",
-    "sha256": "373af46e151b4ad3fc53e4110ca8116cedf78b23473e5bca02f78b6b054d2291"
+    "lastmod": "2026-12-30",
+    "sha256": "16422c0f5c650db99a863f260e3c12f5e635b6c5d559aee934806ffedada3f13"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/wearsays/",
@@ -4148,8 +4148,8 @@
     "path": "de/apps/lightled/index.html",
     "lang": "de",
     "app": "lightled",
-    "lastmod": "2026-12-29",
-    "sha256": "ace092091ec0c9508d203a24fd716a40b1455d11f13fc266f955a34daeac6261"
+    "lastmod": "2026-12-30",
+    "sha256": "f33a90671e4d17c1f093583f8164be489f44f080b4a705d02c68b1a767153d4f"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/lotto/",
@@ -4172,8 +4172,8 @@
     "path": "de/apps/16mode/index.html",
     "lang": "de",
     "app": "16mode",
-    "lastmod": "2026-12-29",
-    "sha256": "8059021718953ab673e055e563acefaef64496491219d7e0bf3f321278bf5f03"
+    "lastmod": "2026-12-30",
+    "sha256": "81dd1a1fd988dab551233529913e3ba8513ccb70659e0d15c8bb08f6d9117fef"
   },
   {
     "url": "https://gkimmulti-ui.github.io/de/apps/dottomint/",
@@ -4228,8 +4228,8 @@
     "path": "id/index.html",
     "lang": "id",
     "app": null,
-    "lastmod": "2026-12-29",
-    "sha256": "2b7a52c83c7e06306fb8040a9cc8b609c77c8abff122b8e8b1f4a186f7f4f30b"
+    "lastmod": "2026-12-30",
+    "sha256": "e642e0b52f46f7a47e7900bc94ea2a48f4f62417c31057d5dee611347580c8c3"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/wearsays/",
@@ -4532,8 +4532,8 @@
     "path": "id/apps/lightled/index.html",
     "lang": "id",
     "app": "lightled",
-    "lastmod": "2026-12-29",
-    "sha256": "4da3451dac25d1a6fac009a6c289ef614b241a09fca7d118d067bc9814ffca1e"
+    "lastmod": "2026-12-30",
+    "sha256": "d9912b66abf6e8752f9aaf96f67791a6a7604d896542a3a2d8cdc447baad3862"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/lotto/",
@@ -4556,8 +4556,8 @@
     "path": "id/apps/16mode/index.html",
     "lang": "id",
     "app": "16mode",
-    "lastmod": "2026-12-29",
-    "sha256": "af5dfcd94c0d6b9fbd9ab5a7d032136970163c94d8ed7feb3067ea2d283c798f"
+    "lastmod": "2026-12-30",
+    "sha256": "fe80e6bfdd0e15e8ba6797742c963eb77b69808be40a48aa166f13ecdfb81770"
   },
   {
     "url": "https://gkimmulti-ui.github.io/id/apps/dottomint/",

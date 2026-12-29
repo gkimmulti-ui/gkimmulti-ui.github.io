@@ -269,6 +269,27 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-29",
+          "publishedAt": "2026-12-28T23:38:55Z",
+          "version": "1.0.7",
+          "kind": "update",
+          "notes": "• 설정에 공지사항과 1:1 문의를 추가했어요.\n• 광고와 iCloud 수동 백업에 대한 개인정보 수집·이용 및 국외이전 동의를 각각 선택하고 언제든 변경할 수 있어요.\n• 앱 추적을 허용하지 않아도 기기에 일정을 기록하고 알림을 받을 수 있어요.\n• iCloud 수동 백업에는 백업 대상 항목의 메모와 사진도 포함돼요. 지정된 건강 관련 항목과 음성 파일은 제외돼요.\n• iOS 27과 iPadOS 27에서 앱이 안정적으로 시작되도록 개선했어요.",
+          "translations": {
+            "en": "Added notices and individual inquiries in Settings. You can separately choose and change at any time your consent to personal data collection and use and international transfer for advertising and manual iCloud backup. You can record schedules on your device and receive reminders even without allowing app tracking. Manual iCloud backups now include notes and photos for the items being backed up; designated health-related items and audio files are excluded. Improved launch stability on iOS 27 and iPadOS 27.",
+            "ja": "設定にお知らせと個別のお問い合わせを追加しました。広告とiCloud手動バックアップについて、個人情報の収集・利用および国外移転の同意を個別に選択し、いつでも変更できます。アプリのトラッキングを許可しなくても、端末に予定を記録し通知を受け取れます。iCloud手動バックアップには対象項目のメモと写真も含まれます。指定の健康関連項目と音声ファイルは除外されます。iOS 27とiPadOS 27での起動の安定性を改善しました。",
+            "zh": "设置中新增公告和一对一咨询。可分别选择广告与iCloud手动备份相关的个人信息收集、使用和跨境传输同意，并随时更改。即使不允许应用跟踪，也能在设备上记录日程并接收提醒。iCloud手动备份现包含备份对象的备忘录和照片，但不包含指定的健康相关项目和音频文件。改善了iOS 27和iPadOS 27上的启动稳定性。",
+            "ru": "В настройки добавлены объявления и индивидуальные обращения. Согласие на сбор и использование персональных данных и их трансграничную передачу для рекламы и ручного резервного копирования iCloud можно выбирать отдельно и менять в любое время. Даже без разрешения на отслеживание приложения можно записывать планы на устройстве и получать напоминания. Ручная копия iCloud теперь включает заметки и фотографии резервируемых записей; определённые данные о здоровье и аудиофайлы исключены. Повышена стабильность запуска на iOS 27 и iPadOS 27.",
+            "fil": "Idinagdag sa Settings ang mga anunsyo at indibidwal na tanong. Maaaring hiwalay na piliin at baguhin anumang oras ang pahintulot sa pagkolekta at paggamit ng personal na datos at paglipat nito sa ibang bansa para sa ads at manual iCloud backup. Maaari pa ring magtala ng iskedyul sa device at makatanggap ng reminders kahit hindi payagan ang app tracking. Kasama na sa manual iCloud backup ang mga memo at larawan ng mga item na bina-backup; hindi kasama ang mga tinukoy na item na may kaugnayan sa kalusugan at audio files. Pinahusay ang katatagan ng pagsisimula sa iOS 27 at iPadOS 27.",
+            "hi": "सेटिंग में सूचनाएँ और व्यक्तिगत सहायता अनुरोध जोड़े गए हैं। विज्ञापन और मैन्युअल iCloud बैकअप के लिए व्यक्तिगत डेटा के संग्रह व उपयोग और अंतरराष्ट्रीय हस्तांतरण की सहमति अलग-अलग चुन और कभी भी बदल सकते हैं। ऐप ट्रैकिंग की अनुमति न देने पर भी डिवाइस पर कार्यक्रम दर्ज कर रिमाइंडर पा सकते हैं। मैन्युअल iCloud बैकअप में अब बैकअप किए जाने वाले आइटम के नोट और फ़ोटो भी शामिल हैं; निर्धारित स्वास्थ्य संबंधी आइटम और ऑडियो फ़ाइलें शामिल नहीं हैं। iOS 27 और iPadOS 27 पर ऐप शुरू होने की स्थिरता बेहतर की गई है।",
+            "es": "Se añadieron avisos y consultas individuales en Ajustes. Puedes elegir y cambiar en cualquier momento, por separado, el consentimiento para la recopilación y el uso de datos personales y su transferencia internacional para publicidad y copias manuales de iCloud. Puedes registrar horarios en el dispositivo y recibir recordatorios incluso sin autorizar el seguimiento de la app. Las copias manuales de iCloud incluyen ahora notas y fotos de los elementos respaldados; se excluyen determinados elementos de salud y archivos de audio. Se mejoró la estabilidad del inicio en iOS 27 y iPadOS 27.",
+            "pt": "Adicionamos avisos e solicitações individuais nas configurações. Você pode escolher separadamente e alterar a qualquer momento o consentimento para coleta e uso de dados pessoais e transferência internacional para publicidade e backup manual do iCloud. É possível registrar compromissos no dispositivo e receber lembretes mesmo sem autorizar o rastreamento do app. Os backups manuais do iCloud agora incluem notas e fotos dos itens copiados; determinados itens relacionados à saúde e arquivos de áudio são excluídos. Melhoramos a estabilidade da inicialização no iOS 27 e iPadOS 27.",
+            "fr": "Des annonces et des demandes individuelles ont été ajoutées aux réglages. Vous pouvez choisir séparément et modifier à tout moment le consentement à la collecte et à l’utilisation des données personnelles et à leur transfert international pour la publicité et les sauvegardes manuelles iCloud. Même sans autoriser le suivi de l’application, vous pouvez enregistrer vos rendez-vous sur l’appareil et recevoir des rappels. Les sauvegardes manuelles iCloud comprennent désormais les notes et photos des éléments sauvegardés ; certains éléments liés à la santé et les fichiers audio sont exclus. La stabilité du démarrage sous iOS 27 et iPadOS 27 a été améliorée.",
+            "de": "In den Einstellungen wurden Mitteilungen und individuelle Anfragen ergänzt. Die Einwilligungen zur Erhebung und Nutzung personenbezogener Daten und zur internationalen Übermittlung für Werbung und manuelle iCloud-Backups kannst du getrennt wählen und jederzeit ändern. Auch ohne App-Tracking kannst du Termine auf dem Gerät erfassen und Erinnerungen erhalten. Manuelle iCloud-Backups enthalten jetzt Notizen und Fotos der gesicherten Einträge; bestimmte gesundheitsbezogene Einträge und Audiodateien sind ausgeschlossen. Die Startstabilität unter iOS 27 und iPadOS 27 wurde verbessert.",
+            "id": "Pengumuman dan pertanyaan individual ditambahkan ke Pengaturan. Persetujuan untuk pengumpulan dan penggunaan data pribadi serta transfer internasional bagi iklan dan pencadangan iCloud manual dapat dipilih secara terpisah dan diubah kapan saja. Jadwal tetap dapat dicatat di perangkat dan pengingat diterima tanpa mengizinkan pelacakan aplikasi. Cadangan iCloud manual kini mencakup catatan dan foto pada item yang dicadangkan; item terkait kesehatan yang ditentukan dan berkas audio dikecualikan. Stabilitas saat memulai aplikasi di iOS 27 dan iPadOS 27 ditingkatkan."
+          },
+          "englishSource": "editorial"
+        },
+        {
           "date": "2026-11-19",
           "version": "1.0.6",
           "notes": "• 오늘, 보관함, 캘린더 화면을 정리해 생활 일정과 자주 쓰는 기능을 더 쉽게 찾을 수 있어요.\n• 물건 빌림장부, 가전 보증기간, 냉장고, 반복 청소, 식물 관리 화면을 개선했어요.\n• 새 iCloud 수동 백업은 일부 일정 정보만 저장해 메모·사진·비밀번호를 제외해요. 기존 기기 기록과 이전 백업은 그대로 유지돼요.",
@@ -960,6 +981,27 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-29",
+          "publishedAt": "2026-12-28T18:26:31Z",
+          "version": "1.1.5",
+          "kind": "update",
+          "notes": "갤러리에서 세계 95곳의 성전 사진 120장을 볼 수 있고, 해외 성전 사진도 사진 셔플에 담을 수 있습니다. 말씀 글자 설정은 크기, 색상, 세리프 서체로 정리했습니다. 설정에 고객센터를 추가해 공지사항을 보고 1:1 문의를 보낼 수 있습니다.",
+          "translations": {
+            "en": "The gallery now includes 120 photos of 95 temples worldwide. Choose photos of temples around the world for Photo Shuffle. Scripture text settings now cover size, color and serif typeface. Settings now include a support center for notices and individual inquiries.",
+            "ja": "ギャラリーで世界95か所の神殿の写真120枚を閲覧でき、海外の神殿の写真も写真シャッフルに追加できます。聖句の文字設定をサイズ・色・セリフ体に整理しました。設定にサポートセンターを追加し、お知らせの閲覧と個別のお問い合わせができるようになりました。",
+            "zh": "图库现可浏览全球95座圣殿的120张照片，也可将海外圣殿的照片加入照片随机播放。经文字体设置整理为大小、颜色和衬线字体。设置中新增客服中心，可查看公告及提交一对一咨询。",
+            "ru": "Галерея теперь содержит 120 фотографий 95 храмов по всему миру. Фотографии зарубежных храмов можно включать в перемешивание фотографий. Настройки текста Священных Писаний упорядочены: размер, цвет и шрифт с засечками. В настройках появился центр поддержки с объявлениями и индивидуальными обращениями.",
+            "fil": "Makikita na sa gallery ang 120 larawan ng 95 templo sa buong mundo. Maaari ring isama ang mga larawan ng templo sa ibang bansa sa Photo Shuffle. Inayos ang mga setting ng teksto ng banal na kasulatan ayon sa laki, kulay at serif na font. Idinagdag sa Settings ang support center para sa mga anunsyo at indibidwal na tanong.",
+            "hi": "गैलरी में अब दुनिया भर के 95 मंदिरों की 120 तस्वीरें देख सकते हैं। विदेशों के मंदिरों की तस्वीरें भी Photo Shuffle में जोड़ सकते हैं। धर्मग्रंथ के पाठ की सेटिंग को आकार, रंग और सेरिफ़ फ़ॉन्ट में व्यवस्थित किया गया है। सेटिंग में सहायता केंद्र जोड़ा गया है, जहाँ सूचनाएँ पढ़ और व्यक्तिगत सहायता अनुरोध भेज सकते हैं।",
+            "es": "La galería ya permite ver 120 fotografías de 95 templos de todo el mundo. También puedes incluir fotos de templos de otros países en la mezcla de fotos. Se reorganizaron los ajustes del texto de las Escrituras: tamaño, color y tipografía con serifas. En Ajustes se añadió un centro de asistencia para consultar avisos y enviar consultas individuales.",
+            "pt": "A galeria agora inclui 120 fotos de 95 templos ao redor do mundo. Fotos de templos de outros países também podem ser incluídas na mistura de fotos. As configurações do texto das escrituras foram organizadas em tamanho, cor e fonte com serifa. As configurações agora incluem uma central de suporte para consultar avisos e enviar solicitações individuais.",
+            "fr": "La galerie permet désormais de consulter 120 photos de 95 temples du monde entier. Les photos des temples à l’étranger peuvent également être ajoutées au mélange de photos. Les réglages du texte des Écritures ont été réorganisés : taille, couleur et police à empattements. Un centre d’assistance a été ajouté aux réglages pour consulter les annonces et envoyer des demandes individuelles.",
+            "de": "Die Galerie enthält jetzt 120 Fotos von 95 Tempeln weltweit. Auch Fotos von Tempeln in anderen Ländern können zur Fotomischung hinzugefügt werden. Die Einstellungen für Schriftstellen wurden nach Größe, Farbe und Serifenschrift neu geordnet. In den Einstellungen gibt es jetzt einen Supportbereich für Mitteilungen und individuelle Anfragen.",
+            "id": "Galeri kini menampilkan 120 foto dari 95 bait suci di seluruh dunia. Foto bait suci di luar negeri juga dapat dimasukkan ke Photo Shuffle. Pengaturan teks tulisan suci ditata menjadi ukuran, warna, dan jenis huruf serif. Pusat bantuan ditambahkan ke Pengaturan untuk melihat pengumuman dan mengirim pertanyaan individual."
+          },
+          "englishSource": "editorial"
+        },
+        {
           "date": "2026-12-12",
           "version": "1.1.3",
           "notes": "iPhone 사진 셔플 설정 안내를 추가했습니다. 성전 사진을 Light Wall Photo Shuffle 앨범에 저장하고 iOS 배경화면 설정에서 해당 앨범과 잠글 때 변경을 선택할 수 있습니다. 사진 접근 권한 및 내보내기 결과 안내를 개선했습니다. 배경화면 변경 순서와 시점은 iOS가 관리합니다.",
@@ -1093,6 +1135,27 @@
       "slug": "lotto",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-29",
+          "publishedAt": "2026-12-29T01:53:56Z",
+          "version": "1.0.16",
+          "kind": "update",
+          "notes": "• 설정에서 공지사항을 확인하고 1:1 문의를 보낼 수 있습니다.\n• 앱 추적 허용 상태를 확인하고 광고 관련 개인정보 수집·이용과 국외이전 동의를 각각 관리할 수 있습니다.\n• 알림을 허용하지 않아도 번호 생성과 당첨 확인을 계속 이용할 수 있습니다.\n• 서비스 이용약관과 개인정보처리방침에 국외이전 안내를 추가했습니다.",
+          "translations": {
+            "en": "Read notices and send individual inquiries in Settings. Check app tracking authorization and separately manage consent for advertising-related personal data collection and use and international transfer. Number generation and checking winning numbers remain available without notification permission. Added international transfer information to the Terms of Service and Privacy Policy.",
+            "ja": "設定でお知らせを確認し、個別のお問い合わせを送信できます。アプリのトラッキング許可状況を確認し、広告に関連する個人情報の収集・利用と国外移転の同意をそれぞれ管理できます。通知を許可しなくても番号生成と当選確認を引き続き利用できます。利用規約とプライバシーポリシーに国外移転に関する案内を追加しました。",
+            "zh": "可在设置中查看公告并提交一对一咨询。可查看应用跟踪授权状态，并分别管理广告相关个人信息收集与使用及跨境传输的同意。即使不允许通知，也可继续生成号码和查询中奖结果。服务条款及隐私政策新增跨境传输说明。",
+            "ru": "В настройках можно читать объявления и отправлять индивидуальные обращения. Можно проверить разрешение на отслеживание приложения и отдельно управлять согласием на сбор и использование персональных данных для рекламы и их трансграничную передачу. Генерация номеров и проверка выигрышных номеров доступны даже без разрешения на уведомления. В условия использования и политику конфиденциальности добавлена информация о трансграничной передаче данных.",
+            "fil": "Maaari nang magbasa ng mga anunsyo at magpadala ng indibidwal na tanong sa Settings. Suriin ang pahintulot sa app tracking at hiwalay na pamahalaan ang pahintulot sa pagkolekta at paggamit ng personal na datos para sa ads at sa paglipat nito sa ibang bansa. Magagamit pa rin ang pagbuo ng numero at pagsuri ng nanalong numero kahit hindi payagan ang notifications. Idinagdag sa Terms of Service at Privacy Policy ang paliwanag tungkol sa paglipat ng datos sa ibang bansa.",
+            "hi": "सेटिंग में सूचनाएँ पढ़ सकते हैं और व्यक्तिगत सहायता अनुरोध भेज सकते हैं। ऐप ट्रैकिंग अनुमति की स्थिति देखें और विज्ञापन संबंधी व्यक्तिगत डेटा के संग्रह व उपयोग और अंतरराष्ट्रीय हस्तांतरण की सहमति अलग-अलग प्रबंधित करें। सूचनाओं की अनुमति न देने पर भी नंबर बनाना और विजेता नंबर जाँचना जारी रख सकते हैं। सेवा की शर्तों और गोपनीयता नीति में अंतरराष्ट्रीय डेटा हस्तांतरण की जानकारी जोड़ी गई है।",
+            "es": "Consulta avisos y envía consultas individuales desde Ajustes. Comprueba el permiso de seguimiento de la app y gestiona por separado el consentimiento para la recopilación y el uso de datos personales relacionados con publicidad y su transferencia internacional. Puedes seguir generando números y comprobando resultados ganadores sin permitir notificaciones. Se añadió información sobre transferencias internacionales a los Términos del Servicio y la Política de Privacidad.",
+            "pt": "Leia avisos e envie solicitações individuais nas configurações. Consulte a autorização de rastreamento do app e gerencie separadamente o consentimento para coleta e uso de dados pessoais relacionados à publicidade e sua transferência internacional. A geração de números e a consulta de números premiados continuam disponíveis sem autorização de notificações. Informações sobre transferência internacional foram adicionadas aos Termos de Serviço e à Política de Privacidade.",
+            "fr": "Consultez les annonces et envoyez des demandes individuelles dans les réglages. Vérifiez l’autorisation de suivi de l’application et gérez séparément le consentement à la collecte et à l’utilisation des données personnelles liées à la publicité ainsi qu’à leur transfert international. La génération de numéros et la vérification des résultats gagnants restent disponibles sans autoriser les notifications. Les conditions d’utilisation et la politique de confidentialité incluent désormais des informations sur les transferts internationaux.",
+            "de": "In den Einstellungen kannst du Mitteilungen lesen und individuelle Anfragen senden. Prüfe die Freigabe für App-Tracking und verwalte die Einwilligungen zur Erhebung und Nutzung personenbezogener Daten für Werbung sowie zur internationalen Übermittlung getrennt. Die Zahlengenerierung und Prüfung der Gewinnzahlen bleiben auch ohne Benachrichtigungsfreigabe verfügbar. Die Nutzungsbedingungen und Datenschutzerklärung wurden um Hinweise zur internationalen Übermittlung ergänzt.",
+            "id": "Baca pengumuman dan kirim pertanyaan individual di Pengaturan. Periksa izin pelacakan aplikasi serta kelola secara terpisah persetujuan untuk pengumpulan dan penggunaan data pribadi terkait iklan dan transfer internasionalnya. Pembuatan nomor dan pemeriksaan nomor pemenang tetap dapat digunakan tanpa izin notifikasi. Informasi transfer internasional ditambahkan ke Ketentuan Layanan dan Kebijakan Privasi."
+          },
+          "englishSource": "editorial"
+        },
         {
           "date": "2026-10-15",
           "version": "1.0.12",

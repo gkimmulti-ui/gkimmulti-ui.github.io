@@ -61,6 +61,12 @@ export async function load(name){
 }
 // A same-day browser cache or CDN lag must never remove a release already
 // contained in the homepage's verified build. Match by platform/version first.
+function verifiedLaunchHistory(history){
+ const first=history.filter(e=>e.kind==='release'&&e.verified===true&&Number.isFinite(Date.parse(e.publishedAt))).sort((a,b)=>a.date.localeCompare(b.date))[0];
+ if(!first)return history;
+ const updated=new Set(history.filter(e=>e.kind==='update'&&e.version).map(e=>e.version));
+ return history.filter(e=>e.kind!=='release'||e.date<=first.date||!updated.has(e.version));
+}
 export function preserveHistory(known,incoming){
  const rows=new Map(incoming.listings.map(o=>[o.slug+'/'+o.store,{...o,history:o.history.map(e=>({...e}))}]));
  for(const old of known.listings){
@@ -78,6 +84,7 @@ export function preserveHistory(known,incoming){
    const x=current.history[at];
    current.history[at]={...x,...e,version:e.version||x.version,notes:e.notes||x.notes,translations:{...x.translations,...e.translations}};
   }
+  current.history=verifiedLaunchHistory(current.history);
   current.history.sort((a,b)=>b.date.localeCompare(a.date)||String(b.version||'').localeCompare(String(a.version||''),'en',{numeric:true}));
  }
  return {schema:1,listings:[...rows.values()]};
@@ -88,7 +95,7 @@ export function latestTwoDays(entries){
  return entries.filter(e=>e.date===newest||e.date===previous);
 }
 export function events(feed){
- return feed.listings.flatMap(o=>o.history.map(e=>({...e,listing:o}))).sort((a,b)=>{
+ return feed.listings.flatMap(o=>verifiedLaunchHistory(o.history).map(e=>({...e,listing:o}))).sort((a,b)=>{
   const byDate=b.date.localeCompare(a.date);if(byDate)return byDate;
   const byKind=Number(b.kind==='release')-Number(a.kind==='release');if(byKind)return byKind;
   const ta=Date.parse(a.publishedAt),tb=Date.parse(b.publishedAt);

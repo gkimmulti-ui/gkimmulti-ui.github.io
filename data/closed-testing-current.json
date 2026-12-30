@@ -1,0 +1,304 @@
+{
+  "source": "Google Play Console active closed track; public release not confirmed",
+  "checkedAt": "2026-12-30",
+  "locales": [
+    "ko",
+    "en",
+    "ja",
+    "zh",
+    "ru",
+    "fil",
+    "hi",
+    "es",
+    "pt",
+    "fr",
+    "de",
+    "id"
+  ],
+  "new": {
+    "tidepiko": {
+      "icon": "/upcoming/media/tidepiko-icon.png",
+      "test": null,
+      "previewOnly": true,
+      "alertUnsupported": true,
+      "titles": [
+        "타이드피코",
+        "Tidepiko",
+        "Tidepiko",
+        "Tidepiko",
+        "Tidepiko",
+        "Tidepiko",
+        "Tidepiko",
+        "Tidepiko",
+        "Tidepiko",
+        "Tidepiko",
+        "Tidepiko",
+        "Tidepiko"
+      ],
+      "shorts": [
+        "해변에서 모닥불을 피우고 표류한 이웃을 구조해 섬마을을 키우세요.",
+        "Light a campfire, rescue castaways and grow an island village.",
+        "浜辺に火を起こし、漂流者を救って島の村を育てよう。",
+        "点燃篝火，救助漂流者，发展海岛村庄。",
+        "Разведите костёр, спасайте потерпевших кораблекрушение и развивайте островную деревню.",
+        "Magsindi ng siga, iligtas ang mga inanod at palaguin ang nayon sa isla.",
+        "अलाव जलाएँ, समुद्र में फँसे लोगों को बचाएँ और द्वीप के गाँव को बढ़ाएँ।",
+        "Enciende una hoguera, rescata náufragos y desarrolla una aldea isleña.",
+        "Acenda uma fogueira, resgate náufragos e desenvolva uma aldeia insular.",
+        "Allumez un feu, secourez les naufragés et développez un village insulaire.",
+        "Entzünde ein Lagerfeuer, rette Schiffbrüchige und baue ein Inseldorf auf.",
+        "Nyalakan api unggun, selamatkan orang yang terdampar, dan kembangkan desa pulau."
+      ],
+      "screens": [
+        "/upcoming/media/tidepiko-ko-preview-1.jpg",
+        "/upcoming/media/tidepiko-ko-preview-2.jpg"
+      ],
+      "screenLocales": {
+        "ko": [
+          "/upcoming/media/tidepiko-ko-preview-1.jpg",
+          "/upcoming/media/tidepiko-ko-preview-2.jpg"
+        ],
+        "en": [
+          "/upcoming/media/tidepiko-en-preview-1.jpg",
+          "/upcoming/media/tidepiko-en-preview-2.jpg"
+        ],
+        "ja": [
+          "/upcoming/media/tidepiko-ja-preview-1.jpg",
+          "/upcoming/media/tidepiko-ja-preview-2.jpg"
+        ],
+        "zh": [
+          "/upcoming/media/tidepiko-zh-preview-1.jpg",
+          "/upcoming/media/tidepiko-zh-preview-2.jpg"
+        ],
+        "ru": [
+          "/upcoming/media/tidepiko-ru-preview-1.jpg",
+          "/upcoming/media/tidepiko-ru-preview-2.jpg"
+        ],
+        "fil": [
+          "/upcoming/media/tidepiko-fil-preview-1.jpg",
+          "/upcoming/media/tidepiko-fil-preview-2.jpg"
+        ],
+        "hi": [
+          "/upcoming/media/tidepiko-hi-preview-1.jpg",
+          "/upcoming/media/tidepiko-hi-preview-2.jpg"
+        ],
+        "es": [
+          "/upcoming/media/tidepiko-es-preview-1.jpg",
+          "/upcoming/media/tidepiko-es-preview-2.jpg"
+        ],
+        "pt": [
+          "/upcoming/media/tidepiko-pt-preview-1.jpg",
+          "/upcoming/media/tidepiko-pt-preview-2.jpg"
+        ],
+        "fr": [
+          "/upcoming/media/tidepiko-fr-preview-1.jpg",
+          "/upcoming/media/tidepiko-fr-preview-2.jpg"
+        ],
+        "de": [
+          "/upcoming/media/tidepiko-de-preview-1.jpg",
+          "/upcoming/media/tidepiko-de-preview-2.jpg"
+        ],
+        "id": [
+          "/upcoming/media/tidepiko-id-preview-1.jpg",
+          "/upcoming/media/tidepiko-id-preview-2.jpg"
+        ]
+      },
+      "version": "1.0.0",
+      "versionCode": 6,
+      "verifiedAt": "2026-12-30T09:30:00+09:00",
+      "territories": 4,
+      "group": "play"
+    },
+    "mewveranda": {
+      "icon": "/upcoming/media/mewveranda-icon.png",
+      "test": null,
+      "previewOnly": true,
+      "alertUnsupported": true,
+      "titles": [
+        "MewVeranda",
+        "MewVeranda",
+        "MewVeranda",
+        "MewVeranda",
+        "MewVeranda",
+        "MewVeranda",
+        "MewVeranda",
+        "MewVeranda",
+        "MewVeranda",
+        "MewVeranda",
+        "MewVeranda",
+        "MewVeranda"
+      ],
+      "shorts": [
+        "고양이 이웃의 방을 꾸미고 임대료를 모아 6층 건물과 상가를 키우세요.",
+        "Decorate cats' rooms, collect rent and grow a six-storey building with shops.",
+        "猫の部屋を飾り、家賃を集めて6階建ての建物と店舗を育てよう。",
+        "装饰猫咪的房间，收取租金，发展六层建筑和商店。",
+        "Украшайте комнаты котиков, собирайте аренду и развивайте шестиэтажный дом с магазинами.",
+        "Palamutian ang mga silid ng pusa, mangolekta ng renta at palaguin ang gusaling may anim na palapag at mga tindahan.",
+        "बिल्लियों के कमरे सजाएँ, किराया जुटाएँ और छह मंज़िला इमारत व दुकानें विकसित करें।",
+        "Decora las habitaciones de los gatos, cobra alquileres y amplía un edificio de seis plantas con tiendas.",
+        "Decore quartos de gatos, receba aluguéis e desenvolva um prédio de seis andares com lojas.",
+        "Décorez les chambres des chats, percevez les loyers et développez un immeuble de six étages avec boutiques.",
+        "Gestalte Katzenzimmer, sammle Mieten und entwickle ein sechsstöckiges Gebäude mit Geschäften.",
+        "Hias kamar kucing, kumpulkan sewa, dan kembangkan gedung enam lantai beserta toko."
+      ],
+      "screens": [
+        "/upcoming/media/mewveranda-ko-preview-1.png",
+        "/upcoming/media/mewveranda-ko-preview-2.png"
+      ],
+      "screenLocales": {
+        "en": [
+          "/upcoming/media/mewveranda-en-preview-1.png",
+          "/upcoming/media/mewveranda-en-preview-2.png"
+        ],
+        "ja": [
+          "/upcoming/media/mewveranda-ja-preview-1.png",
+          "/upcoming/media/mewveranda-ja-preview-2.png"
+        ],
+        "ko": [
+          "/upcoming/media/mewveranda-ko-preview-1.png",
+          "/upcoming/media/mewveranda-ko-preview-2.png"
+        ],
+        "zh": [
+          "/upcoming/media/mewveranda-zh-preview-1.png",
+          "/upcoming/media/mewveranda-zh-preview-2.png"
+        ]
+      },
+      "version": "1.0.0",
+      "versionCode": 5,
+      "verifiedAt": "2026-12-30T10:31:00+09:00",
+      "territories": 150,
+      "group": "play"
+    },
+    "boomhillcleanup": {
+      "icon": "/upcoming/media/boomhillcleanup-icon.png",
+      "test": null,
+      "previewOnly": true,
+      "alertUnsupported": true,
+      "titles": [
+        "붐힐마을 대청소",
+        "Boomhill Cleanup",
+        "Boomhill Cleanup",
+        "Boomhill Cleanup",
+        "Boomhill Cleanup",
+        "Boomhill Cleanup",
+        "Boomhill Cleanup",
+        "Boomhill Cleanup",
+        "Boomhill Cleanup",
+        "Boomhill Cleanup",
+        "Boomhill Cleanup",
+        "Boomhill Cleanup"
+      ],
+      "shorts": [
+        "물총과 거품으로 얼룩을 씻고 숨은 물건을 찾으며 마을을 복구하세요.",
+        "Wash away stains with a water gun and foam, find hidden items and restore the village.",
+        "水鉄砲と泡で汚れを落とし、隠れた物を見つけて村を修復しよう。",
+        "用水枪和泡沫清除污渍，寻找隐藏物品并修复村庄。",
+        "Смывайте пятна водой и пеной, находите спрятанные предметы и восстанавливайте деревню.",
+        "Linisin ang mga mantsa gamit ang water gun at bula, hanapin ang nakatagong bagay at ayusin ang nayon.",
+        "पानी की पिचकारी और झाग से दाग साफ़ करें, छिपी वस्तुएँ खोजें और गाँव को सँवारें।",
+        "Limpia manchas con agua y espuma, encuentra objetos ocultos y restaura la aldea.",
+        "Limpe manchas com água e espuma, encontre objetos escondidos e restaure a aldeia.",
+        "Nettoyez les taches avec un pistolet à eau et de la mousse, trouvez des objets cachés et restaurez le village.",
+        "Entferne Flecken mit Wasserpistole und Schaum, finde versteckte Gegenstände und erneuere das Dorf.",
+        "Bersihkan noda dengan pistol air dan busa, temukan benda tersembunyi, dan pulihkan desa."
+      ],
+      "screens": [
+        "/upcoming/media/boomhillcleanup-ko-preview-1.png",
+        "/upcoming/media/boomhillcleanup-ko-preview-2.png"
+      ],
+      "screenLocales": {
+        "ko": [
+          "/upcoming/media/boomhillcleanup-ko-preview-1.png",
+          "/upcoming/media/boomhillcleanup-ko-preview-2.png"
+        ]
+      },
+      "version": "1.0.0",
+      "versionCode": 19,
+      "verifiedAt": "2026-12-29T23:10:00+09:00",
+      "territories": 1,
+      "group": "play"
+    },
+    "deartomo": {
+      "icon": "/upcoming/media/deartomo-icon.png",
+      "test": null,
+      "previewOnly": true,
+      "alertUnsupported": true,
+      "titles": [
+        "DearTomo - 그룹 카드",
+        "DearTomo - Group Cards",
+        "DearTomo - Group Cards",
+        "DearTomo - Group Cards",
+        "DearTomo - Group Cards",
+        "DearTomo - Group Cards",
+        "DearTomo - Group Cards",
+        "DearTomo - Group Cards",
+        "DearTomo - Group Cards",
+        "DearTomo - Group Cards",
+        "DearTomo - Group Cards",
+        "DearTomo - Group Cards"
+      ],
+      "shorts": [
+        "생일·졸업·감사 단체 카드를 함께 작성하고 초대 링크나 QR로 공유하세요.",
+        "Create group birthday, graduation and thank-you cards together and share via an invite link or QR.",
+        "誕生日・卒業・感謝の寄せ書きカードを共同作成し、招待リンクやQRで共有。",
+        "共同制作生日、毕业和感谢团体贺卡，通过邀请链接或二维码分享。",
+        "Вместе создавайте открытки ко дню рождения, выпуску и благодарности, делитесь ссылкой или QR-кодом.",
+        "Magkasamang gumawa ng group card para sa kaarawan, graduation o pasasalamat at ibahagi sa invite link o QR.",
+        "जन्मदिन, स्नातक और धन्यवाद के समूह कार्ड साथ बनाएँ और आमंत्रण लिंक या QR से साझा करें।",
+        "Crea tarjetas grupales de cumpleaños, graduación y agradecimiento y comparte mediante enlace o QR.",
+        "Crie cartões coletivos de aniversário, formatura e agradecimento e compartilhe por link ou QR.",
+        "Créez ensemble des cartes de groupe d’anniversaire, de diplôme ou de remerciement et partagez-les par lien ou QR.",
+        "Gestaltet gemeinsam Gruppen-Karten für Geburtstag, Abschluss oder Dank und teilt sie per Einladungslink oder QR.",
+        "Buat kartu grup ulang tahun, kelulusan, dan terima kasih bersama lalu bagikan lewat tautan undangan atau QR."
+      ],
+      "screens": [
+        "/upcoming/media/deartomo-ko-preview-1.png",
+        "/upcoming/media/deartomo-ko-preview-2.png"
+      ],
+      "screenLocales": {
+        "ko": [
+          "/upcoming/media/deartomo-ko-preview-1.png",
+          "/upcoming/media/deartomo-ko-preview-2.png"
+        ],
+        "en": [
+          "/upcoming/media/deartomo-en-preview-1.png",
+          "/upcoming/media/deartomo-en-preview-2.png"
+        ],
+        "ja": [
+          "/upcoming/media/deartomo-ja-preview-1.png",
+          "/upcoming/media/deartomo-ja-preview-2.png"
+        ],
+        "zh": [
+          "/upcoming/media/deartomo-zh-preview-1.png",
+          "/upcoming/media/deartomo-zh-preview-2.png"
+        ]
+      },
+      "version": "0.1.3",
+      "versionCode": 10,
+      "verifiedAt": "2026-12-29T01:06:00+09:00",
+      "territories": 150,
+      "group": "life"
+    }
+  },
+  "existing": {
+    "pairbrief": {
+      "version": "1.0.1",
+      "versionCode": 5,
+      "verifiedAt": "2026-12-29T12:09:00+09:00",
+      "territories": 146
+    },
+    "norisnightmart": {
+      "version": "1.2.2",
+      "versionCode": 18,
+      "verifiedAt": "2026-12-29T11:40:00+09:00",
+      "territories": 178
+    },
+    "veilraid": {
+      "version": "1.0.1",
+      "versionCode": 9,
+      "verifiedAt": "2026-12-29T11:21:00+09:00",
+      "territories": 4
+    }
+  }
+}

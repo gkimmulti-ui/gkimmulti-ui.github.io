@@ -16,8 +16,17 @@
             "en": "Explore a redesigned home screen, 100 quests, timers and a weekly or monthly activity log. Back up your progress with a password, read notices and send a private support request from Settings. You can review ad and international data transfer choices at any time.",
             "ja": "ホームとモード画面を刷新しました。100のクエストをタイマーで進め、週別・月別に記録を確認できます。暗号化バックアップと復元に対応し、設定にお知らせ、個別のお問い合わせ、広告と国外移転の同意管理を追加しました。",
             "zh": "重新设计了首页和模式页面。可使用计时器完成 100 个日常任务，按周或月查看记录。新增加密备份和恢复功能。在设置中可查看公告、发起一对一咨询，并管理广告和跨境传输同意选项。",
-            "ru": "Обновили главный экран и раздел режимов. Доступны 100 заданий с таймером, записи за неделю и месяц, зашифрованное резервное копирование и восстановление. В настройках появились объявления, обращения в поддержку и управление согласием на рекламу и передачу данных за рубеж."
-          }
+            "ru": "Обновили главный экран и раздел режимов. Доступны 100 заданий с таймером, записи за неделю и месяц, зашифрованное резервное копирование и восстановление. В настройках появились объявления, обращения в поддержку и управление согласием на рекламу и передачу данных за рубеж.",
+            "ko": "홈과 16가지 모드 화면을 새롭게 바꿨습니다. 100개 퀘스트를 타이머와 함께 실천하고 주간·월간 기록을 확인하세요. 암호화 백업과 복원을 지원하며 설정에서 공지사항과 1:1 문의, 광고 및 국외이전 동의 관리를 이용할 수 있습니다.",
+            "de": "Erkunden Sie einen neu gestalteten Startbildschirm, 100 Quests, Timer und ein wöchentliches oder monatliches Aktivitätsprotokoll.Backup Sie Ihren Fortschritt mit einem Passwort, lesen Sie Benachrichtigungen und senden Sie eine private Supportanfrage von Einstellungen.",
+            "pt": "Explore uma tela inicial redesenhada, 100 missões, temporizadores e um log de atividade semanal ou mensal. Faça backup do seu progresso com uma senha, leia as notificações e envie uma solicitação de suporte privado a partir de Configurações.",
+            "fr": "Explorez un écran d'accueil redessiné, 100 missions, chronomètres et un journal d'activité hebdomadaire ou mensuel.Backage de vos progrès avec un mot de passe, lisez les notifications et envoyez une demande de support privé à partir de Settings.",
+            "fil": "I-explore a redesigned home screen, 100 quests, timers, at isang weekly o monthly activity log. Backup ang iyong progreso sa pamamagitan ng isang password, basahin ang mga alerts at magpadala ng isang private support request mula sa Settings.",
+            "id": "Jelajahi layar rumah yang dirancang ulang, 100 pencarian, timer, dan catatan aktivitas mingguan atau bulanan.Backup kemajuan Anda dengan kata sandi, baca pemberitahuan, dan kirim permintaan dukungan pribadi dari Pengaturan.",
+            "hi": "एक नवीनीकृत होम स्क्रीन, 100 मिशन, टाइमर और एक साप्ताहिक या मासिक गतिविधि लॉग का पता लगाएं. अपने प्रगति को एक पासवर्ड के साथ बैकअप करें, नोटिस पढ़ें और सेटिंग्स से एक निजी समर्थन अनुरोध भेजें. आप किसी भी समय विज्ञापन और अंतरराष्ट्रीय डेटा हस्तांतरण विकल्पों की समीक्षा कर सकते हैं.",
+            "es": "Explora una pantalla de inicio rediseñada, 100 misiones, temporizadores y un registro de actividad semanal o mensual. Backup tu progreso con una contraseña, lee las notificaciones y envía una solicitud de soporte privado desde Configuraciones."
+          },
+          "publishedAt": "2026-12-29T08:58:03.000Z"
         },
         {
           "date": "2026-11-13",
@@ -151,6 +160,27 @@
       "firstSeen": "2026-12-25",
       "history": [
         {
+          "date": "2026-12-30",
+          "version": "1.1.6",
+          "notes": "나만의 생일 쿠폰에서 색상과 약속 문구를 선택하고 이미지로 저장하거나 공유할 수 있습니다. 100일·1000일 등 기념일과 생일에 원터치로 쿠폰을 만들 수 있습니다.",
+          "kind": "update",
+          "publishedAt": "2026-12-29T18:19:00.000Z",
+          "translations": {
+            "ko": "나만의 생일 쿠폰에서 색상과 약속 문구를 선택하고 이미지로 저장하거나 공유할 수 있습니다. 100일·1000일 등 기념일과 생일에 원터치로 쿠폰을 만들 수 있습니다.",
+            "fr": "Personnalisez les coupons d’anniversaire en choisissant une couleur et une promesse, puis enregistrez-les ou partagez-les en image. Créez un coupon en un geste pour les 100 ou 1 000 jours et les anniversaires.",
+            "ru": "Настраивайте купоны ко дню рождения: выбирайте цвет и обещание, сохраняйте или отправляйте как изображение. Создавайте купоны одним касанием к 100-му или 1000-му дню и дням рождения.",
+            "fil": "I-personalize ang birthday coupon sa pagpili ng kulay at pangako, saka i-save o ibahagi bilang larawan. Gumawa ng coupon sa isang tap para sa ika-100 o ika-1000 araw at kaarawan.",
+            "pt": "Personalize cupons de aniversário escolhendo cor e promessa; salve ou compartilhe como imagem. Crie cupons com um toque para marcos de 100 ou 1.000 dias e aniversários.",
+            "ja": "誕生日クーポンの色と約束の文言を選び、画像として保存・共有できます。100日・1000日などの記念日や誕生日にワンタップでクーポンを作成できます。",
+            "en": "Personalize birthday coupons by choosing a color and promise, then save or share them as images. Create coupons with one tap for milestones such as 100 or 1,000 days and birthdays.",
+            "id": "Personalisasi kupon ulang tahun dengan memilih warna dan janji, lalu simpan atau bagikan sebagai gambar. Buat kupon sekali ketuk untuk peringatan 100 atau 1.000 hari dan ulang tahun.",
+            "hi": "रंग और वादे का संदेश चुनकर जन्मदिन कूपन व्यक्तिगत बनाएँ और चित्र के रूप में सहेजें या साझा करें। 100 या 1,000 दिन जैसे खास मौकों और जन्मदिनों के लिए एक टैप में कूपन बनाएँ।",
+            "zh": "可选择生日优惠券的颜色和承诺文字，并保存或分享为图片。100天、1000天等纪念日及生日可一键创建优惠券。",
+            "es": "Personaliza cupones de cumpleaños eligiendo color y promesa, y guárdalos o compártelos como imagen. Crea cupones con un toque para hitos de 100 o 1000 días y cumpleaños.",
+            "de": "Personalisiere Geburtstagsgutscheine mit Farbe und Versprechen und speichere oder teile sie als Bild. Erstelle Gutscheine mit einem Tipp für 100 oder 1.000 Tage sowie Geburtstage."
+          }
+        },
+        {
           "kind": "release",
           "date": "2026-12-25",
           "verified": true,
@@ -242,6 +272,27 @@
       "slug": "bracketbud",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-30",
+          "version": "1.2.4",
+          "notes": "밝은 테마, 어두운 테마 또는 기기 설정에 따르는 테마를 선택할 수 있습니다. 공유하는 대진표 이미지에도 같은 테마가 적용됩니다. 설정에서 공지사항, 고객지원, 이용약관 및 개인정보처리방침을 확인할 수 있습니다.",
+          "kind": "update",
+          "publishedAt": "2026-12-29T17:55:00.000Z",
+          "translations": {
+            "ko": "밝은 테마, 어두운 테마 또는 기기 설정에 따르는 테마를 선택할 수 있습니다. 공유하는 대진표 이미지에도 같은 테마가 적용됩니다. 설정에서 공지사항, 고객지원, 이용약관 및 개인정보처리방침을 확인할 수 있습니다.",
+            "es": "Elige tema claro, oscuro o del dispositivo. Las imágenes de cuadros compartidas utilizan el mismo tema. En los ajustes hay enlaces a avisos, asistencia, términos y política de privacidad.",
+            "zh": "可选择浅色、深色或跟随设备的主题，共享的对阵表图片也使用相同主题。设置中提供公告、支持、使用条款及隐私政策链接。",
+            "ru": "Выбирайте светлую, тёмную или системную тему. Изображения турнирных сеток при отправке используют ту же тему. В настройках доступны объявления, поддержка, условия использования и политика конфиденциальности.",
+            "fil": "Pumili ng light, dark o tema ng device. Pareho ang temang ginagamit sa mga ibinahaging larawan ng bracket. Nasa Settings ang mga link sa anunsyo, suporta, tuntunin at patakaran sa privacy.",
+            "pt": "Escolha o tema claro, escuro ou do dispositivo. As imagens de chaves compartilhadas usam o mesmo tema. As configurações incluem links para avisos, suporte, termos e política de privacidade.",
+            "de": "Wähle ein helles, dunkles oder geräteabhängiges Design. Geteilte Turnierplanbilder verwenden dasselbe Design. Die Einstellungen enthalten Links zu Ankündigungen, Support, Nutzungsbedingungen und Datenschutzrichtlinie.",
+            "hi": "लाइट, डार्क या डिवाइस थीम चुनें। साझा की गई टूर्नामेंट ब्रैकेट की तस्वीर में भी वही थीम रहती है। सेटिंग्स में घोषणाएँ, सहायता, उपयोग की शर्तें और गोपनीयता नीति के लिंक हैं।",
+            "fr": "Choisissez le thème clair, sombre ou celui de l’appareil. Les images de tableaux partagées utilisent le même thème. Les réglages donnent accès aux annonces, à l’assistance, aux conditions et à la politique de confidentialité.",
+            "id": "Pilih tema terang, gelap, atau sesuai perangkat. Gambar bagan turnamen yang dibagikan menggunakan tema yang sama. Pengaturan menyediakan tautan pengumuman, dukungan, ketentuan penggunaan, dan kebijakan privasi.",
+            "ja": "ライト、ダーク、端末設定に従うテーマを選べます。共有するトーナメント表画像にも同じテーマが適用されます。設定からお知らせ、サポート、利用規約、プライバシーポリシーを開けます。",
+            "en": "Choose a light, dark or device theme. Shared bracket images use the same theme. Settings now provide links to announcements, support, terms and privacy policy."
+          }
+        },
         {
           "date": "2026-12-21",
           "kind": "update",
@@ -897,7 +948,7 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
-          "date": "2026-12-28",
+          "date": "2026-12-29",
           "version": "1.0.3",
           "notes": "설정에서 앱 추적 권한과 광고 정보 국외이전 동의를 각각 관리할 수 있습니다. 고객센터에서 공지사항을 확인하고 1:1 문의를 보낼 수 있습니다. 배너 위치를 개선했고 전체 화면 재생 중에는 광고가 표시되지 않습니다.",
           "kind": "update",
@@ -905,8 +956,17 @@
             "en": "Control tracking and international transfers for ads separately in Settings. Find notices and contact support directly from the app. We also improved banner layout and kept full-screen playback free of ads.",
             "ja": "設定からトラッキングと広告情報の国外移転を個別に選べるようになりました。お知らせと個別のお問い合わせも設定から開けます。バナーの配置を改善し、全画面再生中は広告を表示しません。",
             "zh": "现在可在设置中分别管理跟踪权限和广告数据跨境传输，查看公告并联系一对一客服。优化了横幅布局，全屏播放时不显示广告。",
-            "hi": "अब सेटिंग में ट्रैकिंग और विज्ञापन डेटा को विदेश भेजने की अनुमति अलग-अलग चुन सकते हैं। सूचनाएँ पढ़ें और सीधे सहायता पाएँ। बैनर की जगह बेहतर की गई है। पूरे स्क्रीन पर संदेश चलाते समय विज्ञापन नहीं दिखते।"
-          }
+            "hi": "अब सेटिंग में ट्रैकिंग और विज्ञापन डेटा को विदेश भेजने की अनुमति अलग-अलग चुन सकते हैं। सूचनाएँ पढ़ें और सीधे सहायता पाएँ। बैनर की जगह बेहतर की गई है। पूरे स्क्रीन पर संदेश चलाते समय विज्ञापन नहीं दिखते।",
+            "de": "Kontrollieren Sie die Verfolgung und internationale Übertragungen für Anzeigen separat in den Einstellungen. Suchen Sie Benachrichtigungen und Kontaktunterstützung direkt aus der App. Wir haben auch das Banner-Layout verbessert und die Vollbildwiedergabe ohne Anzeigen gehalten.",
+            "id": "Kontrol pelacakan dan transfer internasional untuk iklan secara terpisah di Pengaturan. temukan pemberitahuan dan dukungan kontak langsung dari aplikasi. kami juga meningkatkan tata letak banner dan menjaga pemutaran layar penuh bebas iklan.",
+            "fil": "I-control ang pag-tracking at mga internasyonal na transfer para sa mga ad separately sa Settings. Maghanap ng mga alerts at contact support nang direkta mula sa app. Kami din ay bumuo ng layout ng banner at natagpuan ang pag-play ng buong screen na walang ads.",
+            "pt": "Controle o rastreamento e as transferências internacionais de anúncios separadamente em Configurações. Encontre notificações e suporte de contato diretamente a partir do aplicativo.Também melhoramos o layout de banners e mantivemos a reprodução de tela cheia livre de anúncios.",
+            "es": "Controlar el seguimiento y las transferencias internacionales para los anuncios por separado en la configuración. Buscar notificaciones y el soporte de contacto directamente desde la aplicación. También mejoramos el diseño de los banners y mantuvimos la reproducción de pantalla completa libre de anuncios.",
+            "fr": "Contrôlez le suivi et les transferts internationaux pour les annonces séparément dans les paramètres. Trouvez les notifications et le support de contact directement à partir de l'application. Nous avons également amélioré la mise en page des bannières et maintenu la lecture à l'écran plein exempte d'annonces.",
+            "ru": "Контролируйте отслеживание и международные переводы объявлений отдельно в Настройках. Найдите уведомления и контактную поддержку напрямую из приложения. Мы также улучшили оформление баннеров и сохранили полноэкранное воспроизведение без объявлений.",
+            "ko": "설정에서 앱 추적 권한과 광고 정보 국외이전 동의를 각각 관리할 수 있습니다. 고객센터에서 공지사항을 확인하고 1:1 문의를 보낼 수 있습니다. 배너 위치를 개선했고 전체 화면 재생 중에는 광고가 표시되지 않습니다."
+          },
+          "publishedAt": "2026-12-28T17:44:06.000Z"
         },
         {
           "date": "2026-12-10",
@@ -1071,6 +1131,27 @@
       "slug": "lightwall",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-30",
+          "version": "1.1.7",
+          "notes": "서울 성전을 포함한 95개 성전 사진 120장을 제공합니다. 설정에서 교회 달력과 시계·문자 조절 메뉴를 제거했습니다. 공지사항, 고객지원, 웹 이용약관 및 개인정보처리방침을 확인할 수 있습니다.",
+          "kind": "update",
+          "publishedAt": "2026-12-29T16:37:00.000Z",
+          "translations": {
+            "ko": "서울 성전을 포함한 95개 성전 사진 120장을 제공합니다. 설정에서 교회 달력과 시계·문자 조절 메뉴를 제거했습니다. 공지사항, 고객지원, 웹 이용약관 및 개인정보처리방침을 확인할 수 있습니다.",
+            "fr": "Découvrez 120 photos de 95 temples, dont celui de Séoul. Le calendrier de l’Église et les réglages d’horloge et de texte ont été retirés. Les annonces, l’assistance, les conditions en ligne et la politique de confidentialité restent accessibles.",
+            "en": "Enjoy 120 photos of 95 temples, including the Seoul Temple. Church calendar and clock/text controls were removed from Settings. Announcements, support, online terms and privacy policy are available.",
+            "zh": "提供包括首尔圣殿在内的95座圣殿的120张照片。设置中移除了教会日历及时钟和文字调整选项。可查看公告、支持、在线使用条款和隐私政策。",
+            "id": "Tersedia 120 foto dari 95 bait suci, termasuk Bait Suci Seoul. Kalender Gereja dan kontrol jam/teks dihapus dari Pengaturan. Pengumuman, dukungan, ketentuan daring, dan kebijakan privasi tersedia.",
+            "fil": "May 120 larawan ng 95 templo, kabilang ang Templo sa Seoul. Inalis sa Settings ang kalendaryo ng simbahan at mga kontrol ng orasan at teksto. Makikita ang mga anunsyo, suporta, online na tuntunin at patakaran sa privacy.",
+            "ja": "ソウル神殿を含む95の神殿の写真120枚を提供します。設定から教会カレンダーと時計・文字の調整項目を削除しました。お知らせ、サポート、ウェブ利用規約とプライバシーポリシーを確認できます。",
+            "pt": "São 120 fotos de 95 templos, incluindo o Templo de Seul. O calendário da Igreja e os controles de relógio/texto foram removidos das configurações. Avisos, suporte, termos on-line e política de privacidade estão disponíveis.",
+            "es": "Disfruta de 120 fotos de 95 templos, incluido el de Seúl. Se eliminaron de los ajustes el calendario de la Iglesia y los controles de reloj y texto. Están disponibles los avisos, la asistencia, los términos web y la política de privacidad.",
+            "ru": "Доступно 120 фотографий 95 храмов, включая Сеульский храм. Из настроек удалены церковный календарь и параметры часов и текста. Доступны объявления, поддержка, онлайн-условия и политика конфиденциальности.",
+            "de": "120 Fotos von 95 Tempeln, darunter der Seoul-Tempel, sind verfügbar. Der Kirchenkalender sowie Uhren- und Textsteuerungen wurden aus den Einstellungen entfernt. Ankündigungen, Support, Online-Nutzungsbedingungen und Datenschutzrichtlinie sind verfügbar.",
+            "hi": "सियोल मंदिर सहित 95 मंदिरों की 120 तस्वीरें देखें। सेटिंग्स से चर्च कैलेंडर और घड़ी/टेक्स्ट नियंत्रण हटाए गए हैं। घोषणाएँ, सहायता, ऑनलाइन शर्तें और गोपनीयता नीति उपलब्ध हैं।"
+          }
+        },
         {
           "date": "2026-12-20",
           "kind": "update",
@@ -1254,6 +1335,27 @@
       "slug": "lotto",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-30",
+          "version": "1.0.17",
+          "notes": "내 번호 메뉴에서 QR로 구매한 번호를 빠르게 등록할 수 있습니다. 설정에서 공지사항, 1:1 문의, 웹 이용약관 및 개인정보처리방침을 확인할 수 있으며 버전 표기를 수정했습니다.",
+          "kind": "update",
+          "publishedAt": "2026-12-29T16:24:00.000Z",
+          "translations": {
+            "ko": "내 번호 메뉴에서 QR로 구매한 번호를 빠르게 등록할 수 있습니다. 설정에서 공지사항, 1:1 문의, 웹 이용약관 및 개인정보처리방침을 확인할 수 있으며 버전 표기를 수정했습니다.",
+            "hi": "My Number में QR से खरीदे गए नंबर जल्दी दर्ज करें। सेटिंग्स में घोषणाएँ, व्यक्तिगत पूछताछ, ऑनलाइन शर्तें और गोपनीयता नीति उपलब्ध हैं। संस्करण प्रदर्शन ठीक किया गया है।",
+            "fil": "Mabilis na irehistro ang biniling numero sa My Number gamit ang QR. Nasa Settings ang mga anunsyo, indibidwal na inquiry, online na tuntunin at patakaran sa privacy. Naayos ang pagpapakita ng bersyon.",
+            "id": "Daftarkan nomor yang sudah dibeli dengan cepat melalui QR di Nomor Saya. Pengaturan menyediakan pengumuman, pertanyaan individual, ketentuan daring, dan kebijakan privasi. Tampilan versi diperbaiki.",
+            "fr": "Enregistrez rapidement les numéros achetés par QR dans Mes numéros. Les réglages donnent accès aux annonces, demandes individuelles, conditions en ligne et politique de confidentialité. L’affichage de la version a été corrigé.",
+            "en": "Quickly register purchased numbers by QR in My Number. Settings provide announcements, individual inquiries, online terms and privacy policy. The version display was corrected.",
+            "es": "Registra rápidamente los números comprados mediante QR en Mi número. En los ajustes se ofrecen avisos, consultas individuales, términos en línea y política de privacidad. Se corrigió la visualización de la versión.",
+            "ru": "В разделе «Мой номер» быстро регистрируйте купленные номера через QR-код. В настройках доступны объявления, личные обращения, онлайн-условия и политика конфиденциальности. Исправлено отображение версии.",
+            "de": "Registriere gekaufte Zahlen schnell per QR unter „Meine Zahlen“. Die Einstellungen bieten Ankündigungen, Einzelanfragen, Online-Nutzungsbedingungen und Datenschutzrichtlinie. Die Versionsanzeige wurde korrigiert.",
+            "zh": "在“我的号码”中通过二维码快速登记已购买的号码。设置提供公告、一对一咨询、在线使用条款和隐私政策。修正了版本显示。",
+            "ja": "「マイ番号」で購入番号をQRからすばやく登録できます。設定からお知らせ、個別問い合わせ、ウェブ利用規約とプライバシーポリシーを確認できます。バージョン表示を修正しました。",
+            "pt": "Registre rapidamente números comprados por QR em Meu Número. As configurações incluem avisos, consultas individuais, termos on-line e política de privacidade. A exibição da versão foi corrigida."
+          }
+        },
         {
           "date": "2026-12-20",
           "kind": "update",
@@ -2057,6 +2159,27 @@
       "firstSeen": "2026-12-24",
       "history": [
         {
+          "date": "2026-12-30",
+          "version": "1.0.2",
+          "notes": "설정에서 공지사항과 고객지원을 확인하고 브라우저로 이용약관 및 개인정보처리방침을 열 수 있습니다.",
+          "kind": "update",
+          "publishedAt": "2026-12-29T17:20:00.000Z",
+          "translations": {
+            "ko": "설정에서 공지사항과 고객지원을 확인하고 브라우저로 이용약관 및 개인정보처리방침을 열 수 있습니다.",
+            "en": "View announcements and support in Settings, and open terms and privacy policy in the browser.",
+            "de": "Ankündigungen und Support sind in den Einstellungen verfügbar. Nutzungsbedingungen und Datenschutzrichtlinie öffnen sich im Browser.",
+            "pt": "Consulte avisos e suporte nas configurações e abra os termos e a política de privacidade no navegador.",
+            "id": "Lihat pengumuman dan dukungan di Pengaturan, serta buka ketentuan penggunaan dan kebijakan privasi di browser.",
+            "es": "Consulta los avisos y la asistencia en los ajustes y abre los términos y la política de privacidad en el navegador.",
+            "hi": "सेटिंग्स में घोषणाएँ और सहायता देखें, और ब्राउज़र में उपयोग की शर्तें व गोपनीयता नीति खोलें।",
+            "fil": "Tingnan ang mga anunsyo at suporta sa Settings at buksan ang mga tuntunin at patakaran sa privacy sa browser.",
+            "ja": "設定からお知らせとサポートを確認し、ブラウザーで利用規約とプライバシーポリシーを開けます。",
+            "fr": "Consultez les annonces et l’assistance dans les réglages ; ouvrez les conditions et la politique de confidentialité dans le navigateur.",
+            "ru": "В настройках доступны объявления и поддержка, а условия использования и политика конфиденциальности открываются в браузере.",
+            "zh": "可在设置中查看公告和客户支持，并在浏览器中打开使用条款和隐私政策。"
+          }
+        },
+        {
           "date": "2026-11-06",
           "kind": "update",
           "version": "1.0.0",
@@ -2234,6 +2357,27 @@
       "slug": "savecity",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-30",
+          "version": "2.0.4",
+          "notes": "홈 화면 메모리 사용량을 줄이고 게임으로 돌아올 때 이미지와 텍스트가 다시 표시되는 동작을 개선했습니다.",
+          "kind": "update",
+          "publishedAt": "2026-12-29T16:24:00.000Z",
+          "translations": {
+            "ko": "홈 화면 메모리 사용량을 줄이고 게임으로 돌아올 때 이미지와 텍스트가 다시 표시되는 동작을 개선했습니다.",
+            "pt": "Reduzimos o uso de memória na tela inicial e melhoramos o recarregamento de imagens e texto ao voltar ao jogo.",
+            "de": "Der Speicherverbrauch des Startbildschirms wurde reduziert; Bilder und Texte laden beim Zurückkehren ins Spiel zuverlässiger neu.",
+            "ru": "Снижено потребление памяти на главном экране и улучшена повторная загрузка изображений и текста при возвращении в игру.",
+            "ja": "ホーム画面のメモリ使用量を削減し、ゲームに戻った際の画像とテキストの再読み込みを改善しました。",
+            "fr": "La consommation de mémoire de l’écran d’accueil a été réduite et le rechargement des images et du texte au retour dans le jeu amélioré.",
+            "id": "Penggunaan memori layar utama dikurangi dan pemuatan ulang gambar serta teks saat kembali ke game ditingkatkan.",
+            "fil": "Binawasan ang paggamit ng memory sa home screen at pinahusay ang muling pag-load ng larawan at teksto kapag bumabalik sa laro.",
+            "zh": "降低首页内存占用，并改善返回游戏时图片和文字的重新加载。",
+            "hi": "होम स्क्रीन की मेमोरी खपत कम की गई और गेम में लौटने पर चित्र व टेक्स्ट दोबारा लोड होने की प्रक्रिया सुधारी गई।",
+            "es": "Se redujo el uso de memoria en la pantalla de inicio y se mejoró la recarga de imágenes y texto al volver al juego.",
+            "en": "Reduced home-screen memory usage and improved image and text reloading when returning to the game."
+          }
+        },
         {
           "date": "2026-12-27",
           "version": "2.0.2",
@@ -2472,6 +2616,27 @@
       "slug": "starstock",
       "firstSeen": "2026-12-24",
       "history": [
+        {
+          "date": "2026-12-30",
+          "version": "3.0.4",
+          "notes": "홈 화면 메모리 사용량을 줄이고 게임으로 돌아올 때 이미지와 텍스트가 다시 표시되는 동작을 개선했습니다.",
+          "kind": "update",
+          "publishedAt": "2026-12-29T16:28:00.000Z",
+          "translations": {
+            "ko": "홈 화면 메모리 사용량을 줄이고 게임으로 돌아올 때 이미지와 텍스트가 다시 표시되는 동작을 개선했습니다.",
+            "en": "Reduced home-screen memory usage and improved image and text reloading when returning to the game.",
+            "pt": "Reduzimos o uso de memória na tela inicial e melhoramos o recarregamento de imagens e texto ao voltar ao jogo.",
+            "hi": "होम स्क्रीन की मेमोरी खपत कम की गई और गेम में लौटने पर चित्र व टेक्स्ट दोबारा लोड होने की प्रक्रिया सुधारी गई।",
+            "fil": "Binawasan ang paggamit ng memory sa home screen at pinahusay ang muling pag-load ng larawan at teksto kapag bumabalik sa laro.",
+            "zh": "降低首页内存占用，并改善返回游戏时图片和文字的重新加载。",
+            "id": "Penggunaan memori layar utama dikurangi dan pemuatan ulang gambar serta teks saat kembali ke game ditingkatkan.",
+            "es": "Se redujo el uso de memoria en la pantalla de inicio y se mejoró la recarga de imágenes y texto al volver al juego.",
+            "ja": "ホーム画面のメモリ使用量を削減し、ゲームに戻った際の画像とテキストの再読み込みを改善しました。",
+            "de": "Der Speicherverbrauch des Startbildschirms wurde reduziert; Bilder und Texte laden beim Zurückkehren ins Spiel zuverlässiger neu.",
+            "fr": "La consommation de mémoire de l’écran d’accueil a été réduite et le rechargement des images et du texte au retour dans le jeu amélioré.",
+            "ru": "Снижено потребление памяти на главном экране и улучшена повторная загрузка изображений и текста при возвращении в игру."
+          }
+        },
         {
           "date": "2026-12-27",
           "version": "3.0.2",

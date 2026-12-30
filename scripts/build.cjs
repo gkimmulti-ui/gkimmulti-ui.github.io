@@ -233,7 +233,7 @@ function render(lang,app){
   const {frame}=require('../assets/home-season.mjs');
   const {renderLandscape}=require('../assets/hero-calendar.mjs');
   const boot=fs.readFileSync(path.join(root,'assets/season-boot.js'),'utf8').replace('/* renderLandscape */',()=>renderLandscape.toString());
-  const preloads=['home-season.mjs?v=ui-20261228-production-copy-maeum','hero-calendar.mjs?v=region1','season-copy.mjs','seasonal.mjs?v=24d','store-feed.mjs?v=news-20261228-production-copy-maeum','kenneth-chat.mjs?v=nav-chat-20261225'].map(f=>'<link rel="modulepreload" href="/assets/'+f+'">').join('\n');
+  const preloads=['home-season.mjs?v=ui-20261228-production-copy-20261230','hero-calendar.mjs?v=region1','season-copy.mjs','seasonal.mjs?v=24d','store-feed.mjs?v=news-20261230-public-seven','kenneth-chat.mjs?v=nav-chat-20261225'].map(f=>'<link rel="modulepreload" href="/assets/'+f+'">').join('\n');
   html=html.replace('</head>',preloads+'\n<link rel="stylesheet" href="/assets/seasonal.css?v=nav-chat-20261225">\n<link rel="stylesheet" href="/assets/templates.css?v=region1">\n</head>');
   html=html.replace('<main id="main">',()=>'<main id="main"><div id="ka" data-themes="1111" data-rotation="1111" data-holidays="0000" data-regional="[]" hidden>'+frame(lang,escape(languageNames[lang]))+'</div><script>'+boot+'</script>');
   html=html.replace('assets/home.js?v=20261125-admin','assets/home.js?v='+crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/home.js'),'utf8').replace(/\r\n/g,'\n')).digest('hex').slice(0,16));
@@ -331,12 +331,12 @@ fs.mkdirSync(path.join(root,'feeds'),{recursive:true});
 const history=require('../data/store-history.json').listings;
 for(const lang of languages){
  const href=site+'/feeds/'+lang+'.xml';
- const entries=history.flatMap(o=>o.history.map(h=>({...h,o}))).filter(h=>/^\d{4}-\d{2}-\d{2}$/.test(h.date)&&h.version&&h.kind&&(lang==='ko'?(h.translations?.ko||h.notes):h.translations?.[lang])).sort((a,b)=>b.date.localeCompare(a.date));
+ const entries=history.flatMap(o=>o.history.map(h=>({...h,o}))).filter(h=>/^\d{4}-\d{2}-\d{2}$/.test(h.date)&&h.version&&h.kind&&(lang==='ko'?(h.translations?.ko||h.notes):h.translations?.[lang])).sort((a,b)=>b.date.localeCompare(a.date)||(Date.parse(b.publishedAt)||0)-(Date.parse(a.publishedAt)||0)||a.o.slug.localeCompare(b.o.slug));
  const items=entries.slice(0,100).map(h=>{
  const a=apps.find(a=>a.slug===h.o.slug);
  const text=lang==='ko'?(h.translations?.ko||h.notes):h.translations[lang];
  const url=a?site+appPath(a,lang):h.o.url;
- return '<item><title>'+escape((a?local(a.name,lang):h.o.name)+' · '+(h.o.store==='ios'?'App Store':'Google Play')+' '+h.version)+'</title><link>'+escape(url)+'</link><guid isPermaLink="false">'+escape('kenneth-release:'+h.o.store+':'+h.o.id+':'+h.version+':'+h.date)+'</guid><description>'+escape(text)+'</description><pubDate>'+new Date(h.date+'T00:00:00+09:00').toUTCString()+'</pubDate></item>';
+ return '<item><title>'+escape((a?local(a.name,lang):h.o.name)+' · '+(h.o.store==='ios'?'App Store':'Google Play')+' '+h.version)+'</title><link>'+escape(url)+'</link><guid isPermaLink="false">'+escape('kenneth-release:'+h.o.store+':'+h.o.id+':'+h.version+':'+h.date)+'</guid><description>'+escape(text)+'</description><pubDate>'+new Date(Number.isFinite(Date.parse(h.publishedAt))?h.publishedAt:h.date+'T00:00:00+09:00').toUTCString()+'</pubDate></item>';
  }).join('\n');
  fs.writeFileSync(path.join(root,'feeds',lang+'.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Kenneth App · '+escape(t('discover.rss',lang))+'</title><link>'+site+homePath(lang)+'</link><description>'+escape(t('meta.desc',lang))+'</description><language>'+htmlLang[lang]+'</language><atom:link href="'+href+'" rel="self" type="application/rss+xml"/>'+items+'</channel></rss>\n');
 }

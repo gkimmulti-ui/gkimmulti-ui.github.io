@@ -98,6 +98,7 @@ export function featuredNews(entries,limit=3){
  const featured=[...releases,...entries.filter(e=>!releases.includes(e))].slice(0,limit);
  // Keep first launches prominent, but don't hide a verified same-day update when every featured slot is a launch.
  const todaysUpdates=recent.filter(e=>e.kind==='update'&&e.date===recent[0]?.date&&Number.isFinite(Date.parse(e.publishedAt)));
+ if(limit===3&&todaysUpdates.length>limit)return [...releases,...recent.filter(e=>!releases.includes(e))];
  if(limit===3&&featured.length===limit&&featured.every(e=>e.kind==='release'))featured.push(...todaysUpdates.filter(e=>!featured.includes(e)).slice(0,3));
  return featured;
 }

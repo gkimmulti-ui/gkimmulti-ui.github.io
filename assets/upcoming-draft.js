@@ -10,6 +10,9 @@ const releaseCopy=[
  ['Выпущено','Приложения из списка ожидаемых выпусков, сначала самые новые.','История выпусков','Дата выпуска','Об приложении','Скачать в Google Play'],
  ['Inilabas na','Mga dating nasa listahan ng paparating na app, pinakabago muna.','Tingnan ang mga inilabas','Petsa ng paglabas','Detalye ng app','I-download sa Google Play']
 ];
+languageCopy.push(...[["आगामी ऐप","सार्वजनिक रिलीज़ की पुष्टि के बाद डाउनलोड लिंक मिलेंगे।","भाषा","जारी ऐप देखें","रिलीज़ सूचना ऐप पर निर्भर है।","बंद परीक्षण","ऐप पूर्वावलोकन","hi","/hi/"],["Próximas aplicaciones","Los enlaces se anunciarán al confirmarse el lanzamiento público.","Idioma","Ver apps publicadas","La disponibilidad de avisos depende de cada app.","En preparación","Vista previa","es","/es/"],["Próximos aplicativos","Os links serão divulgados após a confirmação do lançamento público.","Idioma","Ver apps lançados","A disponibilidade dos avisos varia por aplicativo.","Em preparação","Prévia","pt","/pt/"],["Applications à venir","Les liens seront annoncés après confirmation du lancement public.","Langue","Voir les apps publiées","La disponibilité des alertes dépend de l’application.","En préparation","Aperçu","fr","/fr/"],["Kommende Apps","Downloads folgen nach bestätigter Veröffentlichung.","Sprache","Veröffentlichte Apps","Benachrichtigungen hängen von der App ab.","In Vorbereitung","Vorschau","de","/de/"],["Aplikasi mendatang","Tautan diumumkan setelah rilis publik terverifikasi.","Bahasa","Aplikasi dirilis","Ketersediaan notifikasi berbeda menurut aplikasi.","Dalam persiapan","Pratinjau","id","/id/"]]);
+releaseCopy.push(...[["जारी ऐप","सबसे नई रिलीज़ पहले।","रिलीज़ इतिहास","रिलीज़ की तारीख","ऐप विवरण","Google Play पर पाएँ"],["Publicadas","Las publicaciones más recientes primero.","Ver historial","Fecha de lanzamiento","Detalles","Obtener en Google Play"],["Lançados","Lançamentos mais recentes primeiro.","Ver histórico","Data de lançamento","Detalhes","Obter no Google Play"],["Publiées","Les plus récentes d’abord.","Voir l’historique","Date de sortie","Détails","Obtenir sur Google Play"],["Veröffentlicht","Neueste Veröffentlichung zuerst.","Verlauf ansehen","Veröffentlichungsdatum","App-Details","Bei Google Play herunterladen"],["Dirilis","Rilis terbaru terlebih dahulu.","Lihat riwayat","Tanggal rilis","Detail aplikasi","Dapatkan di Google Play"]]);
+const verifiedCopy=["सार्वजनिक उपलब्धता की पुष्टि","Disponibilidad pública verificada","Disponibilidade pública verificada","Disponibilité publique vérifiée","Öffentliche Verfügbarkeit bestätigt","Ketersediaan publik terverifikasi"];
 const fieldIds=['title','intro','langlabel','back','note'];
 const select=document.querySelector('#language');
 const q=new URLSearchParams(location.search).get('lang');
@@ -34,7 +37,7 @@ function render(index, preserveHome=false){
   ['released-title','released-intro','history-jump'].forEach((id,i)=>{document.getElementById(id).textContent=archive[i];});
   document.querySelectorAll('.release-record').forEach(card=>{
     card.querySelector('.release-badge').textContent=archive[0];
-    card.querySelector('.release-date-label').textContent=card.dataset.dateBasis==='verified'?['공개 확인일','First public verification','公開確認日','公开确认日期','Дата проверки доступности','Petsa ng pagkumpirma'][index]:archive[3];
+    card.querySelector('.release-date-label').textContent=card.dataset.dateBasis==='verified'?['공개 확인일','First public verification','公開確認日','公开确认日期','Дата проверки доступности','Petsa ng pagkumpirma',...verifiedCopy][index]:archive[3];
     const detail=card.querySelector('.release-detail');
     const home=preserveHome&&originalHomeLocale?(originalHomeLocale==='ko'?'/':'/'+originalHomeLocale+'/'):copy[8];
     detail.href=home+'apps/'+card.dataset.releasedApp+'/';

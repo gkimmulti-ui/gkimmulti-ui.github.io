@@ -1,5 +1,6 @@
+import {createKnowledgeLoader,answerPublic} from './chat-live-knowledge.mjs?v=20261231';
 import {platformCatalog,imageURL} from './store-feed.mjs?v=quarter1';
-import {BASE,language,privateText,safeCatalog,words} from './kenneth-chat-core.mjs';
+import {BASE,language,privateText,words} from './kenneth-chat-core.mjs';
 import {classify,enriched,cleanIdea,extra} from './kenneth-chat-plus.mjs';
 import {socialReply,welcomeCopy} from './kenneth-chat-greeting.mjs';
 import {chatLabels,routeQuestion,contextualAnswer} from './kenneth-chat-navigation.mjs';
@@ -10,6 +11,7 @@ function noMetrics(){
 }
 const usage=noMetrics()?Promise.resolve(null):import('./site-use.mjs?v=4').catch(()=>null);
 const measure=fn=>{void usage.then(m=>m&&fn(m)).catch(()=>{})};
+const knowledge=createKnowledgeLoader({origin:location.origin});
 const API='https://kenneth-app-chat.kenneth-app-omk.workers.dev';
 const $=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
 const rawHint=(document.documentElement.dataset.locale||document.documentElement.lang||'en').split('-')[0],hint=rawHint==='tl'?'fil':rawHint,tr=words(hint),x=extra(hint);
@@ -27,7 +29,7 @@ function mount(){
  launcher.type='button';launcher.setAttribute('aria-controls','kenneth-chat');launcher.setAttribute('aria-label',ui[0]);launcher.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-8.5 8H8l-4 2v-5a8 8 0 1 1 16-5Z" stroke-linejoin="round"/><path d="M8 11h8M8 14h5" stroke-linecap="round"/></svg>';launcher.append(launchText);
  const dockForm=$('form','kc-form'),dockInput=$('textarea','kc-input'),dockSend=$('button','kc-send',ui[2]);dockInput.rows=1;dockInput.maxLength=240;dockInput.placeholder=ui[1];dockInput.setAttribute('aria-label',ui[1]);dockSend.type='submit';dockForm.append(dockInput,dockSend);bottom.append(dockForm);const input=form?.querySelector('input')||dockInput,send=form?.querySelector('button')||dockSend;
   const privacy=$('p','kc-privacy',tr.privacy+' '+x.analytics+' '),privacyLink=$('a','', 'Privacy / 개인정보');privacyLink.href='/chat-privacy.html';privacyLink.rel='noopener noreferrer';privacyLink.target='_blank';privacy.append(privacyLink);bottom.append(privacy);body.append(tools,log,bottom);panel.append(head,body);document.getElementById('chat-host').append(panel,launcher);
- const desktop=matchMedia('(min-width:1050px)');let manual=false,open=false,busy=false,localData=null,localGuides=null,lastApp='',ideaBox=null,ideaSending=false;
+ const desktop=matchMedia('(min-width:1050px)');let manual=false,open=false,busy=false,lastApp='',ideaBox=null,ideaSending=false;
  function setOpen(v){if(v&&!open)measure(m=>m.send('menu','chat'));open=v;panel.dataset.open=String(v);toggle.textContent='×';toggle.setAttribute('aria-expanded',String(v));toggle.setAttribute('aria-label',ui[3]);panel.hidden=!v;launcher.hidden=v;launcher.setAttribute('aria-expanded',String(v));input.setAttribute('aria-expanded',String(v));}
  setOpen(open);launcher.addEventListener('click',()=>{manual=true;setOpen(true);dockInput.focus({preventScroll:true});});toggle.addEventListener('click',()=>{manual=true;setOpen(false);launcher.focus({preventScroll:true});});
  document.querySelectorAll('#ka [data-q]').forEach(b=>b.addEventListener('click',()=>ask(b.textContent.trim())));
@@ -96,8 +98,8 @@ function mount(){
   const actions=[[x.compare,()=>prompt(x.comparePrompt)],[x.guide,()=>prompt(x.guidePrompt)],[x.trouble,()=>prompt(x.troublePrompt)],[x.releases,()=>ask(x.releasePrompt)],[tr.chips[1],()=>ask(tr.chips[1])],[tr.chips[2],()=>ask(tr.chips[2])],[x.ideas,()=>showIdea()]];
   for(const [label,fn] of actions){const b=$('button','kc-chip',label);b.type='button';b.addEventListener('click',fn);tools.append(b);}log.append(tools);log.scrollTop=0;
  }
- async function getCatalog(){if(!localData){const r=await fetch('/data/chat-catalog.json?v=20261213-v3',{credentials:'omit',cache:'default'});if(!r.ok)throw Error();localData=safeCatalog(await r.json());}return window.kennethStores?.(localData)||localData;}
- async function getGuides(){if(!localGuides){const r=await fetch('/data/chat-guides.json',{credentials:'omit',cache:'default'});if(!r.ok)throw Error();const d=await r.json();if(d?.schema!==1||!d.apps)throw Error();localGuides=d;}return localGuides;}
+ async function getCatalog(){const k=await knowledge.load();if(!k.fresh)throw Error('catalog unavailable');return k.catalog;}
+ async function getGuides(){const k=await knowledge.load();if(!k.fresh)throw Error('guides unavailable');return k.guides;}
  welcome();
  async function fallback(q,l){
   try{const d=await getCatalog(),g=['guide','troubleshoot','releases'].includes(classify(q))?await getGuides().catch(()=>({apps:{}})):{apps:{}};return enriched(q,classify(q)==='recommend'?platformCatalog(d,q):d,g,l,null,'faq');}
@@ -112,7 +114,7 @@ function mount(){
   const waiting=bubble(words(l).thinking),controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),9000);
   const show=(r,route)=>{render(r,waiting);measure(m=>m.recordQuestion(q,r,waiting,route))};
   try{
-   const result=window.kennethAnswer?.(q,l,lastApp);if(result){show(result);return;}
+   const K=await knowledge.load();const factual=await answerPublic(q,l,K,lastApp);if(factual){show(factual);return;}
    const catalog=await getCatalog().catch(()=>null);
    const route=catalog&&routeQuestion(q,catalog,lastApp);
    if(route){

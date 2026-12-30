@@ -130,7 +130,7 @@ export function start(){
   }
   return storeAnswer(q,lang,apps,feed,last,['','release','update'][i]||'');
  };
- import('/assets/kenneth-chat.mjs?v=nav-chat-20261225').then(()=>{
+ import('/assets/kenneth-chat.mjs?v=live-20261231').then(()=>{
    const q=el('#ask-kenneth .hint');
    if(document.activeElement===q)q.dispatchEvent(new Event('focus'));
  });

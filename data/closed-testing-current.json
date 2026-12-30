@@ -20,7 +20,7 @@
       "icon": "/upcoming/media/tidepiko-icon.png",
       "test": null,
       "previewOnly": true,
-      "alertUnsupported": true,
+      "alertUnsupported": false,
       "titles": [
         "타이드피코",
         "Tidepiko",
@@ -113,7 +113,7 @@
       "icon": "/upcoming/media/mewveranda-icon.png",
       "test": null,
       "previewOnly": true,
-      "alertUnsupported": true,
+      "alertUnsupported": false,
       "titles": [
         "MewVeranda",
         "MewVeranda",
@@ -174,7 +174,7 @@
       "icon": "/upcoming/media/boomhillcleanup-icon.png",
       "test": null,
       "previewOnly": true,
-      "alertUnsupported": true,
+      "alertUnsupported": false,
       "titles": [
         "붐힐마을 대청소",
         "Boomhill Cleanup",
@@ -223,7 +223,7 @@
       "icon": "/upcoming/media/deartomo-icon.png",
       "test": null,
       "previewOnly": true,
-      "alertUnsupported": true,
+      "alertUnsupported": false,
       "titles": [
         "DearTomo - 그룹 카드",
         "DearTomo - Group Cards",

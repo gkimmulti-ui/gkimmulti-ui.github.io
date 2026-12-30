@@ -66,6 +66,12 @@ export function preserveHistory(known,incoming){
  for(const old of known.listings){
   const key=old.slug+'/'+old.store, current=rows.get(key);
   if(!current){rows.set(key,{...old,history:old.history.map(e=>({...e}))});continue}
+  // A public scrape can mislabel a known update as a second initial release after a regional date shift.
+  // Suppress only identical already-known update versions when an earlier initial release was verified.
+  if(old.history.some(e=>e.kind==='release'&&e.verified===true&&Number.isFinite(Date.parse(e.publishedAt)))){
+   const knownUpdates=new Set(old.history.filter(e=>e.kind==='update'&&e.version).map(e=>e.version));
+   current.history=current.history.filter(e=>e.kind!=='release'||!knownUpdates.has(e.version));
+  }
   for(const e of old.history){
    const at=current.history.findIndex(x=>x.kind===e.kind&&((x.version&&e.version&&x.version===e.version)||((!x.version||!e.version)&&x.date===e.date)));
    if(at<0){current.history.push({...e});continue}

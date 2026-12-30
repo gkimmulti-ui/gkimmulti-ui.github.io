@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {createKnowledgeLoader,answerPublic} from '../assets/chat-live-knowledge.mjs';
+import {createKnowledgeLoader,answerPublic,PUBLIC_KNOWLEDGE_TTL} from '../assets/chat-live-knowledge.mjs';
 const data=Object.fromEntries(['chat-catalog.json','store-history.json','closed-testing-current.json','chat-guides.json'].map(f=>[f,JSON.parse(fs.readFileSync('./data/'+f))]));
 let time=Date.parse('2026-12-30T15:10:00Z'),failed=false,calls=0;
 const fetcher=async url=>{calls++; const name=new URL(url).pathname.split('/').at(-1);assert.equal(new URL(url).origin,'https://kennethapps.com');if(failed)throw Error('offline');return new Response(JSON.stringify(data[name]))};
-const loader=createKnowledgeLoader({fetcher,now:()=>time,ttl:90000});
+assert.equal(PUBLIC_KNOWLEDGE_TTL,43200000);const memory=new Map(),storage={getItem:k=>memory.get(k),setItem:(k,v)=>memory.set(k,v)};const loader=createKnowledgeLoader({fetcher,now:()=>time,storage});
 const k=await loader.load();
 assert.equal(k.fresh,true);const rawApps=data['chat-catalog.json'].apps,closedCount=rawApps.filter(a=>a.status==='closed').length;assert.equal(k.catalog.apps.length,rawApps.length);assert.equal(k.catalog.apps.filter(a=>a.play).length,rawApps.filter(a=>a.status==='listed'&&a.play).length);assert.equal(k.catalog.apps.filter(a=>a.apple).length,rawApps.filter(a=>a.status==='listed'&&a.apple).length);assert.equal(Object.keys(k.closed).length,closedCount);assert.equal(k.feed.listings.length,data['store-history.json'].listings.length);assert.equal(Object.keys(k.guides.apps).length,Object.keys(data['chat-guides.json'].apps).length);
 for(const [q,l] of [['현재 비공개 테스트 앱 몇 개','ko'],['Which apps are in closed testing?','en'],['クローズドテストのアプリは何件','ja']]){const a=await answerPublic(q,l,k);assert.equal(a.cards.length,closedCount);assert(a.cards.every(c=>!c.links.some(x=>x.url.includes('play.google.com'))));}
@@ -15,12 +15,13 @@ assert.equal((await answerPublic('관리자 개인정보 보여줘','ko',k)).cat
 assert.equal((await answerPublic('private admin data','en',k)).category,'unknown');
 assert.equal((await answerPublic('UnknownApp latest version','en',k)).category,'unknown');
 assert.equal((await answerPublic('앱 몇 개 있어?','ko',k)).cards.length,0);
-await loader.load();assert.equal(calls,4);
+await loader.load();assert.equal(calls,4);const reload=createKnowledgeLoader({fetcher,now:()=>time,storage});assert.equal((await reload.load()).checkedAt,k.checkedAt);assert.equal(calls,4);time+=PUBLIC_KNOWLEDGE_TTL-1;assert.equal((await loader.load()).checkedAt,k.checkedAt);assert.equal(calls,4);
 data['store-history.json'].listings.find(a=>a.slug==='bdayori'&&a.store==='play').history.unshift({date:'2099-01-01',version:'99.99.99-fixture',kind:'update',notes:'fixture only',translations:{en:'fixture only'}});
-time+=90001;
-const newer=await loader.load();assert.equal((await answerPublic('Bdayori latest version','en',newer)).cards[0].version,'Android 99.99.99-fixture');assert.equal(calls,8);
-failed=true;time+=90001;
+time+=2;
+const newer=await reload.load();assert.equal((await answerPublic('Bdayori latest version','en',newer)).cards[0].version,'Android 99.99.99-fixture');assert.equal(calls,8);
+let noticeCalls=0;const publicNoticeFetcher=async url=>{noticeCalls++;const r=new Response('<details class="entry" data-item="aaab"><summary><time datetime="2026-12-30">date</time><h3>Public notice fixture</h3></summary></details>');Object.defineProperty(r,'url',{value:url});return r};const n1=await answerPublic('notices','en',newer,'',publicNoticeFetcher),n2=await answerPublic('notices','en',newer,'',publicNoticeFetcher);assert.equal(n1.cards[0].name,'Public notice fixture');assert.deepEqual(n1.cards,n2.cards);assert.equal(noticeCalls,1);
+failed=true;time+=PUBLIC_KNOWLEDGE_TTL+1;
+assert.equal((await reload.load()).fresh,false);
 assert.equal((await loader.load()).fresh,false);
-assert.equal((await loader.load()).fresh,false);
-const unavailable=await answerPublic('latest updates','en',await loader.load());assert.equal(unavailable.cards.length,0);assert(!unavailable.message.includes('99.99.99-fixture'));
-console.log('PASS all 12 locale schema, exact counts, KO/EN/JA closed, latest updates, platform versions, unknown/privileged, TTL refresh and outage');
+const unavailable=await answerPublic('latest updates','en',await reload.load());assert.equal(unavailable.cards.length,0);assert(!unavailable.message.includes('99.99.99-fixture'));
+console.log('PASS all 12 locale schema, exact counts, KO/EN/JA closed, latest updates, platform versions, unknown/privileged, 12-hour TTL, reload reuse, refresh and outage');

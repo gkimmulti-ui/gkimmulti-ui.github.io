@@ -1,4 +1,4 @@
-import {createKnowledgeLoader,answerPublic} from './chat-live-knowledge.mjs?v=20261231';
+import {createKnowledgeLoader,answerPublic} from './chat-live-knowledge.mjs?v=12h-20261231';
 import {platformCatalog,imageURL} from './store-feed.mjs?v=quarter1';
 import {BASE,language,privateText,words} from './kenneth-chat-core.mjs';
 import {classify,enriched,cleanIdea,extra} from './kenneth-chat-plus.mjs';

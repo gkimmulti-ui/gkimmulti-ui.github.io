@@ -254,7 +254,7 @@ function render(lang,app){
   const splash=frame(lang,languageNames[lang],{title:t('hero.title',lang),accent:t('hero.accent',lang),statement:frameCopy.statement,apps:first,browse:t('nav.apps',lang)});
   const {renderLandscape}=require('../assets/hero-calendar.mjs');
   const boot=fs.readFileSync(path.join(root,'assets/season-boot.js'),'utf8').replace('/* renderLandscape */',()=>renderLandscape.toString());
-  const preloads=['home-season.mjs?v=discovery-20261231','hero-calendar.mjs?v=region1','season-copy.mjs','seasonal.mjs?v=24d','store-feed.mjs?v=news-20261230-public-seven-final','kenneth-chat.mjs?v=12h-notice-20261231'].map(f=>'<link rel="modulepreload" href="/assets/'+f+'">').join('\n');
+  const preloads=['home-season.mjs?v=discovery-20261231','hero-calendar.mjs?v=region1','season-copy.mjs','seasonal.mjs?v=24d','store-feed.mjs?v=news-20261230-public-seven-final','kenneth-chat.mjs?v=12h-notice-short-20261231'].map(f=>'<link rel="modulepreload" href="/assets/'+f+'">').join('\n');
   html=html.replace('</head>',preloads+'\n<link rel="stylesheet" href="/assets/seasonal.css?v=nav-chat-20261225">\n<link rel="stylesheet" href="/assets/templates.css?v=region1">\n</head>');
   html=html.replace('{{SPLASH}}',()=>'<div id="ka" data-themes="1111" data-rotation="1111" data-holidays="0000" data-regional="[]">'+splash+'</div><script>'+boot+'</script>').replace('{{NEWS}}',newsFrame(lang));
   html=html.replace('assets/home.js?v=20261125-admin','assets/home.js?v='+crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/home.js'),'utf8').replace(/\r\n/g,'\n')).digest('hex').slice(0,16));

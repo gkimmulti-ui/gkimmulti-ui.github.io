@@ -19,5 +19,5 @@ if(region==='upcoming'||region==='support'){
   host.addEventListener('keydown',e=>{if(e.key==='Escape'&&mobile.matches&&!nav.hidden){fold();toggle.focus();}});
   const langPicker=document.querySelector('#language');langPicker?.addEventListener('change',()=>queueMicrotask(links));
  }
- if(!document.getElementById('ka')){const dock=document.createElement('div');dock.id='ka';dock.className='ka-secondary-dock '+document.documentElement.dataset.kaSeason;const chat=document.createElement('div');chat.id='chat-host';dock.append(chat);document.body.append(dock);import('/assets/kenneth-chat.mjs?v=12h-notice-20261231').catch(()=>{});}
+ if(!document.getElementById('ka')){const dock=document.createElement('div');dock.id='ka';dock.className='ka-secondary-dock '+document.documentElement.dataset.kaSeason;const chat=document.createElement('div');chat.id='chat-host';dock.append(chat);document.body.append(dock);import('/assets/kenneth-chat.mjs?v=12h-notice-short-20261231').catch(()=>{});}
 }

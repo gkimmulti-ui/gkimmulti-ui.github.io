@@ -39,6 +39,15 @@ for(const [query,statusQuery,l] of [['DearTomo notices','DearTomo closed testing
   assert(status.cards[0].version.startsWith('Android '));
 }
 assert.equal(namedNoticeCalls,2);
+for (const q of ['DearTomo \uacf5\uc9c0','DearTomo \ucd5c\uc2e0 \uacf5\uc9c0','DearTomo \uacf5\uc9c0\ub97c \ubcf4\uc5ec\uc918']) {
+  const n=await answerPublic(q,'ko',newer,'',namedNoticeFetcher);
+  assert.equal(n.cards[0].name,'DearTomo public notice fixture');
+}
+assert.equal(namedNoticeCalls,2);
+const notNotice=await answerPublic('DearTomo \uacf5\uc9c0\uc601','ko',newer,'',namedNoticeFetcher);
+assert.equal(notNotice.cards[0].slug,'deartomo');
+const tideNoticeFetcher=async url=>{const u=new URL(url);assert.equal(u.pathname,'/support/tidepiko/');assert.equal(u.searchParams.get('tab'),'notice');const r=new Response('<details class="entry" data-item="aaab"><summary><time datetime="2026-12-30">date</time><h3>Tidepiko public notice fixture</h3></summary></details>');Object.defineProperty(r,'url',{value:url});return r;};
+assert.equal((await answerPublic('Tidepiko \uacf5\uc9c0','ko',newer,'',tideNoticeFetcher)).cards[0].name,'Tidepiko public notice fixture');
 failed=true;time+=PUBLIC_KNOWLEDGE_TTL+1;
 assert.equal((await reload.load()).fresh,false);
 assert.equal((await loader.load()).fresh,false);

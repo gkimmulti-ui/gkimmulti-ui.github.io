@@ -54,7 +54,7 @@ const closedQ=/비공개\s*테스트|테스터|출시\s*예정|closed\s*test|upc
 const updateQ=/최신|최근\s*업데이트|업데이트|버전|version|latest|recent\s*updates?|updat(e|ed|es)|更新|アップデート|バージョン|последн|обновлен|bersyon|संस्करण|अपडेट|actualiz|atualiz|mise\s*à\s*jour|aktualis|pembaruan/iu;
 const releaseQ=/최근\s*출시|신규\s*앱|새로\s*나온|출시일|new\s*apps|latest\s*releases|release\s*date|新規|新しいアプリ|公開日|新发布|новые\s*приложения|bagong\s*app|नई\s*ऐप|nuevas\s*apps|nouveaux|neue\s*apps|aplikasi\s*baru/iu;
 const countQ=/몇\s*개|앱\s*목록|앱.*갯수|how\s*many|number\s*of\s*apps|何個|何件|いくつ|多少|сколько|ilang|कितने|cuánt|cuant|quant|combien|wie\s*viele|berapa/iu;
-const noticeQ=/공지사항|공지\s*소식|notice|announcements?|お知らせ|公告|объявлен|anunsyo|सूचना|avisos?|anúncios?|annonces?|ankündig|pengumuman/iu;
+const noticeQ=/(?:^|[^\p{L}\p{N}])\uacf5\uc9c0(?=(?:\ub97c|\ub294|\uac00|\ub9cc|\ub3c4)?(?:$|[^\p{L}\p{N}]))|공지사항|공지\s*소식|notice|announcements?|お知らせ|公告|объявлен|anunsyo|सूचना|avisos?|anúncios?|annonces?|ankündig|pengumuman/iu;
 const restrictedQ=/관리자\s*(?:정보|개인정보|계정|페이지|데이터|권한|비밀번호)|대시보드.*(?:수익|매출|키)|비밀\s*키|개인정보.*(?:조회|목록|노출|보여|알려)|다른\s*사람.*문의|private\s*(?:admin|data|inquir)|admin\s*(?:password|token|data|account)|api\s*key|secret\s*key|revenue\s*dashboard|other\s*user.*inquir|管理者.*(?:パスワード|情報)|管理员.*(?:密码|信息)/iu;
 const langOf=l=>LOCALES.includes(l)?l:'en';
 const local=(x,l)=>clean(x?.[l]||x?.en||x?.ko,1200);

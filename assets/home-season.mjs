@@ -97,7 +97,7 @@ export function start(){
   }
   return storeAnswer(q,lang,apps,feed,last,['','release','update'][i]||'');
  };
- import('/assets/kenneth-chat.mjs?v=12h-notice-20261231').then(()=>{
+ import('/assets/kenneth-chat.mjs?v=12h-notice-short-20261231').then(()=>{
    const q=el('#ask-kenneth .hint');
    if(document.activeElement===q)q.dispatchEvent(new Event('focus'));
  });

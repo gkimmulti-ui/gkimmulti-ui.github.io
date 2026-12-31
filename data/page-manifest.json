@@ -4,8 +4,8 @@
     "path": "index.html",
     "lang": "ko",
     "app": null,
-    "lastmod": "2026-12-31",
-    "sha256": "0ac5b14241e2f121b4f9a301bd6fc9e14603a0fd4b066459bd0e74a3a2c7f108"
+    "lastmod": "2027-01-01",
+    "sha256": "391ddf8c6b53434686a39786a075cdede07e592a238204d605c68ca59670444e"
   },
   {
     "url": "https://kennethapps.com/apps/wearsays/",
@@ -44,8 +44,8 @@
     "path": "apps/bdayori/index.html",
     "lang": "ko",
     "app": "bdayori",
-    "lastmod": "2026-12-31",
-    "sha256": "2c28e3bd77f18b2d2e9c4e725b44c9433c72914e5762123c65b527be04ad75e6"
+    "lastmod": "2027-01-01",
+    "sha256": "f46e98bb7c127fe4e401f7c2e5f24dfec84c2ebb1507b1a7471f493f250f2845"
   },
   {
     "url": "https://kennethapps.com/apps/meowbini/",
@@ -116,8 +116,8 @@
     "path": "apps/bagsum/index.html",
     "lang": "ko",
     "app": "bagsum",
-    "lastmod": "2026-12-31",
-    "sha256": "8cbeac80a3ea303ac8f0e5e64fc188d0582c0bab7a656b041f78a4e55ff24953"
+    "lastmod": "2027-01-01",
+    "sha256": "efa2036efc85461e3f8a170e3316e07bf37a330e998aa3c5923440a23f93fd38"
   },
   {
     "url": "https://kennethapps.com/apps/rowmio/",
@@ -348,8 +348,8 @@
     "path": "apps/hushmio/index.html",
     "lang": "ko",
     "app": "hushmio",
-    "lastmod": "2026-12-31",
-    "sha256": "eac99a15b8837619068654664bd1261a5e933e0ef95551e4083d8befa080b5a5"
+    "lastmod": "2027-01-01",
+    "sha256": "28ca8ac503583fd1042d992ae09f455e42a5b997779487675839df0ea5038ac8"
   },
   {
     "url": "https://kennethapps.com/apps/phrasepip/",
@@ -500,8 +500,8 @@
     "path": "en/apps/bagsum/index.html",
     "lang": "en",
     "app": "bagsum",
-    "lastmod": "2026-12-31",
-    "sha256": "ca3dcb66e4eaa1bc5844172d1b55a86a15a2b41b3934bac3ae89815fbda3fa5d"
+    "lastmod": "2027-01-01",
+    "sha256": "a10ea9bb5dc529f6c41907e1fea9c215efbab1243cb727aa9b173823525045fd"
   },
   {
     "url": "https://kennethapps.com/en/apps/rowmio/",
@@ -532,8 +532,8 @@
     "path": "en/apps/ttirang/index.html",
     "lang": "en",
     "app": "ttirang",
-    "lastmod": "2026-12-31",
-    "sha256": "44730e1ffc655b1c229f992012cfdaa2e31df1ee8c215f3d83c5cd4ead1d55df"
+    "lastmod": "2027-01-01",
+    "sha256": "b66238d84ebae11226541df5ea004af6ae99f295fba35bec966275f36bbb3020"
   },
   {
     "url": "https://kennethapps.com/en/apps/levelday/",
@@ -732,8 +732,8 @@
     "path": "en/apps/hushmio/index.html",
     "lang": "en",
     "app": "hushmio",
-    "lastmod": "2026-12-31",
-    "sha256": "1660f99edbd32838bf628cb17135113a9c78b2a0ddae4e7ffdae5330362d39a1"
+    "lastmod": "2027-01-01",
+    "sha256": "92b03ec68810fbf9dbeaf6eb34c35b76050168d9cc58f1e1917821c3f832fe33"
   },
   {
     "url": "https://kennethapps.com/en/apps/phrasepip/",
@@ -812,8 +812,8 @@
     "path": "ja/apps/bdayori/index.html",
     "lang": "ja",
     "app": "bdayori",
-    "lastmod": "2026-12-31",
-    "sha256": "3c840031487da4b37ed24053092e7ac50aeea372db6f6d89a7828af06b773910"
+    "lastmod": "2027-01-01",
+    "sha256": "3f78212f9be5389cb85a011214899ad2e964ae8c3eb9387ec4effd22bfc23007"
   },
   {
     "url": "https://kennethapps.com/ja/apps/meowbini/",
@@ -884,8 +884,8 @@
     "path": "ja/apps/bagsum/index.html",
     "lang": "ja",
     "app": "bagsum",
-    "lastmod": "2026-12-31",
-    "sha256": "6d1278ec468fb07199bd0e3739f9496349419ec759501c7ed5312910c8937450"
+    "lastmod": "2027-01-01",
+    "sha256": "bbc0184564126e227b75e1d523567e76d8afae4b092beec88f5cdcc1612f9dc2"
   },
   {
     "url": "https://kennethapps.com/ja/apps/rowmio/",
@@ -1116,8 +1116,8 @@
     "path": "ja/apps/hushmio/index.html",
     "lang": "ja",
     "app": "hushmio",
-    "lastmod": "2026-12-31",
-    "sha256": "b7d4f8db7e5a6206d81a042d41f075d9bcfd87ce95d4b61839d2218fe2e084fc"
+    "lastmod": "2027-01-01",
+    "sha256": "c087cd8b67a5a5ba38f389ae1e1e9bc89db10e9ee0e0080df246c7dc615d6bdd"
   },
   {
     "url": "https://kennethapps.com/ja/apps/phrasepip/",
@@ -1196,8 +1196,8 @@
     "path": "zh/apps/bdayori/index.html",
     "lang": "zh",
     "app": "bdayori",
-    "lastmod": "2026-12-31",
-    "sha256": "9dc76019852f49d32e40bcb0274437fe0803e0819b31d4b87c1352f8908d6057"
+    "lastmod": "2027-01-01",
+    "sha256": "e677547406c3789caf0a9a0016a884b485dcaa8cce4358ecd6ccc4afe574967a"
   },
   {
     "url": "https://kennethapps.com/zh/apps/meowbini/",
@@ -1268,8 +1268,8 @@
     "path": "zh/apps/bagsum/index.html",
     "lang": "zh",
     "app": "bagsum",
-    "lastmod": "2026-12-31",
-    "sha256": "48fedde68c8d030a4c1c64f217b3bde5c5a3971d6caee952d075b756da430c69"
+    "lastmod": "2027-01-01",
+    "sha256": "c94502c54287a2031885ebf4dbb3c4a38803e797fc36bfad7166fa096d8fa934"
   },
   {
     "url": "https://kennethapps.com/zh/apps/rowmio/",
@@ -1500,8 +1500,8 @@
     "path": "zh/apps/hushmio/index.html",
     "lang": "zh",
     "app": "hushmio",
-    "lastmod": "2026-12-31",
-    "sha256": "5e56903da33750ee239f439f464f9a6e2c80da42d1f93e01ebd06f1483544f74"
+    "lastmod": "2027-01-01",
+    "sha256": "cf21aed6baa9f7381bd6a3d24e596b7624af8b445bb9e4ceb99ffaa6b93a3130"
   },
   {
     "url": "https://kennethapps.com/zh/apps/phrasepip/",
@@ -1580,8 +1580,8 @@
     "path": "ru/apps/bdayori/index.html",
     "lang": "ru",
     "app": "bdayori",
-    "lastmod": "2026-12-31",
-    "sha256": "53ade3416ba9b3705e2082e6d9276b2f2d9626f087639fb974ffe5296be866d3"
+    "lastmod": "2027-01-01",
+    "sha256": "d4816f7896a53d6e2df31539e8fda579aec67629fa0a721952be4b9f5bc6d4ce"
   },
   {
     "url": "https://kennethapps.com/ru/apps/meowbini/",
@@ -1652,8 +1652,8 @@
     "path": "ru/apps/bagsum/index.html",
     "lang": "ru",
     "app": "bagsum",
-    "lastmod": "2026-12-31",
-    "sha256": "0bfedea487d9070930d26de75b4778d8acfa180548ce33f25bfe240ba1563b20"
+    "lastmod": "2027-01-01",
+    "sha256": "69a1903e23f9194b42fdc700b98fce58c5eb2cfd619683a2209f3857c62ff1e6"
   },
   {
     "url": "https://kennethapps.com/ru/apps/rowmio/",
@@ -1884,8 +1884,8 @@
     "path": "ru/apps/hushmio/index.html",
     "lang": "ru",
     "app": "hushmio",
-    "lastmod": "2026-12-31",
-    "sha256": "9c167d92430e77e4841cc216f0ae3174adad18efe70e99367a81c1acec9ce0f0"
+    "lastmod": "2027-01-01",
+    "sha256": "6691208639f8fdb8b7f1e686ee06f0701ed4f4d949118b2a2c0a72dd187ce541"
   },
   {
     "url": "https://kennethapps.com/ru/apps/phrasepip/",
@@ -1964,8 +1964,8 @@
     "path": "fil/apps/bdayori/index.html",
     "lang": "fil",
     "app": "bdayori",
-    "lastmod": "2026-12-31",
-    "sha256": "c4834c53e1bc49785d9a70f0b0d7c2f5d1ff2c6629a96ef7cfc3cec78eed7321"
+    "lastmod": "2027-01-01",
+    "sha256": "90e6e2f00e760c78a10372953a84220f793c6bb8e05d05bed97bf18db07ed265"
   },
   {
     "url": "https://kennethapps.com/fil/apps/meowbini/",
@@ -2036,8 +2036,8 @@
     "path": "fil/apps/bagsum/index.html",
     "lang": "fil",
     "app": "bagsum",
-    "lastmod": "2026-12-31",
-    "sha256": "302ca38eae19ee7dd505f1242136448f1df6b2a2685786ecad63848ec9a91ddf"
+    "lastmod": "2027-01-01",
+    "sha256": "372f4c5b873eb6d284ba26f2b7ff51bdcc8145402a641111f75137c0d86f2c5a"
   },
   {
     "url": "https://kennethapps.com/fil/apps/rowmio/",
@@ -2268,8 +2268,8 @@
     "path": "fil/apps/hushmio/index.html",
     "lang": "fil",
     "app": "hushmio",
-    "lastmod": "2026-12-31",
-    "sha256": "bcee1c7a669c51063e131676010c8548985e6e96ef30df68852ea7f8f8e3e70a"
+    "lastmod": "2027-01-01",
+    "sha256": "8fa6d4443e03b612bf1ad98be10751b4c1b5b6d29eb276a650d1e803193ac4a4"
   },
   {
     "url": "https://kennethapps.com/fil/apps/phrasepip/",
@@ -2348,8 +2348,8 @@
     "path": "hi/apps/bdayori/index.html",
     "lang": "hi",
     "app": "bdayori",
-    "lastmod": "2026-12-31",
-    "sha256": "a7f0bf935053ccb51afb72a5c4d443c6052018e6da4708ef426e77e65ec21a59"
+    "lastmod": "2027-01-01",
+    "sha256": "83ce2822b8b57377c8ea73c848723c053fe2773f6a7a5f0d29a59c1b72d30a93"
   },
   {
     "url": "https://kennethapps.com/hi/apps/meowbini/",
@@ -2420,8 +2420,8 @@
     "path": "hi/apps/bagsum/index.html",
     "lang": "hi",
     "app": "bagsum",
-    "lastmod": "2026-12-31",
-    "sha256": "fa371fa1e49711d183101413a3dda2f60b8a1f4325556896d8c5b7d0789da2f7"
+    "lastmod": "2027-01-01",
+    "sha256": "a930352b0b5b37378e2357b70134b81d6ba22eb6d9ddf880fc5c83426452809a"
   },
   {
     "url": "https://kennethapps.com/hi/apps/rowmio/",
@@ -2452,8 +2452,8 @@
     "path": "hi/apps/ttirang/index.html",
     "lang": "hi",
     "app": "ttirang",
-    "lastmod": "2026-12-31",
-    "sha256": "caf47e147e498f596c193597b2b94d1d11bc107f444cc8d073a1612a4f929ecc"
+    "lastmod": "2027-01-01",
+    "sha256": "5b676aed9d5a01e7bb5d8aaa4cb187e69121cab4b688c3ebc8cbbde76d4f8a6e"
   },
   {
     "url": "https://kennethapps.com/hi/apps/levelday/",
@@ -2652,8 +2652,8 @@
     "path": "hi/apps/hushmio/index.html",
     "lang": "hi",
     "app": "hushmio",
-    "lastmod": "2026-12-31",
-    "sha256": "ad4c1668fec9ddecf923da9fbdf49dcf9898559bb87c62eadbd65ac4412d334a"
+    "lastmod": "2027-01-01",
+    "sha256": "2edaf2ab65a492e41cbf95ef48e12aca0d05384677a7a13ce218f6e45e10e798"
   },
   {
     "url": "https://kennethapps.com/hi/apps/phrasepip/",
@@ -2732,8 +2732,8 @@
     "path": "es/apps/bdayori/index.html",
     "lang": "es",
     "app": "bdayori",
-    "lastmod": "2026-12-31",
-    "sha256": "774e4bcf5ef60a77b6a02fa898610ae045a62a440cbe8f073722ccf916ea434f"
+    "lastmod": "2027-01-01",
+    "sha256": "9a656e6d44a1c9eaec2fd118a3674b4dddbc96d02f7b3e042f56f3211706226a"
   },
   {
     "url": "https://kennethapps.com/es/apps/meowbini/",
@@ -2804,8 +2804,8 @@
     "path": "es/apps/bagsum/index.html",
     "lang": "es",
     "app": "bagsum",
-    "lastmod": "2026-12-31",
-    "sha256": "45d5b3a3336afd6854a5ba3ab2adcce6714f5a930a398f1ce39e78d4564c2b2d"
+    "lastmod": "2027-01-01",
+    "sha256": "e59e15c4071137aff4a046b44f2e0e15782359b8bb3da39e49fa12f8544000e9"
   },
   {
     "url": "https://kennethapps.com/es/apps/rowmio/",
@@ -3036,8 +3036,8 @@
     "path": "es/apps/hushmio/index.html",
     "lang": "es",
     "app": "hushmio",
-    "lastmod": "2026-12-31",
-    "sha256": "4f89785e4cee9f5c3b838071592ad133b557160e4ea9a32a18b597b39b6ca08e"
+    "lastmod": "2027-01-01",
+    "sha256": "1b96390e6c7a6d6d0e1594fd939aadbf8973b1436fb50f5bd73bc19048ef630f"
   },
   {
     "url": "https://kennethapps.com/es/apps/phrasepip/",
@@ -3116,8 +3116,8 @@
     "path": "pt/apps/bdayori/index.html",
     "lang": "pt",
     "app": "bdayori",
-    "lastmod": "2026-12-31",
-    "sha256": "f7b38e41ead6117fe0380e1ac1579e597a3bfaaf42fe1d87322488f3f93a03e1"
+    "lastmod": "2027-01-01",
+    "sha256": "1fa032cb7b9d03228cfc0f5e72738fd85dc468fe9130e7818257dc775313017c"
   },
   {
     "url": "https://kennethapps.com/pt/apps/meowbini/",
@@ -3420,8 +3420,8 @@
     "path": "pt/apps/hushmio/index.html",
     "lang": "pt",
     "app": "hushmio",
-    "lastmod": "2026-12-31",
-    "sha256": "f3dbefbcb83d53e963869c8ee8fd0463f902835caf4ce0d608520e8041ec78bd"
+    "lastmod": "2027-01-01",
+    "sha256": "80825be5edc96f19570ba99e67f8d165ef28db34f1891f1423585beff7c1583c"
   },
   {
     "url": "https://kennethapps.com/pt/apps/phrasepip/",
@@ -3804,8 +3804,8 @@
     "path": "fr/apps/hushmio/index.html",
     "lang": "fr",
     "app": "hushmio",
-    "lastmod": "2026-12-31",
-    "sha256": "57fae5364a61cc1c05becb4e18a347ad7c5f6d712aaca814d862e53fdab21ba6"
+    "lastmod": "2027-01-01",
+    "sha256": "acd47e6a162b0ceec0d90e011a983782e070d11c98f5ea7bddab30d79a0ccd2a"
   },
   {
     "url": "https://kennethapps.com/fr/apps/phrasepip/",
@@ -3988,8 +3988,8 @@
     "path": "de/apps/ttirang/index.html",
     "lang": "de",
     "app": "ttirang",
-    "lastmod": "2026-12-31",
-    "sha256": "74288ea41c42cb024a899b0bd3d61899a3894508b506c251f02dbdd217ba4814"
+    "lastmod": "2027-01-01",
+    "sha256": "4e91bf434374a8a8f9bb1fa04ff512641f1987a1d0b595e98ddd48f802150388"
   },
   {
     "url": "https://kennethapps.com/de/apps/levelday/",
@@ -4268,8 +4268,8 @@
     "path": "id/apps/bdayori/index.html",
     "lang": "id",
     "app": "bdayori",
-    "lastmod": "2026-12-31",
-    "sha256": "3a9c62c76939e9d0b67d46f3c33c489b1e02241710058a5e9fe3b80cc0c178ed"
+    "lastmod": "2027-01-01",
+    "sha256": "e59d945c16a87c510595c2591a60b66aa468d7fb7d9a884dee9d2e5da8b5cc06"
   },
   {
     "url": "https://kennethapps.com/id/apps/meowbini/",

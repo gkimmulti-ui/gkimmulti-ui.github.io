@@ -311,6 +311,22 @@ const exportApps=apps.map(app=>{
 });
 fs.writeFileSync(path.join(root,'data/public-app-catalog.json'),JSON.stringify({schemaVersion:1,apps:exportApps},null,2)+'\n');
 require('./build-chat-catalog.cjs');
+// Remove generated pages that are no longer produced (app/language removed or slug changed).
+{
+ const currentPaths=new Set(pages.map(p=>p.path));
+ const generatedPath=/^(?:[a-z]{2}\/)?(?:apps\/[^/]+\/)?index\.html$/;
+ for(const oldPage of previous){
+  if(!oldPage||typeof oldPage.path!=='string'||currentPaths.has(oldPage.path)||!generatedPath.test(oldPage.path))continue;
+  const staleFile=path.join(root,oldPage.path);
+  if(!staleFile.startsWith(root+path.sep))continue;
+  try{fs.unlinkSync(staleFile);}catch(error){if(error.code!=='ENOENT')throw error;}
+  let dir=path.dirname(staleFile);
+  while(dir!==root&&dir.startsWith(root+path.sep)){
+   try{fs.rmdirSync(dir);}catch{break;}
+   dir=path.dirname(dir);
+  }
+ }
+}
 fs.writeFileSync(oldManifestPath,JSON.stringify(pages,null,2)+'\n');
 // Only content changes advance lastmod; a no-op rebuild leaves dates intact.
 const sitemapEntries=pages.map(page=>{
@@ -320,7 +336,8 @@ const sitemapEntries=pages.map(page=>{
  return `  <url>\n    <loc>${escape(page.url)}</loc>\n    <lastmod>${page.lastmod}</lastmod>\n${alternates}\n${images}\n  </url>`;
 });
 // Existing app privacy/terms documents retain their paths and actual git dates.
-for(const file of fs.readdirSync(root).filter(f=>f.endsWith('.html')&&!['index.html','404.html','noris-night-mart.html','deepdig-delete.html'].includes(f)&&!/^google|^naver/.test(f))){
+const sitemapExcluded=new Set(['index.html','404.html','noris-night-mart.html','deepdig-delete.html','play-store-copy.html','planned-monetization.html','mbti16mode-1-0-14.html','mbti16mode-terms-1-0-14.html']);
+for(const file of fs.readdirSync(root).filter(f=>f.endsWith('.html')&&!sitemapExcluded.has(f)&&!/^google|^naver/.test(f)&&!/-terms-\d/.test(f))){
  let date;
  if(shallow){
   const marker='<loc>'+site+'/'+escape(file)+'</loc>';

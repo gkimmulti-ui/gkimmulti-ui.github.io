@@ -4,5 +4,9 @@ Allow: /
 Disallow: /src/
 Disallow: /data/
 Disallow: /scripts/
+Disallow: /play-store-copy.html
+Disallow: /planned-monetization.html
+Disallow: /mbti16mode-1-0-14.html
+Disallow: /mbti16mode-terms-1-0-14.html
 
 Sitemap: https://kennethapps.com/sitemap.xml

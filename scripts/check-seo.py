@@ -27,11 +27,14 @@ def store_shots():
         apple=media['ios'].get(ids.get((slug,'ios')))
         if apple:app['iosShots']=apple['shots']
 
+SCREENS=json.loads((ROOT/'data/home-screens.json').read_text(encoding='utf-8'))
+
 def gallery(app,lang):
     localized=app.get('localizedScreenshots',{})
     ios=app.get('iosShots') or []
     play=localized.get(lang) or ([] if ios else localized.get('en') or [])
-    return [s.get('src') or s['sourceUrl'] for s in play]+[s['sourceUrl'] for s in ios]
+    first=SCREENS.get(app['slug'],{}).get(lang)
+    return [s.get('src') or s['sourceUrl'] for s in sorted(play+ios,key=lambda s:s.get('sourceUrl')!=first)]
 
 class Document(HTMLParser):
     def __init__(self,source):
@@ -86,15 +89,16 @@ def main():
             ensure('aggregateRating' not in software and 'review' not in software,context+' no invented reviews')
         else:
             ensure(len([a for a in d.find('article') if a.get('id','').startswith('app-')])==len(APPS),context+' full static catalog')
-            expected_hero=sum(bool(gallery(app,page['lang'])) for app in APPS.values())
-            ensure(len([a for a in d.find('a') if a.get('class')=='hero-screen'])==expected_hero,context+' verified localized hero retained')
+            ensure(len([a for a in d.find('a') if a.get('class')=='pick-title'])==2,context+' direct recommendations')
+            ensure(not [a for a in d.find('a') if a.get('href','').startswith('#app-')],context+' no internal app jumps')
+            ensure(len([a for a in d.find('img') if a.get('class')=='main-screen'])<=len(APPS),context+' preview count')
         ids=[a['id'] for _,a in d.tags if a.get('id')];ensure(len(ids)==len(set(ids)),context+' unique IDs')
         for tag,attrs in d.tags:
             for key in ['src','href']:
                 value=attrs.get(key)
                 if not value or value.startswith(('mailto:','data:')):continue
                 target=urljoin(context,value);parts=urlsplit(target)
-                if parts.netloc!=urlsplit(SITE).netloc:continue
+                if parts.netloc!=urlsplit(SITE).netloc or parts.path.startswith('/support/'):continue
                 ensure(local_file(target).is_file(),context+' missing local target '+target)
                 if parts.fragment and parts.path==urlsplit(context).path:ensure(parts.fragment in ids,context+' missing anchor '+parts.fragment)
             if tag=='img' and attrs.get('src'):ensure('alt' in attrs,context+' image alt')

@@ -9,7 +9,7 @@ assert.equal(all.find(x=>x.listing.slug==='maeum'&&x.listing.store==='play').ver
 for(const lang of ['ko','en','ja','zh','ru','fil','hi','es','pt','fr','de','id']){
 const note=releaseNote(ios,lang);assert.equal(note,lang==='ko'?ios.notes:ios.translations[lang]);assert(note.includes('16.4'));assert(note.includes('iCloud Drive'));
 for(const p of [lang==='ko'?'index.html':lang+'/index.html',lang==='ko'?'apps/maeum/index.html':lang+'/apps/maeum/index.html']){
-const html=read(p);assert(html.includes('App Store 1.1.0'));assert(html.includes('iCloud Drive'));
+const html=read(p);if(p.includes('apps/'))assert(html.includes('App Store 1.1.0'));else assert(html.includes('id="app-maeum"')&&html.includes('"version":"1.1.0"'));assert(html.includes('iCloud Drive'));
 }
 assert(read('feeds/'+lang+'.xml').includes('1.1.0'));assert(read('feeds/'+lang+'.xml').includes('iCloud Drive'));
 }

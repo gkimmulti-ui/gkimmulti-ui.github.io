@@ -21,12 +21,15 @@ async function refresh(){
    const link=document.createElement('a');link.href=o.url;link.className='app-detail-link';link.textContent=source+' ↗';
    document.querySelector('.app-downloads').prepend(link);
   }
-  for(const shot of m.shots){
+  const originals=[...grid.querySelectorAll('a[data-shot]')];
+  const main=originals.find(a=>a.dataset.main==='true')?.href;
+  for(const shot of [...m.shots].sort((a,b)=>Number(b.sourceUrl===main)-Number(a.sourceUrl===main))){
    const a=template.cloneNode(true),img=a.querySelector('img');
    a.href=shot.sourceUrl;a.dataset.shot=photos.length;a.dataset.storeUrl=o.url;
    a.classList.toggle('is-landscape',shot.width>shot.height);
    img.src=shot.sourceUrl.replace(/=w1000$/,'=w400');img.width=shot.width;img.height=shot.height;
-   img.alt=source+' · '+document.getElementById('detail-title').textContent+' '+(photos.length+1);
+   const original=originals.find(a=>a.href===shot.sourceUrl);a.dataset.main=String(shot.sourceUrl===main);
+   img.alt=original?.querySelector('img')?.alt||source+' · '+document.getElementById('detail-title').textContent+' '+(photos.length+1);
    a.setAttribute('aria-label',img.alt);a.querySelector('.screen-platform')?.remove();
    if(apple){const tag=document.createElement('span');tag.className='screen-platform';tag.textContent='iPhone';a.append(tag)}
    photos.push(a)

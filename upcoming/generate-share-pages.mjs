@@ -7,7 +7,7 @@ import {dirname, resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
 const source=readFileSync(resolve(root,'upcoming/index.html'),'utf8');
-const origin='https://gkimmulti-ui.github.io';
+const origin='https://kennethapps.com';
 const cards=[...source.matchAll(/<article class="coming-card" data-app="([a-z0-9-]+)"[^>]*>[\s\S]*?<\/article>/g)];
 if(!cards.length)throw Error('No upcoming catalog cards');
 function attr(s){return s.replace(/"/g,'&quot;');}

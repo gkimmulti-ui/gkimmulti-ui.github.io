@@ -7,5 +7,5 @@
  if(innerWidth<500&&document.documentElement.dataset.locale==='ko')root.querySelector('.hint').placeholder='궁금한 앱을 물어보세요';
  root.querySelector('form').addEventListener('submit',event=>event.preventDefault());
  document.body.classList.add('seasons');root.hidden=false;
- setTimeout(()=>{if(!root.dataset.ready){root.hidden=true;document.body.classList.remove('seasons')}},9000);
+
 })(/* renderLandscape */);

@@ -1,4 +1,5 @@
 export const BASE='https://gkimmulti-ui.github.io';
+const PUBLIC_SITE='https://kennethapps.com';
 export const LOCALES=['ko','en','ja','zh','ru','fil','hi','es','pt','fr','de','id'];
 export const LANG={
  ko:{title:'케네스 앱 도우미',sub:'앱 추천 · 다운로드 · 출시 소식',welcome:'안녕하세요! 어떤 앱을 찾고 계신가요? 앱 기능, 다운로드, 출시 예정 앱을 물어보세요.',placeholder:'어떤 앱이 필요하세요?',send:'보내기',close:'접기',open:'챗봇 열기',clear:'대화 지우기',thinking:'앱 정보를 찾는 중…',privacy:'개인정보·연락처·비밀번호를 입력하지 마세요. 대화는 자동 저장되지 않습니다. 직접 공유한 질문만 별도 보관합니다. AI 답변을 위해 Cloudflare로 질문을 전송할 수 있습니다.',recommend:'관련 앱을 찾았어요. 공식 홈페이지 정보를 확인해 보세요.',unknown:'공식 앱 목록에서 확인할 수 없는 질문이에요. 앱 이름이나 필요한 기능을 알려주세요.',upcoming:'출시 예정과 비공개 테스트 정보입니다. 정식 출시 일정은 확정되지 않았습니다.',alert:'출시 알림은 공식 출시 예정 페이지에서 신청할 수 있어요. 스토어 공식 사전 등록과는 다릅니다.',listed:'공개 스토어 등록',closed:'Android 비공개 테스트 · iPhone 예정',pending:'공개 확인 중',detail:'앱 소개',up:'출시 예정 · 알림',play:'Google Play',apple:'App Store',ai:'AI 추천 · 공식 앱 정보',faq:'기본 안내 · AI 미사용',input:'질문은 240자 이내로 입력해 주세요.',private:'개인정보로 보이는 내용을 지우고 다시 질문해 주세요.',chips:['앱 추천','출시 예정 앱','출시 알림']},
@@ -53,7 +54,7 @@ export function rank(q,catalog,l){
 }
 function safeUrl(value,type){
  try{const u=new URL(value);if(u.protocol!=='https:'||u.username||u.password)return null;
-  if(type==='detail'&&u.origin===BASE&&/^\/(?:apps|upcoming)\/[a-z0-9-]+\/$/.test(u.pathname)&&!u.search&&!u.hash)return u.href;
+  if(type==='detail'&&(u.origin===BASE||u.origin===PUBLIC_SITE)&&/^\/(?:apps|upcoming)\/[a-z0-9-]+\/$/.test(u.pathname)&&!u.search&&!u.hash)return PUBLIC_SITE+u.pathname;
   if(type==='play'&&u.hostname==='play.google.com'&&u.pathname==='/store/apps/details'&&/^[a-z0-9_.]+$/i.test(u.searchParams.get('id')||''))return 'https://play.google.com/store/apps/details?id='+u.searchParams.get('id');
   if(type==='apple'&&u.hostname==='apps.apple.com'&&/\/id\d+\/?$/.test(u.pathname))return u.origin+u.pathname;
  }catch{}return null;
@@ -62,13 +63,13 @@ export function safeCatalog(raw){if(raw?.schema!==1||!Array.isArray(raw.apps)||r
 export function responseFor(q,catalog,l,selected,mode='faq'){
  const tr=words(l),kind=intent(q), ranked=rank(q,catalog,l);
  let apps=[];let message=tr.unknown,links=[];
- if(kind==='alert'){message=tr.alert;links=[{label:tr.up,url:BASE+'/upcoming/?lang='+encodeURIComponent(l)}];}
- else if(kind==='upcoming'){apps=catalog.apps.filter(a=>['closed','pending'].includes(a.status));message=tr.upcoming;links=[{label:tr.up,url:BASE+'/upcoming/?lang='+encodeURIComponent(l)}];}
+ if(kind==='alert'){message=tr.alert;links=[{label:tr.up,url:PUBLIC_SITE+'/upcoming/?lang='+encodeURIComponent(l)}];}
+ else if(kind==='upcoming'){apps=catalog.apps.filter(a=>['closed','pending'].includes(a.status));message=tr.upcoming;links=[{label:tr.up,url:PUBLIC_SITE+'/upcoming/?lang='+encodeURIComponent(l)}];}
  else {
   if(selected)apps=selected.map(id=>catalog.apps.find(a=>a.slug===id)).filter(Boolean).slice(0,3);
   else if(ranked.length&&ranked[0].score>=2)apps=ranked.filter(x=>x.score>=Math.max(2,ranked[0].score*.45)).slice(0,3).map(x=>x.a);
   if(apps.length)message=tr.recommend;
  }
  const cards=apps.map(a=>({slug:a.slug,name:String(a.name?.[l]||a.name?.en||a.slug).slice(0,100),description:String(a.description?.[l]||a.description?.en||'').slice(0,360),status:tr[a.status]||tr.pending,links:[{label:tr.detail,url:safeUrl(a.detail,'detail')},{label:tr.play,url:a.status==='listed'?safeUrl(a.play,'play'):null},{label:tr.apple,url:a.status==='listed'?safeUrl(a.apple,'apple'):null}].filter(x=>x.url)}));
- return {mode,lang:l,message,cards,links,source:BASE+'/data/public-app-catalog.json'};
+ return {mode,lang:l,message,cards,links,source:PUBLIC_SITE+'/data/public-app-catalog.json'};
 }

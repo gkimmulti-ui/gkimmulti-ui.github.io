@@ -4,7 +4,7 @@ const root=path.resolve(__dirname,'..'),data=JSON.parse(fs.readFileSync(path.joi
 const publicData=JSON.parse(fs.readFileSync(path.join(root,'data/public-app-catalog.json'),'utf8'));
 const locales=['ko','en','ja','zh','ru','fil','hi','es','pt','fr','de','id'];
 const pick=(o,max)=>Object.fromEntries(locales.map(l=>[l,String(o?.[l]||o?.en||o?.ko||'').slice(0,max)]));
-const base='https://gkimmulti-ui.github.io';
+const base='https://kennethapps.com';
 const publicRows=new Map(publicData.apps.map(a=>[a.slug,a]));
 const apps=data.filter(a=>publicRows.has(a.slug)).map(a=>{
  const r=publicRows.get(a.slug);

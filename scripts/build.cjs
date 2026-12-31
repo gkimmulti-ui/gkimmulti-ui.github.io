@@ -4,6 +4,10 @@ const crypto=require('node:crypto');
 const {execFileSync}=require('node:child_process');
 const root=path.join(__dirname,'..');
 const apps=require('../data/apps.json');
+for(const a of apps){
+ const thumb='images/thumbs/'+a.slug+'.webp';
+ a.smallIcon=fs.existsSync(path.join(root,thumb))?thumb:a.icon;
+}
 require('./apply-store.cjs')(apps);
 const translations=require('../data/translations.json');
 const hero=require('../data/hero.json');
@@ -11,7 +15,9 @@ const sources=require('../data/store-sources.json');
 const {site}=require('../data/search-config.json');
 const seoCopy=require('../data/seo-copy.json');
 const searchIntents=require('../data/search-intents.json');
-const {card,filters,escape,heroEntries,heroSlides,homePath,appPath,shotsFor,screenshotLocale,asset}=require('../assets/home.js');
+const {card,filters,escape,summaryText,mainShot,homePath,appPath,shotsFor,screenshotLocale,asset}=require('../assets/home.js');
+const {ui,shell}=require('./discovery.cjs');
+const extraPolicies=require('../data/extra-policies.json');
 const languageConfig=require('../data/languages.json');
 const extraLanguages=require('../data/extra-languages.json');
 const languages=languageConfig.map(l=>l.code);
@@ -73,7 +79,7 @@ function schema(lang,app,title,description,url){
  const graph=[publisher,website,page];
  if(app){
   const storeName=sources.find(s=>s.slug===app.slug)?.storeTitle;
-  const software={'@type':'MobileApplication','@id':url+'#app',name:local(app.name,lang),url,description:local(app.desc,lang),image:site+'/'+app.icon,screenshot:shotsFor(app,lang).map(s=>shotUrl(s.src)),applicationCategory:categories[app.slug]||'UtilitiesApplication',operatingSystem:app.appStoreUrl?'Android, iOS':'Android',installUrl:[app.playUrl,app.appStoreUrl].filter(Boolean),sameAs:[app.playUrl,app.appStoreUrl].filter(Boolean),author:{'@id':publisher['@id']},mainEntityOfPage:{'@id':page['@id']}};
+  const software={'@type':'MobileApplication','@id':url+'#app',name:local(app.name,lang),url,description:local(app.desc,lang),image:site+'/'+app.icon,screenshot:shotsFor(app,lang).sort((a,b)=>Number(b.src===mainShot(app,lang)?.src)-Number(a.src===mainShot(app,lang)?.src)).map(s=>shotUrl(s.src)),applicationCategory:categories[app.slug]||'UtilitiesApplication',operatingSystem:app.appStoreUrl?'Android, iOS':'Android',installUrl:[app.playUrl,app.appStoreUrl].filter(Boolean),sameAs:[app.playUrl,app.appStoreUrl].filter(Boolean),author:{'@id':publisher['@id']},mainEntityOfPage:{'@id':page['@id']}};
   if(storeName&&storeName!==software.name)software.alternateName=storeName;
   // Ratings and prices are intentionally omitted without current verified evidence.
   page.mainEntity={'@id':software['@id']};
@@ -170,7 +176,7 @@ function legalLinks(app,lang){
   pocketsanta:['pocketsanta-privacy.html','pocketsanta-terms.html'],
   ttirang:['ttirang.html','ttirang-terms.html']
  }[app.slug];
- if(!links)return '';
+ if(!links){const pair=extraPolicies[app.slug]?.[lang];if(!pair)throw Error('Missing policies for '+app.slug);return '<p class="store-notice app-legal-links">'+pair.map((url,i)=>'<a href="'+escape(url)+'">'+ui(lang)[4+i]+'</a>').join(' · ')+(app.slug==='maeum'?' · <a href="/maeum-ios.html#privacy">iOS · '+ui(lang)[4]+'</a> · <a href="/maeum-ios.html#terms">iOS · '+ui(lang)[5]+'</a>':'')+'</p>'}
  const labels={ko:['개인정보처리방침','서비스 이용약관'],en:['Privacy policy','Terms of service'],ja:['プライバシーポリシー','利用規約'],zh:['隐私政策','服务条款'],ru:['Политика конфиденциальности','Условия использования'],fil:['Patakaran sa privacy','Mga tuntunin ng serbisyo'],hi:['गोपनीयता नीति','सेवा की शर्तें'],es:['Política de privacidad','Condiciones del servicio'],pt:['Política de privacidade','Termos de serviço'],fr:['Politique de confidentialité','Conditions d’utilisation'],de:['Datenschutzerklärung','Nutzungsbedingungen'],id:['Kebijakan privasi','Ketentuan layanan']}[lang]||['Privacy policy','Terms of service'];
  const canonical=app.slug==='snaplog'?['ko','en','ja','zh']:['ko','en','ja','zh','ru','fil'];
  return '<p class="store-notice app-legal-links">'+links.map((file,i)=>{
@@ -211,7 +217,7 @@ function detailContent(app,lang){
  if(lang==='ko'&&storeName&&storeName!==local(app.name,lang))appCard=appCard.replace('<div class="app-downloads">',`<p class="store-listing-name">${escape(t('seo.storeName',lang))}: ${escape(storeName)}</p><div class="app-downloads">`);
  const suggested=searchIntents.head[lang]?(searchIntents.rel[app.slug]??[]):[];
  const related=[...new Set([...suggested.map(slug=>{const a=apps.find(x=>x.slug===slug&&x.slug!==app.slug);if(!a)throw Error('Invalid related app: '+slug);return a;}),...apps.filter(a=>a.slug!==app.slug&&a.group===app.group),...apps.filter(a=>a.slug!==app.slug&&a.group!==app.group)])].slice(0,3);
- return `<main id="main" class="container detail-main app-detail"><nav aria-label="${escape(t('seo.home',lang))}"><ol class="breadcrumbs"><li><a href="${homePath(lang)}">Kenneth App</a></li><li><a href="${homePath(lang)}#apps">${escape(t('nav.apps',lang))}</a></li><li aria-current="page">${name}</li></ol></nav><div class="detail-heading"><img src="/${app.icon}" alt="" width="84" height="84"><div><p class="eyebrow">${escape(local(app.category,lang))}</p><h1 id="detail-title">${heading}</h1><p>${escape(local(app.headline,lang))}</p></div></div>${installLinks(app,lang)}${appCard}${legalLinks(app,lang)}${faq(app,lang)}<section class="related-apps" aria-labelledby="related-title"><h2 id="related-title">${escape(t('seo.related',lang))}</h2><div class="related-grid">${related.map(a=>`<a class="related-app" href="${appPath(a,lang)}"><img src="/${a.icon}" alt="" width="40" height="40" loading="lazy"><span><strong>${escape(local(a.name,lang))}</strong><small>${escape(local(a.category,lang))}</small></span></a>`).join('')}</div></section></main>`;
+ return `<main id="main" class="container detail-main app-detail"><nav aria-label="${escape(t('seo.home',lang))}"><ol class="breadcrumbs"><li><a href="${homePath(lang)}">${lang==='ko'?'케네스앱':'Kenneth App'}</a></li><li><a href="${homePath(lang)}#apps">${escape(t('nav.apps',lang))}</a></li><li aria-current="page">${name}</li></ol></nav><div class="detail-heading"><img src="/${app.icon}" alt="" width="84" height="84"><div><p class="eyebrow">${escape(local(app.category,lang))}</p><h1 id="detail-title">${heading}</h1><p>${escape(summaryText(app,lang))}</p></div></div>${installLinks(app,lang)}${appCard}${legalLinks(app,lang)}${faq(app,lang)}<section class="related-apps" aria-labelledby="related-title"><h2 id="related-title">${escape(t('seo.related',lang))}</h2><div class="related-grid">${related.map(a=>`<a class="related-app" href="${appPath(a,lang)}"><img src="/${a.icon}" alt="" width="40" height="40" loading="lazy"><span><strong>${escape(local(a.name,lang))}</strong><small>${escape(local(a.category,lang))}</small></span></a>`).join('')}</div></section></main>`;
 }
 const styleVersion=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/home.css'))).digest('hex').slice(0,16);
 function render(lang,app){
@@ -221,36 +227,44 @@ function render(lang,app){
  const fullDescription=editorial?.[1]??(app?`${local(app.name,lang)}. ${local(app.desc,lang)}`:t('meta.desc',lang));
  const description=Array.from(fullDescription).length>180?Array.from(fullDescription).slice(0,177).join('')+'…':fullDescription;
  const web=app?{nav:'',section:'',shortcut:''}:portfolioFor(lang);
- let html=template.replaceAll('{{CATALOG_VERSION}}',catalogVersion).replace('{{PORTFOLIO_NAV}}',web.nav).replace('{{PORTFOLIO_SECTION}}',web.section).replace('{{PORTFOLIO_HERO}}',web.shortcut).replace('{{PORTFOLIO_FOOTER}}',web.nav?'<p class="footer-note portfolio-footer">'+web.nav+'</p>':'').replace('{{OWNER_TOOLS_FOOTER}}',app?'':'<p class="footer-note portfolio-footer"><a href="https://kenneth-admin-tools.geonwookim715.chatgpt.site/" rel="nofollow noreferrer" data-i18n="footer.admin"></a></p>');
+ const frameCopy=shell(lang,apps,legalLinks,app);
+ const cssHash=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/discovery.css'))).digest('hex').slice(0,12);
+ let html=template.replace('{{PORTFOLIO_SECTION}}',web.section)
+   .replace('{{portfolio}}',escape(portfolio.copy[lang].title))
+   .replace('{{DISCOVERY_CSS}}',cssHash).replace('{{slugs}}',apps.map(a=>a.slug).join(' ')).replace('{{locale}}',lang);
+ for(const [key,value] of Object.entries(frameCopy))html=html.replaceAll('{{'+key+'}}',()=>value);
  if(app){
   html=html.replace(/<main id="main">[\s\S]*?<\/main>/,detailContent(app,lang));
-  html=html.replace(/  <script src="assets\/catalog\.js[^\n]*\n/,'').replace('assets/home.js?v=20261125-admin','assets/detail.js?v='+crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/detail.js'),'utf8').replace(/\r\n/g,'\n')).digest('hex').slice(0,16));
-  html=html.replace(/  <link rel="preload" as="image"[^\n]*\n/,'');
+  html=html.replace(/  <script id="catalog-data"[^\n]*\n/,'').replace('assets/home.js?v=20261125-admin','assets/detail.js?v='+crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/detail.js'),'utf8').replace(/\r\n/g,'\n')).digest('hex').slice(0,16));
   html=html.replace('<body data-homepage-version="2026-10-redesign">',`<body data-app="${app.slug}">`);
   html=html.replace(/href="#(apps|about|contact)"/g,`href="${homePath(lang)}#$1"`);
  }else{
-  html=html.replace(/<a class="button-primary" href="mailto:[^"]+"><span data-i18n="contact.button">[^<]*<\/span>/,'<a class="button-primary" id="kenneth-idea-entry" href="#ask-kenneth" aria-controls="kenneth-chat"><span>'+escape(require('../data/idea-labels.json')[lang])+'</span>');
-  const {frame}=require('../assets/home-season.mjs');
+  const {frame,newsFrame}=require('../assets/home-season.mjs');
+  // A locale only needs search fields, the current copy and the latest public news.
+  const pick=v=>Object.fromEntries([lang,'en','ko'].map(l=>[l,v[l]]));
+  const compact=apps.map(a=>({
+    slug:a.slug,icon:a.smallIcon,smallIcon:a.smallIcon,name:pick(a.name),desc:{[lang]:local(a.desc,lang)},summary:summaryText(a,lang),
+    group:a.group,category:{[lang]:local(a.category,lang)},tags:{[lang]:local(a.tags,lang)},playUrl:a.playUrl,appStoreUrl:a.appStoreUrl,
+    localizedScreenshots:{},playDescription:{},
+    updates:a.updates.map(({date,publishedAt,kind,store,version,translations,notes})=>({date,publishedAt,kind,store,version,translations:{[lang]:translations?.[lang]||(lang==='ko'?notes:translations?.en)}}))
+  }));
+  html=html.replace('{{CATALOG_DATA}}',()=>json({apps:compact,translations:{[lang]:translations[lang],en:translations.en}}));
+  const first=['chaengkim','wearsays'].map(slug=>compact.find(a=>a.slug===slug)).filter(Boolean);
+  const splash=frame(lang,languageNames[lang],{title:t('hero.title',lang),accent:t('hero.accent',lang),statement:frameCopy.statement,apps:first,browse:t('nav.apps',lang)});
   const {renderLandscape}=require('../assets/hero-calendar.mjs');
   const boot=fs.readFileSync(path.join(root,'assets/season-boot.js'),'utf8').replace('/* renderLandscape */',()=>renderLandscape.toString());
-  const preloads=['home-season.mjs?v=chat-12h-notice-20261231','hero-calendar.mjs?v=region1','season-copy.mjs','seasonal.mjs?v=24d','store-feed.mjs?v=news-20261230-public-seven-final','kenneth-chat.mjs?v=12h-notice-20261231'].map(f=>'<link rel="modulepreload" href="/assets/'+f+'">').join('\n');
+  const preloads=['home-season.mjs?v=discovery-20261231','hero-calendar.mjs?v=region1','season-copy.mjs','seasonal.mjs?v=24d','store-feed.mjs?v=news-20261230-public-seven-final','kenneth-chat.mjs?v=12h-notice-20261231'].map(f=>'<link rel="modulepreload" href="/assets/'+f+'">').join('\n');
   html=html.replace('</head>',preloads+'\n<link rel="stylesheet" href="/assets/seasonal.css?v=nav-chat-20261225">\n<link rel="stylesheet" href="/assets/templates.css?v=region1">\n</head>');
-  html=html.replace('<main id="main">',()=>'<main id="main"><div id="ka" data-themes="1111" data-rotation="1111" data-holidays="0000" data-regional="[]" hidden>'+frame(lang,escape(languageNames[lang]))+'</div><script>'+boot+'</script>');
+  html=html.replace('{{SPLASH}}',()=>'<div id="ka" data-themes="1111" data-rotation="1111" data-holidays="0000" data-regional="[]">'+splash+'</div><script>'+boot+'</script>').replace('{{NEWS}}',newsFrame(lang));
   html=html.replace('assets/home.js?v=20261125-admin','assets/home.js?v='+crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/home.js'),'utf8').replace(/\r\n/g,'\n')).digest('hex').slice(0,16));
   html=html.replace('{{CARDS}}',apps.map(a=>card(a,lang)).join('\n')).replace('{{FILTERS}}',filters(lang));
-  html=html.replace('{{NEW_RELEASE_ANNOUNCEMENT}}',releaseAnnouncement(lang));
-  const intentHtml=intentNavigation(lang);
-  html=html.replace(/^ +\{\{SEARCH_INTENT_LINKS\}\}\n/m,intentHtml?'      '+intentHtml+'\n':'');
-  const availableHero=heroEntries(lang);
-  html=html.replace('{{HERO_SLIDES}}',heroSlides(lang)).replace('{{HERO_COUNT}}',String(availableHero.length));
-  if(availableHero.length)html=html.replace('{{HERO_PRELOAD}}',escape(asset(availableHero[0].shot.thumb)));
-  else html=html.replace(/  <link rel="preload" as="image"[^\n]*\n/,'');
-  html=html.replace('{{ICONS}}',apps.map(a=>`<a href="#app-${a.slug}" aria-label="${escape(local(a.name,lang))}"><img src="/${a.icon}" alt="${escape(local(a.name,lang))}" width="38" height="38" loading="lazy"></a>`).join(''));
+  html=html.replace('{{SEARCH_INTENT_LINKS}}',intentNavigation(lang));
+  html=html.replace(/  <dialog class="screenshot-dialog"[\s\S]*?<\/dialog>/,'');
  }
  html=html.replace('assets/home.css?v=20261030-global','assets/home.css?v='+styleVersion);
- html=html.replace('{{LANGUAGE_OPTIONS}}',languages.map(code=>`<option value="${code}">${languageNames[code]}</option>`).join('')+`<optgroup label="${escape(t('languages.more',lang))}">`+Object.entries(extraLanguages).map(([code,name])=>`<option value="translate:${code}">${escape(name)} ↗</option>`).join('')+'</optgroup>');
+ html=html.replace('{{LANGUAGE_OPTIONS}}',languages.map(code=>'<option value="'+code+'">'+languageNames[code]+'</option>').join(''));
+ html=html.replace('{{EXTERNAL_OPTIONS}}','<option value="">Google Translate</option>'+Object.entries(extraLanguages).map(([code,name])=>'<option value="translate:'+code+'">'+escape(name)+' ↗</option>').join(''));
  html=html.replace('href="/feed.xml"','href="/feeds/'+lang+'.xml"').replace('href="feed.xml"','href="/feeds/'+lang+'.xml"');
- if(!app)html=html.replace('</main>', '<div class="container"><a class="ka-rss" href="/feeds/'+lang+'.xml">'+escape(t('discover.rss',lang))+'</a></div></main>');
  html=html.replaceAll('{{LANGUAGE_COUNT}}',String(languages.length));
  html=html.replaceAll('{{HOME_PATH}}',homePath(lang)).replace('{{ALTERNATES}}',alternateLinks(lang,app)).replace('{{LANGUAGE_LINKS}}',languageLinks(lang,app));
  html=html.replaceAll('{{APP_COUNT}}',String(apps.length)).replaceAll('{{APP_RANGE}}','01—'+String(apps.length).padStart(2,'0'));
@@ -263,16 +277,17 @@ function render(lang,app){
  html=html.replace(/  <meta property="og:locale:alternate"[^\n]*\n/g,'');
  html=html.replace('  <meta name="twitter:card"',languages.filter(code=>code!==lang).map(code=>'  <meta property="og:locale:alternate" content="'+locales[code]+'" />\n').join('')+'  <meta name="twitter:card"');
  if(app){html=html.replace(/(<meta (?:property="og:image"|name="twitter:image") content=")[^"]*/g,(_m,start)=>start+site+'/'+app.icon).replace(/  <meta property="og:image:(width|height)"[^\n]*\n/g,'');}
+ html=html.replace(/  <link rel="stylesheet" href="\/assets\/discovery\.css[^\n]+\n/,'').replace('</head>','<link rel="stylesheet" href="/assets/discovery.css?v='+cssHash+'">\n</head>');
  html=html.replace(/  <meta name="keywords"[^\n]*\n/,'');
  html=html.replace(/(<script type="application\/ld\+json" id="ld-json">)[\s\S]*?(<\/script>)/,(_m,a,b)=>a+json(schema(lang,app,title,description,url))+b);
  html=html.replace(/(<([a-z0-9]+)\b[^>]*data-i18n="([^"]+)"[^>]*>)([^<]*)(<\/\2>)/g,(_m,start,tag,key,_old,end)=>start+escape(t(key,lang))+end);
  html=html.replace(/<[^>]+data-i18n-label="([^"]+)"[^>]*>/g,(tag,key)=>tag.replace(/aria-label="[^"]*"/,'aria-label="'+escape(t(key,lang))+'"'));
- html=html.replace('placeholder="앱 이름이나 기능 검색"','placeholder="'+escape(t('search.label',lang))+'"').replace(/(<span id="result-count"[^>]*>)[^<]*/,(_m,start)=>start+apps.length+' '+escape(t('results',lang)));
+ html=html.replace('placeholder="앱 이름이나 기능 검색"','placeholder="'+escape(t('search.label',lang))+'"').replace(/(<span id="result-count"[^>]*>)[^<]*/,(_m,start)=>start+apps.length+(lang==='ko'?'':' ')+escape(t('results',lang)));
  html=html.replace(`<option value="${lang}">`,`<option value="${lang}" selected>`);
  return {html:rootAssets(html).replace(/[ \t]+$/gm,'').replace(/\n+$/,'\n'),pathname,url,lang,app};
 }
 function writePage(record){
- if(/\{\{[A-Z_]+\}\}/.test(record.html))throw Error('Unresolved template placeholder '+record.url);
+ if(/\{\{[a-zA-Z_]+\}\}/.test(record.html))throw Error('Unresolved template placeholder '+record.url);
  const file=record.pathname.slice(1)+'index.html';
  const old=previous.find(p=>p.url===record.url);
  const existingFile=path.join(root,file);
@@ -308,8 +323,8 @@ for(const file of fs.readdirSync(root).filter(f=>f.endsWith('.html')&&!['index.h
  let date;
  if(shallow){
   const marker='<loc>'+site+'/'+escape(file)+'</loc>';
-  const offset=oldSitemap.indexOf(marker);
-  if(offset>=0)date=oldSitemap.slice(offset+marker.length,oldSitemap.indexOf('</url>',offset)).match(/<lastmod>([0-9-]+)<\/lastmod>/)?.[1];
+  let offset=oldSitemap.indexOf(marker);if(offset<0)offset=oldSitemap.indexOf(marker.replace(site,'https://gkimmulti-ui.github.io'));
+  if(offset>=0)date=oldSitemap.slice(offset,oldSitemap.indexOf('</url>',offset)).match(/<lastmod>([0-9-]+)<\/lastmod>/)?.[1];
  }else try{date=execFileSync('git',['log','-1','--format=%cs','--',file],{cwd:root,encoding:'utf8'}).trim();}catch{}
  const revision=fs.readFileSync(path.join(root,file),'utf8').match(/data-kenneth-web-revision="([0-9-]+)"/)?.[1];
  if(revision&&(!date||revision>date))date=revision;

@@ -35,7 +35,7 @@ for (const app of apps){
  for(const code of langs){
   const actual=screenshotLocale(app,code);
   assert.ok(actual===code||actual==='en'||actual===null,app.slug+'/'+code);
-  const s=shotsFor(app,code),html=card(app,code);
+  const s=shotsFor(app,code),html=card(app,code,{detail:true});
   assert.equal(s.length,(app.localizedScreenshots[actual]||[]).length);
   assert.ok(html.includes('data-screenshot-locale="'+(actual||'unavailable')+'"'));
   if(actual===code)native++;
@@ -45,5 +45,13 @@ for (const app of apps){
  }
 }
 assert.equal(native+fallback+missing,apps.length*langs.length);
-for(const code of langs)assert.equal(heroEntries(code).length,apps.filter(a=>shotsFor(a,code).length).length);
-console.log('PASS: '+native+' verified locale pairs, '+fallback+' explicit English fallbacks, '+missing+' unavailable, '+apps.length+' apps × '+langs.length+' languages, verified source URLs and hero/gallery consistency.');
+require('./apply-store.cjs')(apps);
+const reviewed=require('../data/home-screens.json');
+for(const code of langs)for(const a of apps){
+ const target=reviewed[a.slug]?.[code],html=card(a,code);
+ const matched=shotsFor(a,code).find(s=>target&&s.sourceUrl===target);
+ assert.equal((html.match(/class="main-screen"/g)||[]).length,matched?1:0,a.slug+' '+code);
+ assert(!html.includes('data-shot=')&&!html.includes('store-qr'));
+ if(matched)assert(html.includes(matched.thumb.replace(/=w\d+$/,'=w216')));
+}
+console.log('PASS: '+native+' verified locale pairs, '+fallback+' explicit English fallbacks, '+missing+' unavailable, '+apps.length+' apps × '+langs.length+' languages, verified source URLs and main screens and detail galleries.');

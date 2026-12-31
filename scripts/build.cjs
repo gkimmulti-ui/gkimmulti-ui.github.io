@@ -6,7 +6,8 @@ const root=path.join(__dirname,'..');
 const apps=require('../data/apps.json');
 for(const a of apps){
  const thumb='images/thumbs/'+a.slug+'.webp';
- a.smallIcon=fs.existsSync(path.join(root,thumb))?thumb:a.icon;
+ const file=path.join(root,thumb);
+ a.smallIcon=fs.existsSync(file)?thumb+'?v='+crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex').slice(0,12):a.icon;
 }
 require('./apply-store.cjs')(apps);
 const translations=require('../data/translations.json');

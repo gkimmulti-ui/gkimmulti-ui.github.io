@@ -5,7 +5,7 @@
     "lang": "ko",
     "app": null,
     "lastmod": "2026-12-31",
-    "sha256": "92977874daeb87ca8d2e2e7f5d88a38063146bb42a6aa19b9ae3ec4578ec8163"
+    "sha256": "7cc3231167b738e2863851957072860355037d9375093454e52f57560c3e8389"
   },
   {
     "url": "https://kennethapps.com/apps/wearsays/",
@@ -109,7 +109,7 @@
     "lang": "ko",
     "app": "bracketbud",
     "lastmod": "2026-12-31",
-    "sha256": "d2e2fa27d5e88675134513670d03bddc933de6ce10658f73ad75015d182f196c"
+    "sha256": "11fd810bc142f91fd82f70af0ed59277dc8734616c3be5e8a57a09f30df4f103"
   },
   {
     "url": "https://kennethapps.com/apps/bagsum/",
@@ -389,7 +389,7 @@
     "lang": "en",
     "app": null,
     "lastmod": "2026-12-31",
-    "sha256": "8cd82fb83dc039e12fe9e325664651b326a8dbf69b6862e077c3eac5f217aea0"
+    "sha256": "bbe28eaa82fd57dd3faf08f6707f5c353a6b85c13a7d17a30fa83a77c99c6884"
   },
   {
     "url": "https://kennethapps.com/en/apps/wearsays/",
@@ -493,7 +493,7 @@
     "lang": "en",
     "app": "bracketbud",
     "lastmod": "2026-12-31",
-    "sha256": "0df786a8b31574e844403695bae53bb21325e41b5300ec643d0fa0c499c21cbc"
+    "sha256": "5fb2bbac3e51613b3abd5c9171da79ac2f67a4f73da9c94e8038e1bdf63634e7"
   },
   {
     "url": "https://kennethapps.com/en/apps/bagsum/",
@@ -773,7 +773,7 @@
     "lang": "ja",
     "app": null,
     "lastmod": "2026-12-31",
-    "sha256": "2d8e92b4d21561b63f2652b2a87e4dbf332a7441e8a9a8d9517660320959368c"
+    "sha256": "92d0803c20219f21963be8f0f9301e629c4c0624ef6369c217ec1073e38a73be"
   },
   {
     "url": "https://kennethapps.com/ja/apps/wearsays/",
@@ -877,7 +877,7 @@
     "lang": "ja",
     "app": "bracketbud",
     "lastmod": "2026-12-31",
-    "sha256": "fcf01059c992c6233499017c628c018072939ad4b4e1fe64e15f7b08dc9279ae"
+    "sha256": "606876cd41a817c90ebf27acceb7ed6e8a13a15054b205edd8b244be194bf3dc"
   },
   {
     "url": "https://kennethapps.com/ja/apps/bagsum/",
@@ -1157,7 +1157,7 @@
     "lang": "zh",
     "app": null,
     "lastmod": "2026-12-31",
-    "sha256": "a1c45f2f04dac73a1fd6fd5e2300fb09bdda74c15ae0f8682abe2596e15556d5"
+    "sha256": "c5ae684375271a8594889de6f6d0a47721c9bd430291aa0ccb78dc84d6f5e680"
   },
   {
     "url": "https://kennethapps.com/zh/apps/wearsays/",
@@ -1261,7 +1261,7 @@
     "lang": "zh",
     "app": "bracketbud",
     "lastmod": "2026-12-31",
-    "sha256": "d0b9b899afbd126451bd935b54e81d337483388f2ba2974f8fd3d5cbc15a3f48"
+    "sha256": "e0569d3de6a7a51ade5d879441f2acbd9558b6cf5de4555bec8912aa575dd3f1"
   },
   {
     "url": "https://kennethapps.com/zh/apps/bagsum/",
@@ -1541,7 +1541,7 @@
     "lang": "ru",
     "app": null,
     "lastmod": "2026-12-31",
-    "sha256": "bf6a032d484b2a9b92fa7ed3965fb25b98dcf402ee55c15ad9727570913e8e4e"
+    "sha256": "c528a43a78a543532531a19f0ca32ce2a9f2690bd0bd90dae76e830dd21688bc"
   },
   {
     "url": "https://kennethapps.com/ru/apps/wearsays/",
@@ -1645,7 +1645,7 @@
     "lang": "ru",
     "app": "bracketbud",
     "lastmod": "2026-12-31",
-    "sha256": "f1ea3242340d62611477230abe9d349b8f878117d5e087fc1ad0c72e8ecd2a5e"
+    "sha256": "2f892d01c5baf9d36c8a8959fe33b1ff29a9bea99e96fb8609654b5efe3195bc"
   },
   {
     "url": "https://kennethapps.com/ru/apps/bagsum/",
@@ -1925,7 +1925,7 @@
     "lang": "fil",
     "app": null,
     "lastmod": "2026-12-31",
-    "sha256": "03bb39cca9da12d6ac3eeea7c2d9a6d2c121b62228f4979ebe91dcfa62fdb49f"
+    "sha256": "e17858a397efce1f2aa553748e60dab7e8a149934317fa664bd9fedfaa1c51de"
   },
   {
     "url": "https://kennethapps.com/fil/apps/wearsays/",
@@ -2029,7 +2029,7 @@
     "lang": "fil",
     "app": "bracketbud",
     "lastmod": "2026-12-31",
-    "sha256": "8c9e0ed25cf68e2def915cd5e3d718a624a9bbdbd2e9d9547224afa6a347305a"
+    "sha256": "0fef9d71525ff213ea6d6a80f48f64d0617b28238ac7796afca50faa671accdc"
   },
   {
     "url": "https://kennethapps.com/fil/apps/bagsum/",
@@ -2309,7 +2309,7 @@
     "lang": "hi",
     "app": null,
     "lastmod": "2026-12-31",
-    "sha256": "eb00a0e99a3eaf646ec9874d54919253bd1517ea28ee9969c00d5c2568da65d3"
+    "sha256": "a19b04f93cdb7c18933c75ffa596c286485599987ce5784499225585dad2bce4"
   },
   {
     "url": "https://kennethapps.com/hi/apps/wearsays/",
@@ -2413,7 +2413,7 @@
     "lang": "hi",
     "app": "bracketbud",
     "lastmod": "2026-12-31",
-    "sha256": "a8deb127d8099a58e0bf4774304101b8a858ac7045c818dcda4405f0dc73ad5c"
+    "sha256": "1cb61c132f1112820ff6347358b27fff0408b1d672e4e04cc718d73bda8d2803"
   },
   {
     "url": "https://kennethapps.com/hi/apps/bagsum/",
@@ -2693,7 +2693,7 @@
     "lang": "es",
     "app": null,
     "lastmod": "2026-12-31",
-    "sha256": "648dd24d42aa3b763cad62b0f2d8cf1a4c00c88b17ef3ebcaee9db8bd618d128"
+    "sha256": "0a1cb319ad6c798ab3d7d3c325049a9b36cb4b15d7a20a7b802ded173f29c1d4"
   },
   {
     "url": "https://kennethapps.com/es/apps/wearsays/",
@@ -2797,7 +2797,7 @@
     "lang": "es",
     "app": "bracketbud",
     "lastmod": "2026-12-31",
-    "sha256": "f7085fa70fd5e1d9e1b3001539e6fb6d94bc703f39a2da73394770dcbb9b933f"
+    "sha256": "88bb4a7cc8dc7ec1c494d4c6041c534a66a22b0288fd3c1277183dc6d719cdb3"
   },
   {
     "url": "https://kennethapps.com/es/apps/bagsum/",
@@ -3077,7 +3077,7 @@
     "lang": "pt",
     "app": null,
     "lastmod": "2026-12-31",
-    "sha256": "43a55096634e8f800b0e3ab06e57242110af3ee8470378dbe3214f4b89675743"
+    "sha256": "bc365063b897d3adc00b3d000539bbfd5b4ad9c11087d61ecbfd1f42760097c6"
   },
   {
     "url": "https://kennethapps.com/pt/apps/wearsays/",
@@ -3181,7 +3181,7 @@
     "lang": "pt",
     "app": "bracketbud",
     "lastmod": "2026-12-31",
-    "sha256": "a1e015f9f05d3c6a8ec50585e0a709887dd94c60f83563919a8bc067ff7f29e4"
+    "sha256": "83b01a525da019c9fa7768566b88c2e2b28a84bdc96ac0d5ed77a0fdc555aabc"
   },
   {
     "url": "https://kennethapps.com/pt/apps/bagsum/",
@@ -3461,7 +3461,7 @@
     "lang": "fr",
     "app": null,
     "lastmod": "2026-12-31",
-    "sha256": "ff8e22bd6891f69b4bde0480ed504f8622a40ccde0486a4eaf731e58c162c8e1"
+    "sha256": "745b05d210ab3cc56be4a9f8acc27c409ca643e5b4d252503623a798ef92e3b9"
   },
   {
     "url": "https://kennethapps.com/fr/apps/wearsays/",
@@ -3565,7 +3565,7 @@
     "lang": "fr",
     "app": "bracketbud",
     "lastmod": "2026-12-31",
-    "sha256": "32820f1e07c35b30bc8b913f44af5ac9d2ac23a63d415dbd80aee4f91080ce67"
+    "sha256": "e1b27b0c84775056770d5a5a4192a66874318755b350a7f4e96652eb94d7c62f"
   },
   {
     "url": "https://kennethapps.com/fr/apps/bagsum/",
@@ -3845,7 +3845,7 @@
     "lang": "de",
     "app": null,
     "lastmod": "2026-12-31",
-    "sha256": "99cce00b30fda21d39f9366af1c079d51a01c8f64dfc5f964dc325e4413c0101"
+    "sha256": "370c7c27ad548394d0f86cc8638c7d59ed784eb23d7a7e30b8a03a83f8e897a8"
   },
   {
     "url": "https://kennethapps.com/de/apps/wearsays/",
@@ -3949,7 +3949,7 @@
     "lang": "de",
     "app": "bracketbud",
     "lastmod": "2026-12-31",
-    "sha256": "8edb533c0465788641a29dba7d954d610540c1a7a13bc70ba5a70eb31b5918cc"
+    "sha256": "86e8065e76b8f7f692a30be56a0393c48f27833fe9516aac90e89c4639f7f501"
   },
   {
     "url": "https://kennethapps.com/de/apps/bagsum/",
@@ -4229,7 +4229,7 @@
     "lang": "id",
     "app": null,
     "lastmod": "2026-12-31",
-    "sha256": "3fc166c2167c26f00145a81edb998925d78f59fefb1e55edbda43be2ace597d4"
+    "sha256": "076040752a1e760aa782a930ae14b2b3c9bf1880095ac32cc852144fba130f35"
   },
   {
     "url": "https://kennethapps.com/id/apps/wearsays/",
@@ -4333,7 +4333,7 @@
     "lang": "id",
     "app": "bracketbud",
     "lastmod": "2026-12-31",
-    "sha256": "33aca7d7fdbb2344ba79463dfda4ec68b31dbea9c718f2c52f84df0576a7b787"
+    "sha256": "f1b23d9328088f689d1ca07c89459d114e69b7f933e4aa19358c81b58773c583"
   },
   {
     "url": "https://kennethapps.com/id/apps/bagsum/",

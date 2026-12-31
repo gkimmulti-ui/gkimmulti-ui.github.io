@@ -20,6 +20,25 @@ data['store-history.json'].listings.find(a=>a.slug==='bdayori'&&a.store==='play'
 time+=2;
 const newer=await reload.load();assert.equal((await answerPublic('Bdayori latest version','en',newer)).cards[0].version,'Android 99.99.99-fixture');assert.equal(calls,8);
 let noticeCalls=0;const publicNoticeFetcher=async url=>{noticeCalls++;const r=new Response('<details class="entry" data-item="aaab"><summary><time datetime="2026-12-30">date</time><h3>Public notice fixture</h3></summary></details>');Object.defineProperty(r,'url',{value:url});return r};const n1=await answerPublic('notices','en',newer,'',publicNoticeFetcher),n2=await answerPublic('notices','en',newer,'',publicNoticeFetcher);assert.equal(n1.cards[0].name,'Public notice fixture');assert.deepEqual(n1.cards,n2.cards);assert.equal(noticeCalls,1);
+let namedNoticeCalls=0;
+const namedNoticeFetcher=async url=>{
+  namedNoticeCalls++; const u=new URL(url);
+  assert.equal(u.origin,'https://kennethapps.com');
+  assert.equal(u.pathname,'/support/deartomo/');
+  assert.equal(u.searchParams.get('tab'),'notice');
+  const r=new Response('<details class="entry" data-item="aaaa"><summary><time datetime="2026-12-30">date</time><h3>DearTomo public notice fixture</h3></summary></details>');
+  Object.defineProperty(r,'url',{value:url});return r;
+};
+for(const [query,statusQuery,l] of [['DearTomo notices','DearTomo closed testing','en'],['DearTomo \uacf5\uc9c0\uc0ac\ud56d','DearTomo \ube44\uacf5\uac1c \ud14c\uc2a4\ud2b8','ko']]){
+  const n=await answerPublic(query,l,newer,'',namedNoticeFetcher);
+  assert.equal(n.cards[0].name,'DearTomo public notice fixture');
+  assert.equal(n.links[0].url,'https://kennethapps.com/support/deartomo/?tab=notice&lang='+l);
+  assert.deepEqual((await answerPublic(query,l,newer,'',namedNoticeFetcher)).cards,n.cards);
+  const status=await answerPublic(statusQuery,l,newer,'',namedNoticeFetcher);
+  assert.equal(status.cards[0].slug,'deartomo');
+  assert(status.cards[0].version.startsWith('Android '));
+}
+assert.equal(namedNoticeCalls,2);
 failed=true;time+=PUBLIC_KNOWLEDGE_TTL+1;
 assert.equal((await reload.load()).fresh,false);
 assert.equal((await loader.load()).fresh,false);

@@ -5,7 +5,7 @@
     "lang": "ko",
     "app": null,
     "lastmod": "2027-01-01",
-    "sha256": "391ddf8c6b53434686a39786a075cdede07e592a238204d605c68ca59670444e"
+    "sha256": "cdb6f34eeb05de39f6f97718a8ca2465910b9ca0621cce9cfb48fa654654ca8b"
   },
   {
     "url": "https://kennethapps.com/apps/wearsays/",
@@ -204,8 +204,8 @@
     "path": "apps/savecity/index.html",
     "lang": "ko",
     "app": "savecity",
-    "lastmod": "2026-12-31",
-    "sha256": "9c74a52715e343846bdc0a8d9b88c512ebb7e3773e3a0f6f467f3727cde2ad8d"
+    "lastmod": "2027-01-01",
+    "sha256": "fe79dd67d92f7f89e3513d84772b0afcf18db9c66cfb17d0a49cd14307287eb4"
   },
   {
     "url": "https://kennethapps.com/apps/howlong/",
@@ -220,16 +220,16 @@
     "path": "apps/starstock/index.html",
     "lang": "ko",
     "app": "starstock",
-    "lastmod": "2026-12-31",
-    "sha256": "a2f6e2018233f6384e404c2e5195050f3d9ea2ddde86feb98dc9265a33f5349d"
+    "lastmod": "2027-01-01",
+    "sha256": "9701957e7c4133ee228d8a51788ffe5e85b133b976d1a75476db5086f52f310b"
   },
   {
     "url": "https://kennethapps.com/apps/deepdig/",
     "path": "apps/deepdig/index.html",
     "lang": "ko",
     "app": "deepdig",
-    "lastmod": "2026-12-31",
-    "sha256": "4ddbcd12907ee31fcdf297a15309cc6834cf2692f1788d04f7a6d969bd69e599"
+    "lastmod": "2027-01-01",
+    "sha256": "1dffbc069b71d3604e1c3efb77f0b7654a736d96605e3c94db36df310baadf59"
   },
   {
     "url": "https://kennethapps.com/apps/quizaura/",
@@ -244,8 +244,8 @@
     "path": "apps/snapclean/index.html",
     "lang": "ko",
     "app": "snapclean",
-    "lastmod": "2026-12-31",
-    "sha256": "8058653731bffb9462865e33c2dc43bfa4dd9d9486b851fc562748512669a6ff"
+    "lastmod": "2027-01-01",
+    "sha256": "b5e51d3c2e47cfc5465129978c6e57bab739c4a96e018e05d6aa77efbb51d84e"
   },
   {
     "url": "https://kennethapps.com/apps/lumiday/",
@@ -388,8 +388,8 @@
     "path": "en/index.html",
     "lang": "en",
     "app": null,
-    "lastmod": "2026-12-31",
-    "sha256": "3272840a8e0602f1bebef947f0c9f15df1b8f741ddcc93c63efff30173f3fa99"
+    "lastmod": "2027-01-01",
+    "sha256": "293ce35506ba6b23892097fa14626c093d8366a637ef82994c1f4619bc145578"
   },
   {
     "url": "https://kennethapps.com/en/apps/wearsays/",
@@ -588,8 +588,8 @@
     "path": "en/apps/savecity/index.html",
     "lang": "en",
     "app": "savecity",
-    "lastmod": "2026-12-31",
-    "sha256": "83d4676e90e8ed400f02a6330d23b5256dc897e8548923098ef51b898fc75f8e"
+    "lastmod": "2027-01-01",
+    "sha256": "06954ba2e5da6f77d9b122fb77976e22d6dc5c968edcbb6d840bc084ee478c28"
   },
   {
     "url": "https://kennethapps.com/en/apps/howlong/",
@@ -604,16 +604,16 @@
     "path": "en/apps/starstock/index.html",
     "lang": "en",
     "app": "starstock",
-    "lastmod": "2026-12-31",
-    "sha256": "55364bf39a501dd38202375edaca474a29dc8f69a3341c7a628e760805e448d8"
+    "lastmod": "2027-01-01",
+    "sha256": "590ca77e57b32cdb9d75e6ba006fa3354fc1010378fbe2337104b8411b5a91a0"
   },
   {
     "url": "https://kennethapps.com/en/apps/deepdig/",
     "path": "en/apps/deepdig/index.html",
     "lang": "en",
     "app": "deepdig",
-    "lastmod": "2026-12-31",
-    "sha256": "c943f8d74c9a92bf7f4f471292a3e3603d108e87cddcc37d6d2b86e02f666172"
+    "lastmod": "2027-01-01",
+    "sha256": "1f21f405e21cfd0c278d1d40e2d7482c6231e21dbf8813a6e827ff0051271960"
   },
   {
     "url": "https://kennethapps.com/en/apps/quizaura/",
@@ -628,8 +628,8 @@
     "path": "en/apps/snapclean/index.html",
     "lang": "en",
     "app": "snapclean",
-    "lastmod": "2026-12-31",
-    "sha256": "e22a9d77e347bbb877e96ac85d11d784e473ffe0dca411342127b8b5fd009db8"
+    "lastmod": "2027-01-01",
+    "sha256": "9ad468afe904bcceb4aac4eb68eb1844efa9ab2d8f408db7d342d95918997f9d"
   },
   {
     "url": "https://kennethapps.com/en/apps/lumiday/",
@@ -772,8 +772,8 @@
     "path": "ja/index.html",
     "lang": "ja",
     "app": null,
-    "lastmod": "2026-12-31",
-    "sha256": "8e8e9412b3ac6ed19678d6767b33284ee4acbe898eaabad7fa6e78d47c21b572"
+    "lastmod": "2027-01-01",
+    "sha256": "4c31a26854b539f82adf81c687153c8aa34d8ff030cbbcc9104494908013749d"
   },
   {
     "url": "https://kennethapps.com/ja/apps/wearsays/",
@@ -972,8 +972,8 @@
     "path": "ja/apps/savecity/index.html",
     "lang": "ja",
     "app": "savecity",
-    "lastmod": "2026-12-31",
-    "sha256": "2b1315be8f67d4b40b97f8b29dd278bbde720d1c24f6347c6fcb7beee77c0c7b"
+    "lastmod": "2027-01-01",
+    "sha256": "af06a177220ed29ed93cf8753a555b350536395ed684b4e988b3ecf65cd03dc0"
   },
   {
     "url": "https://kennethapps.com/ja/apps/howlong/",
@@ -988,16 +988,16 @@
     "path": "ja/apps/starstock/index.html",
     "lang": "ja",
     "app": "starstock",
-    "lastmod": "2026-12-31",
-    "sha256": "e642533b0f942cf018b52c8a87a842b5ba2076011247f87898d55d86514dc18a"
+    "lastmod": "2027-01-01",
+    "sha256": "9556f3954d60e6c358a711ffcdc6c1e07429764a44b42df22830082520a664ee"
   },
   {
     "url": "https://kennethapps.com/ja/apps/deepdig/",
     "path": "ja/apps/deepdig/index.html",
     "lang": "ja",
     "app": "deepdig",
-    "lastmod": "2026-12-31",
-    "sha256": "aaf73d3b452e469a0cf31a0c6c2a0f712bf71419e6ffd744032d9397046c41b8"
+    "lastmod": "2027-01-01",
+    "sha256": "caa23ad092da4ea12f6aec47629a637948875135d0779f9fec8460ceb595faa1"
   },
   {
     "url": "https://kennethapps.com/ja/apps/quizaura/",
@@ -1012,8 +1012,8 @@
     "path": "ja/apps/snapclean/index.html",
     "lang": "ja",
     "app": "snapclean",
-    "lastmod": "2026-12-31",
-    "sha256": "83b31d22354908717bee9897b6a07e9b871bad2a2fd6be3d5baf0153fd139a51"
+    "lastmod": "2027-01-01",
+    "sha256": "592c735cce213d7847922d45efc5a7ca22c51fc0581bcf7d5e1e30c759d94ca5"
   },
   {
     "url": "https://kennethapps.com/ja/apps/lumiday/",
@@ -1156,8 +1156,8 @@
     "path": "zh/index.html",
     "lang": "zh",
     "app": null,
-    "lastmod": "2026-12-31",
-    "sha256": "789330cb24d50c54aafc2bcebbb2878b68a62faeb9cc9df3de7b033fc9e4bba8"
+    "lastmod": "2027-01-01",
+    "sha256": "8a3acb1dbabbd2c7ea3d076d9d1fe6a6ad63b034555e9d5f47fe981ff317cd51"
   },
   {
     "url": "https://kennethapps.com/zh/apps/wearsays/",
@@ -1356,8 +1356,8 @@
     "path": "zh/apps/savecity/index.html",
     "lang": "zh",
     "app": "savecity",
-    "lastmod": "2026-12-31",
-    "sha256": "196fc67acc943906f13387ce63b764b82405d201a30f79086158a3e907b4250c"
+    "lastmod": "2027-01-01",
+    "sha256": "a92eacbe6c71e8a04884d4e629274b270bdf6ded8edb1954c6546733e74ac1af"
   },
   {
     "url": "https://kennethapps.com/zh/apps/howlong/",
@@ -1372,16 +1372,16 @@
     "path": "zh/apps/starstock/index.html",
     "lang": "zh",
     "app": "starstock",
-    "lastmod": "2026-12-31",
-    "sha256": "215b780f5c8857eb6c441440d68cd30ef2615e4967c033df6ed18d6642332fc8"
+    "lastmod": "2027-01-01",
+    "sha256": "ff22a7c13a19c398d347e90a0c7eca87e82ca87e3d119e2859b3bcc132602b69"
   },
   {
     "url": "https://kennethapps.com/zh/apps/deepdig/",
     "path": "zh/apps/deepdig/index.html",
     "lang": "zh",
     "app": "deepdig",
-    "lastmod": "2026-12-31",
-    "sha256": "8c4557385fdb84d14633202f1f0cb09e0979b3053c990f9d5dba10454628d362"
+    "lastmod": "2027-01-01",
+    "sha256": "824ee2f4437c8a8587a0b8d92bd8dbeaa148ccc62423ed81a2f8a51bea38f03c"
   },
   {
     "url": "https://kennethapps.com/zh/apps/quizaura/",
@@ -1396,8 +1396,8 @@
     "path": "zh/apps/snapclean/index.html",
     "lang": "zh",
     "app": "snapclean",
-    "lastmod": "2026-12-31",
-    "sha256": "4badf69b650fd50390112fbd9bc4370f683b794389a05154e657bf9c2341331e"
+    "lastmod": "2027-01-01",
+    "sha256": "be5b19cbfe22d1d29723d0d56244598063639c2c6ae7ab5776facac3911b40cc"
   },
   {
     "url": "https://kennethapps.com/zh/apps/lumiday/",
@@ -1540,8 +1540,8 @@
     "path": "ru/index.html",
     "lang": "ru",
     "app": null,
-    "lastmod": "2026-12-31",
-    "sha256": "296511b142294f150359aced8683ae0ad0a32eac66dd635ea85d832dab2009a7"
+    "lastmod": "2027-01-01",
+    "sha256": "0327ac2f6a44a2eda3485a522d41dc0bacd729634861db76f52211b44f287886"
   },
   {
     "url": "https://kennethapps.com/ru/apps/wearsays/",
@@ -1740,8 +1740,8 @@
     "path": "ru/apps/savecity/index.html",
     "lang": "ru",
     "app": "savecity",
-    "lastmod": "2026-12-31",
-    "sha256": "a7351e4ce6c98c72a67867d4852c0fa59f879d85cde26d489d39ca9f1c20b316"
+    "lastmod": "2027-01-01",
+    "sha256": "0e48364a85b8b161166dc38131472ab2129479dde6955ac32dce5c0420c63b23"
   },
   {
     "url": "https://kennethapps.com/ru/apps/howlong/",
@@ -1756,16 +1756,16 @@
     "path": "ru/apps/starstock/index.html",
     "lang": "ru",
     "app": "starstock",
-    "lastmod": "2026-12-31",
-    "sha256": "60d0376c48f145c892519962af7a1762ebea51876fc535c36d630f29e8f31e84"
+    "lastmod": "2027-01-01",
+    "sha256": "1ce34d3feabbd5dace6234181be93bb480553bd4433705befcfbea53783af44c"
   },
   {
     "url": "https://kennethapps.com/ru/apps/deepdig/",
     "path": "ru/apps/deepdig/index.html",
     "lang": "ru",
     "app": "deepdig",
-    "lastmod": "2026-12-31",
-    "sha256": "1356b119846d653d4436f6c0c30c097f3c8ccf4460a176bec8c935d4e0e9507c"
+    "lastmod": "2027-01-01",
+    "sha256": "c72bc37b729a73481ca157b3d447da4ca8750e6e47ff060f2cfcb8273012dcee"
   },
   {
     "url": "https://kennethapps.com/ru/apps/quizaura/",
@@ -1780,8 +1780,8 @@
     "path": "ru/apps/snapclean/index.html",
     "lang": "ru",
     "app": "snapclean",
-    "lastmod": "2026-12-31",
-    "sha256": "4b570854f6ddecf45163b199d640c1daf58ec466a4036df89a17899866623abb"
+    "lastmod": "2027-01-01",
+    "sha256": "d6eeeeb158436c6b09580256c9805da696c8e679a26a33612f9fcb11ad066e82"
   },
   {
     "url": "https://kennethapps.com/ru/apps/lumiday/",
@@ -1924,8 +1924,8 @@
     "path": "fil/index.html",
     "lang": "fil",
     "app": null,
-    "lastmod": "2026-12-31",
-    "sha256": "9766cd1a9a3b231fc9e92a1c5190fcea735a047d1873d00198928e064e2e1572"
+    "lastmod": "2027-01-01",
+    "sha256": "5ca8958186b1e2acc349d253a275843a270dc2b0b663d748e60f67e5a162055b"
   },
   {
     "url": "https://kennethapps.com/fil/apps/wearsays/",
@@ -2124,8 +2124,8 @@
     "path": "fil/apps/savecity/index.html",
     "lang": "fil",
     "app": "savecity",
-    "lastmod": "2026-12-31",
-    "sha256": "9218a7bf342a4bfb95583f397d1efb5becd4469d40cfd505c1b4a849fe694d8f"
+    "lastmod": "2027-01-01",
+    "sha256": "ff6d3868755210dd972afa822ed9c68b6853efefa3c151309cdec560e185825f"
   },
   {
     "url": "https://kennethapps.com/fil/apps/howlong/",
@@ -2140,16 +2140,16 @@
     "path": "fil/apps/starstock/index.html",
     "lang": "fil",
     "app": "starstock",
-    "lastmod": "2026-12-31",
-    "sha256": "8a63f3e0e7c48c6a64da7b4d76aeddaa6d6fa94ee16aadd67338502bf574a3fb"
+    "lastmod": "2027-01-01",
+    "sha256": "060146c21d79ee57e698b60acf36a56c73031189aae820805697c5ff2c13959a"
   },
   {
     "url": "https://kennethapps.com/fil/apps/deepdig/",
     "path": "fil/apps/deepdig/index.html",
     "lang": "fil",
     "app": "deepdig",
-    "lastmod": "2026-12-31",
-    "sha256": "924b854763e7803c4b03c1bbe5c033a150a06a6e100d969f10292035689e3824"
+    "lastmod": "2027-01-01",
+    "sha256": "ac511b82e69380745676eebe926398d10434097c07455cf74ee66e4cf9cded9c"
   },
   {
     "url": "https://kennethapps.com/fil/apps/quizaura/",
@@ -2164,8 +2164,8 @@
     "path": "fil/apps/snapclean/index.html",
     "lang": "fil",
     "app": "snapclean",
-    "lastmod": "2026-12-31",
-    "sha256": "24cdfcdb812f546c629e35c04c20351ca323d5ce286fdda65ed029ac12e5ea83"
+    "lastmod": "2027-01-01",
+    "sha256": "f3238c398e4b1d722d563fdf1ca6679efe6beb79e1a5a6d2358c119da5b6a908"
   },
   {
     "url": "https://kennethapps.com/fil/apps/lumiday/",
@@ -2308,8 +2308,8 @@
     "path": "hi/index.html",
     "lang": "hi",
     "app": null,
-    "lastmod": "2026-12-31",
-    "sha256": "d41a6a5cb305a1e5208a2cb6d2320aa5c55aff27afd555cc9c062444c0d3879a"
+    "lastmod": "2027-01-01",
+    "sha256": "b1dc97024ec10ee3bbc6eee89b81c224e1532e10cec04ff8ed826955cc1bf555"
   },
   {
     "url": "https://kennethapps.com/hi/apps/wearsays/",
@@ -2508,8 +2508,8 @@
     "path": "hi/apps/savecity/index.html",
     "lang": "hi",
     "app": "savecity",
-    "lastmod": "2026-12-31",
-    "sha256": "4bf971b72ce3e5f9db9acaa889598cec8c15514dd3b8d943d6f4d5ecc537c4d4"
+    "lastmod": "2027-01-01",
+    "sha256": "a9018fb84adc61c4d640ea9684d4c7ce3276b8e61364a40418701651c5752e6e"
   },
   {
     "url": "https://kennethapps.com/hi/apps/howlong/",
@@ -2524,16 +2524,16 @@
     "path": "hi/apps/starstock/index.html",
     "lang": "hi",
     "app": "starstock",
-    "lastmod": "2026-12-31",
-    "sha256": "fd2448e324cb4b6717d2d67d4c81fc673466742946f090c79a5a15ef3a4d1c05"
+    "lastmod": "2027-01-01",
+    "sha256": "e3d38a48753af34b140893f29eeda65cd979de94ed46a11b9a1f3a4efb25aaff"
   },
   {
     "url": "https://kennethapps.com/hi/apps/deepdig/",
     "path": "hi/apps/deepdig/index.html",
     "lang": "hi",
     "app": "deepdig",
-    "lastmod": "2026-12-31",
-    "sha256": "738b799590184676b5966d77a386f2c8e854cab971c5d9919d9c95a0b804c72f"
+    "lastmod": "2027-01-01",
+    "sha256": "4d2d2df71b50898d58c001eca6b98a08dba6ff3c917d7a5443d0bc7d55f7101c"
   },
   {
     "url": "https://kennethapps.com/hi/apps/quizaura/",
@@ -2548,8 +2548,8 @@
     "path": "hi/apps/snapclean/index.html",
     "lang": "hi",
     "app": "snapclean",
-    "lastmod": "2026-12-31",
-    "sha256": "819db17a34b28c2cdf10b28a7af5aa448eb67d23085920b18cec2259c7cdf6d0"
+    "lastmod": "2027-01-01",
+    "sha256": "b02b1b45a17dd03d0646a00fd6c262fc71da3d663fffa19d961de4b1f5480354"
   },
   {
     "url": "https://kennethapps.com/hi/apps/lumiday/",
@@ -2692,8 +2692,8 @@
     "path": "es/index.html",
     "lang": "es",
     "app": null,
-    "lastmod": "2026-12-31",
-    "sha256": "1bfa62c90cfd00cec84efa45907122a7166b434b3bd725e39d1a4f370d386f00"
+    "lastmod": "2027-01-01",
+    "sha256": "7f3f92173a7465cd0ed3e2541205f1e07da40e3cc421a536122795df70914f66"
   },
   {
     "url": "https://kennethapps.com/es/apps/wearsays/",
@@ -2892,8 +2892,8 @@
     "path": "es/apps/savecity/index.html",
     "lang": "es",
     "app": "savecity",
-    "lastmod": "2026-12-31",
-    "sha256": "240b62744cc9625217dd99e8a739abc2356560308ea3f8908850630407c51718"
+    "lastmod": "2027-01-01",
+    "sha256": "80ca06a3e2e0783f31d71ec4a1894a54eced9c1a14fc374229ca34aa4ccc56ff"
   },
   {
     "url": "https://kennethapps.com/es/apps/howlong/",
@@ -2908,16 +2908,16 @@
     "path": "es/apps/starstock/index.html",
     "lang": "es",
     "app": "starstock",
-    "lastmod": "2026-12-31",
-    "sha256": "53aa634bf66a66f0f23e023b7c5ae404c8b7b3ae0c6115b374bb4c8bede59e56"
+    "lastmod": "2027-01-01",
+    "sha256": "2693a1cdbbe99bf62b1416351446df6580493dca29925eea4796022dcb14c8df"
   },
   {
     "url": "https://kennethapps.com/es/apps/deepdig/",
     "path": "es/apps/deepdig/index.html",
     "lang": "es",
     "app": "deepdig",
-    "lastmod": "2026-12-31",
-    "sha256": "55a3d9ba495305e3417e2de1d0da0e167559dd64f4f10887ac981f1fd6075e42"
+    "lastmod": "2027-01-01",
+    "sha256": "ca09a6b9dd73f83882939321726f277835d70a0aa2251d424bff8a67b851facd"
   },
   {
     "url": "https://kennethapps.com/es/apps/quizaura/",
@@ -2932,8 +2932,8 @@
     "path": "es/apps/snapclean/index.html",
     "lang": "es",
     "app": "snapclean",
-    "lastmod": "2026-12-31",
-    "sha256": "e23b7535a8c25cf0cae4515655b99f8ff9d9f882d8c90a6231179781b4bd02c3"
+    "lastmod": "2027-01-01",
+    "sha256": "673a5ba48c1ef1eafd857274511dd3d35e5c384e51ce6e232254537ba0c5e030"
   },
   {
     "url": "https://kennethapps.com/es/apps/lumiday/",
@@ -3076,8 +3076,8 @@
     "path": "pt/index.html",
     "lang": "pt",
     "app": null,
-    "lastmod": "2026-12-31",
-    "sha256": "cd75241c441f19ff9e9863e8346e98c028c55b957f1719b89cc85eb082e913ba"
+    "lastmod": "2027-01-01",
+    "sha256": "2e47c42b6f8426854de85462a44d2936061cd188668207ed84d28ee491b1f348"
   },
   {
     "url": "https://kennethapps.com/pt/apps/wearsays/",
@@ -3276,8 +3276,8 @@
     "path": "pt/apps/savecity/index.html",
     "lang": "pt",
     "app": "savecity",
-    "lastmod": "2026-12-31",
-    "sha256": "c061b263b30b8be3d9ad907d6ec70baaba4cf4f5f4f1be74d39d498ea2c79b96"
+    "lastmod": "2027-01-01",
+    "sha256": "fcd3968716c1cd1350e7fa80ce9195a4c7fbaf1fde957ae05af3a2e2c6bc587f"
   },
   {
     "url": "https://kennethapps.com/pt/apps/howlong/",
@@ -3292,16 +3292,16 @@
     "path": "pt/apps/starstock/index.html",
     "lang": "pt",
     "app": "starstock",
-    "lastmod": "2026-12-31",
-    "sha256": "05f1404a58ceec3e71fca922c6c0d38de66a134bdcb8f35abd75ae4d4b883abf"
+    "lastmod": "2027-01-01",
+    "sha256": "1b06ff80b418b7532f8aec556841b06c8d0d6bcf29366a51b03bad1fc1d96eef"
   },
   {
     "url": "https://kennethapps.com/pt/apps/deepdig/",
     "path": "pt/apps/deepdig/index.html",
     "lang": "pt",
     "app": "deepdig",
-    "lastmod": "2026-12-31",
-    "sha256": "873ab9fbaffea9f63a8b4153c3218bb75f20d4accbbb76050fb2585a2a61eb9b"
+    "lastmod": "2027-01-01",
+    "sha256": "293c2a8ac945f9d4a4577ceccd933122bb262c64ad3189098513e82850f1fcee"
   },
   {
     "url": "https://kennethapps.com/pt/apps/quizaura/",
@@ -3316,8 +3316,8 @@
     "path": "pt/apps/snapclean/index.html",
     "lang": "pt",
     "app": "snapclean",
-    "lastmod": "2026-12-31",
-    "sha256": "d59af95018bf42ac3a86691134453a2d396dde6ba3ae06a6c281e64e4ae84127"
+    "lastmod": "2027-01-01",
+    "sha256": "5e358aed4eeada5a5022a7b6c924c7fd1736d1151aa77dcee03a29d58dcfcf35"
   },
   {
     "url": "https://kennethapps.com/pt/apps/lumiday/",
@@ -3460,8 +3460,8 @@
     "path": "fr/index.html",
     "lang": "fr",
     "app": null,
-    "lastmod": "2026-12-31",
-    "sha256": "10f38648606de6a780257ff02c8e8289049caebcb3690df087f51b9040009d1f"
+    "lastmod": "2027-01-01",
+    "sha256": "0d83c1d4a825b91c2708660cbc483c6fc9f385647e99b685866a3b54fbffbc2b"
   },
   {
     "url": "https://kennethapps.com/fr/apps/wearsays/",
@@ -3660,8 +3660,8 @@
     "path": "fr/apps/savecity/index.html",
     "lang": "fr",
     "app": "savecity",
-    "lastmod": "2026-12-31",
-    "sha256": "72a3f0110e736db041690273a9728283366c9542959a42c9eeba128ddb334523"
+    "lastmod": "2027-01-01",
+    "sha256": "73abebf92cf40e3aa73a68fd45ad9d8b833628113b1c3bd52a39dd3ec87aa582"
   },
   {
     "url": "https://kennethapps.com/fr/apps/howlong/",
@@ -3676,16 +3676,16 @@
     "path": "fr/apps/starstock/index.html",
     "lang": "fr",
     "app": "starstock",
-    "lastmod": "2026-12-31",
-    "sha256": "0d52867080acd4b01089e095bdf9a5b0ddeea41f739f7c1a610cccc66e078a5f"
+    "lastmod": "2027-01-01",
+    "sha256": "1bfac9de17b93f6e17c02950fbc946273a352e414e947b2e020179ac4c2d7c38"
   },
   {
     "url": "https://kennethapps.com/fr/apps/deepdig/",
     "path": "fr/apps/deepdig/index.html",
     "lang": "fr",
     "app": "deepdig",
-    "lastmod": "2026-12-31",
-    "sha256": "d8567d72b668c36f466eabeefcba3b321e5c1ab70bfd1ebdc5f22c32384d6dd2"
+    "lastmod": "2027-01-01",
+    "sha256": "bff5e936deee1692115d00eff8634d9a454b34f19a77003d7859bd1eeb96dd02"
   },
   {
     "url": "https://kennethapps.com/fr/apps/quizaura/",
@@ -3700,8 +3700,8 @@
     "path": "fr/apps/snapclean/index.html",
     "lang": "fr",
     "app": "snapclean",
-    "lastmod": "2026-12-31",
-    "sha256": "8b66062e12478d2bcd33689147639a05b535d6ac293bd733ddb9d582e5fb047a"
+    "lastmod": "2027-01-01",
+    "sha256": "269b1a0ef196f1dccc02f7d29c39aa559ee50cdda5af07b9bc1e2a86afcbe4ec"
   },
   {
     "url": "https://kennethapps.com/fr/apps/lumiday/",
@@ -3844,8 +3844,8 @@
     "path": "de/index.html",
     "lang": "de",
     "app": null,
-    "lastmod": "2026-12-31",
-    "sha256": "9e9dfe325eab040dcc7c7d2d08863641647964542dea01c50ded9b22071202e2"
+    "lastmod": "2027-01-01",
+    "sha256": "c457771480ab49a16569d652967fdba2970f7e9d5023a213724f3c614f43c73d"
   },
   {
     "url": "https://kennethapps.com/de/apps/wearsays/",
@@ -4044,8 +4044,8 @@
     "path": "de/apps/savecity/index.html",
     "lang": "de",
     "app": "savecity",
-    "lastmod": "2026-12-31",
-    "sha256": "077a7a2d9ffdf6663258a0370a93b39fe7fc3edafee6865259d65fdaa853762e"
+    "lastmod": "2027-01-01",
+    "sha256": "0d43497d2c1e145562be8c3fc4d278367db8348508ec5a4be24dfe84f3d6dc7f"
   },
   {
     "url": "https://kennethapps.com/de/apps/howlong/",
@@ -4060,16 +4060,16 @@
     "path": "de/apps/starstock/index.html",
     "lang": "de",
     "app": "starstock",
-    "lastmod": "2026-12-31",
-    "sha256": "2020e58d34bc1c26148fdee71346f40024fa81427bccda423a0e91215a1eea19"
+    "lastmod": "2027-01-01",
+    "sha256": "df453220f0fd8c1f6a85f9e5c68d6f32f3577ad10ee39ef566ae39bdf71007ff"
   },
   {
     "url": "https://kennethapps.com/de/apps/deepdig/",
     "path": "de/apps/deepdig/index.html",
     "lang": "de",
     "app": "deepdig",
-    "lastmod": "2026-12-31",
-    "sha256": "aabaef92cd949151fe9c2a626ea2b422023eb9a067dbc414ea92c3437706ed12"
+    "lastmod": "2027-01-01",
+    "sha256": "4b29309ee0d041370ea52d9ad1e6a331f89e91ab24ce32395ee9f106ca28553a"
   },
   {
     "url": "https://kennethapps.com/de/apps/quizaura/",
@@ -4084,8 +4084,8 @@
     "path": "de/apps/snapclean/index.html",
     "lang": "de",
     "app": "snapclean",
-    "lastmod": "2026-12-31",
-    "sha256": "f40e894e24bb1bdbde1fe6b1363f8675534f86dea636234ecb3cd76ff8a2f007"
+    "lastmod": "2027-01-01",
+    "sha256": "a829b786d62c096ab2e2f172236082d4367caf52ab61217c6f9c678c9d39dee2"
   },
   {
     "url": "https://kennethapps.com/de/apps/lumiday/",
@@ -4228,8 +4228,8 @@
     "path": "id/index.html",
     "lang": "id",
     "app": null,
-    "lastmod": "2026-12-31",
-    "sha256": "d3319268c828b751dad1b5a623d74ca7a2fd2efc1633bc6231bfee4f3fc42faf"
+    "lastmod": "2027-01-01",
+    "sha256": "7f9c5359a6cd26944b051c91aee5b284c4f41c3a8919ada85797dacb531f486d"
   },
   {
     "url": "https://kennethapps.com/id/apps/wearsays/",
@@ -4428,8 +4428,8 @@
     "path": "id/apps/savecity/index.html",
     "lang": "id",
     "app": "savecity",
-    "lastmod": "2026-12-31",
-    "sha256": "0d823067dc8d103d061ff6ac444ed2ae1462f743e8eb82c2f35afc78a33a6a08"
+    "lastmod": "2027-01-01",
+    "sha256": "d72520579942c41d525ae7194453469ed4df77a550b2d88a2aab2606c1ff3bf0"
   },
   {
     "url": "https://kennethapps.com/id/apps/howlong/",
@@ -4444,16 +4444,16 @@
     "path": "id/apps/starstock/index.html",
     "lang": "id",
     "app": "starstock",
-    "lastmod": "2026-12-31",
-    "sha256": "d4faf40ff71cb1ccfa5b5076d726f32939bce0b9d9b94d76a5565dd7cdbcd272"
+    "lastmod": "2027-01-01",
+    "sha256": "63bc1b21f77f4f406bfff6d60178f6f556302b684502b779f7071aa2b639e3e0"
   },
   {
     "url": "https://kennethapps.com/id/apps/deepdig/",
     "path": "id/apps/deepdig/index.html",
     "lang": "id",
     "app": "deepdig",
-    "lastmod": "2026-12-31",
-    "sha256": "dbe8622c7bc81c4488056b44a5b710dd1c1592b42883ccff5f49f7022b9e8e23"
+    "lastmod": "2027-01-01",
+    "sha256": "e201e105000791dfe5fb9090bbc4bf3914c68300ba5138c1510bdb72ad3decce"
   },
   {
     "url": "https://kennethapps.com/id/apps/quizaura/",
@@ -4468,8 +4468,8 @@
     "path": "id/apps/snapclean/index.html",
     "lang": "id",
     "app": "snapclean",
-    "lastmod": "2026-12-31",
-    "sha256": "c43aa8b51a4fcf5804d9c26667314a80867d80f849b4c9f9753246d27dacf535"
+    "lastmod": "2027-01-01",
+    "sha256": "3659e13380a5f0bc1c63fd29620c4022126e38b3bbe942da365f78729c998fdc"
   },
   {
     "url": "https://kennethapps.com/id/apps/lumiday/",

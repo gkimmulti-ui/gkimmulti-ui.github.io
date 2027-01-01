@@ -152,6 +152,13 @@ function installLinks(app,lang){
 }
 
 function legalLinks(app,lang){
+ if(app.slug==='16mode'){
+  const ios=extraPolicies[app.slug][lang];
+  const locale=lang==='fil'?'tl':(['ko','en','ja','zh','ru'].includes(lang)?lang:'en');
+  const android=['/mbti16mode-android.html#'+locale,'/mbti16mode-android-terms.html#'+locale];
+  const linksFor=(platform,urls)=>urls.map((url,i)=>'<a href="'+escape(url)+'">'+platform+' · '+ui(lang)[4+i]+'</a>').join(' · ');
+  return '<p class="store-notice app-legal-links">'+linksFor('Android',android)+'<br>'+linksFor('iOS',ios)+'</p>';
+ }
  const links={
   'christ-miles':['christ-miles/','christ-miles/'],
   wearsays:['wearsays/privacy.html','wearsays/terms.html'],pausepip:['pausepip/privacy.html','pausepip/terms.html'],questmio:['questmio/privacy.html','questmio/terms.html'],

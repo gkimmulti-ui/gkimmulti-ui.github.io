@@ -218,6 +218,14 @@ function faq(app,lang){
  return '<section class="ka-faq" aria-labelledby="faq-title"><h2 id="faq-title">'+f('faq')+'</h2><details><summary>'+f('what')+'</summary><p>'+escape(local(app.desc,lang))+'</p></details><details><summary>'+f('install')+'</summary><p>'+f('installHelp')+'</p>'+installLinks(app,lang)+'</details><details><summary>'+f('help')+'</summary><p>'+f('helpText')+'</p><a href="'+support+'">'+escape(t('discover.help',lang))+'</a></details><a class="ka-rss" href="/feeds/'+lang+'.xml">'+f('rss')+'</a></section>';
 }
 function detailContent(app,lang){
+ // Keep the verified storefront snapshots and release logs intact. The Snap LOG
+ // detail pages carry the version-specific feature guide and purchase conditions.
+ if(app.slug==="snaplog"){
+  const [free,studio,purchase]=require("../data/snaplog-release.json")[lang];
+  const listing=(app.playDescription?.[lang]||'').replace(/^([^\n:：]+[:：])\s*\n([^\n]+)https:\/\/gkimmulti-ui\.github\.io\/\s*$/m,'$1 support@kennethapps.com\n$2https://kennethapps.com/');
+  app={...app,desc:{[lang]:free+' '+studio},note:{},storeNotice:{[lang]:"Android 1.6.16+ · "+purchase},
+   playDescription:{[lang]:listing},updates:app.updates.filter(e=>!/^1\.6\.(?:14|15)$/.test(e.version))};
+ }
  const name=escape(local(app.name,lang));
  const heading=escape(seoCopy[lang]?.[app.slug]?.[0]?.replace(/ \| /g,' · ')??local(app.name,lang));
  let appCard=card(app,lang,{detail:true}).replace(/<div class="app-head">[\s\S]*?<\/div><\/div>\s*(?=<div class="gallery-wrap")/,'').replace(/<a class="app-detail-link"[\s\S]*?<\/a>/,'').replace(/<h4>(.*?)<\/h4>/,'<h2>$1</h2>').replace('aria-labelledby="name-'+app.slug+'"','aria-labelledby="detail-title"');
